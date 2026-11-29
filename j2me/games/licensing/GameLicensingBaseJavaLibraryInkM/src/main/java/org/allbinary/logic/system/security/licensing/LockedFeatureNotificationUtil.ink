@@ -1,0 +1,87 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass LockedFeatureNotificationUtil extends Object
+// jfield LockedFeatureNotificationUtil gameNotificationEvent
+VAR LockedFeatureNotificationUtil__sinit = 0
+VAR LockedFeatureNotificationUtil__sv_instance = 0
+=== function LockedFeatureNotificationUtil__sget_instance() ===
+~ LockedFeatureNotificationUtil__clinit()
+~ return LockedFeatureNotificationUtil__sv_instance
+=== function LockedFeatureNotificationUtil__sset_instance(t_v) ===
+~ LockedFeatureNotificationUtil__clinit()
+~ LockedFeatureNotificationUtil__sv_instance = t_v
+~ return t_v
+=== function LockedFeatureNotificationUtil__clinit() ===
+{ (LockedFeatureNotificationUtil__sinit != 0):
+    ~ return 0
+}
+~ LockedFeatureNotificationUtil__sinit = 1
+~ Object__clinit()
+~ LockedFeatureNotificationUtil__sv_instance = LockedFeatureNotificationUtil__new_0()
+~ return 0
+=== function LockedFeatureNotificationUtil__initFields(t_this) ===
+~ LockedFeatureNotificationUtil__uset_gameNotificationEvent(t_this, GameNotificationEvent__new_5(t_this, jgetf_LOCKED(LicenseStrings__s_getInstance_0()), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 3), jgetf_RED(BasicColorFactory__s_getInstance_0()), jgetf_FALSE(BooleanFactory__s_getInstance_0())))
+{ (jexc != 0):
+    ~ return 0
+}
+~ return 0
+=== function LockedFeatureNotificationUtil__init_0(t_this) ===
+~ Object__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return LockedFeatureNotificationUtil__initFields(t_this)
+=== function LockedFeatureNotificationUtil__new_0() ===
+~ temp t_this = 0
+~ LockedFeatureNotificationUtil__clinit()
+~ t_this = jnew(jcid_LockedFeatureNotificationUtil, jsize_LockedFeatureNotificationUtil)
+~ LockedFeatureNotificationUtil__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return t_this
+=== function LockedFeatureNotificationUtil__s_getInstance_0() ===
+~ LockedFeatureNotificationUtil__clinit()
+~ return LockedFeatureNotificationUtil__sget_instance()
+~ return 0
+=== function LockedFeatureNotificationUtil__m_fire_0(t_this) ===
+~ jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
+{ (jexc != 0):
+    ~ return 0
+}
+~ jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(t_this))
+{ (jexc != 0):
+    ~ return 0
+}
+~ return 0
+=== function LockedFeatureNotificationUtil__m_fireWithColor_1__pO(t_this, t_p_basicColor) ===
+~ temp t_l_basicColor = 0
+~ t_l_basicColor = t_p_basicColor
+~ jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
+{ (jexc != 0):
+    ~ return 0
+}
+~ jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(t_this), t_l_basicColor)
+{ (jexc != 0):
+    ~ return 0
+}
+~ jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(t_this))
+{ (jexc != 0):
+    ~ return 0
+}
+~ return 0
+

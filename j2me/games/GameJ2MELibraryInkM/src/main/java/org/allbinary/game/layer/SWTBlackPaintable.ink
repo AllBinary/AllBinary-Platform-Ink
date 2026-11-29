@@ -1,0 +1,60 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer
+// jclass SWTBlackPaintable extends Paintable
+// jfield SWTBlackPaintable basicSetColorUtil BLACK
+VAR SWTBlackPaintable__sinit = 0
+=== function SWTBlackPaintable__clinit() ===
+{ (SWTBlackPaintable__sinit != 0):
+    ~ return 0
+}
+~ SWTBlackPaintable__sinit = 1
+~ Paintable__clinit()
+~ return 0
+=== function SWTBlackPaintable__initFields(t_this) ===
+~ SWTBlackPaintable__uset_basicSetColorUtil(t_this, BasicColorSetUtil__s_getInstance_0())
+{ (jexc != 0):
+    ~ return 0
+}
+~ SWTBlackPaintable__uset_BLACK(t_this, jgetf_BLACK(BasicColorFactory__s_getInstance_0()))
+{ (jexc != 0):
+    ~ return 0
+}
+~ return 0
+=== function SWTBlackPaintable__init_0(t_this) ===
+~ Paintable__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return SWTBlackPaintable__initFields(t_this)
+=== function SWTBlackPaintable__new_0() ===
+~ temp t_this = 0
+~ SWTBlackPaintable__clinit()
+~ t_this = jnew(jcid_SWTBlackPaintable, jsize_SWTBlackPaintable)
+~ SWTBlackPaintable__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return t_this
+=== function SWTBlackPaintable__m_paint_1__pO(t_this, t_p_graphics) ===
+~ temp t_l_graphics = 0
+~ t_l_graphics = t_p_graphics
+~ jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(t_this), t_l_graphics, SWTBlackPaintable__uget_BLACK(t_this))
+{ (jexc != 0):
+    ~ return 0
+}
+~ return 0
+

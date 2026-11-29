@@ -1,0 +1,69 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.control.validate
+// jclass ValidatorBase extends Object implements ValidatorBaseInterface
+VAR ValidatorBase__sinit = 0
+VAR ValidatorBase__sv_instance = 0
+=== function ValidatorBase__sget_instance() ===
+~ ValidatorBase__clinit()
+~ return ValidatorBase__sv_instance
+=== function ValidatorBase__sset_instance(t_v) ===
+~ ValidatorBase__clinit()
+~ ValidatorBase__sv_instance = t_v
+~ return t_v
+=== function ValidatorBase__clinit() ===
+{ (ValidatorBase__sinit != 0):
+    ~ return 0
+}
+~ ValidatorBase__sinit = 1
+~ Object__clinit()
+~ ValidatorBase__sv_instance = ValidatorBase__new_0()
+~ return 0
+=== function ValidatorBase__initFields(t_this) ===
+~ return 0
+=== function ValidatorBase__s_getInstance_0() ===
+~ ValidatorBase__clinit()
+~ return ValidatorBase__sget_instance()
+~ return 0
+=== function ValidatorBase__init_0(t_this) ===
+~ Object__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ ValidatorBase__initFields(t_this)
+~ return 0
+=== function ValidatorBase__new_0() ===
+~ temp t_this = 0
+~ ValidatorBase__clinit()
+~ t_this = jnew(jcid_ValidatorBase, jsize_ValidatorBase)
+~ ValidatorBase__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return t_this
+=== function ValidatorBase__m_isValid_0(t_this) ===
+~ return jgetf_TRUE(BooleanFactory__s_getInstance_0())
+~ return 0
+=== function ValidatorBase__m_validationInfo_0(t_this) ===
+~ return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+~ return 0
+=== function ValidatorBase__m_toHashtable_0(t_this) ===
+~ return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+~ return 0
+=== function ValidatorBase__m_toList_0(t_this) ===
+~ return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
+~ return 0
+

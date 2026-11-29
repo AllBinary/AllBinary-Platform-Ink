@@ -1,0 +1,56 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.audio
+// jclass PrimaryPlayerQueueFactory extends Object
+VAR PrimaryPlayerQueueFactory__sinit = 0
+VAR PrimaryPlayerQueueFactory__sv_SINGLETON = 0
+=== function PrimaryPlayerQueueFactory__sget_SINGLETON() ===
+~ PrimaryPlayerQueueFactory__clinit()
+~ return PrimaryPlayerQueueFactory__sv_SINGLETON
+=== function PrimaryPlayerQueueFactory__sset_SINGLETON(t_v) ===
+~ PrimaryPlayerQueueFactory__clinit()
+~ PrimaryPlayerQueueFactory__sv_SINGLETON = t_v
+~ return t_v
+=== function PrimaryPlayerQueueFactory__clinit() ===
+{ (PrimaryPlayerQueueFactory__sinit != 0):
+    ~ return 0
+}
+~ PrimaryPlayerQueueFactory__sinit = 1
+~ Object__clinit()
+~ PrimaryPlayerQueueFactory__sv_SINGLETON = PlayerQueue__new_1(4)
+~ return 0
+=== function PrimaryPlayerQueueFactory__initFields(t_this) ===
+~ return 0
+=== function PrimaryPlayerQueueFactory__init_0(t_this) ===
+~ Object__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return PrimaryPlayerQueueFactory__initFields(t_this)
+=== function PrimaryPlayerQueueFactory__new_0() ===
+~ temp t_this = 0
+~ PrimaryPlayerQueueFactory__clinit()
+~ t_this = jnew(jcid_PrimaryPlayerQueueFactory, jsize_PrimaryPlayerQueueFactory)
+~ PrimaryPlayerQueueFactory__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return t_this
+=== function PrimaryPlayerQueueFactory__s_getInstance_0() ===
+~ PrimaryPlayerQueueFactory__clinit()
+~ return PrimaryPlayerQueueFactory__sget_SINGLETON()
+~ return 0
+

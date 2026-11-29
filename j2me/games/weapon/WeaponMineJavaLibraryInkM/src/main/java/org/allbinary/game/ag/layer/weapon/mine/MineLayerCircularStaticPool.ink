@@ -1,0 +1,69 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.ag.layer.weapon.mine
+// jclass MineLayerCircularStaticPool extends Object
+VAR MineLayerCircularStaticPool__sinit = 0
+VAR MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = 0
+=== function MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL() ===
+~ MineLayerCircularStaticPool__clinit()
+~ return MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL
+=== function MineLayerCircularStaticPool__sset_WEAPON_LAYER_CIRCULAR_STATIC_POOL(t_v) ===
+~ MineLayerCircularStaticPool__clinit()
+~ MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = t_v
+~ return t_v
+=== function MineLayerCircularStaticPool__clinit() ===
+{ (MineLayerCircularStaticPool__sinit != 0):
+    ~ return 0
+}
+~ MineLayerCircularStaticPool__sinit = 1
+~ Object__clinit()
+~ MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = WeaponLayerCircularPool__new_0()
+~ return 0
+=== function MineLayerCircularStaticPool__initFields(t_this) ===
+~ return 0
+=== function MineLayerCircularStaticPool__init_0(t_this) ===
+~ Object__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return MineLayerCircularStaticPool__initFields(t_this)
+=== function MineLayerCircularStaticPool__new_0() ===
+~ temp t_this = 0
+~ MineLayerCircularStaticPool__clinit()
+~ t_this = jnew(jcid_MineLayerCircularStaticPool, jsize_MineLayerCircularStaticPool)
+~ MineLayerCircularStaticPool__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return t_this
+=== function MineLayerCircularStaticPool__s_init_1__pO(t_p_viewPositionFactoryInterface) ===
+~ temp t_l_viewPositionFactoryInterface = 0
+~ MineLayerCircularStaticPool__clinit()
+~ t_l_viewPositionFactoryInterface = t_p_viewPositionFactoryInterface
+~ MineCountedPickedUpLayerInterfaceFactory__s_init_0()
+{ (jexc != 0):
+    ~ return 0
+}
+~ jm_initAllBinaryLayerCircularPool_2__hOI(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(t_l_viewPositionFactoryInterface), 20)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return 0
+=== function MineLayerCircularStaticPool__s_getInstance_0() ===
+~ MineLayerCircularStaticPool__clinit()
+~ return MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL()
+~ return 0
+

@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMInk</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMInk</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryInkM</module>
+        <module>../TempBaseJavaLibraryInkM</module>
+        
+        <module>../../allbinary_src/LogInkM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcInkM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryInkM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryInkM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryInkM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryInkM</module>
+
+        <module>../ExceptionHTMLJavaLibraryInkM</module>
+        <module>../J2MEExceptionLibraryInkM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryInkM</module>
+        <module>../J2MEUtilJavaLibraryInkM</module>
+        <module>../J2MEColorJavaLibraryInkM</module>
+        <module>../EventJ2MELibraryInkM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryInkM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryInkM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryInkM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryInkM</module>-->
+        <module>../logging/LoggingNoneInkM</module>
+        <module>../logging/LoggingJ2MEAllInkM</module>
+        <module>../logging/LoggingJ2MEExceptionInkM</module>
+        <!--<module>../logging/LoggingAndroidAllInkM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionInkM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryInkM</module>
+        
+        <module>../lib/BaseMathLibraryInkM</module>
+        <module>../lib/BasicMathLibraryInkM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryInkM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryInkM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryInkM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryInkM</module>
+        <module>../time/TimeJavaLibraryInkM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryInkM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryInkM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryInkM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryInkM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryInkM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOInkM</module>
+
+        <module>../lib/TrigBaseLibraryInkM</module>
+
+    </modules>
+
+</project>
+

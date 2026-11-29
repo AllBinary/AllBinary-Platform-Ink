@@ -1,0 +1,78 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation
+// jclass VectorAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface
+// jfield VectorAnimationInterfaceFactory currentPoints basicColor animationBehaviorFactory
+VAR VectorAnimationInterfaceFactory__sinit = 0
+=== function VectorAnimationInterfaceFactory__clinit() ===
+{ (VectorAnimationInterfaceFactory__sinit != 0):
+    ~ return 0
+}
+~ VectorAnimationInterfaceFactory__sinit = 1
+~ Object__clinit()
+~ return 0
+=== function VectorAnimationInterfaceFactory__initFields(t_this) ===
+~ VectorAnimationInterfaceFactory__uset_basicColor(t_this, jgetf_WHITE(BasicColorFactory__s_getInstance_0()))
+{ (jexc != 0):
+    ~ return 0
+}
+~ return 0
+=== function VectorAnimationInterfaceFactory__init_3(t_this, t_p_currentPoints, t_p_basicColor, t_p_animationBehaviorFactory) ===
+~ temp t_l_currentPoints = 0
+~ temp t_l_basicColor = 0
+~ temp t_l_animationBehaviorFactory = 0
+~ t_l_currentPoints = t_p_currentPoints
+~ t_l_basicColor = t_p_basicColor
+~ t_l_animationBehaviorFactory = t_p_animationBehaviorFactory
+~ Object__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ VectorAnimationInterfaceFactory__initFields(t_this)
+~ VectorAnimationInterfaceFactory__uset_currentPoints(t_this, t_l_currentPoints)
+~ jm_setBasicColorP_1__hO(t_this, t_l_basicColor)
+{ (jexc != 0):
+    ~ return 0
+}
+~ VectorAnimationInterfaceFactory__uset_animationBehaviorFactory(t_this, t_l_animationBehaviorFactory)
+~ return 0
+=== function VectorAnimationInterfaceFactory__new_3(t_p_currentPoints, t_p_basicColor, t_p_animationBehaviorFactory) ===
+~ temp t_this = 0
+~ VectorAnimationInterfaceFactory__clinit()
+~ t_this = jnew(jcid_VectorAnimationInterfaceFactory, jsize_VectorAnimationInterfaceFactory)
+~ VectorAnimationInterfaceFactory__init_3(t_this, t_p_currentPoints, t_p_basicColor, t_p_animationBehaviorFactory)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return t_this
+=== function VectorAnimationInterfaceFactory__m_getInstance_1__pI(t_this, t_p_instanceId) ===
+~ temp t_l_instanceId = 0
+~ t_l_instanceId = t_p_instanceId
+~ return VectorAnimation__new_3(VectorAnimationInterfaceFactory__uget_currentPoints(t_this), jm_getBasicColorP_0(t_this), jm_getOrCreateInstance_0(VectorAnimationInterfaceFactory__uget_animationBehaviorFactory(t_this)))
+~ return 0
+=== function VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(t_this, t_p_basicColor) ===
+~ temp t_l_basicColor = 0
+~ t_l_basicColor = t_p_basicColor
+~ VectorAnimationInterfaceFactory__uset_basicColor(t_this, t_l_basicColor)
+~ return 0
+=== function VectorAnimationInterfaceFactory__m_getBasicColorP_0(t_this) ===
+~ return VectorAnimationInterfaceFactory__uget_basicColor(t_this)
+~ return 0
+=== function VectorAnimationInterfaceFactory__m_setInitialScale_1__pO(t_this, t_p_scaleProperties) ===
+~ temp t_l_scaleProperties = 0
+~ t_l_scaleProperties = t_p_scaleProperties
+~ return 0
+

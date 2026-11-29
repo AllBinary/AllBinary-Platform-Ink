@@ -1,0 +1,11 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.form.item
+// jinterface ABCustomItemStateListener
+VAR ABCustomItemStateListener__sinit = 0
+=== function ABCustomItemStateListener__clinit() ===
+{ (ABCustomItemStateListener__sinit != 0):
+    ~ return 0
+}
+~ ABCustomItemStateListener__sinit = 1
+~ return 0
+

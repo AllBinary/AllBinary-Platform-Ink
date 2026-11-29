@@ -1,0 +1,67 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.opengles
+// jclass VertexAttributePointerOpenGLProcessor extends ObjectThreedOpenGLProcessor
+VAR VertexAttributePointerOpenGLProcessor__sinit = 0
+VAR VertexAttributePointerOpenGLProcessor__sv_instance = 0
+=== function VertexAttributePointerOpenGLProcessor__sget_instance() ===
+~ VertexAttributePointerOpenGLProcessor__clinit()
+~ return VertexAttributePointerOpenGLProcessor__sv_instance
+=== function VertexAttributePointerOpenGLProcessor__sset_instance(t_v) ===
+~ VertexAttributePointerOpenGLProcessor__clinit()
+~ VertexAttributePointerOpenGLProcessor__sv_instance = t_v
+~ return t_v
+=== function VertexAttributePointerOpenGLProcessor__clinit() ===
+{ (VertexAttributePointerOpenGLProcessor__sinit != 0):
+    ~ return 0
+}
+~ VertexAttributePointerOpenGLProcessor__sinit = 1
+~ ObjectThreedOpenGLProcessor__clinit()
+~ VertexAttributePointerOpenGLProcessor__sv_instance = VertexAttributePointerOpenGLProcessor__new_0()
+~ return 0
+=== function VertexAttributePointerOpenGLProcessor__initFields(t_this) ===
+~ return 0
+=== function VertexAttributePointerOpenGLProcessor__s_getInstance_0() ===
+~ VertexAttributePointerOpenGLProcessor__clinit()
+~ return VertexAttributePointerOpenGLProcessor__sget_instance()
+~ return 0
+=== function VertexAttributePointerOpenGLProcessor__init_0(t_this) ===
+~ ObjectThreedOpenGLProcessor__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ VertexAttributePointerOpenGLProcessor__initFields(t_this)
+~ return 0
+=== function VertexAttributePointerOpenGLProcessor__new_0() ===
+~ temp t_this = 0
+~ VertexAttributePointerOpenGLProcessor__clinit()
+~ t_this = jnew(jcid_VertexAttributePointerOpenGLProcessor, jsize_VertexAttributePointerOpenGLProcessor)
+~ VertexAttributePointerOpenGLProcessor__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return t_this
+=== function VertexAttributePointerOpenGLProcessor__m_process_2__pOO(t_this, t_p_gl, t_p_anyType) ===
+~ temp t_l_gl = 0
+~ temp t_l_anyType = 0
+~ t_l_gl = t_p_gl
+~ t_l_anyType = t_p_anyType
+~ jthrow(RuntimeException__new_0())
+{ (jexc != 0):
+    ~ return 0
+}
+~ return 0
+

@@ -1,0 +1,57 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.score
+// jclass NullHighScoresSingletonFactory extends Object
+VAR NullHighScoresSingletonFactory__sinit = 0
+VAR NullHighScoresSingletonFactory__sv_SINGLETON = 0
+=== function NullHighScoresSingletonFactory__sget_SINGLETON() ===
+~ NullHighScoresSingletonFactory__clinit()
+~ return NullHighScoresSingletonFactory__sv_SINGLETON
+=== function NullHighScoresSingletonFactory__sset_SINGLETON(t_v) ===
+~ NullHighScoresSingletonFactory__clinit()
+~ NullHighScoresSingletonFactory__sv_SINGLETON = t_v
+~ return t_v
+=== function NullHighScoresSingletonFactory__clinit() ===
+{ (NullHighScoresSingletonFactory__sinit != 0):
+    ~ return 0
+}
+~ NullHighScoresSingletonFactory__sinit = 1
+~ Object__clinit()
+~ NullHighScoresSingletonFactory__sv_SINGLETON = HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_str(jls_d08ccbb76d8ca43f()), jgetf_PERIODS(CommonStrings__s_getInstance_0()))
+~ return 0
+=== function NullHighScoresSingletonFactory__initFields(t_this) ===
+~ return 0
+=== function NullHighScoresSingletonFactory__init_0(t_this) ===
+~ Object__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return NullHighScoresSingletonFactory__initFields(t_this)
+=== function NullHighScoresSingletonFactory__new_0() ===
+~ temp t_this = 0
+~ NullHighScoresSingletonFactory__clinit()
+~ t_this = jnew(jcid_NullHighScoresSingletonFactory, jsize_NullHighScoresSingletonFactory)
+~ NullHighScoresSingletonFactory__init_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return t_this
+=== function NullHighScoresSingletonFactory__s_getInstance_0() ===
+~ NullHighScoresSingletonFactory__clinit()
+~ return NullHighScoresSingletonFactory__sget_SINGLETON()
+~ return 0
+// jstr jls_d08ccbb76d8ca43f 72,105,103,104,32,83,99,111,114,101,115,32,78,111,116,32,76,111,97,100,101,100
+

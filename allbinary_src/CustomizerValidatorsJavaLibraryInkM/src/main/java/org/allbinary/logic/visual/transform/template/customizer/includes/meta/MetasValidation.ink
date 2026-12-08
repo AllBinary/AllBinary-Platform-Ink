@@ -199,7 +199,7 @@ VAR MetasValidation__sinit = 0
 ~ temp t_l_i = 0
 ~ temp t_jfirst_N73285 = false
 ~ t_l_document = t_p_document
-~ t_l_node = jm_createElement_1__hU(t_l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()))
+~ t_l_node = jm_createElement_1__hS(t_l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()))
 { (jexc != 0):
     ~ return 0
 }

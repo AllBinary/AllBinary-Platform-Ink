@@ -1070,13 +1070,13 @@ VAR MyFrame__sv_statusJLabel = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_MyFrame__m_onFiles_1__pA_2(ref t_jfirst_N92139, ref t_l_index, ref t_l_files, ref t_this) ===
+=== function jh_MyFrame__m_onFiles_1__pA_2(ref t_jfirst_N92153, ref t_l_index, ref t_l_files, ref t_this) ===
 ~ temp t_l_document = 0
 ~ temp t_l_workAreaJPanel = 0
-{ (not t_jfirst_N92139):
+{ (not t_jfirst_N92153):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N92139 = false
+~ t_jfirst_N92153 = false
 { (not (t_l_index < jr_alen(t_l_files))):
     ~ return 0
 }
@@ -1096,17 +1096,17 @@ VAR MyFrame__sv_statusJLabel = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_MyFrame__m_onFiles_1__pA_2(t_jfirst_N92139, t_l_index, t_l_files, t_this)
+~ return jh_MyFrame__m_onFiles_1__pA_2(t_jfirst_N92153, t_l_index, t_l_files, t_this)
 === function jh_MyFrame__m_onFiles_1__pA_1(ref t_this, ref t_l_files) ===
 ~ temp t_l_index = 0
-~ temp t_jfirst_N92139 = false
+~ temp t_jfirst_N92153 = false
 ~ jm_putF_3__hSOS(MyFrame__uget_logUtil(t_this), jr_concat(jr_str(jls_128edfd63472be6f()), jr_strOf(t_l_files)), t_this, jr_str(jls_40c24d7422cdd86e()))
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N92139 = true
-~ jh_MyFrame__m_onFiles_1__pA_2(t_jfirst_N92139, t_l_index, t_l_files, t_this)
+~ t_jfirst_N92153 = true
+~ jh_MyFrame__m_onFiles_1__pA_2(t_jfirst_N92153, t_l_index, t_l_files, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -1297,15 +1297,15 @@ VAR MyFrame__sv_statusJLabel = 0
 === function MyFrame__m_updateSelectedWorkArea_0(t_this) ===
 ~ temp t_l_numberOfTabs = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N94482 = false
+~ temp t_jfirst_N94496 = false
 ~ temp t_l_workAreaJPanel = 0
 ~ t_l_numberOfTabs = jm_getTabCount_0(MyFrame__uget_jTabbedPane(t_this))
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N94482 = true
-~ jh_MyFrame__m_updateSelectedWorkArea_0_1(t_jfirst_N94482, t_l_index, t_l_numberOfTabs, t_this)
+~ t_jfirst_N94496 = true
+~ jh_MyFrame__m_updateSelectedWorkArea_0_1(t_jfirst_N94496, t_l_index, t_l_numberOfTabs, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -1320,12 +1320,12 @@ VAR MyFrame__sv_statusJLabel = 0
     }
 }
 ~ return 0
-=== function jh_MyFrame__m_updateSelectedWorkArea_0_1(ref t_jfirst_N94482, ref t_l_index, ref t_l_numberOfTabs, ref t_this) ===
+=== function jh_MyFrame__m_updateSelectedWorkArea_0_1(ref t_jfirst_N94496, ref t_l_index, ref t_l_numberOfTabs, ref t_this) ===
 ~ temp t_l_workAreaJPanel = 0
-{ (not t_jfirst_N94482):
+{ (not t_jfirst_N94496):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N94482 = false
+~ t_jfirst_N94496 = false
 { (not (t_l_index < t_l_numberOfTabs)):
     ~ return 0
 }
@@ -1337,7 +1337,7 @@ VAR MyFrame__sv_statusJLabel = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_MyFrame__m_updateSelectedWorkArea_0_1(t_jfirst_N94482, t_l_index, t_l_numberOfTabs, t_this)
+~ return jh_MyFrame__m_updateSelectedWorkArea_0_1(t_jfirst_N94496, t_l_index, t_l_numberOfTabs, t_this)
 === function MyFrame__m_add_1__pO(t_this, t_p_newCanvasInterface) ===
 ~ temp t_l_newCanvasInterface = 0
 ~ temp t_l_e = 0

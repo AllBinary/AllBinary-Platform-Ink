@@ -47,7 +47,7 @@ VAR OrderHelper__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_storeName = jm_get_1__hU(t_l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))
+~ t_l_storeName = jm_get_1__hS(t_l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))
 { (jexc != 0):
     ~ return 0
 }

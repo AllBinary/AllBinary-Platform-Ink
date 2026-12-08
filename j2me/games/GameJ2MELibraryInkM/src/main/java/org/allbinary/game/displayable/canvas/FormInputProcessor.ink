@@ -95,7 +95,7 @@ VAR FormInputProcessor__sinit = 0
 === function jh_FormInputProcessor__m_keyPressedByDevice_2__pII_1(ref t_this, ref t_l_keyCode, ref t_l_deviceId) ===
 ~ temp t_l_input = 0
 ~ temp t_l_gameKeyEvent = 0
-~ PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(t_this))), t_l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(t_this))), t_l_deviceId)), t_this, jgetf_KEY_PRESSED(FormInputProcessor__uget_gameInputStrings(t_this)))
+~ PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(t_this))), t_l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(t_this))), t_l_deviceId)), t_this, jgetf_KEY_PRESSED(FormInputProcessor__uget_gameInputStrings(t_this)))
 { (jexc != 0):
     ~ return 0
 }
@@ -149,7 +149,7 @@ VAR FormInputProcessor__sinit = 0
     ~ return 0
 }
 { (jm_isEnter_1__hO(FormInputProcessor__uget_platformKeyFactory(t_this), t_l_input) != 0):
-    ~ PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(t_this))), t_l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(t_this))), t_l_deviceId)), t_this, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(t_this)))
+    ~ PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(t_this))), t_l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(t_this))), t_l_deviceId)), t_this, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(t_this)))
     { (jexc != 0):
         ~ return 0
     }

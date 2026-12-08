@@ -570,7 +570,7 @@ VAR PaymentGatewayEntity__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hU(t_l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0()))
+~ jm_append_1__hS(t_l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0()))
 { (jexc != 0):
     ~ return 0
 }

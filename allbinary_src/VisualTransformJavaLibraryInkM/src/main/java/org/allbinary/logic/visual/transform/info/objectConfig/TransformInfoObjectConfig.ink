@@ -677,7 +677,7 @@ VAR TransformInfoObjectConfig__sinit = 0
 ~ return 0
 === function TransformInfoObjectConfig__m_getInputOutputTypeFile_0(t_this) ===
 ~ temp t_l_node = 0
-~ t_l_node = DomSearchHelper__s_getNode_2__hUU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(t_this)))
+~ t_l_node = DomSearchHelper__s_getNode_2__hSU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(t_this)))
 { (jexc != 0):
     ~ return 0
 }

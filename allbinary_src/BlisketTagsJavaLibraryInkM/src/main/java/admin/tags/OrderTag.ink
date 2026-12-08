@@ -231,7 +231,7 @@ VAR OrderTag__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_put_2__hUS(OrderTag__uget_propertiesHashMap(t_this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(t_this))
+    ~ jm_put_2__hSS(OrderTag__uget_propertiesHashMap(t_this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(t_this))
     { (jexc != 0):
         ~ return 0
     }

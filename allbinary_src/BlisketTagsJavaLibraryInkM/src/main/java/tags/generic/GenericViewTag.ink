@@ -65,7 +65,7 @@ VAR GenericViewTag__sinit = 0
 ~ temp t_l_value = 0
 ~ t_l_value = t_p_value
 ~ GenericViewTag__uset_file(t_this, t_l_value)
-~ jm_put_2__hUS(jm_getPropertiesHashMap_0(t_this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(t_this))
+~ jm_put_2__hSS(jm_getPropertiesHashMap_0(t_this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(t_this))
 { (jexc != 0):
     ~ return 0
 }

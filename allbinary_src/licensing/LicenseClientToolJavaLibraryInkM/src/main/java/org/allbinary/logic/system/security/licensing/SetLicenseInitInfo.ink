@@ -42,7 +42,7 @@ VAR SetLicenseInitInfo__sv_stdinput = 0
 === function SetLicenseInitInfo__init_1(t_this, t_p_options) ===
 ~ temp t_l_options = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N68790 = false
+~ temp t_jfirst_N68804 = false
 ~ t_l_options = t_p_options
 ~ Object__init_0(t_this)
 { (jexc != 0):
@@ -54,17 +54,17 @@ VAR SetLicenseInitInfo__sv_stdinput = 0
     ~ return 0
 }
 ~ t_l_index = 1
-~ t_jfirst_N68790 = true
-~ jh_SetLicenseInitInfo__init_1_1(t_jfirst_N68790, t_l_index, t_l_options, t_this)
+~ t_jfirst_N68804 = true
+~ jh_SetLicenseInitInfo__init_1_1(t_jfirst_N68804, t_l_index, t_l_options, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_SetLicenseInitInfo__init_1_1(ref t_jfirst_N68790, ref t_l_index, ref t_l_options, ref t_this) ===
-{ (not t_jfirst_N68790):
+=== function jh_SetLicenseInitInfo__init_1_1(ref t_jfirst_N68804, ref t_l_index, ref t_l_options, ref t_this) ===
+{ (not t_jfirst_N68804):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N68790 = false
+~ t_jfirst_N68804 = false
 { (not (t_l_index < jr_alen(t_l_options))):
     ~ return 0
 }
@@ -72,7 +72,7 @@ VAR SetLicenseInitInfo__sv_stdinput = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_SetLicenseInitInfo__init_1_1(t_jfirst_N68790, t_l_index, t_l_options, t_this)
+~ return jh_SetLicenseInitInfo__init_1_1(t_jfirst_N68804, t_l_index, t_l_options, t_this)
 === function SetLicenseInitInfo__new_1(t_p_options) ===
 ~ temp t_this = 0
 ~ SetLicenseInitInfo__clinit()

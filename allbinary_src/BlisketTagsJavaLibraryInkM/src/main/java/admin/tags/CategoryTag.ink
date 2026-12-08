@@ -236,7 +236,7 @@ VAR CategoryTag__sinit = 0
         { (jexc != 0):
             ~ return 0
         }
-        { (jm_compareTo_1__hU(jm_getCommand_0(t_this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0):
+        { (jm_compareTo_1__hS(jm_getCommand_0(t_this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0):
             ~ t_l_output = jm_viewCategory_0(t_this)
             { (jexc != 0):
                 ~ return 0
@@ -248,7 +248,7 @@ VAR CategoryTag__sinit = 0
                 }
             }
         - else:
-            { (jm_compareTo_1__hU(jm_getCommand_0(t_this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0):
+            { (jm_compareTo_1__hS(jm_getCommand_0(t_this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0):
                 ~ t_l_output = jm_viewCategories_0(t_this)
                 { (jexc != 0):
                     ~ return 0

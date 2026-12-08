@@ -37,7 +37,7 @@ VAR LicenseClientAndServerTest__sinit = 0
 === function LicenseClientAndServerTest__init_1(t_this, t_p_options) ===
 ~ temp t_l_options = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N69568 = false
+~ temp t_jfirst_N69582 = false
 ~ temp t_l_file = 0
 ~ temp t_l_reader = 0
 ~ temp t_l_lineNumberReader = 0
@@ -52,8 +52,8 @@ VAR LicenseClientAndServerTest__sinit = 0
     ~ return 0
 }
 ~ t_l_index = 1
-~ t_jfirst_N69568 = true
-~ jh_LicenseClientAndServerTest__init_1_1(t_jfirst_N69568, t_l_index, t_l_options, t_this)
+~ t_jfirst_N69582 = true
+~ jh_LicenseClientAndServerTest__init_1_1(t_jfirst_N69582, t_l_index, t_l_options, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -76,11 +76,11 @@ VAR LicenseClientAndServerTest__sinit = 0
     }
 }
 ~ return 0
-=== function jh_LicenseClientAndServerTest__init_1_1(ref t_jfirst_N69568, ref t_l_index, ref t_l_options, ref t_this) ===
-{ (not t_jfirst_N69568):
+=== function jh_LicenseClientAndServerTest__init_1_1(ref t_jfirst_N69582, ref t_l_index, ref t_l_options, ref t_this) ===
+{ (not t_jfirst_N69582):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N69568 = false
+~ t_jfirst_N69582 = false
 { (not (t_l_index < jr_alen(t_l_options))):
     ~ return 0
 }
@@ -88,7 +88,7 @@ VAR LicenseClientAndServerTest__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_LicenseClientAndServerTest__init_1_1(t_jfirst_N69568, t_l_index, t_l_options, t_this)
+~ return jh_LicenseClientAndServerTest__init_1_1(t_jfirst_N69582, t_l_index, t_l_options, t_this)
 === function jh_LicenseClientAndServerTest__init_1_2(ref t_l_lineNumberReader, ref t_this) ===
 { not (jm_ready_0(t_l_lineNumberReader) != 0):
     ~ return 0
@@ -185,13 +185,13 @@ VAR LicenseClientAndServerTest__sinit = 0
     ~ return jr_catch(jcid_Exception)
 }
 ~ return false
-=== function jh_LicenseClientAndServerTest__m_test_0_2(ref t_jfirst_N70317, ref t_l_index, ref t_l_size, ref t_l_stringBuffer, ref t_l_TESTING, ref t_this, ref t_l_PROCESSING, ref t_l_END, ref t_l_RESULT, ref t_l_list) ===
+=== function jh_LicenseClientAndServerTest__m_test_0_2(ref t_jfirst_N70331, ref t_l_index, ref t_l_size, ref t_l_stringBuffer, ref t_l_TESTING, ref t_this, ref t_l_PROCESSING, ref t_l_END, ref t_l_RESULT, ref t_l_list) ===
 ~ temp t_l_serverName = 0
 ~ temp t_l_e = 0
-{ (not t_jfirst_N70317):
+{ (not t_jfirst_N70331):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N70317 = false
+~ t_jfirst_N70331 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -219,7 +219,7 @@ VAR LicenseClientAndServerTest__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_LicenseClientAndServerTest__m_test_0_2(t_jfirst_N70317, t_l_index, t_l_size, t_l_stringBuffer, t_l_TESTING, t_this, t_l_PROCESSING, t_l_END, t_l_RESULT, t_l_list)
+~ return jh_LicenseClientAndServerTest__m_test_0_2(t_jfirst_N70331, t_l_index, t_l_size, t_l_stringBuffer, t_l_TESTING, t_this, t_l_PROCESSING, t_l_END, t_l_RESULT, t_l_list)
 === function jh_LicenseClientAndServerTest__m_test_0_1(ref t_this, ref t_l_stringBuffer) ===
 ~ temp t_l_list = 0
 ~ temp t_l_TESTING = 0
@@ -228,7 +228,7 @@ VAR LicenseClientAndServerTest__sinit = 0
 ~ temp t_l_RESULT = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N70317 = false
+~ temp t_jfirst_N70331 = false
 ~ t_l_list = BasicArrayListD__new_0()
 { (jexc != 0):
     ~ return 0
@@ -242,8 +242,8 @@ VAR LicenseClientAndServerTest__sinit = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N70317 = true
-~ jh_LicenseClientAndServerTest__m_test_0_2(t_jfirst_N70317, t_l_index, t_l_size, t_l_stringBuffer, t_l_TESTING, t_this, t_l_PROCESSING, t_l_END, t_l_RESULT, t_l_list)
+~ t_jfirst_N70331 = true
+~ jh_LicenseClientAndServerTest__m_test_0_2(t_jfirst_N70331, t_l_index, t_l_size, t_l_stringBuffer, t_l_TESTING, t_this, t_l_PROCESSING, t_l_END, t_l_RESULT, t_l_list)
 { (jexc != 0):
     ~ return 0
 }

@@ -54,11 +54,11 @@ VAR TimeTypeTest__sinit = 0
 ~ return jm_getTimeInMillis_0(t_l_cal)
 ~ return 0
 === function TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(t_this) ===
-~ temp t_jiterable_N67050 = 0
-~ temp t_jiterator_N67050 = 0
-~ t_jiterable_N67050 = jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0_1()
-~ t_jiterator_N67050 = jm_iterator_0(t_jiterable_N67050)
-~ jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0_2(t_jiterator_N67050)
+~ temp t_jiterable_N67060 = 0
+~ temp t_jiterator_N67060 = 0
+~ t_jiterable_N67060 = jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0_1()
+~ t_jiterator_N67060 = jm_iterator_0(t_jiterable_N67060)
+~ jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0_2(t_jiterator_N67060)
 { (jexc != 0):
     ~ return 0
 }
@@ -73,18 +73,18 @@ VAR TimeTypeTest__sinit = 0
 ~ jr_aset(t_jarr, 4, 4)
 ~ jr_aset(t_jarr, 5, 5)
 ~ return t_jarr
-=== function jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0_3(ref t_jiterator_N67050) ===
+=== function jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0_3(ref t_jiterator_N67060) ===
 { (jexc == 0):
-    ~ return (jm_hasNext_0(t_jiterator_N67050) != 0)
+    ~ return (jm_hasNext_0(t_jiterator_N67060) != 0)
 }
 ~ return false
-=== function jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0_2(ref t_jiterator_N67050) ===
+=== function jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0_2(ref t_jiterator_N67060) ===
 ~ temp t_l_h = 0
 ~ temp t_l_util = 0
-{ not (jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0_3(t_jiterator_N67050)):
+{ not (jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0_3(t_jiterator_N67060)):
     ~ return 0
 }
-~ t_l_h = jm_next_0(t_jiterator_N67050)
+~ t_l_h = jm_next_0(t_jiterator_N67060)
 ~ t_l_util = TestableTimeTypeUtil__new_1(t_l_h)
 { (jexc != 0):
     ~ return 0
@@ -93,13 +93,13 @@ VAR TimeTypeTest__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0_2(t_jiterator_N67050)
+~ return jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0_2(t_jiterator_N67060)
 === function TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(t_this) ===
-~ temp t_jiterable_N67272 = 0
-~ temp t_jiterator_N67272 = 0
-~ t_jiterable_N67272 = jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0_1()
-~ t_jiterator_N67272 = jm_iterator_0(t_jiterable_N67272)
-~ jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0_2(t_jiterator_N67272)
+~ temp t_jiterable_N67282 = 0
+~ temp t_jiterator_N67282 = 0
+~ t_jiterable_N67282 = jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0_1()
+~ t_jiterator_N67282 = jm_iterator_0(t_jiterable_N67282)
+~ jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0_2(t_jiterator_N67282)
 { (jexc != 0):
     ~ return 0
 }
@@ -113,18 +113,18 @@ VAR TimeTypeTest__sinit = 0
 ~ jr_aset(t_jarr, 3, 22)
 ~ jr_aset(t_jarr, 4, 23)
 ~ return t_jarr
-=== function jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0_3(ref t_jiterator_N67272) ===
+=== function jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0_3(ref t_jiterator_N67282) ===
 { (jexc == 0):
-    ~ return (jm_hasNext_0(t_jiterator_N67272) != 0)
+    ~ return (jm_hasNext_0(t_jiterator_N67282) != 0)
 }
 ~ return false
-=== function jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0_2(ref t_jiterator_N67272) ===
+=== function jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0_2(ref t_jiterator_N67282) ===
 ~ temp t_l_h = 0
 ~ temp t_l_util = 0
-{ not (jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0_3(t_jiterator_N67272)):
+{ not (jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0_3(t_jiterator_N67282)):
     ~ return 0
 }
-~ t_l_h = jm_next_0(t_jiterator_N67272)
+~ t_l_h = jm_next_0(t_jiterator_N67282)
 ~ t_l_util = TestableTimeTypeUtil__new_1(t_l_h)
 { (jexc != 0):
     ~ return 0
@@ -133,13 +133,13 @@ VAR TimeTypeTest__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0_2(t_jiterator_N67272)
+~ return jh_TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0_2(t_jiterator_N67282)
 === function TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0(t_this) ===
-~ temp t_jiterable_N67490 = 0
-~ temp t_jiterator_N67490 = 0
-~ t_jiterable_N67490 = jh_TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0_1()
-~ t_jiterator_N67490 = jm_iterator_0(t_jiterable_N67490)
-~ jh_TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0_2(t_jiterator_N67490)
+~ temp t_jiterable_N67500 = 0
+~ temp t_jiterator_N67500 = 0
+~ t_jiterable_N67500 = jh_TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0_1()
+~ t_jiterator_N67500 = jm_iterator_0(t_jiterable_N67500)
+~ jh_TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0_2(t_jiterator_N67500)
 { (jexc != 0):
     ~ return 0
 }
@@ -150,18 +150,18 @@ VAR TimeTypeTest__sinit = 0
 ~ jr_aset(t_jarr, 0, 6)
 ~ jr_aset(t_jarr, 1, 18)
 ~ return t_jarr
-=== function jh_TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0_3(ref t_jiterator_N67490) ===
+=== function jh_TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0_3(ref t_jiterator_N67500) ===
 { (jexc == 0):
-    ~ return (jm_hasNext_0(t_jiterator_N67490) != 0)
+    ~ return (jm_hasNext_0(t_jiterator_N67500) != 0)
 }
 ~ return false
-=== function jh_TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0_2(ref t_jiterator_N67490) ===
+=== function jh_TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0_2(ref t_jiterator_N67500) ===
 ~ temp t_l_h = 0
 ~ temp t_l_util = 0
-{ not (jh_TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0_3(t_jiterator_N67490)):
+{ not (jh_TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0_3(t_jiterator_N67500)):
     ~ return 0
 }
-~ t_l_h = jm_next_0(t_jiterator_N67490)
+~ t_l_h = jm_next_0(t_jiterator_N67500)
 ~ t_l_util = TestableTimeTypeUtil__new_1(t_l_h)
 { (jexc != 0):
     ~ return 0
@@ -170,7 +170,7 @@ VAR TimeTypeTest__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0_2(t_jiterator_N67490)
+~ return jh_TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0_2(t_jiterator_N67500)
 === function TimeTypeTest__m_getNightOrDay_returns_expected_label_0(t_this) ===
 ~ temp t_l_nightUtil = 0
 ~ temp t_l_dayUtil = 0
@@ -193,15 +193,15 @@ VAR TimeTypeTest__sinit = 0
 ~ return 0
 === function TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0(t_this) ===
 ~ temp t_l_util = 0
-~ temp t_jiterable_N67978 = 0
-~ temp t_jiterator_N67978 = 0
+~ temp t_jiterable_N67988 = 0
+~ temp t_jiterator_N67988 = 0
 ~ t_l_util = TimeTypeUtil__new_0()
 { (jexc != 0):
     ~ return 0
 }
-~ t_jiterable_N67978 = jh_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0_1()
-~ t_jiterator_N67978 = jm_iterator_0(t_jiterable_N67978)
-~ jh_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0_2(t_jiterator_N67978, t_l_util)
+~ t_jiterable_N67988 = jh_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0_1()
+~ t_jiterator_N67988 = jm_iterator_0(t_jiterable_N67988)
+~ jh_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0_2(t_jiterator_N67988, t_l_util)
 { (jexc != 0):
     ~ return 0
 }
@@ -215,18 +215,18 @@ VAR TimeTypeTest__sinit = 0
 ~ jr_aset(t_jarr, 3, 18)
 ~ jr_aset(t_jarr, 4, 23)
 ~ return t_jarr
-=== function jh_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0_3(ref t_jiterator_N67978) ===
+=== function jh_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0_3(ref t_jiterator_N67988) ===
 { (jexc == 0):
-    ~ return (jm_hasNext_0(t_jiterator_N67978) != 0)
+    ~ return (jm_hasNext_0(t_jiterator_N67988) != 0)
 }
 ~ return false
-=== function jh_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0_2(ref t_jiterator_N67978, ref t_l_util) ===
+=== function jh_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0_2(ref t_jiterator_N67988, ref t_l_util) ===
 ~ temp t_l_h = 0
 ~ temp t_l_millis = 0
-{ not (jh_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0_3(t_jiterator_N67978)):
+{ not (jh_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0_3(t_jiterator_N67988)):
     ~ return 0
 }
-~ t_l_h = jm_next_0(t_jiterator_N67978)
+~ t_l_h = jm_next_0(t_jiterator_N67988)
 ~ t_l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(t_l_h)
 { (jexc != 0):
     ~ return 0
@@ -235,26 +235,26 @@ VAR TimeTypeTest__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0_2(t_jiterator_N67978, t_l_util)
+~ return jh_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0_2(t_jiterator_N67988, t_l_util)
 === function TimeTypeTest__m_isNight_long_expected_ranges_0(t_this) ===
 ~ temp t_l_util = 0
-~ temp t_jiterable_N68254 = 0
-~ temp t_jiterator_N68254 = 0
-~ temp t_jiterable_N68470 = 0
-~ temp t_jiterator_N68470 = 0
+~ temp t_jiterable_N68264 = 0
+~ temp t_jiterator_N68264 = 0
+~ temp t_jiterable_N68480 = 0
+~ temp t_jiterator_N68480 = 0
 ~ t_l_util = TimeTypeUtil__new_0()
 { (jexc != 0):
     ~ return 0
 }
-~ t_jiterable_N68254 = jh_TimeTypeTest__m_isNight_long_expected_ranges_0_1()
-~ t_jiterator_N68254 = jm_iterator_0(t_jiterable_N68254)
-~ jh_TimeTypeTest__m_isNight_long_expected_ranges_0_2(t_jiterator_N68254, t_l_util)
+~ t_jiterable_N68264 = jh_TimeTypeTest__m_isNight_long_expected_ranges_0_1()
+~ t_jiterator_N68264 = jm_iterator_0(t_jiterable_N68264)
+~ jh_TimeTypeTest__m_isNight_long_expected_ranges_0_2(t_jiterator_N68264, t_l_util)
 { (jexc != 0):
     ~ return 0
 }
-~ t_jiterable_N68470 = jh_TimeTypeTest__m_isNight_long_expected_ranges_0_4()
-~ t_jiterator_N68470 = jm_iterator_0(t_jiterable_N68470)
-~ jh_TimeTypeTest__m_isNight_long_expected_ranges_0_5(t_jiterator_N68470, t_l_util)
+~ t_jiterable_N68480 = jh_TimeTypeTest__m_isNight_long_expected_ranges_0_4()
+~ t_jiterator_N68480 = jm_iterator_0(t_jiterable_N68480)
+~ jh_TimeTypeTest__m_isNight_long_expected_ranges_0_5(t_jiterator_N68480, t_l_util)
 { (jexc != 0):
     ~ return 0
 }
@@ -274,18 +274,18 @@ VAR TimeTypeTest__sinit = 0
 ~ jr_aset(t_jarr, 9, 22)
 ~ jr_aset(t_jarr, 10, 23)
 ~ return t_jarr
-=== function jh_TimeTypeTest__m_isNight_long_expected_ranges_0_3(ref t_jiterator_N68254) ===
+=== function jh_TimeTypeTest__m_isNight_long_expected_ranges_0_3(ref t_jiterator_N68264) ===
 { (jexc == 0):
-    ~ return (jm_hasNext_0(t_jiterator_N68254) != 0)
+    ~ return (jm_hasNext_0(t_jiterator_N68264) != 0)
 }
 ~ return false
-=== function jh_TimeTypeTest__m_isNight_long_expected_ranges_0_2(ref t_jiterator_N68254, ref t_l_util) ===
+=== function jh_TimeTypeTest__m_isNight_long_expected_ranges_0_2(ref t_jiterator_N68264, ref t_l_util) ===
 ~ temp t_l_h = 0
 ~ temp t_l_millis = 0
-{ not (jh_TimeTypeTest__m_isNight_long_expected_ranges_0_3(t_jiterator_N68254)):
+{ not (jh_TimeTypeTest__m_isNight_long_expected_ranges_0_3(t_jiterator_N68264)):
     ~ return 0
 }
-~ t_l_h = jm_next_0(t_jiterator_N68254)
+~ t_l_h = jm_next_0(t_jiterator_N68264)
 ~ t_l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(t_l_h)
 { (jexc != 0):
     ~ return 0
@@ -294,7 +294,7 @@ VAR TimeTypeTest__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TimeTypeTest__m_isNight_long_expected_ranges_0_2(t_jiterator_N68254, t_l_util)
+~ return jh_TimeTypeTest__m_isNight_long_expected_ranges_0_2(t_jiterator_N68264, t_l_util)
 === function jh_TimeTypeTest__m_isNight_long_expected_ranges_0_4() ===
 ~ temp t_jarr = 0
 ~ t_jarr = jr_newArray(4)
@@ -303,18 +303,18 @@ VAR TimeTypeTest__sinit = 0
 ~ jr_aset(t_jarr, 2, 12)
 ~ jr_aset(t_jarr, 3, 18)
 ~ return t_jarr
-=== function jh_TimeTypeTest__m_isNight_long_expected_ranges_0_6(ref t_jiterator_N68470) ===
+=== function jh_TimeTypeTest__m_isNight_long_expected_ranges_0_6(ref t_jiterator_N68480) ===
 { (jexc == 0):
-    ~ return (jm_hasNext_0(t_jiterator_N68470) != 0)
+    ~ return (jm_hasNext_0(t_jiterator_N68480) != 0)
 }
 ~ return false
-=== function jh_TimeTypeTest__m_isNight_long_expected_ranges_0_5(ref t_jiterator_N68470, ref t_l_util) ===
+=== function jh_TimeTypeTest__m_isNight_long_expected_ranges_0_5(ref t_jiterator_N68480, ref t_l_util) ===
 ~ temp t_l_h = 0
 ~ temp t_l_millis = 0
-{ not (jh_TimeTypeTest__m_isNight_long_expected_ranges_0_6(t_jiterator_N68470)):
+{ not (jh_TimeTypeTest__m_isNight_long_expected_ranges_0_6(t_jiterator_N68480)):
     ~ return 0
 }
-~ t_l_h = jm_next_0(t_jiterator_N68470)
+~ t_l_h = jm_next_0(t_jiterator_N68480)
 ~ t_l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(t_l_h)
 { (jexc != 0):
     ~ return 0
@@ -323,7 +323,7 @@ VAR TimeTypeTest__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TimeTypeTest__m_isNight_long_expected_ranges_0_5(t_jiterator_N68470, t_l_util)
+~ return jh_TimeTypeTest__m_isNight_long_expected_ranges_0_5(t_jiterator_N68480, t_l_util)
 === function TimeTypeTest__m_getNightOrDay_long_consistency_0(t_this) ===
 ~ temp t_l_util = 0
 ~ temp t_l_nightMillis = 0
@@ -351,15 +351,15 @@ VAR TimeTypeTest__sinit = 0
 ~ return 0
 === function TimeTypeTest__m_boundaries_day_for_long_based_api_0(t_this) ===
 ~ temp t_l_util = 0
-~ temp t_jiterable_N69042 = 0
-~ temp t_jiterator_N69042 = 0
+~ temp t_jiterable_N69052 = 0
+~ temp t_jiterator_N69052 = 0
 ~ t_l_util = TimeTypeUtil__new_0()
 { (jexc != 0):
     ~ return 0
 }
-~ t_jiterable_N69042 = jh_TimeTypeTest__m_boundaries_day_for_long_based_api_0_1()
-~ t_jiterator_N69042 = jm_iterator_0(t_jiterable_N69042)
-~ jh_TimeTypeTest__m_boundaries_day_for_long_based_api_0_2(t_jiterator_N69042, t_l_util)
+~ t_jiterable_N69052 = jh_TimeTypeTest__m_boundaries_day_for_long_based_api_0_1()
+~ t_jiterator_N69052 = jm_iterator_0(t_jiterable_N69052)
+~ jh_TimeTypeTest__m_boundaries_day_for_long_based_api_0_2(t_jiterator_N69052, t_l_util)
 { (jexc != 0):
     ~ return 0
 }
@@ -370,18 +370,18 @@ VAR TimeTypeTest__sinit = 0
 ~ jr_aset(t_jarr, 0, 6)
 ~ jr_aset(t_jarr, 1, 18)
 ~ return t_jarr
-=== function jh_TimeTypeTest__m_boundaries_day_for_long_based_api_0_3(ref t_jiterator_N69042) ===
+=== function jh_TimeTypeTest__m_boundaries_day_for_long_based_api_0_3(ref t_jiterator_N69052) ===
 { (jexc == 0):
-    ~ return (jm_hasNext_0(t_jiterator_N69042) != 0)
+    ~ return (jm_hasNext_0(t_jiterator_N69052) != 0)
 }
 ~ return false
-=== function jh_TimeTypeTest__m_boundaries_day_for_long_based_api_0_2(ref t_jiterator_N69042, ref t_l_util) ===
+=== function jh_TimeTypeTest__m_boundaries_day_for_long_based_api_0_2(ref t_jiterator_N69052, ref t_l_util) ===
 ~ temp t_l_h = 0
 ~ temp t_l_millis = 0
-{ not (jh_TimeTypeTest__m_boundaries_day_for_long_based_api_0_3(t_jiterator_N69042)):
+{ not (jh_TimeTypeTest__m_boundaries_day_for_long_based_api_0_3(t_jiterator_N69052)):
     ~ return 0
 }
-~ t_l_h = jm_next_0(t_jiterator_N69042)
+~ t_l_h = jm_next_0(t_jiterator_N69052)
 ~ t_l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(t_l_h)
 { (jexc != 0):
     ~ return 0
@@ -394,7 +394,7 @@ VAR TimeTypeTest__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TimeTypeTest__m_boundaries_day_for_long_based_api_0_2(t_jiterator_N69042, t_l_util)
+~ return jh_TimeTypeTest__m_boundaries_day_for_long_based_api_0_2(t_jiterator_N69052, t_l_util)
 === function TimeTypeTest__m_constants_accessible_and_stable_0(t_this) ===
 ~ temp t_l_util = 0
 ~ t_l_util = TimeTypeUtil__new_0()

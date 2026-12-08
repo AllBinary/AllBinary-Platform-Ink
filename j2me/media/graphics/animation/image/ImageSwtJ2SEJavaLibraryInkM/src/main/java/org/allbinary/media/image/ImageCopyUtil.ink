@@ -451,12 +451,12 @@ VAR ImageCopyUtil__sv_instance = 0
 ~ temp t_l_width = 0
 ~ temp t_l_height = 0
 ~ temp t_l_i = 0
-~ temp t_jfirst_N91542 = false
+~ temp t_jfirst_N91548 = false
 ~ temp t_l_index = 0
-~ temp t_jfirst_N91692 = false
+~ temp t_jfirst_N91698 = false
 ~ temp t_l_originalImmutableImage = 0
-~ temp t_jfirst_N90388 = false
-~ temp t_jfirst_N90538 = false
+~ temp t_jfirst_N90394 = false
+~ temp t_jfirst_N90544 = false
 ~ t_l_originalImage = t_p_originalImage
 ~ t_l_canvasScale = t_p_canvasScale
 ~ t_l_resize = t_p_resize
@@ -518,14 +518,14 @@ VAR ImageCopyUtil__sv_instance = 0
         ~ return 0
     }
     ~ t_l_i = 0
-    ~ t_jfirst_N91542 = true
-    ~ jh_ImageCopyUtil__m_createImageScale_3__pODZ_1(t_jfirst_N91542, t_l_i, t_l_height, t_l_originalImageData, t_l_width, t_l_originalPixelArray)
+    ~ t_jfirst_N91548 = true
+    ~ jh_ImageCopyUtil__m_createImageScale_3__pODZ_1(t_jfirst_N91548, t_l_i, t_l_height, t_l_originalImageData, t_l_width, t_l_originalPixelArray)
     { (jexc != 0):
         ~ return 0
     }
     ~ t_l_index = t_l_halfWidthDelta
-    ~ t_jfirst_N91692 = true
-    ~ jh_ImageCopyUtil__m_createImageScale_3__pODZ_2(t_jfirst_N91692, t_l_index, t_l_width, t_l_halfHeightDelta, t_l_height, t_l_newPixelArray, t_l_originalPixelArray, t_l_halfWidthDelta)
+    ~ t_jfirst_N91698 = true
+    ~ jh_ImageCopyUtil__m_createImageScale_3__pODZ_2(t_jfirst_N91698, t_l_index, t_l_width, t_l_halfHeightDelta, t_l_height, t_l_newPixelArray, t_l_originalPixelArray, t_l_halfWidthDelta)
     { (jexc != 0):
         ~ return 0
     }
@@ -565,14 +565,14 @@ VAR ImageCopyUtil__sv_instance = 0
         ~ return 0
     }
     ~ t_l_i = 0
-    ~ t_jfirst_N90388 = true
-    ~ jh_ImageCopyUtil__m_createImageScale_3__pODZ_4(t_jfirst_N90388, t_l_i, t_l_height, t_l_originalImageData, t_l_width, t_l_originalPixelArray)
+    ~ t_jfirst_N90394 = true
+    ~ jh_ImageCopyUtil__m_createImageScale_3__pODZ_4(t_jfirst_N90394, t_l_i, t_l_height, t_l_originalImageData, t_l_width, t_l_originalPixelArray)
     { (jexc != 0):
         ~ return 0
     }
     ~ t_l_index = t_l_halfWidthDelta
-    ~ t_jfirst_N90538 = true
-    ~ jh_ImageCopyUtil__m_createImageScale_3__pODZ_5(t_jfirst_N90538, t_l_index, t_l_width, t_l_halfHeightDelta, t_l_height, t_l_newPixelArray, t_l_originalPixelArray, t_l_halfWidthDelta)
+    ~ t_jfirst_N90544 = true
+    ~ jh_ImageCopyUtil__m_createImageScale_3__pODZ_5(t_jfirst_N90544, t_l_index, t_l_width, t_l_halfHeightDelta, t_l_height, t_l_newPixelArray, t_l_originalPixelArray, t_l_halfWidthDelta)
     { (jexc != 0):
         ~ return 0
     }
@@ -583,11 +583,11 @@ VAR ImageCopyUtil__sv_instance = 0
     ~ return t_l_image
 }
 ~ return 0
-=== function jh_ImageCopyUtil__m_createImageScale_3__pODZ_1(ref t_jfirst_N91542, ref t_l_i, ref t_l_height, ref t_l_originalImageData, ref t_l_width, ref t_l_originalPixelArray) ===
-{ (not t_jfirst_N91542):
+=== function jh_ImageCopyUtil__m_createImageScale_3__pODZ_1(ref t_jfirst_N91548, ref t_l_i, ref t_l_height, ref t_l_originalImageData, ref t_l_width, ref t_l_originalPixelArray) ===
+{ (not t_jfirst_N91548):
     ~ t_l_i = (t_l_i + 1)
 }
-~ t_jfirst_N91542 = false
+~ t_jfirst_N91548 = false
 { (not (t_l_i < t_l_height)):
     ~ return 0
 }
@@ -595,12 +595,12 @@ VAR ImageCopyUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageCopyUtil__m_createImageScale_3__pODZ_1(t_jfirst_N91542, t_l_i, t_l_height, t_l_originalImageData, t_l_width, t_l_originalPixelArray)
-=== function jh_ImageCopyUtil__m_createImageScale_3__pODZ_3(ref t_jfirst_N91700, ref t_l_index2, ref t_l_height, ref t_l_newPixelArray, ref t_l_index, ref t_l_width, ref t_l_originalPixelArray, ref t_l_halfWidthDelta, ref t_l_halfHeightDelta) ===
-{ (not t_jfirst_N91700):
+~ return jh_ImageCopyUtil__m_createImageScale_3__pODZ_1(t_jfirst_N91548, t_l_i, t_l_height, t_l_originalImageData, t_l_width, t_l_originalPixelArray)
+=== function jh_ImageCopyUtil__m_createImageScale_3__pODZ_3(ref t_jfirst_N91706, ref t_l_index2, ref t_l_height, ref t_l_newPixelArray, ref t_l_index, ref t_l_width, ref t_l_originalPixelArray, ref t_l_halfWidthDelta, ref t_l_halfHeightDelta) ===
+{ (not t_jfirst_N91706):
     ~ t_l_index2 = (t_l_index2 + 1)
 }
-~ t_jfirst_N91700 = false
+~ t_jfirst_N91706 = false
 { (not (t_l_index2 < t_l_height)):
     ~ return 0
 }
@@ -608,29 +608,29 @@ VAR ImageCopyUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageCopyUtil__m_createImageScale_3__pODZ_3(t_jfirst_N91700, t_l_index2, t_l_height, t_l_newPixelArray, t_l_index, t_l_width, t_l_originalPixelArray, t_l_halfWidthDelta, t_l_halfHeightDelta)
-=== function jh_ImageCopyUtil__m_createImageScale_3__pODZ_2(ref t_jfirst_N91692, ref t_l_index, ref t_l_width, ref t_l_halfHeightDelta, ref t_l_height, ref t_l_newPixelArray, ref t_l_originalPixelArray, ref t_l_halfWidthDelta) ===
+~ return jh_ImageCopyUtil__m_createImageScale_3__pODZ_3(t_jfirst_N91706, t_l_index2, t_l_height, t_l_newPixelArray, t_l_index, t_l_width, t_l_originalPixelArray, t_l_halfWidthDelta, t_l_halfHeightDelta)
+=== function jh_ImageCopyUtil__m_createImageScale_3__pODZ_2(ref t_jfirst_N91698, ref t_l_index, ref t_l_width, ref t_l_halfHeightDelta, ref t_l_height, ref t_l_newPixelArray, ref t_l_originalPixelArray, ref t_l_halfWidthDelta) ===
 ~ temp t_l_index2 = 0
-~ temp t_jfirst_N91700 = false
-{ (not t_jfirst_N91692):
+~ temp t_jfirst_N91706 = false
+{ (not t_jfirst_N91698):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N91692 = false
+~ t_jfirst_N91698 = false
 { (not (t_l_index < t_l_width)):
     ~ return 0
 }
 ~ t_l_index2 = t_l_halfHeightDelta
-~ t_jfirst_N91700 = true
-~ jh_ImageCopyUtil__m_createImageScale_3__pODZ_3(t_jfirst_N91700, t_l_index2, t_l_height, t_l_newPixelArray, t_l_index, t_l_width, t_l_originalPixelArray, t_l_halfWidthDelta, t_l_halfHeightDelta)
+~ t_jfirst_N91706 = true
+~ jh_ImageCopyUtil__m_createImageScale_3__pODZ_3(t_jfirst_N91706, t_l_index2, t_l_height, t_l_newPixelArray, t_l_index, t_l_width, t_l_originalPixelArray, t_l_halfWidthDelta, t_l_halfHeightDelta)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageCopyUtil__m_createImageScale_3__pODZ_2(t_jfirst_N91692, t_l_index, t_l_width, t_l_halfHeightDelta, t_l_height, t_l_newPixelArray, t_l_originalPixelArray, t_l_halfWidthDelta)
-=== function jh_ImageCopyUtil__m_createImageScale_3__pODZ_4(ref t_jfirst_N90388, ref t_l_i, ref t_l_height, ref t_l_originalImageData, ref t_l_width, ref t_l_originalPixelArray) ===
-{ (not t_jfirst_N90388):
+~ return jh_ImageCopyUtil__m_createImageScale_3__pODZ_2(t_jfirst_N91698, t_l_index, t_l_width, t_l_halfHeightDelta, t_l_height, t_l_newPixelArray, t_l_originalPixelArray, t_l_halfWidthDelta)
+=== function jh_ImageCopyUtil__m_createImageScale_3__pODZ_4(ref t_jfirst_N90394, ref t_l_i, ref t_l_height, ref t_l_originalImageData, ref t_l_width, ref t_l_originalPixelArray) ===
+{ (not t_jfirst_N90394):
     ~ t_l_i = (t_l_i + 1)
 }
-~ t_jfirst_N90388 = false
+~ t_jfirst_N90394 = false
 { (not (t_l_i < t_l_height)):
     ~ return 0
 }
@@ -638,12 +638,12 @@ VAR ImageCopyUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageCopyUtil__m_createImageScale_3__pODZ_4(t_jfirst_N90388, t_l_i, t_l_height, t_l_originalImageData, t_l_width, t_l_originalPixelArray)
-=== function jh_ImageCopyUtil__m_createImageScale_3__pODZ_6(ref t_jfirst_N90546, ref t_l_index2, ref t_l_height, ref t_l_newPixelArray, ref t_l_index, ref t_l_width, ref t_l_originalPixelArray, ref t_l_halfWidthDelta, ref t_l_halfHeightDelta) ===
-{ (not t_jfirst_N90546):
+~ return jh_ImageCopyUtil__m_createImageScale_3__pODZ_4(t_jfirst_N90394, t_l_i, t_l_height, t_l_originalImageData, t_l_width, t_l_originalPixelArray)
+=== function jh_ImageCopyUtil__m_createImageScale_3__pODZ_6(ref t_jfirst_N90552, ref t_l_index2, ref t_l_height, ref t_l_newPixelArray, ref t_l_index, ref t_l_width, ref t_l_originalPixelArray, ref t_l_halfWidthDelta, ref t_l_halfHeightDelta) ===
+{ (not t_jfirst_N90552):
     ~ t_l_index2 = (t_l_index2 + 1)
 }
-~ t_jfirst_N90546 = false
+~ t_jfirst_N90552 = false
 { (not (t_l_index2 < t_l_height)):
     ~ return 0
 }
@@ -651,24 +651,24 @@ VAR ImageCopyUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageCopyUtil__m_createImageScale_3__pODZ_6(t_jfirst_N90546, t_l_index2, t_l_height, t_l_newPixelArray, t_l_index, t_l_width, t_l_originalPixelArray, t_l_halfWidthDelta, t_l_halfHeightDelta)
-=== function jh_ImageCopyUtil__m_createImageScale_3__pODZ_5(ref t_jfirst_N90538, ref t_l_index, ref t_l_width, ref t_l_halfHeightDelta, ref t_l_height, ref t_l_newPixelArray, ref t_l_originalPixelArray, ref t_l_halfWidthDelta) ===
+~ return jh_ImageCopyUtil__m_createImageScale_3__pODZ_6(t_jfirst_N90552, t_l_index2, t_l_height, t_l_newPixelArray, t_l_index, t_l_width, t_l_originalPixelArray, t_l_halfWidthDelta, t_l_halfHeightDelta)
+=== function jh_ImageCopyUtil__m_createImageScale_3__pODZ_5(ref t_jfirst_N90544, ref t_l_index, ref t_l_width, ref t_l_halfHeightDelta, ref t_l_height, ref t_l_newPixelArray, ref t_l_originalPixelArray, ref t_l_halfWidthDelta) ===
 ~ temp t_l_index2 = 0
-~ temp t_jfirst_N90546 = false
-{ (not t_jfirst_N90538):
+~ temp t_jfirst_N90552 = false
+{ (not t_jfirst_N90544):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N90538 = false
+~ t_jfirst_N90544 = false
 { (not (t_l_index < t_l_width)):
     ~ return 0
 }
 ~ t_l_index2 = t_l_halfHeightDelta
-~ t_jfirst_N90546 = true
-~ jh_ImageCopyUtil__m_createImageScale_3__pODZ_6(t_jfirst_N90546, t_l_index2, t_l_height, t_l_newPixelArray, t_l_index, t_l_width, t_l_originalPixelArray, t_l_halfWidthDelta, t_l_halfHeightDelta)
+~ t_jfirst_N90552 = true
+~ jh_ImageCopyUtil__m_createImageScale_3__pODZ_6(t_jfirst_N90552, t_l_index2, t_l_height, t_l_newPixelArray, t_l_index, t_l_width, t_l_originalPixelArray, t_l_halfWidthDelta, t_l_halfHeightDelta)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageCopyUtil__m_createImageScale_3__pODZ_5(t_jfirst_N90538, t_l_index, t_l_width, t_l_halfHeightDelta, t_l_height, t_l_newPixelArray, t_l_originalPixelArray, t_l_halfWidthDelta)
+~ return jh_ImageCopyUtil__m_createImageScale_3__pODZ_5(t_jfirst_N90544, t_l_index, t_l_width, t_l_halfHeightDelta, t_l_height, t_l_newPixelArray, t_l_originalPixelArray, t_l_halfWidthDelta)
 // jstr jls_d75bed807f918899 83,87,84,32,115,104,111,117,108,100,32,110,111,116,32,99,111,112,121,32,105,109,97,103,101,115,32,97,102,116,101,114,32,105,110,105,116,105,97,108,32,108,111,97,100,105,110,103,32,97,115,32,116,104,101,32,97,108,112,104,97,32,105,115,32,110,111,116,32,104,111,110,111,114,101,100
 // jstr jls_4e7f7d175bf63098 85,110,97,98,108,101,32,116,111,32,115,99,97,108,101,32,105,109,97,103,101,32,119,105,116,104,111,117,116,32,100,105,109,101,110,115,105,111,110,115
 // jstr jls_67fd362c13da9838 97,98,111,117,116,95

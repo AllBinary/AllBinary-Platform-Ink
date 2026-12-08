@@ -113,7 +113,7 @@ VAR AbFileSystem__sv_instance = 0
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ temp t_l_e = 0
-~ temp t_jsave_N70581 = 0
+~ temp t_jsave_N70595 = 0
 ~ t_l_fileName = t_p_fileName
 ~ t_l_bytes = t_p_bytes
 ~ t_l_closeable = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
@@ -132,14 +132,14 @@ VAR AbFileSystem__sv_instance = 0
         ~ return 0
     }
 }
-~ t_jsave_N70581 = jexc
+~ t_jsave_N70595 = jexc
 ~ jexc = 0
 ~ jm_close_1__hO(t_this, t_l_closeable)
 { (jexc != 0):
     ~ return 0
 }
 { (jexc == 0):
-    ~ jexc = t_jsave_N70581
+    ~ jexc = t_jsave_N70595
 }
 { (jexc != 0):
     ~ return 0

@@ -61,7 +61,7 @@ VAR WeblisketSession__sinit = 0
     ~ return 0
 }
 { (jm_getStoreName_0(t_this) == 0):
-    ~ jm_setStoreName_1__hO(t_this, jm_get_1__hU(t_l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
+    ~ jm_setStoreName_1__hO(t_this, jm_get_1__hS(t_l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
     { (jexc != 0):
         ~ return 0
     }
@@ -136,7 +136,7 @@ VAR WeblisketSession__sinit = 0
 === function WeblisketSession__m_setStoreName_1__pS(t_this, t_p_value) ===
 ~ temp t_l_value = 0
 ~ t_l_value = t_p_value
-~ jm_setAttribute_2__hUS(WeblisketSession__uget_session(t_this), jgetf_NAME(StoreFrontData__s_getInstance_0()), t_l_value)
+~ jm_setAttribute_2__hSS(WeblisketSession__uget_session(t_this), jgetf_NAME(StoreFrontData__s_getInstance_0()), t_l_value)
 { (jexc != 0):
     ~ return 0
 }
@@ -163,7 +163,7 @@ VAR WeblisketSession__sinit = 0
 ~ return jm_getAttribute_1__hU(WeblisketSession__uget_session(t_this), WeblisketSessionData__sget_TIMEOUT())
 ~ return 0
 === function WeblisketSession__m_getStoreName_0(t_this) ===
-~ return jm_getAttribute_1__hU(WeblisketSession__uget_session(t_this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
+~ return jm_getAttribute_1__hS(WeblisketSession__uget_session(t_this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
 ~ return 0
 === function WeblisketSession__m_getRole_0(t_this) ===
 ~ temp t_l_userRole = 0

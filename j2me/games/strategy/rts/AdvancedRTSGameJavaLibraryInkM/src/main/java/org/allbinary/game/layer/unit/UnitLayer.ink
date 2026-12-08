@@ -1373,7 +1373,7 @@ VAR UnitLayer__sv_MOVE = 0
         ~ return 0
     }
 - else:
-    ~ jm_update_2__hUU(UnitLayer__uget_captionAnimationHelper(t_this), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(t_this)))
+    ~ jm_update_2__hSU(UnitLayer__uget_captionAnimationHelper(t_this), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(t_this)))
     { (jexc != 0):
         ~ return 0
     }

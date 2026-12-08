@@ -114,7 +114,7 @@ VAR BasicWeblisketSession__sinit = 0
 === function BasicWeblisketSession__m_setStoreName_1__pS(t_this, t_p_value) ===
 ~ temp t_l_value = 0
 ~ t_l_value = t_p_value
-~ jm_setAttribute_2__hUS(BasicWeblisketSession__uget_session(t_this), jgetf_NAME(StoreFrontData__s_getInstance_0()), t_l_value)
+~ jm_setAttribute_2__hSS(BasicWeblisketSession__uget_session(t_this), jgetf_NAME(StoreFrontData__s_getInstance_0()), t_l_value)
 { (jexc != 0):
     ~ return 0
 }
@@ -141,7 +141,7 @@ VAR BasicWeblisketSession__sinit = 0
 ~ return jm_getAttribute_1__hU(BasicWeblisketSession__uget_session(t_this), WeblisketSessionData__sget_TIMEOUT())
 ~ return 0
 === function BasicWeblisketSession__m_getStoreName_0(t_this) ===
-~ return jm_getAttribute_1__hU(BasicWeblisketSession__uget_session(t_this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
+~ return jm_getAttribute_1__hS(BasicWeblisketSession__uget_session(t_this), jgetf_NAME(StoreFrontData__s_getInstance_0()))
 ~ return 0
 === function BasicWeblisketSession__m_setAuthenticated_1__pZ(t_this, t_p_value) ===
 ~ temp t_l_value = 0

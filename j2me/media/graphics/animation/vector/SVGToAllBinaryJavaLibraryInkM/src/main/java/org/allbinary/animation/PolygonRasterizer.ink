@@ -48,7 +48,7 @@ VAR PolygonRasterizer__sv_instance = 0
 ~ temp t_l_height = 0
 ~ temp t_l_pointCount = 0
 ~ temp t_l_i = 0
-~ temp t_jfirst_N66157 = false
+~ temp t_jfirst_N66171 = false
 ~ t_l_svgPath = t_p_svgPath
 ~ t_l_pathX = t_p_pathX
 ~ t_l_pathY = t_p_pathY
@@ -60,8 +60,8 @@ VAR PolygonRasterizer__sv_instance = 0
     ~ return 0
 }
 ~ t_l_i = 0
-~ t_jfirst_N66157 = true
-~ jh_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII_1(t_jfirst_N66157, t_l_i, t_l_pixelBuffer)
+~ t_jfirst_N66171 = true
+~ jh_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII_1(t_jfirst_N66171, t_l_i, t_l_pixelBuffer)
 { (jexc != 0):
     ~ return 0
 }
@@ -71,11 +71,11 @@ VAR PolygonRasterizer__sv_instance = 0
 }
 ~ return t_l_pixelBuffer
 ~ return 0
-=== function jh_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII_1(ref t_jfirst_N66157, ref t_l_i, ref t_l_pixelBuffer) ===
-{ (not t_jfirst_N66157):
+=== function jh_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII_1(ref t_jfirst_N66171, ref t_l_i, ref t_l_pixelBuffer) ===
+{ (not t_jfirst_N66171):
     ~ t_l_i = (t_l_i + 1)
 }
-~ t_jfirst_N66157 = false
+~ t_jfirst_N66171 = false
 { (not (t_l_i < jr_alen(t_l_pixelBuffer))):
     ~ return 0
 }
@@ -83,7 +83,7 @@ VAR PolygonRasterizer__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII_1(t_jfirst_N66157, t_l_i, t_l_pixelBuffer)
+~ return jh_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII_1(t_jfirst_N66171, t_l_i, t_l_pixelBuffer)
 === function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(t_this, t_p_polyX, t_p_polyY, t_p_numPoints, t_p_buffer, t_p_width, t_p_height, t_p_colorRGB) ===
 ~ temp t_l_polyX = 0
 ~ temp t_l_polyY = 0
@@ -98,10 +98,10 @@ VAR PolygonRasterizer__sv_instance = 0
 ~ temp t_l_minY = 0
 ~ temp t_l_maxY = 0
 ~ temp t_l_i = 0
-~ temp t_jfirst_N66767 = false
+~ temp t_jfirst_N66781 = false
 ~ temp t_l_scanlineX = 0
 ~ temp t_l_scanY = 0
-~ temp t_jfirst_N67285 = false
+~ temp t_jfirst_N67299 = false
 ~ t_l_polyX = t_p_polyX
 ~ t_l_polyY = t_p_polyY
 ~ t_l_numPoints = t_p_numPoints
@@ -127,8 +127,8 @@ VAR PolygonRasterizer__sv_instance = 0
 ~ t_l_minY = t_l_height
 ~ t_l_maxY = 0
 ~ t_l_i = 0
-~ t_jfirst_N66767 = true
-~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_1(t_jfirst_N66767, t_l_i, t_l_numPoints, t_l_x, t_l_fixedPoint, t_l_polyX, t_l_y, t_l_polyY, t_l_minY, t_l_maxY)
+~ t_jfirst_N66781 = true
+~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_1(t_jfirst_N66781, t_l_i, t_l_numPoints, t_l_x, t_l_fixedPoint, t_l_polyX, t_l_y, t_l_polyY, t_l_minY, t_l_maxY)
 { (jexc != 0):
     ~ return 0
 }
@@ -143,17 +143,17 @@ VAR PolygonRasterizer__sv_instance = 0
     ~ return 0
 }
 ~ t_l_scanY = t_l_minY
-~ t_jfirst_N67285 = true
-~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_2(t_jfirst_N67285, t_l_scanY, t_l_maxY, t_l_numPoints, t_l_x, t_l_y, t_l_scanlineX, t_l_width, t_l_buffer, t_l_colorRGB)
+~ t_jfirst_N67299 = true
+~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_2(t_jfirst_N67299, t_l_scanY, t_l_maxY, t_l_numPoints, t_l_x, t_l_y, t_l_scanlineX, t_l_width, t_l_buffer, t_l_colorRGB)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_1(ref t_jfirst_N66767, ref t_l_i, ref t_l_numPoints, ref t_l_x, ref t_l_fixedPoint, ref t_l_polyX, ref t_l_y, ref t_l_polyY, ref t_l_minY, ref t_l_maxY) ===
-{ (not t_jfirst_N66767):
+=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_1(ref t_jfirst_N66781, ref t_l_i, ref t_l_numPoints, ref t_l_x, ref t_l_fixedPoint, ref t_l_polyX, ref t_l_y, ref t_l_polyY, ref t_l_minY, ref t_l_maxY) ===
+{ (not t_jfirst_N66781):
     ~ t_l_i = (t_l_i + 1)
 }
-~ t_jfirst_N66767 = false
+~ t_jfirst_N66781 = false
 { (not (t_l_i < t_l_numPoints)):
     ~ return 0
 }
@@ -177,18 +177,18 @@ VAR PolygonRasterizer__sv_instance = 0
         ~ return 0
     }
 }
-~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_1(t_jfirst_N66767, t_l_i, t_l_numPoints, t_l_x, t_l_fixedPoint, t_l_polyX, t_l_y, t_l_polyY, t_l_minY, t_l_maxY)
-=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_3(ref t_jfirst_N67320, ref t_l_i, ref t_l_numPoints, ref t_l_x, ref t_l_y, ref t_l_scanY, ref t_l_scanlineX, ref t_l_intersectCount) ===
+~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_1(t_jfirst_N66781, t_l_i, t_l_numPoints, t_l_x, t_l_fixedPoint, t_l_polyX, t_l_y, t_l_polyY, t_l_minY, t_l_maxY)
+=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_3(ref t_jfirst_N67334, ref t_l_i, ref t_l_numPoints, ref t_l_x, ref t_l_y, ref t_l_scanY, ref t_l_scanlineX, ref t_l_intersectCount) ===
 ~ temp t_l_next = 0
 ~ temp t_l_x1 = 0
 ~ temp t_l_y1 = 0
 ~ temp t_l_x2 = 0
 ~ temp t_l_y2 = 0
 ~ temp t_l_interX = 0
-{ (not t_jfirst_N67320):
+{ (not t_jfirst_N67334):
     ~ t_l_i = (t_l_i + 1)
 }
-~ t_jfirst_N67320 = false
+~ t_jfirst_N67334 = false
 { (not (t_l_i < t_l_numPoints)):
     ~ return 0
 }
@@ -212,13 +212,13 @@ VAR PolygonRasterizer__sv_instance = 0
         }
     }
 }
-~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_3(t_jfirst_N67320, t_l_i, t_l_numPoints, t_l_x, t_l_y, t_l_scanY, t_l_scanlineX, t_l_intersectCount)
-=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_5(ref t_jfirst_N67930, ref t_l_j, ref t_l_intersectCount, ref t_l_scanlineX, ref t_l_i) ===
+~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_3(t_jfirst_N67334, t_l_i, t_l_numPoints, t_l_x, t_l_y, t_l_scanY, t_l_scanlineX, t_l_intersectCount)
+=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_5(ref t_jfirst_N67944, ref t_l_j, ref t_l_intersectCount, ref t_l_scanlineX, ref t_l_i) ===
 ~ temp t_l_temp = 0
-{ (not t_jfirst_N67930):
+{ (not t_jfirst_N67944):
     ~ t_l_j = (t_l_j + 1)
 }
-~ t_jfirst_N67930 = false
+~ t_jfirst_N67944 = false
 { (not (t_l_j < t_l_intersectCount)):
     ~ return 0
 }
@@ -236,29 +236,29 @@ VAR PolygonRasterizer__sv_instance = 0
         ~ return 0
     }
 }
-~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_5(t_jfirst_N67930, t_l_j, t_l_intersectCount, t_l_scanlineX, t_l_i)
-=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_4(ref t_jfirst_N67922, ref t_l_i, ref t_l_intersectCount, ref t_l_scanlineX) ===
+~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_5(t_jfirst_N67944, t_l_j, t_l_intersectCount, t_l_scanlineX, t_l_i)
+=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_4(ref t_jfirst_N67936, ref t_l_i, ref t_l_intersectCount, ref t_l_scanlineX) ===
 ~ temp t_l_j = 0
-~ temp t_jfirst_N67930 = false
-{ (not t_jfirst_N67922):
+~ temp t_jfirst_N67944 = false
+{ (not t_jfirst_N67936):
     ~ t_l_i = (t_l_i + 1)
 }
-~ t_jfirst_N67922 = false
+~ t_jfirst_N67936 = false
 { (not (t_l_i < (t_l_intersectCount - 1))):
     ~ return 0
 }
 ~ t_l_j = (t_l_i + 1)
-~ t_jfirst_N67930 = true
-~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_5(t_jfirst_N67930, t_l_j, t_l_intersectCount, t_l_scanlineX, t_l_i)
+~ t_jfirst_N67944 = true
+~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_5(t_jfirst_N67944, t_l_j, t_l_intersectCount, t_l_scanlineX, t_l_i)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_4(t_jfirst_N67922, t_l_i, t_l_intersectCount, t_l_scanlineX)
-=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_7(ref t_jfirst_N68566, ref t_l_pixelX, ref t_l_endX, ref t_l_buffer, ref t_l_rowOffset, ref t_l_colorRGB) ===
-{ (not t_jfirst_N68566):
+~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_4(t_jfirst_N67936, t_l_i, t_l_intersectCount, t_l_scanlineX)
+=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_7(ref t_jfirst_N68580, ref t_l_pixelX, ref t_l_endX, ref t_l_buffer, ref t_l_rowOffset, ref t_l_colorRGB) ===
+{ (not t_jfirst_N68580):
     ~ t_l_pixelX = (t_l_pixelX + 1)
 }
-~ t_jfirst_N68566 = false
+~ t_jfirst_N68580 = false
 { (not (t_l_pixelX <= t_l_endX)):
     ~ return 0
 }
@@ -266,17 +266,17 @@ VAR PolygonRasterizer__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_7(t_jfirst_N68566, t_l_pixelX, t_l_endX, t_l_buffer, t_l_rowOffset, t_l_colorRGB)
-=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_6(ref t_jfirst_N68281, ref t_l_i, ref t_l_intersectCount, ref t_l_scanlineX, ref t_l_width, ref t_l_scanY, ref t_l_buffer, ref t_l_colorRGB) ===
+~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_7(t_jfirst_N68580, t_l_pixelX, t_l_endX, t_l_buffer, t_l_rowOffset, t_l_colorRGB)
+=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_6(ref t_jfirst_N68295, ref t_l_i, ref t_l_intersectCount, ref t_l_scanlineX, ref t_l_width, ref t_l_scanY, ref t_l_buffer, ref t_l_colorRGB) ===
 ~ temp t_l_startX = 0
 ~ temp t_l_endX = 0
 ~ temp t_l_rowOffset = 0
 ~ temp t_l_pixelX = 0
-~ temp t_jfirst_N68566 = false
-{ (not t_jfirst_N68281):
+~ temp t_jfirst_N68580 = false
+{ (not t_jfirst_N68295):
     ~ t_l_i = (t_l_i + 2)
 }
-~ t_jfirst_N68281 = false
+~ t_jfirst_N68295 = false
 { (not (t_l_i < t_l_intersectCount)):
     ~ return 0
 }
@@ -299,45 +299,45 @@ VAR PolygonRasterizer__sv_instance = 0
 }
 ~ t_l_rowOffset = (t_l_scanY * t_l_width)
 ~ t_l_pixelX = t_l_startX
-~ t_jfirst_N68566 = true
-~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_7(t_jfirst_N68566, t_l_pixelX, t_l_endX, t_l_buffer, t_l_rowOffset, t_l_colorRGB)
+~ t_jfirst_N68580 = true
+~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_7(t_jfirst_N68580, t_l_pixelX, t_l_endX, t_l_buffer, t_l_rowOffset, t_l_colorRGB)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_6(t_jfirst_N68281, t_l_i, t_l_intersectCount, t_l_scanlineX, t_l_width, t_l_scanY, t_l_buffer, t_l_colorRGB)
-=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_2(ref t_jfirst_N67285, ref t_l_scanY, ref t_l_maxY, ref t_l_numPoints, ref t_l_x, ref t_l_y, ref t_l_scanlineX, ref t_l_width, ref t_l_buffer, ref t_l_colorRGB) ===
+~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_6(t_jfirst_N68295, t_l_i, t_l_intersectCount, t_l_scanlineX, t_l_width, t_l_scanY, t_l_buffer, t_l_colorRGB)
+=== function jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_2(ref t_jfirst_N67299, ref t_l_scanY, ref t_l_maxY, ref t_l_numPoints, ref t_l_x, ref t_l_y, ref t_l_scanlineX, ref t_l_width, ref t_l_buffer, ref t_l_colorRGB) ===
 ~ temp t_l_intersectCount = 0
 ~ temp t_l_i = 0
-~ temp t_jfirst_N67320 = false
-~ temp t_jfirst_N67922 = false
-~ temp t_jfirst_N68281 = false
-{ (not t_jfirst_N67285):
+~ temp t_jfirst_N67334 = false
+~ temp t_jfirst_N67936 = false
+~ temp t_jfirst_N68295 = false
+{ (not t_jfirst_N67299):
     ~ t_l_scanY = (t_l_scanY + 1)
 }
-~ t_jfirst_N67285 = false
+~ t_jfirst_N67299 = false
 { (not (t_l_scanY <= t_l_maxY)):
     ~ return 0
 }
 ~ t_l_intersectCount = 0
 ~ t_l_i = 0
-~ t_jfirst_N67320 = true
-~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_3(t_jfirst_N67320, t_l_i, t_l_numPoints, t_l_x, t_l_y, t_l_scanY, t_l_scanlineX, t_l_intersectCount)
+~ t_jfirst_N67334 = true
+~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_3(t_jfirst_N67334, t_l_i, t_l_numPoints, t_l_x, t_l_y, t_l_scanY, t_l_scanlineX, t_l_intersectCount)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_i = 0
-~ t_jfirst_N67922 = true
-~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_4(t_jfirst_N67922, t_l_i, t_l_intersectCount, t_l_scanlineX)
+~ t_jfirst_N67936 = true
+~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_4(t_jfirst_N67936, t_l_i, t_l_intersectCount, t_l_scanlineX)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_i = 0
-~ t_jfirst_N68281 = true
-~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_6(t_jfirst_N68281, t_l_i, t_l_intersectCount, t_l_scanlineX, t_l_width, t_l_scanY, t_l_buffer, t_l_colorRGB)
+~ t_jfirst_N68295 = true
+~ jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_6(t_jfirst_N68295, t_l_i, t_l_intersectCount, t_l_scanlineX, t_l_width, t_l_scanY, t_l_buffer, t_l_colorRGB)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_2(t_jfirst_N67285, t_l_scanY, t_l_maxY, t_l_numPoints, t_l_x, t_l_y, t_l_scanlineX, t_l_width, t_l_buffer, t_l_colorRGB)
+~ return jh_PolygonRasterizer__m_fillPolygon_7__pAAIAIII_2(t_jfirst_N67299, t_l_scanY, t_l_maxY, t_l_numPoints, t_l_x, t_l_y, t_l_scanlineX, t_l_width, t_l_buffer, t_l_colorRGB)
 === function PolygonRasterizer__m_main_1__pA(t_this, t_p_args) ===
 ~ temp t_l_args = 0
 ~ temp t_l_width = 0

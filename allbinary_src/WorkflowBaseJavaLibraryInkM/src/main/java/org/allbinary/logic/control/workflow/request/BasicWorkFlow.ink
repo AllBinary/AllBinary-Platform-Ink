@@ -49,7 +49,7 @@ VAR BasicWorkFlow__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_workFlowNode = jm_createElement_1__hU(BasicWorkFlow__uget_workFlowDoc(t_this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
+~ t_l_workFlowNode = jm_createElement_1__hS(BasicWorkFlow__uget_workFlowDoc(t_this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
 { (jexc != 0):
     ~ return 0
 }
@@ -284,7 +284,7 @@ VAR BasicWorkFlow__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_node = jm_createElement_1__hU(t_l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
+~ t_l_node = jm_createElement_1__hS(t_l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
 { (jexc != 0):
     ~ return 0
 }

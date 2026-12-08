@@ -77,7 +77,7 @@ VAR CssProperty__sinit = 0
         ~ return 0
     }
 }
-~ t_l_propertyValuesNode = DomSearchHelper__s_getNode_2__hUU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(t_l_node))
+~ t_l_propertyValuesNode = DomSearchHelper__s_getNode_2__hSU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(t_l_node))
 { (jexc != 0):
     ~ return 0
 }

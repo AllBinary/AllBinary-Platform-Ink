@@ -81,7 +81,7 @@ VAR TransformInfoObjectConfigGeneratorFactory__sv_instance = 0
 { jh_TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO_2(t_l_type, t_l_transformInfoInterface):
     ~ return BasicGenerator__new_0()
 - else:
-    { (jm_compareTo_1__hU(t_l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) == 0):
+    { (jm_compareTo_1__hS(t_l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) == 0):
         ~ return StoreFileGenerator__new_1(t_l_transformInfoInterface)
     - else:
         ~ jthrow(Exception__new_1(jr_str(jls_7e9f3371392a8400())))

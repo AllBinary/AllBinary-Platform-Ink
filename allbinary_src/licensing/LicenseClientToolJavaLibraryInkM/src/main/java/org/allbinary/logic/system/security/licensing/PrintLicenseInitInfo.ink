@@ -91,11 +91,11 @@ VAR PrintLicenseInitInfo__sv_PATH = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_PrintLicenseInitInfo__m_printInitInfo_0_2(ref t_jfirst_N68497, ref t_l_index, ref t_l_size, ref t_l_list) ===
-{ (not t_jfirst_N68497):
+=== function jh_PrintLicenseInitInfo__m_printInitInfo_0_2(ref t_jfirst_N68511, ref t_l_index, ref t_l_size, ref t_l_list) ===
+{ (not t_jfirst_N68511):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N68497 = false
+~ t_jfirst_N68511 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -103,13 +103,13 @@ VAR PrintLicenseInitInfo__sv_PATH = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PrintLicenseInitInfo__m_printInitInfo_0_2(t_jfirst_N68497, t_l_index, t_l_size, t_l_list)
+~ return jh_PrintLicenseInitInfo__m_printInitInfo_0_2(t_jfirst_N68511, t_l_index, t_l_size, t_l_list)
 === function jh_PrintLicenseInitInfo__m_printInitInfo_0_1(ref t_this) ===
 ~ temp t_l_licenseInitInfo = 0
 ~ temp t_l_list = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N68497 = false
+~ temp t_jfirst_N68511 = false
 ~ t_l_licenseInitInfo = jm_getLicenseInitInfo_0(t_this)
 { (jexc != 0):
     ~ return 0
@@ -127,8 +127,8 @@ VAR PrintLicenseInitInfo__sv_PATH = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N68497 = true
-~ jh_PrintLicenseInitInfo__m_printInitInfo_0_2(t_jfirst_N68497, t_l_index, t_l_size, t_l_list)
+~ t_jfirst_N68511 = true
+~ jh_PrintLicenseInitInfo__m_printInitInfo_0_2(t_jfirst_N68511, t_l_index, t_l_size, t_l_list)
 { (jexc != 0):
     ~ return 0
 }

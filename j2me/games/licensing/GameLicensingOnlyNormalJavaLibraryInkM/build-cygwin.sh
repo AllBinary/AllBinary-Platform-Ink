@@ -24,6 +24,11 @@
 # default 900), or when the last two non-empty lines of standard output (CR stripped) are not exactly the key line and
 # "Ink static initializers run: N (K left an exception)" with N = the generator's to-run count and K = the reset lines
 # printed. No retries. No game is started.
+# Large programs (Ink integration s1): a program over INK_SPLIT_BYTES (default 24000000; inklecate ran out of the 3.5 GB heap
+# on the 45 MB SWT program) is written by the generator as jprogram.ink = the run program (the top level flow and every
+# function it reaches) and jpart_1..P.ink = check parts (the other functions, functions defined elsewhere declared
+# EXTERNAL with their parameter count); every part must compile (inklecate exit 0, no ERROR line, json written) before
+# the run program is compiled and run.
 # .NET runs with workstation GC and a 3.5 GB heap limit (memory-limits-per-tool).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
@@ -148,18 +153,39 @@ echo "Ink static initializers to run: $to_run"
 grep -h -o -E "^// j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.ink' . | perl -ne 'print "$1\n" if / (\S+)$/' | sort -u > "$object_dir/defined.txt"
 cp jprogram.ink "$object_dir/"
 
-# Compile the story: inklecate exits 1 and prints ERROR: lines on any error (WARNING: lines do not fail it)
-output="$(timeout -k 10 1800 "$compiler" "${compiler_flags[@]}" jprogram.json jprogram.ink 2>&1 < /dev/null)"
-status=$?
-echo "$output" | grep -E '^ERROR' | head -200
-errors="$(echo "$output" | grep -c -E '^ERROR')"
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
 # does not have), a member the program does not have (stubbed) or a function or VAR defined twice fails the module
 stubbed="$(echo "$generated" | grep -c -E '^Ink (missing class|unresolved|duplicate)')"
-[ "$status" = "0" ] || fail "inklecate exit $status ($errors ERROR lines, $stubbed generator findings)"
-[ "$errors" = "0" ] || fail "inklecate printed $errors ERROR lines"
 [ "$stubbed" = "0" ] || fail "$stubbed generator findings (missing class / unresolved / duplicate)"
-[ -s jprogram.json ] || fail "inklecate wrote no jprogram.json"
+
+# compile_story <story.ink> <story.json> <what>: inklecate exits 1 and prints ERROR: lines on any error (WARNING: lines do
+# not fail it); any other message (Out of memory, a crash) is shown as the tail of its output
+compile_story() {
+    local output status errors
+    output="$(timeout -k 10 1800 "$compiler" "${compiler_flags[@]}" "$2" "$1" 2>&1 < /dev/null)"
+    status=$?
+    echo "$output" | grep -E '^ERROR' | head -200
+    errors="$(echo "$output" | grep -c -E '^ERROR')"
+    if [ "$status" != "0" ] || [ "$errors" != "0" ]; then
+        echo "$output" | grep -v -E '^ERROR' | tail -20
+    fi
+    [ "$status" = "0" ] || fail "$3: inklecate exit $status ($errors ERROR lines)"
+    [ "$errors" = "0" ] || fail "$3: inklecate printed $errors ERROR lines"
+    [ -s "$2" ] || fail "$3: inklecate wrote no $2"
+}
+# A large program (Ink integration s1, InkProgramGenerator split): every check part (the functions the run does not
+# reach, functions of other parts as EXTERNAL) must compile, then the run program
+parts="$(echo "$generated" | grep -E '^Ink check parts: [0-9]+$' | tail -1)"
+parts="${parts##* }"
+[ -n "$parts" ] || parts=0
+part_files=(jpart_*.ink)
+[ -e "${part_files[0]}" ] || part_files=()
+[ "${#part_files[@]}" = "$parts" ] || fail "generator said $parts check parts, found ${#part_files[@]}"
+for ((part = 1; part <= parts; part++)); do
+    compile_story "jpart_$part.ink" "jpart_$part.json" "check part $part/$parts"
+    echo "Ink check part $part/$parts: compiled"
+done
+compile_story jprogram.ink jprogram.json "program"
 
 # The host (compiled once per JInkHost.cs + engine md5) runs the story: every static initializer
 host_source="$runtime_dir/../../../host/JInkHost.cs"

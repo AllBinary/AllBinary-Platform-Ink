@@ -63,7 +63,7 @@
         <module>../../../../workink/j2me/media/graphics/FormJSEJavaLibraryInkM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryInkM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryInkM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryInkM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryInkM</module>-->
 

@@ -62,7 +62,7 @@ VAR DelayedConstantVelocityMovement__sinit = 0
 ~ temp t_l_layer = 0
 ~ t_l_layer = t_p_layer
 { (jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(t_this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0):
-    ~ BasicConstantVelocityMovement__m_process_1__hO(t_this, t_l_layer)
+    ~ BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(t_this, t_l_layer)
     { (jexc != 0):
         ~ return 0
     }

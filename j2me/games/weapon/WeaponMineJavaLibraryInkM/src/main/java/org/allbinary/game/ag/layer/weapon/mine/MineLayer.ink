@@ -68,7 +68,7 @@ VAR MineLayer__sv_NAME = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(t_this), t_this)
+~ jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(t_this), t_this)
 { (jexc != 0):
     ~ return 0
 }

@@ -61,7 +61,7 @@ VAR TrackingEventHandler__sv_instance = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_trackingEventListenerInterface = t_l_eventListenerInterface
-~ jm_onMovement_1__hO(t_l_trackingEventListenerInterface, t_l_eventObject)
+~ jm_onMovement_1__hO__xTrackingEvent(t_l_trackingEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

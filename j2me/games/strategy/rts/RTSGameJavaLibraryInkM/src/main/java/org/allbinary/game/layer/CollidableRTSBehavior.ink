@@ -54,7 +54,7 @@ VAR CollidableRTSBehavior__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(t_l_collidableInterfaceCompositeInterface), t_l_ownerLayer)
+~ t_l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(t_l_collidableInterfaceCompositeInterface), t_l_ownerLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -62,9 +62,9 @@ VAR CollidableRTSBehavior__sinit = 0
     ~ jdisc = 0
 - else:
     { (t_l_collisionType == jgetf_COLLISION(t_l_collisionTypeFactory)):
-        ~ return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(t_this, t_l_ownerLayer, t_l_collidableInterfaceCompositeInterface)
+        ~ return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(t_this, t_l_ownerLayer, t_l_collidableInterfaceCompositeInterface)
     - else:
-        { jh_CollidableRTSBehavior__m_isCollision_2__pOO_4(t_l_collidableInterfaceCompositeInterface, t_l_ownerLayer):
+        { jh_CollidableRTSBehavior__m_isCollision_2__pOO_1(t_l_collidableInterfaceCompositeInterface, t_l_ownerLayer):
             ~ return 0
         - else:
             ~ return 1
@@ -73,11 +73,6 @@ VAR CollidableRTSBehavior__sinit = 0
 }
 ~ return 0
 ~ return 0
-=== function jh_CollidableRTSBehavior__m_isCollision_2__pOO_1(ref t_l_collidableInterfaceCompositeInterface, ref t_l_ownerLayer) ===
-{ (jm_getX2_0(t_l_collidableInterfaceCompositeInterface) <= jm_getXP_0(t_l_ownerLayer)):
-    ~ return true
-}
-~ return (jm_getY2_0(t_l_collidableInterfaceCompositeInterface) <= jm_getYP_0(t_l_ownerLayer))
 === function jh_CollidableRTSBehavior__m_isCollision_2__pOO_3(ref t_l_collidableInterfaceCompositeInterface, ref t_l_ownerLayer) ===
 { (jm_getX2_0(t_l_collidableInterfaceCompositeInterface) <= jm_getXP_0(t_l_ownerLayer)):
     ~ return true
@@ -88,23 +83,8 @@ VAR CollidableRTSBehavior__sinit = 0
     ~ return true
 }
 ~ return (jm_getYP_0(t_l_collidableInterfaceCompositeInterface) >= jm_getY2_0(t_l_ownerLayer))
-=== function jh_CollidableRTSBehavior__m_isCollision_2__pOO_5(ref t_l_collidableInterfaceCompositeInterface, ref t_l_ownerLayer) ===
-{ (jm_getX2_0(t_l_collidableInterfaceCompositeInterface) <= jm_getXP_0(t_l_ownerLayer)):
-    ~ return true
-}
-~ return (jm_getY2_0(t_l_collidableInterfaceCompositeInterface) <= jm_getYP_0(t_l_ownerLayer))
-=== function jh_CollidableRTSBehavior__m_isCollision_2__pOO_7(ref t_l_collidableInterfaceCompositeInterface, ref t_l_ownerLayer) ===
-{ (jm_getX2_0(t_l_collidableInterfaceCompositeInterface) <= jm_getXP_0(t_l_ownerLayer)):
-    ~ return true
-}
-~ return (jm_getY2_0(t_l_collidableInterfaceCompositeInterface) <= jm_getYP_0(t_l_ownerLayer))
-=== function jh_CollidableRTSBehavior__m_isCollision_2__pOO_6(ref t_l_collidableInterfaceCompositeInterface, ref t_l_ownerLayer) ===
-{ jh_CollidableRTSBehavior__m_isCollision_2__pOO_7(t_l_collidableInterfaceCompositeInterface, t_l_ownerLayer):
-    ~ return true
-}
-~ return (jm_getYP_0(t_l_collidableInterfaceCompositeInterface) >= jm_getY2_0(t_l_ownerLayer))
-=== function jh_CollidableRTSBehavior__m_isCollision_2__pOO_4(ref t_l_collidableInterfaceCompositeInterface, ref t_l_ownerLayer) ===
-{ jh_CollidableRTSBehavior__m_isCollision_2__pOO_6(t_l_collidableInterfaceCompositeInterface, t_l_ownerLayer):
+=== function jh_CollidableRTSBehavior__m_isCollision_2__pOO_1(ref t_l_collidableInterfaceCompositeInterface, ref t_l_ownerLayer) ===
+{ jh_CollidableRTSBehavior__m_isCollision_2__pOO_2(t_l_collidableInterfaceCompositeInterface, t_l_ownerLayer):
     ~ return true
 }
 ~ return (jm_getXP_0(t_l_collidableInterfaceCompositeInterface) >= jm_getX2_0(t_l_ownerLayer))
@@ -119,7 +99,7 @@ VAR CollidableRTSBehavior__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(t_l_collidableInterfaceCompositeInterface), t_l_ownerLayer)
+~ t_l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(t_l_collidableInterfaceCompositeInterface), t_l_ownerLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -127,12 +107,12 @@ VAR CollidableRTSBehavior__sinit = 0
     ~ jdisc = 0
 - else:
     { (t_l_collisionType == jgetf_COLLISION(t_l_collisionTypeFactory)):
-        ~ CollidableDestroyableDamageableBehavior__m_collide_2__hOO(t_this, t_l_ownerLayer, t_l_collidableInterfaceCompositeInterface)
+        ~ CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(t_this, t_l_ownerLayer, t_l_collidableInterfaceCompositeInterface)
         { (jexc != 0):
             ~ return 0
         }
     - else:
-        ~ jm_collideNone_2__hOO(t_this, t_l_ownerLayer, t_l_collidableInterfaceCompositeInterface)
+        ~ jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(t_this, t_l_ownerLayer, t_l_collidableInterfaceCompositeInterface)
         { (jexc != 0):
             ~ return 0
         }

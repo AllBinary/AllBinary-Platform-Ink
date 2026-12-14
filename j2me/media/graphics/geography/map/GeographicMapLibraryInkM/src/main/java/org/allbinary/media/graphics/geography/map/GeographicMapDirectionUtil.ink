@@ -254,7 +254,7 @@ VAR GeographicMapDirectionUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(t_l_stringMaker, CellPosition__s_toStringCellPosition_1__hO(t_l_fromGeographicMapCellPosition)), jr_str(jls_815d41df45959717())), CellPosition__s_toStringCellPosition_1__hO(t_l_toGeographicMapCellPosition)))
+~ t_l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(t_l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(t_l_fromGeographicMapCellPosition)), jr_str(jls_815d41df45959717())), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(t_l_toGeographicMapCellPosition)))
 { (jexc != 0):
     ~ return 0
 }
@@ -347,7 +347,7 @@ VAR GeographicMapDirectionUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(t_l_fromGeographicMapCellPosition))
+~ jm_append_1__hS(t_l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(t_l_fromGeographicMapCellPosition))
 { (jexc != 0):
     ~ return 0
 }
@@ -355,7 +355,7 @@ VAR GeographicMapDirectionUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(t_l_toGeographicMapCellPosition))
+~ jm_append_1__hS(t_l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(t_l_toGeographicMapCellPosition))
 { (jexc != 0):
     ~ return 0
 }

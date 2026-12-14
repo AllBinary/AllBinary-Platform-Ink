@@ -42,7 +42,7 @@ VAR DestroyedEvent__sinit = 0
     ~ return 0
 }
 ~ DestroyedEvent__initFields(t_this)
-~ jm_setAllBinaryGameCanvas_1__hO(t_this, t_l_combatGameCanvas)
+~ jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(t_this, t_l_combatGameCanvas)
 { (jexc != 0):
     ~ return 0
 }

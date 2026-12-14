@@ -254,7 +254,7 @@ VAR RTSLayer__sv_SECONDARY_INDEX = 0
 ~ temp t_l_tiledLayer = 0
 ~ temp t_l_viewPosition2 = 0
 ~ t_l_allBinaryGameLayerManager = t_p_allBinaryGameLayerManager
-~ MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO(t_this, t_l_allBinaryGameLayerManager)
+~ MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(t_this, t_l_allBinaryGameLayerManager)
 { (jexc != 0):
     ~ return 0
 }
@@ -271,11 +271,11 @@ VAR RTSLayer__sv_SECONDARY_INDEX = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setTiledLayer_1__hO(t_l_viewPosition2, t_l_tiledLayer)
+~ jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(t_l_viewPosition2, t_l_tiledLayer)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_updateWaypointBehavior_1__hO(t_this, t_l_geographicMapInterface)
+~ jm_updateWaypointBehavior_1__hO__xBasicGeographicMap(t_this, t_l_geographicMapInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -283,7 +283,7 @@ VAR RTSLayer__sv_SECONDARY_INDEX = 0
 === function RTSLayer__m_updateWaypointBehavior_1__pO(t_this, t_p_geographicMapInterface) ===
 ~ temp t_l_geographicMapInterface = 0
 ~ t_l_geographicMapInterface = t_p_geographicMapInterface
-~ jm_update_1__hO(RTSLayer__uget_geographicMapCellPositionAreaBase(t_this), t_l_geographicMapInterface)
+~ jm_update_1__hO__xBasicGeographicMap(RTSLayer__uget_geographicMapCellPositionAreaBase(t_this), t_l_geographicMapInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -291,7 +291,7 @@ VAR RTSLayer__sv_SECONDARY_INDEX = 0
 === function RTSLayer__m_construct_1__pO(t_this, t_p_rtsPlayerLayerInterface) ===
 ~ temp t_l_rtsPlayerLayerInterface = 0
 ~ t_l_rtsPlayerLayerInterface = t_p_rtsPlayerLayerInterface
-~ jm_addListener_1__hO(ViewPositionEventHandler__s_getInstance_0(), t_this)
+~ jm_addListener_1__hO__xAllBinaryLayer(ViewPositionEventHandler__s_getInstance_0(), t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -363,7 +363,7 @@ VAR RTSLayer__sv_SECONDARY_INDEX = 0
 ~ return 0
 === function jh_RTSLayer__m_processTick_1__pO_1(ref t_this, ref t_l_allBinaryLayerManager) ===
 { (jm_isCompleted_0(t_this) != 0):
-    ~ jm_processBuiltTick_1__hO(t_this, t_l_allBinaryLayerManager)
+    ~ jm_processBuiltTick_1__hO__xAllBinaryLayerManager(t_this, t_l_allBinaryLayerManager)
     { (jexc != 0):
         ~ return 0
     }
@@ -400,7 +400,7 @@ VAR RTSLayer__sv_SECONDARY_INDEX = 0
 ~ temp t_l_viewX = 0
 ~ temp t_l_viewY = 0
 ~ t_l_graphics = t_p_graphics
-~ MultiPlayerGameLayer__m_paintFirst_1__hO(t_this, t_l_graphics)
+~ MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -416,7 +416,7 @@ VAR RTSLayer__sv_SECONDARY_INDEX = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(jm_getAnimationInterface_0(t_this), t_l_graphics, t_l_viewX, t_l_viewY)
+~ jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimationInterface_0(t_this), t_l_graphics, t_l_viewX, t_l_viewY)
 { (jexc != 0):
     ~ return 0
 }
@@ -514,7 +514,7 @@ VAR RTSLayer__sv_SECONDARY_INDEX = 0
 ~ temp t_l_anotherTargetDistance = 0
 ~ temp t_l_waypointBehaviorBase = 0
 ~ t_l_targetGameLayer = t_p_targetGameLayer
-~ t_l_anotherTargetDistance = jm_getDistance_2__hOO(RTSLayer__uget_layerDistanceUtil(t_this), t_this, t_l_targetGameLayer)
+~ t_l_anotherTargetDistance = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(RTSLayer__uget_layerDistanceUtil(t_this), t_this, t_l_targetGameLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -522,7 +522,7 @@ VAR RTSLayer__sv_SECONDARY_INDEX = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setTargetWithDistance_2__hOI(t_l_waypointBehaviorBase, t_l_targetGameLayer, t_l_anotherTargetDistance)
+~ jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int(t_l_waypointBehaviorBase, t_l_targetGameLayer, t_l_anotherTargetDistance)
 { (jexc != 0):
     ~ return 0
 }

@@ -62,7 +62,7 @@ VAR SelectableTextItem__sinit = 0
 ~ t_l_graphics = t_p_graphics
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ jm_process_1__hO(SelectableTextItem__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(SelectableTextItem__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

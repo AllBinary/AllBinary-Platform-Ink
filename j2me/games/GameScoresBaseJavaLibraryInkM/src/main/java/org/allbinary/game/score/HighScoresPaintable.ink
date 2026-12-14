@@ -105,7 +105,7 @@ VAR HighScoresPaintable__sinit = 0
 ~ temp t_l_vectorIndex = 0
 ~ temp t_l_highScore = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

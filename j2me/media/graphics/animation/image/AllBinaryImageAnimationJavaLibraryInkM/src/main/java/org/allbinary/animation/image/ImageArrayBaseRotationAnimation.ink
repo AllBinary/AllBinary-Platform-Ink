@@ -187,24 +187,24 @@ VAR ImageArrayBaseRotationAnimation__sinit = 0
 ~ temp t_l_disposalUtil = 0
 ~ temp t_l_size2 = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N75155 = false
+~ temp t_jfirst_N75182 = false
 ~ temp t_l_size = 0
-~ temp t_jfirst_N75324 = false
+~ temp t_jfirst_N75351 = false
 ~ t_l_disposalUtil = DisposalUtil__s_getInstance_0()
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_size2 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(t_this))
 ~ t_l_index = 0
-~ t_jfirst_N75155 = true
-~ jh_ImageArrayBaseRotationAnimation__m_close_0_1(t_jfirst_N75155, t_l_index, t_l_size2, t_l_disposalUtil, t_this)
+~ t_jfirst_N75182 = true
+~ jh_ImageArrayBaseRotationAnimation__m_close_0_1(t_jfirst_N75182, t_l_index, t_l_size2, t_l_disposalUtil, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_size = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(t_this))
 ~ t_l_index = 0
-~ t_jfirst_N75324 = true
-~ jh_ImageArrayBaseRotationAnimation__m_close_0_2(t_jfirst_N75324, t_l_index, t_l_size, t_l_disposalUtil, t_this)
+~ t_jfirst_N75351 = true
+~ jh_ImageArrayBaseRotationAnimation__m_close_0_2(t_jfirst_N75351, t_l_index, t_l_size, t_l_disposalUtil, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -213,11 +213,11 @@ VAR ImageArrayBaseRotationAnimation__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_ImageArrayBaseRotationAnimation__m_close_0_1(ref t_jfirst_N75155, ref t_l_index, ref t_l_size2, ref t_l_disposalUtil, ref t_this) ===
-{ (not t_jfirst_N75155):
+=== function jh_ImageArrayBaseRotationAnimation__m_close_0_1(ref t_jfirst_N75182, ref t_l_index, ref t_l_size2, ref t_l_disposalUtil, ref t_this) ===
+{ (not t_jfirst_N75182):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N75155 = false
+~ t_jfirst_N75182 = false
 { (not (t_l_index < t_l_size2)):
     ~ return 0
 }
@@ -225,12 +225,12 @@ VAR ImageArrayBaseRotationAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageArrayBaseRotationAnimation__m_close_0_1(t_jfirst_N75155, t_l_index, t_l_size2, t_l_disposalUtil, t_this)
-=== function jh_ImageArrayBaseRotationAnimation__m_close_0_2(ref t_jfirst_N75324, ref t_l_index, ref t_l_size, ref t_l_disposalUtil, ref t_this) ===
-{ (not t_jfirst_N75324):
+~ return jh_ImageArrayBaseRotationAnimation__m_close_0_1(t_jfirst_N75182, t_l_index, t_l_size2, t_l_disposalUtil, t_this)
+=== function jh_ImageArrayBaseRotationAnimation__m_close_0_2(ref t_jfirst_N75351, ref t_l_index, ref t_l_size, ref t_l_disposalUtil, ref t_this) ===
+{ (not t_jfirst_N75351):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N75324 = false
+~ t_jfirst_N75351 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -238,29 +238,29 @@ VAR ImageArrayBaseRotationAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageArrayBaseRotationAnimation__m_close_0_2(t_jfirst_N75324, t_l_index, t_l_size, t_l_disposalUtil, t_this)
+~ return jh_ImageArrayBaseRotationAnimation__m_close_0_2(t_jfirst_N75351, t_l_index, t_l_size, t_l_disposalUtil, t_this)
 === function ImageArrayBaseRotationAnimation__m_finalize_0(t_this) ===
 ~ temp t_l_disposalUtil = 0
 ~ temp t_l_size2 = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N75613 = false
+~ temp t_jfirst_N75640 = false
 ~ temp t_l_size = 0
-~ temp t_jfirst_N75782 = false
+~ temp t_jfirst_N75809 = false
 ~ t_l_disposalUtil = DisposalUtil__s_getInstance_0()
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_size2 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(t_this))
 ~ t_l_index = 0
-~ t_jfirst_N75613 = true
-~ jh_ImageArrayBaseRotationAnimation__m_finalize_0_1(t_jfirst_N75613, t_l_index, t_l_size2, t_l_disposalUtil, t_this)
+~ t_jfirst_N75640 = true
+~ jh_ImageArrayBaseRotationAnimation__m_finalize_0_1(t_jfirst_N75640, t_l_index, t_l_size2, t_l_disposalUtil, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_size = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(t_this))
 ~ t_l_index = 0
-~ t_jfirst_N75782 = true
-~ jh_ImageArrayBaseRotationAnimation__m_finalize_0_2(t_jfirst_N75782, t_l_index, t_l_size, t_l_disposalUtil, t_this)
+~ t_jfirst_N75809 = true
+~ jh_ImageArrayBaseRotationAnimation__m_finalize_0_2(t_jfirst_N75809, t_l_index, t_l_size, t_l_disposalUtil, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -269,11 +269,11 @@ VAR ImageArrayBaseRotationAnimation__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_ImageArrayBaseRotationAnimation__m_finalize_0_1(ref t_jfirst_N75613, ref t_l_index, ref t_l_size2, ref t_l_disposalUtil, ref t_this) ===
-{ (not t_jfirst_N75613):
+=== function jh_ImageArrayBaseRotationAnimation__m_finalize_0_1(ref t_jfirst_N75640, ref t_l_index, ref t_l_size2, ref t_l_disposalUtil, ref t_this) ===
+{ (not t_jfirst_N75640):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N75613 = false
+~ t_jfirst_N75640 = false
 { (not (t_l_index < t_l_size2)):
     ~ return 0
 }
@@ -281,12 +281,12 @@ VAR ImageArrayBaseRotationAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageArrayBaseRotationAnimation__m_finalize_0_1(t_jfirst_N75613, t_l_index, t_l_size2, t_l_disposalUtil, t_this)
-=== function jh_ImageArrayBaseRotationAnimation__m_finalize_0_2(ref t_jfirst_N75782, ref t_l_index, ref t_l_size, ref t_l_disposalUtil, ref t_this) ===
-{ (not t_jfirst_N75782):
+~ return jh_ImageArrayBaseRotationAnimation__m_finalize_0_1(t_jfirst_N75640, t_l_index, t_l_size2, t_l_disposalUtil, t_this)
+=== function jh_ImageArrayBaseRotationAnimation__m_finalize_0_2(ref t_jfirst_N75809, ref t_l_index, ref t_l_size, ref t_l_disposalUtil, ref t_this) ===
+{ (not t_jfirst_N75809):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N75782 = false
+~ t_jfirst_N75809 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -294,5 +294,5 @@ VAR ImageArrayBaseRotationAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageArrayBaseRotationAnimation__m_finalize_0_2(t_jfirst_N75782, t_l_index, t_l_size, t_l_disposalUtil, t_this)
+~ return jh_ImageArrayBaseRotationAnimation__m_finalize_0_2(t_jfirst_N75809, t_l_index, t_l_size, t_l_disposalUtil, t_this)
 

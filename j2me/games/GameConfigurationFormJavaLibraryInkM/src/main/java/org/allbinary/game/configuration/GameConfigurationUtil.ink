@@ -85,7 +85,7 @@ VAR GameConfigurationUtil__sv_instance = 0
 ~ temp t_l_gameConfiguration = 0
 ~ t_l_gameOptionsForm = t_p_gameOptionsForm
 ~ t_l_gauge = t_p_gauge
-~ jm_update_1__hO(t_this, t_l_gauge)
+~ jm_update_1__hO__xGameConfigurationGauge(t_this, t_l_gauge)
 { (jexc != 0):
     ~ return 0
 }
@@ -97,7 +97,7 @@ VAR GameConfigurationUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_updateChallange_2__hOO(t_this, t_l_gameOptionsForm, t_l_gameConfiguration)
+~ jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(t_this, t_l_gameOptionsForm, t_l_gameConfiguration)
 { (jexc != 0):
     ~ return 0
 }
@@ -158,7 +158,7 @@ VAR GameConfigurationUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setValue_1__hO(t_l_gameConfiguration, t_l_value)
+~ jm_setValue_1__hO__xInteger(t_l_gameConfiguration, t_l_value)
 { (jexc != 0):
     ~ return 0
 }
@@ -217,7 +217,7 @@ VAR GameConfigurationUtil__sv_instance = 0
 ~ temp t_l_gameConfigurationCentral = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N79827 = false
+~ temp t_jfirst_N81035 = false
 ~ t_l_gameOptionsForm = t_p_gameOptionsForm
 ~ t_l_gameConfiguration = t_p_gameConfiguration
 ~ t_l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0()
@@ -254,22 +254,22 @@ VAR GameConfigurationUtil__sv_instance = 0
         ~ return 0
     }
     ~ t_l_index = 0
-    ~ t_jfirst_N79827 = true
-    ~ jh_GameConfigurationUtil__m_updateChallange_2__pOO_1(t_jfirst_N79827, t_l_index, t_l_size, t_l_gameOptionsForm, t_l_gameConfigurationSingleton, t_l_gameConfigurationCentral, t_l_gameConfiguration)
+    ~ t_jfirst_N81035 = true
+    ~ jh_GameConfigurationUtil__m_updateChallange_2__pOO_1(t_jfirst_N81035, t_l_index, t_l_size, t_l_gameOptionsForm, t_l_gameConfigurationSingleton, t_l_gameConfigurationCentral, t_l_gameConfiguration)
     { (jexc != 0):
         ~ return 0
     }
 }
 ~ return 0
-=== function jh_GameConfigurationUtil__m_updateChallange_2__pOO_1(ref t_jfirst_N79827, ref t_l_index, ref t_l_size, ref t_l_gameOptionsForm, ref t_l_gameConfigurationSingleton, ref t_l_gameConfigurationCentral, ref t_l_gameConfiguration) ===
+=== function jh_GameConfigurationUtil__m_updateChallange_2__pOO_1(ref t_jfirst_N81035, ref t_l_index, ref t_l_size, ref t_l_gameOptionsForm, ref t_l_gameConfigurationSingleton, ref t_l_gameConfigurationCentral, ref t_l_gameConfiguration) ===
 ~ temp t_l_item = 0
 ~ temp t_l_gauge = 0
 ~ temp t_l_name = 0
 ~ temp t_l_nextGameConfiguration = 0
-{ (not t_jfirst_N79827):
+{ (not t_jfirst_N81035):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N79827 = false
+~ t_jfirst_N81035 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -315,7 +315,7 @@ VAR GameConfigurationUtil__sv_instance = 0
         }
     }
 }
-~ return jh_GameConfigurationUtil__m_updateChallange_2__pOO_1(t_jfirst_N79827, t_l_index, t_l_size, t_l_gameOptionsForm, t_l_gameConfigurationSingleton, t_l_gameConfigurationCentral, t_l_gameConfiguration)
+~ return jh_GameConfigurationUtil__m_updateChallange_2__pOO_1(t_jfirst_N81035, t_l_index, t_l_size, t_l_gameOptionsForm, t_l_gameConfigurationSingleton, t_l_gameConfigurationCentral, t_l_gameConfiguration)
 === function GameConfigurationUtil__m_updateCompetitionValue_0(t_this) ===
 ~ temp t_l_gameConfigurationCentral = 0
 ~ jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(t_this), jgetf_START(GameConfigurationUtil__uget_commonStrings(t_this)), t_this, jr_str(jls_1e23283fe91d21ca()))

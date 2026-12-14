@@ -69,8 +69,8 @@ VAR MultiKeyPressesAI__sinit = 0
 ~ temp t_l_keys = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N71785 = false
-~ temp t_jfirst_N71564 = false
+~ temp t_jfirst_N71843 = false
+~ temp t_jfirst_N71622 = false
 ~ t_l_gameInput = jm_getGameInput_0(t_this)
 { (jexc != 0):
     ~ return 0
@@ -79,26 +79,26 @@ VAR MultiKeyPressesAI__sinit = 0
 ~ t_l_size = jr_alen(t_l_keys)
 { (jm_isOn_0(t_this) != 0):
     ~ t_l_index = 0
-    ~ t_jfirst_N71785 = true
-    ~ jh_MultiKeyPressesAI__m_update_0_1(t_jfirst_N71785, t_l_index, t_l_size, t_l_keys, t_l_gameInput, t_this)
+    ~ t_jfirst_N71843 = true
+    ~ jh_MultiKeyPressesAI__m_update_0_1(t_jfirst_N71843, t_l_index, t_l_size, t_l_keys, t_l_gameInput, t_this)
     { (jexc != 0):
         ~ return 0
     }
 - else:
     ~ t_l_index = 0
-    ~ t_jfirst_N71564 = true
-    ~ jh_MultiKeyPressesAI__m_update_0_2(t_jfirst_N71564, t_l_index, t_l_size, t_l_keys, t_l_gameInput, t_this)
+    ~ t_jfirst_N71622 = true
+    ~ jh_MultiKeyPressesAI__m_update_0_2(t_jfirst_N71622, t_l_index, t_l_size, t_l_keys, t_l_gameInput, t_this)
     { (jexc != 0):
         ~ return 0
     }
 }
 ~ return 0
-=== function jh_MultiKeyPressesAI__m_update_0_1(ref t_jfirst_N71785, ref t_l_index, ref t_l_size, ref t_l_keys, ref t_l_gameInput, ref t_this) ===
+=== function jh_MultiKeyPressesAI__m_update_0_1(ref t_jfirst_N71843, ref t_l_index, ref t_l_size, ref t_l_keys, ref t_l_gameInput, ref t_this) ===
 ~ temp t_l_key = 0
-{ (not t_jfirst_N71785):
+{ (not t_jfirst_N71843):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N71785 = false
+~ t_jfirst_N71843 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -112,13 +112,13 @@ VAR MultiKeyPressesAI__sinit = 0
         ~ return 0
     }
 }
-~ return jh_MultiKeyPressesAI__m_update_0_1(t_jfirst_N71785, t_l_index, t_l_size, t_l_keys, t_l_gameInput, t_this)
-=== function jh_MultiKeyPressesAI__m_update_0_2(ref t_jfirst_N71564, ref t_l_index, ref t_l_size, ref t_l_keys, ref t_l_gameInput, ref t_this) ===
+~ return jh_MultiKeyPressesAI__m_update_0_1(t_jfirst_N71843, t_l_index, t_l_size, t_l_keys, t_l_gameInput, t_this)
+=== function jh_MultiKeyPressesAI__m_update_0_2(ref t_jfirst_N71622, ref t_l_index, ref t_l_size, ref t_l_keys, ref t_l_gameInput, ref t_this) ===
 ~ temp t_l_key = 0
-{ (not t_jfirst_N71564):
+{ (not t_jfirst_N71622):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N71564 = false
+~ t_jfirst_N71622 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -132,7 +132,7 @@ VAR MultiKeyPressesAI__sinit = 0
         ~ return 0
     }
 }
-~ return jh_MultiKeyPressesAI__m_update_0_2(t_jfirst_N71564, t_l_index, t_l_size, t_l_keys, t_l_gameInput, t_this)
+~ return jh_MultiKeyPressesAI__m_update_0_2(t_jfirst_N71622, t_l_index, t_l_size, t_l_keys, t_l_gameInput, t_this)
 === function MultiKeyPressesAI__m_toggle_0(t_this) ===
 { (jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(t_this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(t_this))) != 0):
     ~ KeyPressesAI__m_toggle_0(t_this)

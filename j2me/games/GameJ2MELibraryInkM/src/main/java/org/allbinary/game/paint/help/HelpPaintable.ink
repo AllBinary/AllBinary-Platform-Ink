@@ -135,7 +135,7 @@ VAR HelpPaintable__sinit = 0
 ~ temp t_l_index = 0
 ~ temp t_jfirst_N71179 = false
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(HelpPaintable__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

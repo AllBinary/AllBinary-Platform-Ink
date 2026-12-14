@@ -148,7 +148,7 @@ VAR StringValidationUtil__sv_instance = 0
 ~ t_l_value = t_p_value
 ~ t_l_min = t_p_min
 ~ t_l_max = t_p_max
-{ jh_StringValidationUtil__m_isValidRequiredNumber_3__pSII_2(t_this, t_l_value, t_l_min, t_l_max):
+{ jh_StringValidationUtil__m_isValidRequiredNumber_3__pSII_1(t_this, t_l_value, t_l_min, t_l_max):
     ~ return 0
 }
 { (jm_isNumber_1__hS(t_this, t_l_value) == 0):
@@ -156,18 +156,13 @@ VAR StringValidationUtil__sv_instance = 0
 }
 ~ return 1
 ~ return 0
-=== function jh_StringValidationUtil__m_isValidRequiredNumber_3__pSII_1(ref t_this, ref t_l_value, ref t_l_min) ===
+=== function jh_StringValidationUtil__m_isValidRequiredNumber_3__pSII_2(ref t_this, ref t_l_value, ref t_l_min) ===
 { (jm_isEmpty_1__hS(t_this, t_l_value) != 0):
     ~ return true
 }
 ~ return (jm_length_0(t_l_value) < t_l_min)
-=== function jh_StringValidationUtil__m_isValidRequiredNumber_3__pSII_3(ref t_this, ref t_l_value, ref t_l_min) ===
-{ (jm_isEmpty_1__hS(t_this, t_l_value) != 0):
-    ~ return true
-}
-~ return (jm_length_0(t_l_value) < t_l_min)
-=== function jh_StringValidationUtil__m_isValidRequiredNumber_3__pSII_2(ref t_this, ref t_l_value, ref t_l_min, ref t_l_max) ===
-{ jh_StringValidationUtil__m_isValidRequiredNumber_3__pSII_3(t_this, t_l_value, t_l_min):
+=== function jh_StringValidationUtil__m_isValidRequiredNumber_3__pSII_1(ref t_this, ref t_l_value, ref t_l_min, ref t_l_max) ===
+{ jh_StringValidationUtil__m_isValidRequiredNumber_3__pSII_2(t_this, t_l_value, t_l_min):
     ~ return true
 }
 ~ return (jm_length_0(t_l_value) > t_l_max)
@@ -198,7 +193,7 @@ VAR StringValidationUtil__sv_instance = 0
 ~ t_l_min = t_p_min
 ~ t_l_max = t_p_max
 { (jm_length_0(t_l_value) > 0):
-    { jh_StringValidationUtil__m_isValidNotRequiredNumber_3__pSII_2(t_this, t_l_value, t_l_min, t_l_max):
+    { jh_StringValidationUtil__m_isValidNotRequiredNumber_3__pSII_1(t_this, t_l_value, t_l_min, t_l_max):
         ~ return 0
     }
     { (jm_isNumber_1__hS(t_this, t_l_value) == 0):
@@ -207,18 +202,13 @@ VAR StringValidationUtil__sv_instance = 0
 }
 ~ return 1
 ~ return 0
-=== function jh_StringValidationUtil__m_isValidNotRequiredNumber_3__pSII_1(ref t_this, ref t_l_value, ref t_l_min) ===
+=== function jh_StringValidationUtil__m_isValidNotRequiredNumber_3__pSII_2(ref t_this, ref t_l_value, ref t_l_min) ===
 { (jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(t_this), t_l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(t_this))) == 0):
     ~ return true
 }
 ~ return (jm_length_0(t_l_value) < t_l_min)
-=== function jh_StringValidationUtil__m_isValidNotRequiredNumber_3__pSII_3(ref t_this, ref t_l_value, ref t_l_min) ===
-{ (jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(t_this), t_l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(t_this))) == 0):
-    ~ return true
-}
-~ return (jm_length_0(t_l_value) < t_l_min)
-=== function jh_StringValidationUtil__m_isValidNotRequiredNumber_3__pSII_2(ref t_this, ref t_l_value, ref t_l_min, ref t_l_max) ===
-{ jh_StringValidationUtil__m_isValidNotRequiredNumber_3__pSII_3(t_this, t_l_value, t_l_min):
+=== function jh_StringValidationUtil__m_isValidNotRequiredNumber_3__pSII_1(ref t_this, ref t_l_value, ref t_l_min, ref t_l_max) ===
+{ jh_StringValidationUtil__m_isValidNotRequiredNumber_3__pSII_2(t_this, t_l_value, t_l_min):
     ~ return true
 }
 ~ return (jm_length_0(t_l_value) > t_l_max)

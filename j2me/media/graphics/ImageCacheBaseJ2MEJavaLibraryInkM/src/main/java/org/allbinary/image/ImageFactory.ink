@@ -73,7 +73,7 @@ VAR ImageFactory__sv_instance = 0
 ~ temp t_l_image = 0
 ~ t_l_key = t_p_key
 ~ t_l_inputStream = t_p_inputStream
-~ t_l_image = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), t_l_inputStream)
+~ t_l_image = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), t_l_inputStream)
 { (jexc != 0):
     ~ return 0
 }
@@ -82,6 +82,6 @@ VAR ImageFactory__sv_instance = 0
 === function ImageFactory__m_createImageFromInputStream_1__pO(t_this, t_p_inputStream) ===
 ~ temp t_l_inputStream = 0
 ~ t_l_inputStream = t_p_inputStream
-~ return jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), t_l_inputStream)
+~ return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), t_l_inputStream)
 ~ return 0
 

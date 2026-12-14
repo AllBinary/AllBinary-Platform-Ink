@@ -150,11 +150,11 @@ VAR TechnologyRTSInterfaceImageItem__sinit = 0
 ~ t_l_graphics = t_p_graphics
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ jm_process_1__hO(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ ABCustomImageItem__m_paintXY_3__hOII(t_this, t_l_graphics, t_l_x, t_l_y)
+~ ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(t_this, t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }

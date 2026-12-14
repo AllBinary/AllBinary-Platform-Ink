@@ -67,7 +67,7 @@ VAR WeaponLayerCircularPool__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_init_5__hOIIOO(t_l_weaponLayer, t_l_sourceLayerInterface, t_l_angle, t_l_otherAngle, t_l_weaponProperties, t_l_scoreable)
+~ jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(t_l_weaponLayer, t_l_sourceLayerInterface, t_l_angle, t_l_otherAngle, t_l_weaponProperties, t_l_scoreable)
 { (jexc != 0):
     ~ return 0
 }

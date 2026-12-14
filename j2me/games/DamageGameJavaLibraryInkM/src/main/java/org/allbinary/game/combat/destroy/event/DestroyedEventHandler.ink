@@ -62,8 +62,8 @@ VAR DestroyedEventHandler__sv_instance = 0
 === function DestroyedEventHandler__m_addListener_1__pO(t_this, t_p_collidableDestroyableDamageableLayer) ===
 ~ temp t_l_collidableDestroyableDamageableLayer = 0
 ~ t_l_collidableDestroyableDamageableLayer = t_p_collidableDestroyableDamageableLayer
-{ (jm_contains_1__hO(DestroyedEventHandler__uget_list(t_this), t_l_collidableDestroyableDamageableLayer) == 0):
-    ~ jm_add_1__hO(DestroyedEventHandler__uget_list(t_this), t_l_collidableDestroyableDamageableLayer)
+{ (jm_contains_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(t_this), t_l_collidableDestroyableDamageableLayer) == 0):
+    ~ jm_add_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(t_this), t_l_collidableDestroyableDamageableLayer)
     { (jexc != 0):
         ~ return 0
     }
@@ -82,11 +82,11 @@ VAR DestroyedEventHandler__sv_instance = 0
 === function DestroyedEventHandler__m_removeListener_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_remove_1__hO(DestroyedEventHandler__uget_list(t_this), t_l_eventListenerInterface)
+~ jm_remove_1__hO__xEventListenerInterface(DestroyedEventHandler__uget_list(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_removeListener_1__hO(t_this, t_l_eventListenerInterface)
+~ BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(t_this, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -94,15 +94,15 @@ VAR DestroyedEventHandler__sv_instance = 0
 === function DestroyedEventHandler__m_fireEvent_1__pO(t_this, t_p_eventObject) ===
 ~ temp t_l_eventObject = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N74330 = false
+~ temp t_jfirst_N74345 = false
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_index = jm_size_0(DestroyedEventHandler__uget_list(t_this))
-~ t_jfirst_N74330 = true
-~ jh_DestroyedEventHandler__m_fireEvent_1__pO_1(t_jfirst_N74330, t_l_index, t_this, t_l_eventObject)
+~ t_jfirst_N74345 = true
+~ jh_DestroyedEventHandler__m_fireEvent_1__pO_1(t_jfirst_N74345, t_l_index, t_this, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_fireEvent_1__hO(t_this, t_l_eventObject)
+~ BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(t_this, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -113,7 +113,7 @@ VAR DestroyedEventHandler__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_onDestroyed_1__hO(t_l_collidableDestroyableDamageableLayer, t_l_eventObject)
+~ jm_onDestroyed_1__hO__xDestroyedEvent(t_l_collidableDestroyableDamageableLayer, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -124,9 +124,9 @@ VAR DestroyedEventHandler__sv_instance = 0
     ~ return jr_catch(jcid_Exception)
 }
 ~ return false
-=== function jh_DestroyedEventHandler__m_fireEvent_1__pO_1(ref t_jfirst_N74330, ref t_l_index, ref t_this, ref t_l_eventObject) ===
+=== function jh_DestroyedEventHandler__m_fireEvent_1__pO_1(ref t_jfirst_N74345, ref t_l_index, ref t_this, ref t_l_eventObject) ===
 ~ temp t_l_e = 0
-~ t_jfirst_N74330 = false
+~ t_jfirst_N74345 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -142,7 +142,7 @@ VAR DestroyedEventHandler__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_DestroyedEventHandler__m_fireEvent_1__pO_1(t_jfirst_N74330, t_l_index, t_this, t_l_eventObject)
+~ return jh_DestroyedEventHandler__m_fireEvent_1__pO_1(t_jfirst_N74345, t_l_index, t_this, t_l_eventObject)
 === function DestroyedEventHandler__m_process_2__pOO(t_this, t_p_eventObject, t_p_eventListenerInterface) ===
 ~ temp t_l_eventObject = 0
 ~ temp t_l_eventListenerInterface = 0
@@ -150,7 +150,7 @@ VAR DestroyedEventHandler__sv_instance = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_destroyedEventListenerInterface = t_l_eventListenerInterface
-~ jm_onDestroyed_1__hO(t_l_destroyedEventListenerInterface, t_l_eventObject)
+~ jm_onDestroyed_1__hO__xDestroyedEvent(t_l_destroyedEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

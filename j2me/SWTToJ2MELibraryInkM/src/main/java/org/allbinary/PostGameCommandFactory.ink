@@ -56,7 +56,7 @@ VAR PostGameCommandFactory__sv_instance = 0
 === function PostGameCommandFactory__m_addCommands_1__pO(t_this, t_p_canvas) ===
 ~ temp t_l_canvas = 0
 ~ t_l_canvas = t_p_canvas
-~ jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), t_l_canvas)
+~ jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), t_l_canvas)
 { (jexc != 0):
     ~ return 0
 }

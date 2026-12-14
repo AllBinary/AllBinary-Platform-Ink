@@ -57,7 +57,7 @@ VAR LogConfigTypeFactory__sv_instance = 0
     ~ return 0
 }
 ~ LogConfigTypeFactory__initFields(t_this)
-~ jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(t_this))
+~ jm_add_1__hO__xLogConfigType(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(t_this))
 { (jexc != 0):
     ~ return 0
 }

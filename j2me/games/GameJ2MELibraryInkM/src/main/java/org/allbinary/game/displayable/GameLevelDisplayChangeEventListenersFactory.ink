@@ -61,11 +61,11 @@ VAR GameLevelDisplayChangeEventListenersFactory__sv_instance = 0
 === function GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(t_this, t_p_displayChangeEventListener) ===
 ~ temp t_l_displayChangeEventListener = 0
 ~ t_l_displayChangeEventListener = t_p_displayChangeEventListener
-~ jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(t_this), t_l_displayChangeEventListener)
+~ jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(t_this), t_l_displayChangeEventListener)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), t_l_displayChangeEventListener)
+~ jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), t_l_displayChangeEventListener)
 { (jexc != 0):
     ~ return 0
 }
@@ -100,7 +100,7 @@ VAR GameLevelDisplayChangeEventListenersFactory__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_removeListener_1__hO(t_l_displayChangeEventHandler, t_l_displayChangeEventListener)
+~ jm_removeListener_1__hO__xDisplayChangeEventListener(t_l_displayChangeEventHandler, t_l_displayChangeEventListener)
 { (jexc != 0):
     ~ return 0
 }

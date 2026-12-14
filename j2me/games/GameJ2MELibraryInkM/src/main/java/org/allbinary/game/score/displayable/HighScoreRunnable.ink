@@ -111,7 +111,7 @@ VAR HighScoreRunnable__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(t_l_highScoresCanvas), t_l_highScoresCanvas)
+~ jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(t_l_highScoresCanvas), t_l_highScoresCanvas)
 { (jexc != 0):
     ~ return 0
 }

@@ -114,9 +114,9 @@ VAR CountedLayersHudPaintable__sv_XXStringWidth = 0
 ~ temp t_l_layerInterface = 0
 ~ temp t_l_charArray = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N73070 = false
+~ temp t_jfirst_N73085 = false
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(CountedLayersHudPaintable__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -133,8 +133,8 @@ VAR CountedLayersHudPaintable__sv_XXStringWidth = 0
 ~ t_l_layerInterface = 0
 ~ t_l_charArray = 0
 ~ t_l_index = CountedLayersHudPaintable__uget_startIndex(t_this)
-~ t_jfirst_N73070 = true
-~ jh_CountedLayersHudPaintable__m_paint_1__pO_1(t_jfirst_N73070, t_l_index, t_l_size, t_this, t_l_countedLayerInterfaceFactory, t_l_pickedUpLayerInterfaceFactoryInterface, t_l_layerInterface, t_l_count, t_l_y, t_l_widthEdge, t_l_graphics, t_l_charArray)
+~ t_jfirst_N73085 = true
+~ jh_CountedLayersHudPaintable__m_paint_1__pO_1(t_jfirst_N73085, t_l_index, t_l_size, t_this, t_l_countedLayerInterfaceFactory, t_l_pickedUpLayerInterfaceFactoryInterface, t_l_layerInterface, t_l_count, t_l_y, t_l_widthEdge, t_l_graphics, t_l_charArray)
 { (jexc != 0):
     ~ return 0
 }
@@ -149,11 +149,11 @@ VAR CountedLayersHudPaintable__sv_XXStringWidth = 0
     }
 }
 ~ return 0
-=== function jh_CountedLayersHudPaintable__m_paint_1__pO_1(ref t_jfirst_N73070, ref t_l_index, ref t_l_size, ref t_this, ref t_l_countedLayerInterfaceFactory, ref t_l_pickedUpLayerInterfaceFactoryInterface, ref t_l_layerInterface, ref t_l_count, ref t_l_y, ref t_l_widthEdge, ref t_l_graphics, ref t_l_charArray) ===
-{ (not t_jfirst_N73070):
+=== function jh_CountedLayersHudPaintable__m_paint_1__pO_1(ref t_jfirst_N73085, ref t_l_index, ref t_l_size, ref t_this, ref t_l_countedLayerInterfaceFactory, ref t_l_pickedUpLayerInterfaceFactoryInterface, ref t_l_layerInterface, ref t_l_count, ref t_l_y, ref t_l_widthEdge, ref t_l_graphics, ref t_l_charArray) ===
+{ (not t_jfirst_N73085):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N73070 = false
+~ t_jfirst_N73085 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -175,7 +175,7 @@ VAR CountedLayersHudPaintable__sv_XXStringWidth = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_paint_1__hO(t_l_layerInterface, t_l_graphics)
+    ~ jm_paint_1__hO__xGraphics(t_l_layerInterface, t_l_graphics)
     { (jexc != 0):
         ~ return 0
     }
@@ -183,7 +183,7 @@ VAR CountedLayersHudPaintable__sv_XXStringWidth = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_paint_1__hO(t_l_countedLayerInterfaceFactory, t_l_graphics)
+    ~ jm_paint_1__hO__xGraphics(t_l_countedLayerInterfaceFactory, t_l_graphics)
     { (jexc != 0):
         ~ return 0
     }
@@ -197,7 +197,7 @@ VAR CountedLayersHudPaintable__sv_XXStringWidth = 0
     }
     ~ t_l_count = (t_l_count + 1)
 }
-~ return jh_CountedLayersHudPaintable__m_paint_1__pO_1(t_jfirst_N73070, t_l_index, t_l_size, t_this, t_l_countedLayerInterfaceFactory, t_l_pickedUpLayerInterfaceFactoryInterface, t_l_layerInterface, t_l_count, t_l_y, t_l_widthEdge, t_l_graphics, t_l_charArray)
+~ return jh_CountedLayersHudPaintable__m_paint_1__pO_1(t_jfirst_N73085, t_l_index, t_l_size, t_this, t_l_countedLayerInterfaceFactory, t_l_pickedUpLayerInterfaceFactoryInterface, t_l_layerInterface, t_l_count, t_l_y, t_l_widthEdge, t_l_graphics, t_l_charArray)
 === function CountedLayersHudPaintable__m_paintThreed_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics

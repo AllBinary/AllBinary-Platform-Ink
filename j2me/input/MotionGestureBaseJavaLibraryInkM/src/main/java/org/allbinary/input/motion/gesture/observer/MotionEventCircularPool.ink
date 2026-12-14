@@ -48,7 +48,7 @@ VAR MotionEventCircularPool__sinit = 0
     ~ return 0
 }
 ~ MotionEventCircularPool__initFields(t_this)
-~ jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(t_this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(t_this), t_l_id))
+~ jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(t_this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(t_this), t_l_id))
 { (jexc != 0):
     ~ return 0
 }

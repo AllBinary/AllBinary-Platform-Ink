@@ -197,7 +197,7 @@ VAR ApplicationConfiguration__sv_instance = 0
 === function ApplicationConfiguration__m_write_0(t_this) ===
 ~ temp t_l_closeable = 0
 ~ temp t_l_e = 0
-~ temp t_jsave_N73076 = 0
+~ temp t_jsave_N73196 = 0
 ~ t_l_closeable = NullCloseable__sget_NULL_CLOSEABLE()
 ~ jh_ApplicationConfiguration__m_write_0_1(t_this, t_l_closeable)
 { jh_ApplicationConfiguration__m_write_0_2():
@@ -208,14 +208,14 @@ VAR ApplicationConfiguration__sv_instance = 0
         ~ return 0
     }
 }
-~ t_jsave_N73076 = jexc
+~ t_jsave_N73196 = jexc
 ~ jexc = 0
-~ jm_close_1__hO(StreamUtil__s_getInstance_0(), t_l_closeable)
+~ jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), t_l_closeable)
 { (jexc != 0):
     ~ return 0
 }
 { (jexc == 0):
-    ~ jexc = t_jsave_N73076
+    ~ jexc = t_jsave_N73196
 }
 { (jexc != 0):
     ~ return 0
@@ -295,7 +295,7 @@ VAR ApplicationConfiguration__sv_instance = 0
     { (jexc != 0):
         ~ return 0
     }
-    { (jm_isFeature_1__hO(t_l_features, t_l_gameFeature) != 0):
+    { (jm_isFeature_1__hO__xFeature(t_l_features, t_l_gameFeature) != 0):
         { (jm_isFullscreen_0(t_this) == 0):
             ~ jm_setFullscreen_1__hZ(t_this, 1)
             { (jexc != 0):

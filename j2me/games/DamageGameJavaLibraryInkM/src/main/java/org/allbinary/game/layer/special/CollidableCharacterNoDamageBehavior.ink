@@ -55,13 +55,13 @@ VAR CollidableCharacterNoDamageBehavior__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(t_l_collidableInterfaceCompositeInterface), t_l_ownerLayer)
+~ t_l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(t_l_collidableInterfaceCompositeInterface), t_l_ownerLayer)
 { (jexc != 0):
     ~ return 0
 }
 { (t_l_collisionType == jgetf_PICKUP(t_l_collisionTypeFactory)):
     ~ t_l_collidableDestroyableDamageableLayer = t_l_ownerLayer
-    ~ jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(t_l_collidableDestroyableDamageableLayer), t_l_collidableInterfaceCompositeInterface)
+    ~ jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(t_l_collidableDestroyableDamageableLayer), t_l_collidableInterfaceCompositeInterface)
     { (jexc != 0):
         ~ return 0
     }

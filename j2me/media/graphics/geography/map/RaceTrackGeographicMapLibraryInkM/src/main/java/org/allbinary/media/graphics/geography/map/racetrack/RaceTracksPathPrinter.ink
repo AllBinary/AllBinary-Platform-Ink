@@ -104,7 +104,7 @@ VAR RaceTracksPathPrinter__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_printPath_1__hO(t_this, jm_get_1__hI(t_l_list, t_l_index))
+~ jm_printPath_1__hO__xBasicArrayList(t_this, jm_get_1__hI(t_l_list, t_l_index))
 { (jexc != 0):
     ~ return 0
 }

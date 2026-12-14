@@ -101,7 +101,7 @@ VAR MiniMapLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_index = jm_indexOf_1__hO(MiniMapLayer__uget_list(t_this), t_l_colorCompositeInterface)
+~ t_l_index = jm_indexOf_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(t_this), t_l_colorCompositeInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -127,7 +127,7 @@ VAR MiniMapLayer__sinit = 0
 ~ temp t_l_size = 0
 ~ temp t_l_nextColorCompositeInterface = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N73839 = false
+~ temp t_jfirst_N73866 = false
 ~ temp t_l_geographicMapCellPosition = 0
 ~ temp t_l_point = 0
 ~ temp t_l_basicColor = 0
@@ -143,8 +143,8 @@ VAR MiniMapLayer__sinit = 0
 }
 ~ t_l_nextColorCompositeInterface = 0
 ~ t_l_index = 0
-~ t_jfirst_N73839 = true
-~ jh_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO_1(t_jfirst_N73839, t_l_index, t_l_size, t_this, t_l_nextColorCompositeInterface, t_l_colorCompositeInterface, t_l_layerIndex)
+~ t_jfirst_N73866 = true
+~ jh_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO_1(t_jfirst_N73866, t_l_index, t_l_size, t_this, t_l_nextColorCompositeInterface, t_l_colorCompositeInterface, t_l_layerIndex)
 { (jexc != 0):
     ~ return 0
 }
@@ -157,7 +157,7 @@ VAR MiniMapLayer__sinit = 0
     ~ return 0
 }
 { (t_l_layerIndex == -1):
-    ~ jm_add_1__hO(MiniMapLayer__uget_list(t_this), t_l_colorCompositeInterface)
+    ~ jm_add_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(t_this), t_l_colorCompositeInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -165,11 +165,11 @@ VAR MiniMapLayer__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(MiniMapLayer__uget_basicColorList(t_this), t_l_basicColor)
+    ~ jm_add_1__hO__xBasicColor(MiniMapLayer__uget_basicColorList(t_this), t_l_basicColor)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(MiniMapLayer__uget_positionList(t_this), t_l_point)
+    ~ jm_add_1__hO__xGPoint(MiniMapLayer__uget_positionList(t_this), t_l_point)
     { (jexc != 0):
         ~ return 0
     }
@@ -178,17 +178,17 @@ VAR MiniMapLayer__sinit = 0
         ~ return 0
     }
 - else:
-    ~ jm_set_2__hIO(MiniMapLayer__uget_positionList(t_this), t_l_layerIndex, t_l_point)
+    ~ jm_set_2__hIO__xint_GPoint(MiniMapLayer__uget_positionList(t_this), t_l_layerIndex, t_l_point)
     { (jexc != 0):
         ~ return 0
     }
 }
 ~ return 0
-=== function jh_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO_1(ref t_jfirst_N73839, ref t_l_index, ref t_l_size, ref t_this, ref t_l_nextColorCompositeInterface, ref t_l_colorCompositeInterface, ref t_l_layerIndex) ===
-{ (not t_jfirst_N73839):
+=== function jh_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO_1(ref t_jfirst_N73866, ref t_l_index, ref t_l_size, ref t_this, ref t_l_nextColorCompositeInterface, ref t_l_colorCompositeInterface, ref t_l_layerIndex) ===
+{ (not t_jfirst_N73866):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N73839 = false
+~ t_jfirst_N73866 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -200,7 +200,7 @@ VAR MiniMapLayer__sinit = 0
     ~ t_l_layerIndex = t_l_index
     ~ return 0
 }
-~ return jh_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO_1(t_jfirst_N73839, t_l_index, t_l_size, t_this, t_l_nextColorCompositeInterface, t_l_colorCompositeInterface, t_l_layerIndex)
+~ return jh_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO_1(t_jfirst_N73866, t_l_index, t_l_size, t_this, t_l_nextColorCompositeInterface, t_l_colorCompositeInterface, t_l_layerIndex)
 === function MiniMapLayer__m_paintDots_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ temp t_l_localPositionList = 0
@@ -209,7 +209,7 @@ VAR MiniMapLayer__sinit = 0
 ~ temp t_l_point = 0
 ~ temp t_l_basicColor = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N74695 = false
+~ temp t_jfirst_N74722 = false
 ~ t_l_graphics = t_p_graphics
 ~ t_l_localPositionList = MiniMapLayer__uget_positionList(t_this)
 ~ t_l_localBasicColorList = MiniMapLayer__uget_basicColorList(t_this)
@@ -220,14 +220,14 @@ VAR MiniMapLayer__sinit = 0
 ~ t_l_point = 0
 ~ t_l_basicColor = 0
 ~ t_l_index = t_l_length
-~ t_jfirst_N74695 = true
-~ jh_MiniMapLayer__m_paintDots_1__pO_1(t_jfirst_N74695, t_l_index, t_l_localPositionList, t_l_point, t_l_localBasicColorList, t_l_basicColor, t_l_graphics, t_this)
+~ t_jfirst_N74722 = true
+~ jh_MiniMapLayer__m_paintDots_1__pO_1(t_jfirst_N74722, t_l_index, t_l_localPositionList, t_l_point, t_l_localBasicColorList, t_l_basicColor, t_l_graphics, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_MiniMapLayer__m_paintDots_1__pO_1(ref t_jfirst_N74695, ref t_l_index, ref t_l_localPositionList, ref t_l_point, ref t_l_localBasicColorList, ref t_l_basicColor, ref t_l_graphics, ref t_this) ===
-~ t_jfirst_N74695 = false
+=== function jh_MiniMapLayer__m_paintDots_1__pO_1(ref t_jfirst_N74722, ref t_l_index, ref t_l_localPositionList, ref t_l_point, ref t_l_localBasicColorList, ref t_l_basicColor, ref t_l_graphics, ref t_this) ===
+~ t_jfirst_N74722 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -243,7 +243,7 @@ VAR MiniMapLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setBasicColorP_1__hO(MiniMapLayer__uget_animationInterface(t_this), t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(MiniMapLayer__uget_animationInterface(t_this), t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -251,15 +251,15 @@ VAR MiniMapLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_MiniMapLayer__m_paintDots_1__pO_1(t_jfirst_N74695, t_l_index, t_l_localPositionList, t_l_point, t_l_localBasicColorList, t_l_basicColor, t_l_graphics, t_this)
+~ return jh_MiniMapLayer__m_paintDots_1__pO_1(t_jfirst_N74722, t_l_index, t_l_localPositionList, t_l_point, t_l_localBasicColorList, t_l_basicColor, t_l_graphics, t_this)
 === function MiniMapLayer__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paint_1__hO(MiniMapLayer__uget_allBinaryTiledLayer(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(MiniMapLayer__uget_allBinaryTiledLayer(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintDots_1__hO(t_this, t_l_graphics)
+~ jm_paintDots_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

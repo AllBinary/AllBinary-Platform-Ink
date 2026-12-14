@@ -60,7 +60,7 @@ VAR AllBinaryCollisionManager__sv_allBinaryCollisionManager = 0
 ~ temp t_l_startIndex = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N69963 = false
+~ temp t_jfirst_N69978 = false
 ~ t_l_layerManager = t_p_layerManager
 ~ t_l_collidableInterfaceCompositeInterface = t_p_collidableInterfaceCompositeInterface
 ~ t_l_startIndex = t_p_startIndex
@@ -69,18 +69,18 @@ VAR AllBinaryCollisionManager__sv_allBinaryCollisionManager = 0
     ~ return 0
 }
 ~ t_l_index = (t_l_startIndex + 1)
-~ t_jfirst_N69963 = true
-~ jh_AllBinaryCollisionManager__m_process_3__pOOI_1(t_jfirst_N69963, t_l_index, t_l_size, t_l_layerManager, t_this, t_l_collidableInterfaceCompositeInterface)
+~ t_jfirst_N69978 = true
+~ jh_AllBinaryCollisionManager__m_process_3__pOOI_1(t_jfirst_N69978, t_l_index, t_l_size, t_l_layerManager, t_this, t_l_collidableInterfaceCompositeInterface)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_AllBinaryCollisionManager__m_process_3__pOOI_1(ref t_jfirst_N69963, ref t_l_index, ref t_l_size, ref t_l_layerManager, ref t_this, ref t_l_collidableInterfaceCompositeInterface) ===
+=== function jh_AllBinaryCollisionManager__m_process_3__pOOI_1(ref t_jfirst_N69978, ref t_l_index, ref t_l_size, ref t_l_layerManager, ref t_this, ref t_l_collidableInterfaceCompositeInterface) ===
 ~ temp t_l_collidableInterfaceCompositeInterface2 = 0
-{ (not t_jfirst_N69963):
+{ (not t_jfirst_N69978):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N69963 = false
+~ t_jfirst_N69978 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -88,11 +88,11 @@ VAR AllBinaryCollisionManager__sv_allBinaryCollisionManager = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_collide_3__hOOO(t_this, t_l_layerManager, t_l_collidableInterfaceCompositeInterface, t_l_collidableInterfaceCompositeInterface2)
+~ jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(t_this, t_l_layerManager, t_l_collidableInterfaceCompositeInterface, t_l_collidableInterfaceCompositeInterface2)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_AllBinaryCollisionManager__m_process_3__pOOI_1(t_jfirst_N69963, t_l_index, t_l_size, t_l_layerManager, t_this, t_l_collidableInterfaceCompositeInterface)
+~ return jh_AllBinaryCollisionManager__m_process_3__pOOI_1(t_jfirst_N69978, t_l_index, t_l_size, t_l_layerManager, t_this, t_l_collidableInterfaceCompositeInterface)
 === function AllBinaryCollisionManager__m_collide_3__pOOO(t_this, t_p_layerManager, t_p_collidableInterfaceCompositeInterface, t_p_collidableInterfaceCompositeInterface2) ===
 ~ temp t_l_layerManager = 0
 ~ temp t_l_collidableInterfaceCompositeInterface = 0
@@ -110,13 +110,13 @@ VAR AllBinaryCollisionManager__sv_allBinaryCollisionManager = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_isCollidable_1__hO(t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface) != 0):
-    { (jm_isCollisionInterface_2__hOO(t_l_collidableBase, t_l_collidableInterfaceCompositeInterface, t_l_collidableInterfaceCompositeInterface2) != 0):
-        ~ jm_collideInterface_2__hOO(t_l_collidableBase, t_l_collidableInterfaceCompositeInterface, t_l_collidableInterfaceCompositeInterface2)
+{ (jm_isCollidable_1__hO__xCollidableCompositeLayer(t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface) != 0):
+    { (jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(t_l_collidableBase, t_l_collidableInterfaceCompositeInterface, t_l_collidableInterfaceCompositeInterface2) != 0):
+        ~ jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(t_l_collidableBase, t_l_collidableInterfaceCompositeInterface, t_l_collidableInterfaceCompositeInterface2)
         { (jexc != 0):
             ~ return 0
         }
-        ~ jm_collideInterface_2__hOO(t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface, t_l_collidableInterfaceCompositeInterface)
+        ~ jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface, t_l_collidableInterfaceCompositeInterface)
         { (jexc != 0):
             ~ return 0
         }

@@ -225,7 +225,7 @@ VAR DemoCanvas__sv_TYPE = 0
 }
 ~ DemoCanvas__uset_overlayPaintable(t_this, t_l_overlayPaintable)
 ~ DemoCanvas__uset_highScoresFactoryInterface(t_this, t_l_highScoresFactoryInterface)
-~ jm_setDefaultPaintableInterface_1__hO(t_this, t_l_paintable)
+~ jm_setDefaultPaintableInterface_1__hO__xPaintable(t_this, t_l_paintable)
 { (jexc != 0):
     ~ return 0
 }
@@ -309,7 +309,7 @@ VAR DemoCanvas__sv_TYPE = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_init_2__hOO(t_l_scrollSelectionForm, t_l_rectangle, t_l_formType)
+    ~ jm_init_2__hOO__xRectangle_FormType(t_l_scrollSelectionForm, t_l_rectangle, t_l_formType)
     { (jexc != 0):
         ~ return 0
     }
@@ -400,7 +400,7 @@ VAR DemoCanvas__sv_TYPE = 0
 ~ return t_jarr
 === function jh_DemoCanvas__m_getCustomCommands_0_2(ref t_l_list, ref t_l_inApplicationPurchaseFactory) ===
 { (jm_size_0(t_l_list) > 0):
-    ~ return (jm_isPurchased_1__hO(t_l_inApplicationPurchaseFactory, jm_get_1__hI(t_l_list, 0)) == 0)
+    ~ return (jm_isPurchased_1__hO__xLockableFeature(t_l_inApplicationPurchaseFactory, jm_get_1__hI(t_l_list, 0)) == 0)
 }
 ~ return false
 === function jh_DemoCanvas__m_getCustomCommands_0_3(ref t_l_commandList, ref t_l_gameCommandsFactory) ===
@@ -442,7 +442,7 @@ VAR DemoCanvas__sv_TYPE = 0
 ~ temp t_l_commandArray = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N106225 = false
+~ temp t_jfirst_N106765 = false
 ~ t_l_cmdListener = t_p_cmdListener
 ~ jm_removeAllCommands_0(t_this)
 { (jexc != 0):
@@ -454,8 +454,8 @@ VAR DemoCanvas__sv_TYPE = 0
 }
 ~ t_l_size = jr_alen(t_l_commandArray)
 ~ t_l_index = 0
-~ t_jfirst_N106225 = true
-~ jh_DemoCanvas__m_initCommands_1__pO_1(t_jfirst_N106225, t_l_index, t_l_size, t_this, t_l_commandArray)
+~ t_jfirst_N106765 = true
+~ jh_DemoCanvas__m_initCommands_1__pO_1(t_jfirst_N106765, t_l_index, t_l_size, t_this, t_l_commandArray)
 { (jexc != 0):
     ~ return 0
 }
@@ -463,24 +463,24 @@ VAR DemoCanvas__sv_TYPE = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCommandListener_1__hO(t_this, t_l_cmdListener)
+~ jm_setCommandListener_1__hO__xCommandListener(t_this, t_l_cmdListener)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_DemoCanvas__m_initCommands_1__pO_1(ref t_jfirst_N106225, ref t_l_index, ref t_l_size, ref t_this, ref t_l_commandArray) ===
-{ (not t_jfirst_N106225):
+=== function jh_DemoCanvas__m_initCommands_1__pO_1(ref t_jfirst_N106765, ref t_l_index, ref t_l_size, ref t_this, ref t_l_commandArray) ===
+{ (not t_jfirst_N106765):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N106225 = false
+~ t_jfirst_N106765 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
-~ jm_addCommand_1__hO(t_this, jr_aget(t_l_commandArray, t_l_index))
+~ jm_addCommand_1__hO__xCommand(t_this, jr_aget(t_l_commandArray, t_l_index))
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_DemoCanvas__m_initCommands_1__pO_1(t_jfirst_N106225, t_l_index, t_l_size, t_this, t_l_commandArray)
+~ return jh_DemoCanvas__m_initCommands_1__pO_1(t_jfirst_N106765, t_l_index, t_l_size, t_this, t_l_commandArray)
 === function DemoCanvas__m_initPostPaint_0(t_this) ===
 ~ return 0
 === function DemoCanvas__m_mediaInit_0(t_this) ===
@@ -533,7 +533,7 @@ VAR DemoCanvas__sv_TYPE = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setMenuForm_1__hO(t_this, t_l_scrollSelectionForm)
+~ jm_setMenuForm_1__hO__xScrollSelectionForm(t_this, t_l_scrollSelectionForm)
 { (jexc != 0):
     ~ return 0
 }
@@ -545,12 +545,12 @@ VAR DemoCanvas__sv_TYPE = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_init_2__hOO(t_l_scrollSelectionForm, t_l_rectangle2, t_l_formType2)
+~ jm_init_2__hOO__xRectangle_FormType(t_l_scrollSelectionForm, t_l_rectangle2, t_l_formType2)
 { (jexc != 0):
     ~ return 0
 }
 { (jm_getMenuForm_0(t_this) != ScrollSelectionFormNoneFactory__s_getInstance_0()):
-    ~ jm_setMenuInputProcessor_1__hO(t_this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), -1, t_this, jm_getMenuForm_0(t_this)))
+    ~ jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor(t_this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), -1, t_this, jm_getMenuForm_0(t_this)))
     { (jexc != 0):
         ~ return 0
     }
@@ -670,7 +670,7 @@ VAR DemoCanvas__sv_TYPE = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), t_l_gameKeyEvent)
+    ~ jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), t_l_gameKeyEvent)
     { (jexc != 0):
         ~ return 0
     }
@@ -721,7 +721,7 @@ VAR DemoCanvas__sv_TYPE = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), t_l_gameKeyEvent)
+    ~ jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), t_l_gameKeyEvent)
     { (jexc != 0):
         ~ return 0
     }
@@ -814,31 +814,31 @@ VAR DemoCanvas__sv_TYPE = 0
 === function DemoCanvas__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paint_1__hO(DemoCanvas__uget_paintableInterface(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(DemoCanvas__uget_paintedSpecialAnimationInterface(t_this), t_l_graphics, 0, 0)
+~ jm_paintXY_3__hOII__xGraphics_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(t_this), t_l_graphics, 0, 0)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(DemoCanvas__uget_highScoresPaintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(DemoCanvas__uget_highScoresPaintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(DemoCanvas__uget_overlayPaintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(DemoCanvas__uget_overlayPaintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(DemoCanvas__uget_fullscreenPaintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(DemoCanvas__uget_fullscreenPaintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(DemoCanvas__uget_progressPaintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(DemoCanvas__uget_progressPaintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -846,11 +846,11 @@ VAR DemoCanvas__sv_TYPE = 0
 === function DemoCanvas__m_paintThreed_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paintThreed_1__hO(DemoCanvas__uget_paintableInterface(t_this), t_l_graphics)
+~ jm_paintThreed_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintThreedXYZ_4__hOIII(DemoCanvas__uget_paintedSpecialAnimationInterface(t_this), t_l_graphics, 0, 0, 0)
+~ jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(t_this), t_l_graphics, 0, 0, 0)
 { (jexc != 0):
     ~ return 0
 }
@@ -879,7 +879,7 @@ VAR DemoCanvas__sv_TYPE = 0
             { (t_l_highScores == NullHighScoresSingletonFactory__s_getInstance_0()):
                 ~ t_l_newState = 0
             - else:
-                ~ jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(t_this), t_l_highScores)
+                ~ jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(t_this), t_l_highScores)
                 { (jexc != 0):
                     ~ return 0
                 }
@@ -1015,11 +1015,11 @@ VAR DemoCanvas__sv_TYPE = 0
 === function DemoCanvas__m_start_0(t_this) ===
 ~ temp t_l_gameCanvas = 0
 ~ t_l_gameCanvas = DemoCanvas__uget_gameCanvas(t_this)
-~ PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_1dab40856b8eec87())), jm_toString_1__hO(DemoCanvas__uget_stringUtil(t_this), t_l_gameCanvas))), t_this, jgetf_START(DemoCanvas__uget_commonStrings(t_this)))
+~ PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_1dab40856b8eec87())), jm_toString_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_stringUtil(t_this), t_l_gameCanvas))), t_this, jgetf_START(DemoCanvas__uget_commonStrings(t_this)))
 { (jexc != 0):
     ~ return 0
 }
-~ DemoCanvas__uset_canvasThread(t_this, jm_getInstanceGameCanvasRunnable_1__hO(DemoCanvas__uget_threadFactoryUtil(t_this), t_l_gameCanvas))
+~ DemoCanvas__uset_canvasThread(t_this, jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_threadFactoryUtil(t_this), t_l_gameCanvas))
 { (jexc != 0):
     ~ return 0
 }
@@ -1132,11 +1132,11 @@ VAR DemoCanvas__sv_TYPE = 0
                 { (jexc != 0):
                     ~ return 0
                 }
-                ~ jm_setThread_1__hO(DemoCanvas__uget_demoGameRunnable(t_this), t_l_thread)
+                ~ jm_setThread_1__hO__xThread(DemoCanvas__uget_demoGameRunnable(t_this), t_l_thread)
                 { (jexc != 0):
                     ~ return 0
                 }
-                ~ jm_start_1__hO(DemoCanvas__uget_threadFactoryUtil(t_this), t_l_thread)
+                ~ jm_start_1__hO__xThread(DemoCanvas__uget_threadFactoryUtil(t_this), t_l_thread)
                 { (jexc != 0):
                     ~ return 0
                 }
@@ -1189,7 +1189,7 @@ VAR DemoCanvas__sv_TYPE = 0
 { (jexc != 0):
     ~ return 0
 }
-{ jh_DemoCanvas__m_showGamePaintable_0_3(t_this, t_l_isDefault):
+{ jh_DemoCanvas__m_showGamePaintable_0_1(t_this, t_l_isDefault):
     ~ DemoCanvas__uset_gameRunnable(t_this, jgetf_gameRunnable(DemoCanvas__uget_gameCanvas(t_this)))
     ~ PreLogUtil__s_put_3__hSOS(jr_str(jls_c4cc503b6f12952a()), t_this, t_l_METHOD_NAME)
     { (jexc != 0):
@@ -1214,28 +1214,18 @@ VAR DemoCanvas__sv_TYPE = 0
     }
 }
 ~ return 0
-=== function jh_DemoCanvas__m_showGamePaintable_0_2(ref t_this, ref t_l_isDefault) ===
-{ ((jm_isRunning_0(DemoCanvas__uget_gameCanvas(t_this)) != 0) or (t_l_isDefault != 0)):
-    ~ return true
-}
-~ return (SWTUtil__sget_isSWT() != 0)
-=== function jh_DemoCanvas__m_showGamePaintable_0_1(ref t_this, ref t_l_isDefault) ===
-{ (DemoCanvas__uget_gameCanvas(t_this) != NullGameCanvas__s_getInstance_0()):
-    ~ return jh_DemoCanvas__m_showGamePaintable_0_2(t_this, t_l_isDefault)
-}
-~ return false
-=== function jh_DemoCanvas__m_showGamePaintable_0_5(ref t_this, ref t_l_isDefault) ===
-{ ((jm_isRunning_0(DemoCanvas__uget_gameCanvas(t_this)) != 0) or (t_l_isDefault != 0)):
-    ~ return true
-}
-~ return (SWTUtil__sget_isSWT() != 0)
-=== function jh_DemoCanvas__m_showGamePaintable_0_4(ref t_this, ref t_l_isDefault) ===
-{ (DemoCanvas__uget_gameCanvas(t_this) != NullGameCanvas__s_getInstance_0()):
-    ~ return jh_DemoCanvas__m_showGamePaintable_0_5(t_this, t_l_isDefault)
-}
-~ return false
 === function jh_DemoCanvas__m_showGamePaintable_0_3(ref t_this, ref t_l_isDefault) ===
-{ jh_DemoCanvas__m_showGamePaintable_0_4(t_this, t_l_isDefault):
+{ ((jm_isRunning_0(DemoCanvas__uget_gameCanvas(t_this)) != 0) or (t_l_isDefault != 0)):
+    ~ return true
+}
+~ return (SWTUtil__sget_isSWT() != 0)
+=== function jh_DemoCanvas__m_showGamePaintable_0_2(ref t_this, ref t_l_isDefault) ===
+{ (DemoCanvas__uget_gameCanvas(t_this) != NullGameCanvas__s_getInstance_0()):
+    ~ return jh_DemoCanvas__m_showGamePaintable_0_3(t_this, t_l_isDefault)
+}
+~ return false
+=== function jh_DemoCanvas__m_showGamePaintable_0_1(ref t_this, ref t_l_isDefault) ===
+{ jh_DemoCanvas__m_showGamePaintable_0_2(t_this, t_l_isDefault):
     ~ return (not (jm_getType_0(DemoCanvas__uget_gameCanvas(t_this)) == NullGameCanvas__sget_TYPE()))
 }
 ~ return false
@@ -1287,7 +1277,7 @@ VAR DemoCanvas__sv_TYPE = 0
     ~ return 0
 }
 ~ jh_DemoCanvas__m_run_0_1(t_this)
-{ jh_DemoCanvas__m_run_0_6():
+{ jh_DemoCanvas__m_run_0_5():
     ~ t_l_e = jexc
     ~ jexc = 0
     ~ jm_put_4__hSOSU(DemoCanvas__uget_logUtil(t_this), jgetf_EXCEPTION(DemoCanvas__uget_commonStrings(t_this)), t_this, jgetf_RUN(DemoCanvas__uget_commonStrings(t_this)), t_l_e)
@@ -1330,15 +1320,6 @@ VAR DemoCanvas__sv_TYPE = 0
     ~ return true
 }
 ~ return (J2MEUtil__s_isHTML_0() != 0)
-=== function jh_DemoCanvas__m_run_0_5(ref t_this) ===
-{ not (jm_isRunning_0(t_this) != 0):
-    ~ return 0
-}
-~ jm_run3_0(t_this)
-{ (jexc != 0):
-    ~ return 0
-}
-~ return jh_DemoCanvas__m_run_0_5(t_this)
 === function jh_DemoCanvas__m_run_0_1(ref t_this) ===
 ~ temp t_l_progressCanvas = 0
 ~ temp t_l_features = 0
@@ -1409,7 +1390,7 @@ VAR DemoCanvas__sv_TYPE = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_setRunnable_1__hO(t_l_currentDisplayableFactory, t_l_demoGameRunnable)
+    ~ jm_setRunnable_1__hO__xDemoGameRunnable(t_l_currentDisplayableFactory, t_l_demoGameRunnable)
     { (jexc != 0):
         ~ return 0
     }
@@ -1431,7 +1412,7 @@ VAR DemoCanvas__sv_TYPE = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_setRunnable_1__hO(t_l_currentDisplayableFactory, t_l_demoGameRunnable)
+    ~ jm_setRunnable_1__hO__xDemoGameRunnable(t_l_currentDisplayableFactory, t_l_demoGameRunnable)
     { (jexc != 0):
         ~ return 0
     }
@@ -1440,22 +1421,37 @@ VAR DemoCanvas__sv_TYPE = 0
         ~ return 0
     }
 - else:
-    ~ jh_DemoCanvas__m_run_0_5(t_this)
-    { (jexc != 0):
-        ~ return 0
-    }
-    ~ jm_end_0(t_this)
+    ~ jm_runCanvasLoop_0(t_this)
     { (jexc != 0):
         ~ return 0
     }
 }
 ~ return 0
 ~ return jh_DemoCanvas__m_run_0_1(t_this)
-=== function jh_DemoCanvas__m_run_0_6() ===
+=== function jh_DemoCanvas__m_run_0_5() ===
 { (jexc != 0):
     ~ return jr_catch(jcid_Exception)
 }
 ~ return false
+=== function DemoCanvas__m_runCanvasLoop_0(t_this) ===
+~ jh_DemoCanvas__m_runCanvasLoop_0_1(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ jm_end_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return 0
+=== function jh_DemoCanvas__m_runCanvasLoop_0_1(ref t_this) ===
+{ not (jm_isRunning_0(t_this) != 0):
+    ~ return 0
+}
+~ jm_run3_0(t_this)
+{ (jexc != 0):
+    ~ return 0
+}
+~ return jh_DemoCanvas__m_runCanvasLoop_0_1(t_this)
 === function DemoCanvas__m_run3_0(t_this) ===
 ~ jm_setStartTimeTNT_0(DemoCanvas__uget_loopTimeHelper(t_this))
 { (jexc != 0):
@@ -1479,7 +1475,7 @@ VAR DemoCanvas__sv_TYPE = 0
     ~ return 0
 }
 ~ jh_DemoCanvas__m_setRunning_1__pZ_1(t_l_running, t_this)
-{ jh_DemoCanvas__m_setRunning_1__pZ_5():
+{ jh_DemoCanvas__m_setRunning_1__pZ_4():
     ~ t_l_e = jexc
     ~ jexc = 0
     ~ jm_put_4__hSOUU(DemoCanvas__uget_logUtil(t_this), jgetf_EXCEPTION(DemoCanvas__uget_commonStrings(t_this)), t_this, DemoCanvas__uget_SET_RUNNING(t_this), t_l_e)
@@ -1491,18 +1487,13 @@ VAR DemoCanvas__sv_TYPE = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_DemoCanvas__m_setRunning_1__pZ_2(ref t_l_features, ref t_l_openGLFeatureFactory) ===
-{ (jm_isDefault_1__hU(t_l_features, jgetf_OPENGL(t_l_openGLFeatureFactory)) != 0):
-    ~ return true
-}
-~ return (J2MEUtil__s_isHTML_0() != 0)
-=== function jh_DemoCanvas__m_setRunning_1__pZ_4(ref t_l_features, ref t_l_openGLFeatureFactory) ===
-{ (jm_isDefault_1__hU(t_l_features, jgetf_OPENGL(t_l_openGLFeatureFactory)) != 0):
-    ~ return true
-}
-~ return (J2MEUtil__s_isHTML_0() != 0)
 === function jh_DemoCanvas__m_setRunning_1__pZ_3(ref t_l_features, ref t_l_openGLFeatureFactory) ===
-{ jh_DemoCanvas__m_setRunning_1__pZ_4(t_l_features, t_l_openGLFeatureFactory):
+{ (jm_isDefault_1__hU(t_l_features, jgetf_OPENGL(t_l_openGLFeatureFactory)) != 0):
+    ~ return true
+}
+~ return (J2MEUtil__s_isHTML_0() != 0)
+=== function jh_DemoCanvas__m_setRunning_1__pZ_2(ref t_l_features, ref t_l_openGLFeatureFactory) ===
+{ jh_DemoCanvas__m_setRunning_1__pZ_3(t_l_features, t_l_openGLFeatureFactory):
     ~ return true
 }
 ~ return (SWTUtil__sget_isSWT() != 0)
@@ -1521,7 +1512,7 @@ VAR DemoCanvas__sv_TYPE = 0
 { (t_l_running != 0):
     ~ jdisc = 0
 - else:
-    { jh_DemoCanvas__m_setRunning_1__pZ_3(t_l_features, t_l_openGLFeatureFactory):
+    { jh_DemoCanvas__m_setRunning_1__pZ_2(t_l_features, t_l_openGLFeatureFactory):
         ~ t_l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0()
         { (jexc != 0):
             ~ return 0
@@ -1538,7 +1529,7 @@ VAR DemoCanvas__sv_TYPE = 0
 }
 ~ return 0
 ~ return jh_DemoCanvas__m_setRunning_1__pZ_1(t_l_running, t_this)
-=== function jh_DemoCanvas__m_setRunning_1__pZ_5() ===
+=== function jh_DemoCanvas__m_setRunning_1__pZ_4() ===
 { (jexc != 0):
     ~ return jr_catch(jcid_Exception)
 }

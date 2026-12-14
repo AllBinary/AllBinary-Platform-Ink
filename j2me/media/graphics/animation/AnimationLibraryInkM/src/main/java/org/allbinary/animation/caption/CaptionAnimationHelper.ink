@@ -88,7 +88,7 @@ VAR CaptionAnimationHelper__sinit = 0
 ~ temp t_l_basicColor = 0
 ~ t_l_message = t_p_message
 ~ t_l_basicColor = t_p_basicColor
-~ jm_setBasicColorP_1__hO(CaptionAnimationHelper__uget_textAnimation(t_this), t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(CaptionAnimationHelper__uget_textAnimation(t_this), t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -109,7 +109,7 @@ VAR CaptionAnimationHelper__sinit = 0
 ~ t_l_graphics = t_p_graphics
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ jm_paintXY_3__hOII(CaptionAnimationHelper__uget_animation(t_this), t_l_graphics, t_l_x, t_l_y)
+~ jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimationHelper__uget_animation(t_this), t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }

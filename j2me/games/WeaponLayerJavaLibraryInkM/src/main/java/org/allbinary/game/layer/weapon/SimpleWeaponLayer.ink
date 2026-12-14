@@ -51,7 +51,7 @@ VAR SimpleWeaponLayer__sinit = 0
     ~ return 0
 }
 ~ SimpleWeaponLayer__initFields(t_this)
-~ jm_setCollidableInferface_1__hO(t_this, CollidableWeaponBehavior__new_1(1))
+~ jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(t_this, CollidableWeaponBehavior__new_1(1))
 { (jexc != 0):
     ~ return 0
 }

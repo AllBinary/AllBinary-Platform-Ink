@@ -78,7 +78,7 @@ VAR AnimationFrameToImageUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(t_l_animationInterface, t_l_graphics, 0, 0)
+~ jm_paintXY_3__hOII__xGraphics_int_int(t_l_animationInterface, t_l_graphics, 0, 0)
 { (jexc != 0):
     ~ return 0
 }
@@ -105,7 +105,7 @@ VAR AnimationFrameToImageUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(t_l_animationInterface, t_l_graphics, 0, 0)
+~ jm_paintXY_3__hOII__xGraphics_int_int(t_l_animationInterface, t_l_graphics, 0, 0)
 { (jexc != 0):
     ~ return 0
 }

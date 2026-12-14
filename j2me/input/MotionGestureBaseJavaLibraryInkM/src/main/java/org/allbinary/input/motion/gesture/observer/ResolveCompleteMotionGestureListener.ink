@@ -45,7 +45,7 @@ VAR ResolveCompleteMotionGestureListener__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
+~ jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
 { (jexc != 0):
     ~ return 0
 }
@@ -100,12 +100,12 @@ VAR ResolveCompleteMotionGestureListener__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_isMotionGestureArrayEquals_1__hO(t_l_association, t_l_list) == 1):
+{ (jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(t_l_association, t_l_list) == 1):
     ~ t_l_completeMotionGestureInputEvent = jm_getCommandAction_0(t_l_association)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), t_l_completeMotionGestureInputEvent)
+    ~ jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), t_l_completeMotionGestureInputEvent)
     { (jexc != 0):
         ~ return 0
     }

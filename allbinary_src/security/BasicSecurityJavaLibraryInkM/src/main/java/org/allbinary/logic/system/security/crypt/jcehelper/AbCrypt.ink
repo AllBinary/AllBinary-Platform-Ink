@@ -76,7 +76,7 @@ VAR AbCrypt__sinit = 0
 }
 ~ return 0
 === function jh_AbCrypt__m_init_1__pS_2() ===
-~ Security__s_addProvider_1__hO(BouncyCastleProvider__new_0())
+~ Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0())
 { (jexc != 0):
     ~ return 0
 }
@@ -118,7 +118,7 @@ VAR AbCrypt__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_secretKey = jm_generateSecret_1__hO(t_l_keyFactory, t_l_keySpec)
+~ t_l_secretKey = jm_generateSecret_1__hO__xKeySpec(t_l_keyFactory, t_l_keySpec)
 { (jexc != 0):
     ~ return 0
 }

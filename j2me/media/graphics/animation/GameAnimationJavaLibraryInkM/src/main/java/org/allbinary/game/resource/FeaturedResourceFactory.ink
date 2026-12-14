@@ -227,11 +227,11 @@ VAR FeaturedResourceFactory__sinit = 0
 === function FeaturedResourceFactory__m_add_1__pO(t_this, t_p_featureInterface) ===
 ~ temp t_l_featureInterface = 0
 ~ t_l_featureInterface = t_p_featureInterface
-~ jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_featureInterface))), t_this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(t_this)))
+~ jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xGameFeatureControlledInterface(StringUtil__s_getInstance_0(), t_l_featureInterface))), t_this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(t_this)))
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(FeaturedResourceFactory__uget_list(t_this), t_l_featureInterface)
+~ jm_add_1__hO__xGameFeatureControlledInterface(FeaturedResourceFactory__uget_list(t_this), t_l_featureInterface)
 { (jexc != 0):
     ~ return 0
 }

@@ -113,7 +113,7 @@ VAR HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND = 0
 ~ temp t_l_highScores = 0
 ~ temp t_l_highScoresAsString = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N80081 = false
+~ temp t_jfirst_N80167 = false
 ~ jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(t_this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(t_this)))), t_this, jr_str(jls_5d3028184b473801()))
 { (jexc != 0):
     ~ return 0
@@ -133,8 +133,8 @@ VAR HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND = 0
 ~ t_l_highScores = 0
 ~ t_l_highScoresAsString = 0
 ~ t_l_index = 0
-~ t_jfirst_N80081 = true
-~ jh_HighScoreUtil__m_saveHighScore_0_1(t_jfirst_N80081, t_l_index, t_l_size, t_this, t_l_highScores, t_l_highScoresAsString)
+~ t_jfirst_N80167 = true
+~ jh_HighScoreUtil__m_saveHighScore_0_1(t_jfirst_N80167, t_l_index, t_l_size, t_this, t_l_highScores, t_l_highScoresAsString)
 { (jexc != 0):
     ~ return 0
 }
@@ -143,11 +143,11 @@ VAR HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_HighScoreUtil__m_saveHighScore_0_1(ref t_jfirst_N80081, ref t_l_index, ref t_l_size, ref t_this, ref t_l_highScores, ref t_l_highScoresAsString) ===
-{ (not t_jfirst_N80081):
+=== function jh_HighScoreUtil__m_saveHighScore_0_1(ref t_jfirst_N80167, ref t_l_index, ref t_l_size, ref t_this, ref t_l_highScores, ref t_l_highScoresAsString) ===
+{ (not t_jfirst_N80167):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N80081 = false
+~ t_jfirst_N80167 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -167,7 +167,7 @@ VAR HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_HighScoreUtil__m_saveHighScore_0_1(t_jfirst_N80081, t_l_index, t_l_size, t_this, t_l_highScores, t_l_highScoresAsString)
+~ return jh_HighScoreUtil__m_saveHighScore_0_1(t_jfirst_N80167, t_l_index, t_l_size, t_this, t_l_highScores, t_l_highScoresAsString)
 === function HighScoreUtil__m_submit_1__pO(t_this, t_p_myCanvas) ===
 ~ temp t_l_myCanvas = 0
 ~ temp t_l_commandListener = 0

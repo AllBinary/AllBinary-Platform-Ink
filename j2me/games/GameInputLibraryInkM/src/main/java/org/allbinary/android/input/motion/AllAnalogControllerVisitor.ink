@@ -73,7 +73,7 @@ VAR AllAnalogControllerVisitor__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_process_2__hOO(t_l_analogLocationInputProcessor, t_l_allbinaryLayerManager, t_l_analogLocationInput)
+~ jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(t_l_analogLocationInputProcessor, t_l_allbinaryLayerManager, t_l_analogLocationInput)
 { (jexc != 0):
     ~ return 0
 }

@@ -61,7 +61,7 @@ VAR MyFontProcessor__sv_instance = 0
 ~ MyFontProcessor__clinit()
 ~ t_l_font = t_p_font
 ~ t_l_size = t_p_size
-~ return (MyFontProcessor__s_defaultCharWidth_1__hO(t_l_font) * t_l_size)
+~ return (MyFontProcessor__s_defaultCharWidth_1__hO__xFont(t_l_font) * t_l_size)
 ~ return 0
 === function MyFontProcessor__s_getInstance_0() ===
 ~ MyFontProcessor__clinit()

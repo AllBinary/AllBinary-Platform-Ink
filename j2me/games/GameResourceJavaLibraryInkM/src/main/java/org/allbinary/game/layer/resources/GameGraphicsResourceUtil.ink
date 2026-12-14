@@ -135,7 +135,7 @@ VAR GameGraphicsResourceUtil__sv_instance = 0
         }
     }
 }
-~ return jm_getStringForFeature_1__hO(t_this, t_l_graphicsFeature)
+~ return jm_getStringForFeature_1__hO__xGraphicsFeature(t_this, t_l_graphicsFeature)
 ~ return 0
 === function GameGraphicsResourceUtil__m_getStringForFeature_1__pO(t_this, t_p_graphicsFeature) ===
 ~ temp t_l_graphicsFeature = 0

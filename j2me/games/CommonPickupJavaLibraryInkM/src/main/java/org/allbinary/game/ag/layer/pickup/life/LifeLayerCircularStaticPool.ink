@@ -35,7 +35,7 @@ VAR LifeLayerCircularStaticPool__sinit = 0
     ~ return 0
 }
 ~ LifeLayerCircularStaticPool__initFields(t_this)
-~ AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(t_this, t_l_allbinaryLayerFactoryInterface, t_l_total)
+~ AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(t_this, t_l_allbinaryLayerFactoryInterface, t_l_total)
 { (jexc != 0):
     ~ return 0
 }
@@ -64,7 +64,7 @@ VAR LifeLayerCircularStaticPool__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_visit_1__hO(t_l_lifeLayer, t_l_lifeInterface)
+~ jm_visit_1__hO__xLife(t_l_lifeLayer, t_l_lifeInterface)
 { (jexc != 0):
     ~ return 0
 }

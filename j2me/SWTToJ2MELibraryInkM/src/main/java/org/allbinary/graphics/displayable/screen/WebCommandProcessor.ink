@@ -99,7 +99,7 @@ VAR WebCommandProcessor__sv_instance = 0
 ~ return false
 === function jh_WebCommandProcessor__m_process_3__pOOO_1(ref t_this) ===
 { jh_WebCommandProcessor__m_process_3__pOOO_2():
-    ~ jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(t_this), 0)))
+    ~ jm_browse_1__hO__xURI(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(t_this), 0)))
     { (jexc != 0):
         ~ return 0
     }

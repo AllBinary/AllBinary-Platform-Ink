@@ -46,7 +46,7 @@ VAR RectangleAdjustedAnimation__sinit = 0
 ~ RectangleAdjustedAnimation__uset_height(t_this, t_l_height)
 ~ RectangleAdjustedAnimation__uset_offsetX(t_this, t_l_offsetX)
 ~ RectangleAdjustedAnimation__uset_offsetY(t_this, t_l_offsetY)
-~ jm_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -104,7 +104,7 @@ VAR RectangleAdjustedAnimation__sinit = 0
 === function RectangleAdjustedAnimation__m_setBasicColorP_1__pO(t_this, t_p_basicColor) ===
 ~ temp t_l_basicColor = 0
 ~ t_l_basicColor = t_p_basicColor
-~ Animation__m_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ Animation__m_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }

@@ -163,7 +163,7 @@ VAR HealthHudWidget__sinit = 0
 ~ temp t_l_index = 0
 ~ temp t_jfirst_N71174 = false
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -183,7 +183,7 @@ VAR HealthHudWidget__sinit = 0
     ~ return 0
 }
 { (jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(t_this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(t_this))) != 0):
-    ~ jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(t_this), t_l_graphics, jr_aget(HealthHudWidget__uget_xArray(t_this), t_l_index), jm_getY_0(t_this))
+    ~ jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(t_this), t_l_graphics, jr_aget(HealthHudWidget__uget_xArray(t_this), t_l_index), jm_getY_0(t_this))
     { (jexc != 0):
         ~ return 0
     }

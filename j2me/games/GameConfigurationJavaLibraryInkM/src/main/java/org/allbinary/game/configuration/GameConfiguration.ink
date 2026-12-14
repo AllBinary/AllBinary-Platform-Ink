@@ -77,7 +77,7 @@ VAR GameConfiguration__sv_MIN_VALUE = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setDefaultValue_1__hO(t_this, t_l_defaultValue)
+~ jm_setDefaultValue_1__hO__xInteger(t_this, t_l_defaultValue)
 { (jexc != 0):
     ~ return 0
 }
@@ -85,11 +85,11 @@ VAR GameConfiguration__sv_MIN_VALUE = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setMinValue_1__hO(t_this, t_l_minValue)
+~ jm_setMinValue_1__hO__xInteger(t_this, t_l_minValue)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setMaxValue_1__hO(t_this, t_l_maxValue)
+~ jm_setMaxValue_1__hO__xInteger(t_this, t_l_maxValue)
 { (jexc != 0):
     ~ return 0
 }
@@ -114,7 +114,7 @@ VAR GameConfiguration__sv_MIN_VALUE = 0
 { (GameConfiguration__uget_value(t_this) != t_l_value):
     ~ t_l_oldValue = GameConfiguration__uget_value(t_this)
     ~ GameConfiguration__uset_value(t_this, t_l_value)
-    ~ jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(t_this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(t_this)), jr_str(jls_6a4516d45afe5775())), jm_intValue_0(t_l_oldValue)), jr_str(jls_66b783325b8fd03f())), jm_intValue_0(GameConfiguration__uget_value(t_this))))))
+    ~ jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(t_this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(t_this)), jr_str(jls_6a4516d45afe5775())), jm_intValue_0(t_l_oldValue)), jr_str(jls_66b783325b8fd03f())), jm_intValue_0(GameConfiguration__uget_value(t_this))))))
     { (jexc != 0):
         ~ return 0
     }

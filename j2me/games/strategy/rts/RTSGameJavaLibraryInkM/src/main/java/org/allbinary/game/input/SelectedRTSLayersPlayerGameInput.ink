@@ -135,7 +135,7 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
 === function SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(t_this, t_p_rtsLayer) ===
 ~ temp t_l_rtsLayer = 0
 ~ t_l_rtsLayer = t_p_rtsLayer
-{ (jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(t_this), t_l_rtsLayer) != 0):
+{ (jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(t_this), t_l_rtsLayer) != 0):
     ~ return 1
 - else:
     ~ return 0
@@ -144,12 +144,12 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
 === function SelectedRTSLayersPlayerGameInput__m_upgrade_0(t_this) ===
 ~ temp t_l_anyChanged = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N90781 = false
+~ temp t_jfirst_N90874 = false
 ~ temp t_l_rtsPlayerGameInput = 0
 ~ t_l_anyChanged = 0
 ~ t_l_index = (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(t_this)) - 1)
-~ t_jfirst_N90781 = true
-~ jh_SelectedRTSLayersPlayerGameInput__m_upgrade_0_1(t_jfirst_N90781, t_l_index, t_this, t_l_anyChanged)
+~ t_jfirst_N90874 = true
+~ jh_SelectedRTSLayersPlayerGameInput__m_upgrade_0_1(t_jfirst_N90874, t_l_index, t_this, t_l_anyChanged)
 { (jexc != 0):
     ~ return 0
 }
@@ -164,14 +164,14 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
     }
 }
 ~ return 0
-=== function jh_SelectedRTSLayersPlayerGameInput__m_upgrade_0_1(ref t_jfirst_N90781, ref t_l_index, ref t_this, ref t_l_anyChanged) ===
+=== function jh_SelectedRTSLayersPlayerGameInput__m_upgrade_0_1(ref t_jfirst_N90874, ref t_l_index, ref t_this, ref t_l_anyChanged) ===
 ~ temp t_l_rtsLayer = 0
 ~ temp t_l_capital = 0
 ~ temp t_l_upgradeCost = 0
-{ (not t_jfirst_N90781):
+{ (not t_jfirst_N90874):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N90781 = false
+~ t_jfirst_N90874 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -221,16 +221,16 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
         }
     }
 }
-~ return jh_SelectedRTSLayersPlayerGameInput__m_upgrade_0_1(t_jfirst_N90781, t_l_index, t_this, t_l_anyChanged)
+~ return jh_SelectedRTSLayersPlayerGameInput__m_upgrade_0_1(t_jfirst_N90874, t_l_index, t_this, t_l_anyChanged)
 === function SelectedRTSLayersPlayerGameInput__m_downgrade_0(t_this) ===
 ~ temp t_l_anyChanged = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N91596 = false
+~ temp t_jfirst_N91689 = false
 ~ temp t_l_rtsPlayerGameInput = 0
 ~ t_l_anyChanged = 0
 ~ t_l_index = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(t_this))
-~ t_jfirst_N91596 = true
-~ jh_SelectedRTSLayersPlayerGameInput__m_downgrade_0_1(t_jfirst_N91596, t_l_index, t_this, t_l_anyChanged)
+~ t_jfirst_N91689 = true
+~ jh_SelectedRTSLayersPlayerGameInput__m_downgrade_0_1(t_jfirst_N91689, t_l_index, t_this, t_l_anyChanged)
 { (jexc != 0):
     ~ return 0
 }
@@ -245,11 +245,11 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
     }
 }
 ~ return 0
-=== function jh_SelectedRTSLayersPlayerGameInput__m_downgrade_0_1(ref t_jfirst_N91596, ref t_l_index, ref t_this, ref t_l_anyChanged) ===
+=== function jh_SelectedRTSLayersPlayerGameInput__m_downgrade_0_1(ref t_jfirst_N91689, ref t_l_index, ref t_this, ref t_l_anyChanged) ===
 ~ temp t_l_rtsLayer = 0
 ~ temp t_l_downgradeCost = 0
 ~ temp t_l_capital = 0
-~ t_jfirst_N91596 = false
+~ t_jfirst_N91689 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -286,7 +286,7 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
         }
     }
 }
-~ return jh_SelectedRTSLayersPlayerGameInput__m_downgrade_0_1(t_jfirst_N91596, t_l_index, t_this, t_l_anyChanged)
+~ return jh_SelectedRTSLayersPlayerGameInput__m_downgrade_0_1(t_jfirst_N91689, t_l_index, t_this, t_l_anyChanged)
 === function SelectedRTSLayersPlayerGameInput__m_initInputProcessors_0(t_this) ===
 ~ jr_aset(SelectedRTSLayersPlayerGameInput__uget_inputProcessorArray(t_this), Canvas__sget_KEY_NUM1(), SelectedRTSLayersPlayerUpgradeGameInputProcessor__new_1(t_this))
 { (jexc != 0):
@@ -328,12 +328,12 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO_2(ref t_jfirst_N92598, ref t_l_index, ref t_l_size, ref t_this, ref t_l_key) ===
+=== function jh_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO_2(ref t_jfirst_N92691, ref t_l_index, ref t_l_size, ref t_this, ref t_l_key) ===
 ~ temp t_l_gameKeyEvent = 0
-{ (not t_jfirst_N92598):
+{ (not t_jfirst_N92691):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N92598 = false
+~ t_jfirst_N92691 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -349,20 +349,20 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO_2(t_jfirst_N92598, t_l_index, t_l_size, t_this, t_l_key)
+~ return jh_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO_2(t_jfirst_N92691, t_l_index, t_l_size, t_this, t_l_key)
 === function jh_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO_1(ref t_this) ===
 ~ temp t_l_size = 0
 ~ temp t_l_key = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N92598 = false
+~ temp t_jfirst_N92691 = false
 ~ t_l_size = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_list(t_this))
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_key = 0
 ~ t_l_index = 0
-~ t_jfirst_N92598 = true
-~ jh_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO_2(t_jfirst_N92598, t_l_index, t_l_size, t_this, t_l_key)
+~ t_jfirst_N92691 = true
+~ jh_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO_2(t_jfirst_N92691, t_l_index, t_l_size, t_this, t_l_key)
 { (jexc != 0):
     ~ return 0
 }
@@ -404,8 +404,8 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
         ~ return 0
     }
 - else:
-    { (jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(t_this), t_l_selectedLayer) == 0):
-        ~ jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(t_this), t_l_selectedLayer)
+    { (jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(t_this), t_l_selectedLayer) == 0):
+        ~ jm_add_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(t_this), t_l_selectedLayer)
         { (jexc != 0):
             ~ return 0
         }
@@ -440,7 +440,7 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_visit_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(t_this), t_l_selectedLayer)
+~ jm_visit_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(t_this), t_l_selectedLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -465,7 +465,7 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
     }
 }
 { (t_l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()):
-    ~ jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(t_this), t_l_selectedLayer)
+    ~ jm_add_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(t_this), t_l_selectedLayer)
     { (jexc != 0):
         ~ return 0
     }
@@ -482,7 +482,7 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
 === function SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(t_this) ===
 ~ temp t_l_stringBuffer = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N94374 = false
+~ temp t_jfirst_N94467 = false
 ~ t_l_stringBuffer = StringMaker__new_0()
 { (jexc != 0):
     ~ return 0
@@ -500,18 +500,18 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
     ~ return 0
 }
 ~ t_l_index = (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(t_this)) - 1)
-~ t_jfirst_N94374 = true
-~ jh_SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0_1(t_jfirst_N94374, t_l_index, t_this)
+~ t_jfirst_N94467 = true
+~ jh_SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0_1(t_jfirst_N94467, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0_1(ref t_jfirst_N94374, ref t_l_index, ref t_this) ===
+=== function jh_SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0_1(ref t_jfirst_N94467, ref t_l_index, ref t_this) ===
 ~ temp t_l_rtsLayer = 0
-{ (not t_jfirst_N94374):
+{ (not t_jfirst_N94467):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N94374 = false
+~ t_jfirst_N94467 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -523,11 +523,11 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0_1(t_jfirst_N94374, t_l_index, t_this)
+~ return jh_SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0_1(t_jfirst_N94467, t_l_index, t_this)
 === function SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(t_this) ===
 ~ temp t_l_stringBuffer = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N94746 = false
+~ temp t_jfirst_N94839 = false
 ~ t_l_stringBuffer = StringMaker__new_0()
 { (jexc != 0):
     ~ return 0
@@ -545,8 +545,8 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
     ~ return 0
 }
 ~ t_l_index = (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(t_this)) - 1)
-~ t_jfirst_N94746 = true
-~ jh_SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0_1(t_jfirst_N94746, t_l_index, t_this)
+~ t_jfirst_N94839 = true
+~ jh_SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0_1(t_jfirst_N94839, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -555,12 +555,12 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0_1(ref t_jfirst_N94746, ref t_l_index, ref t_this) ===
+=== function jh_SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0_1(ref t_jfirst_N94839, ref t_l_index, ref t_this) ===
 ~ temp t_l_rtsLayer = 0
-{ (not t_jfirst_N94746):
+{ (not t_jfirst_N94839):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N94746 = false
+~ t_jfirst_N94839 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -572,23 +572,23 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0_1(t_jfirst_N94746, t_l_index, t_this)
+~ return jh_SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0_1(t_jfirst_N94839, t_l_index, t_this)
 === function SelectedRTSLayersPlayerGameInput__m_deselectAll_0(t_this) ===
 ~ temp t_l_index = 0
-~ temp t_jfirst_N94977 = false
+~ temp t_jfirst_N95070 = false
 ~ t_l_index = (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(t_this)) - 1)
-~ t_jfirst_N94977 = true
-~ jh_SelectedRTSLayersPlayerGameInput__m_deselectAll_0_1(t_jfirst_N94977, t_l_index, t_this)
+~ t_jfirst_N95070 = true
+~ jh_SelectedRTSLayersPlayerGameInput__m_deselectAll_0_1(t_jfirst_N95070, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_SelectedRTSLayersPlayerGameInput__m_deselectAll_0_1(ref t_jfirst_N94977, ref t_l_index, ref t_this) ===
+=== function jh_SelectedRTSLayersPlayerGameInput__m_deselectAll_0_1(ref t_jfirst_N95070, ref t_l_index, ref t_this) ===
 ~ temp t_l_rtsLayer = 0
-{ (not t_jfirst_N94977):
+{ (not t_jfirst_N95070):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N94977 = false
+~ t_jfirst_N95070 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -600,7 +600,7 @@ VAR SelectedRTSLayersPlayerGameInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_SelectedRTSLayersPlayerGameInput__m_deselectAll_0_1(t_jfirst_N94977, t_l_index, t_this)
+~ return jh_SelectedRTSLayersPlayerGameInput__m_deselectAll_0_1(t_jfirst_N95070, t_l_index, t_this)
 === function SelectedRTSLayersPlayerGameInput__m_isAnyRTSLayerSelected_0(t_this) ===
 { (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(t_this)) == 0):
     ~ return 0

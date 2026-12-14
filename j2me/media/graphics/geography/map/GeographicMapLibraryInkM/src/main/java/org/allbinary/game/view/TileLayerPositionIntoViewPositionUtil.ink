@@ -61,7 +61,7 @@ VAR TileLayerPositionIntoViewPositionUtil__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setTiledLayer_1__hO(t_l_viewPosition, t_l_tiledLayer)
+~ jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(t_l_viewPosition, t_l_tiledLayer)
 { (jexc != 0):
     ~ return 0
 }

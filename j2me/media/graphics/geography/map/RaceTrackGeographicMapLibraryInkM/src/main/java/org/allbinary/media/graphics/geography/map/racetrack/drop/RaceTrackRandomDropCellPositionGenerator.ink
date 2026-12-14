@@ -107,7 +107,7 @@ VAR RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = 0
 ~ temp t_l_tiledLayer = 0
 ~ t_l_allBinaryGameLayerManager = t_p_allBinaryGameLayerManager
 ~ t_l_geographicMapInterface = t_p_geographicMapInterface
-~ RaceTrackDropCellPositionGenerator__m_update_2__hOO(t_this, t_l_allBinaryGameLayerManager, t_l_geographicMapInterface)
+~ RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(t_this, t_l_allBinaryGameLayerManager, t_l_geographicMapInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -175,11 +175,11 @@ VAR RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_pickupLayer = jm_getInstanceXYZ_4__hOIII(PickupLayerCircularStaticPool__s_getInstance_0(), t_l_pickedUpLayerInterfaceFactory, t_l_x, t_l_y, (jm_getZP_0(t_l_tiledLayer) + 3))
+~ t_l_pickupLayer = jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(PickupLayerCircularStaticPool__s_getInstance_0(), t_l_pickedUpLayerInterfaceFactory, t_l_x, t_l_y, (jm_getZP_0(t_l_tiledLayer) + 3))
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setTiledLayer_1__hO(t_l_pickupLayer, t_l_tiledLayer)
+~ jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(t_l_pickupLayer, t_l_tiledLayer)
 { (jexc != 0):
     ~ return 0
 }

@@ -39,7 +39,7 @@ VAR TrackingEvent__sinit = 0
 }
 ~ TrackingEvent__initFields(t_this)
 { (t_l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0()):
-    ~ jm_setLayerInterface_1__hO(t_this, t_l_allBinaryLayerInterface)
+    ~ jm_setLayerInterface_1__hO__xAllBinaryLayer(t_this, t_l_allBinaryLayerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -57,7 +57,7 @@ VAR TrackingEvent__sinit = 0
 === function TrackingEvent__m_init_1__pO(t_this, t_p_anyType) ===
 ~ temp t_l_anyType = 0
 ~ t_l_anyType = t_p_anyType
-~ jm_setSource_1__hO(t_this, t_l_anyType)
+~ jm_setSource_1__hO__xAny(t_this, t_l_anyType)
 { (jexc != 0):
     ~ return 0
 }

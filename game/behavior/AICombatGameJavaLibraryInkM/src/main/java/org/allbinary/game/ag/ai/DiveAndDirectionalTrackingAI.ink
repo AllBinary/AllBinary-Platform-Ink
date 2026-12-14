@@ -140,7 +140,7 @@ VAR DiveAndDirectionalTrackingAI__sinit = 0
     }
 }
 { (DiveAndDirectionalTrackingAI__uget_diveP(t_this) == 0):
-    ~ jm_target_1__hO(t_this, t_l_allBinaryLayerManager)
+    ~ jm_target_1__hO__xAllBinaryLayerManager(t_this, t_l_allBinaryLayerManager)
     { (jexc != 0):
         ~ return 0
     }
@@ -266,7 +266,7 @@ VAR DiveAndDirectionalTrackingAI__sinit = 0
                 ~ return 0
             }
         - else:
-            ~ jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(t_this), t_l_allBinaryLayerManager)
+            ~ jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(t_this), t_l_allBinaryLayerManager)
             { (jexc != 0):
                 ~ return 0
             }
@@ -491,7 +491,7 @@ VAR DiveAndDirectionalTrackingAI__sinit = 0
 === function DiveAndDirectionalTrackingAI__m_onMovement_1__pO(t_this, t_p_trackingEvent) ===
 ~ temp t_l_trackingEvent = 0
 ~ t_l_trackingEvent = t_p_trackingEvent
-~ jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(t_this), t_l_trackingEvent)
+~ jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(t_this), t_l_trackingEvent)
 { (jexc != 0):
     ~ return 0
 }

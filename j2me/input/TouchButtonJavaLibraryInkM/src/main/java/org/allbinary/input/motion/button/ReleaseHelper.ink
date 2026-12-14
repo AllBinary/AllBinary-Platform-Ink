@@ -79,11 +79,11 @@ VAR ReleaseHelper__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(t_this)), t_l_gameKeyEvent)
+~ jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(t_this)), t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(t_this)), t_l_deviceId), t_l_gameKeyEvent)
+~ jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(t_this)), t_l_deviceId), t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }

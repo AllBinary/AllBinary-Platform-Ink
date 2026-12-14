@@ -72,7 +72,7 @@ VAR ImageAnimationFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_scaledImage = jm_addImage_1__hO(t_l_openGLUtil, t_l_scaledImage)
+~ t_l_scaledImage = jm_addImage_1__hO__xImage(t_l_openGLUtil, t_l_scaledImage)
 { (jexc != 0):
     ~ return 0
 }

@@ -58,12 +58,12 @@ VAR AdvancedRTSGameLayerPositionFinder__sv_instance = 0
 ~ temp t_l_geographicMapCellPosition = 0
 ~ temp t_l_layerInterface = 0
 ~ t_l_geographicMapCellPosition = t_p_geographicMapCellPosition
-~ t_l_layerInterface = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), t_l_geographicMapCellPosition)
+~ t_l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), t_l_geographicMapCellPosition)
 { (jexc != 0):
     ~ return 0
 }
 { (t_l_layerInterface == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()):
-    ~ t_l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), t_l_geographicMapCellPosition)
+    ~ t_l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), t_l_geographicMapCellPosition)
     { (jexc != 0):
         ~ return 0
     }

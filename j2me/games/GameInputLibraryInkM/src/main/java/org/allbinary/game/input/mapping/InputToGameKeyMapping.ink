@@ -95,19 +95,19 @@ VAR InputToGameKeyMapping__sv_instance = 0
 ~ return t_this
 === function InputToGameKeyMapping__m_clear_0(t_this) ===
 ~ temp t_l_index = 0
-~ temp t_jfirst_N75509 = false
+~ temp t_jfirst_N75587 = false
 ~ t_l_index = (jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(t_this)) - 1)
-~ t_jfirst_N75509 = true
-~ jh_InputToGameKeyMapping__m_clear_0_1(t_jfirst_N75509, t_l_index, t_this)
+~ t_jfirst_N75587 = true
+~ jh_InputToGameKeyMapping__m_clear_0_1(t_jfirst_N75587, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_InputToGameKeyMapping__m_clear_0_1(ref t_jfirst_N75509, ref t_l_index, ref t_this) ===
-{ (not t_jfirst_N75509):
+=== function jh_InputToGameKeyMapping__m_clear_0_1(ref t_jfirst_N75587, ref t_l_index, ref t_this) ===
+{ (not t_jfirst_N75587):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N75509 = false
+~ t_jfirst_N75587 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -115,7 +115,7 @@ VAR InputToGameKeyMapping__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_InputToGameKeyMapping__m_clear_0_1(t_jfirst_N75509, t_l_index, t_this)
+~ return jh_InputToGameKeyMapping__m_clear_0_1(t_jfirst_N75587, t_l_index, t_this)
 === function InputToGameKeyMapping__m_removeAll_0(t_this) ===
 ~ InputMapping__m_removeAll_0(t_this)
 { (jexc != 0):
@@ -129,21 +129,21 @@ VAR InputToGameKeyMapping__sv_instance = 0
 === function InputToGameKeyMapping__m_addMapping_1__pO(t_this, t_p_inputToGameKeyMapping) ===
 ~ temp t_l_inputToGameKeyMapping = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N75745 = false
+~ temp t_jfirst_N75823 = false
 ~ t_l_inputToGameKeyMapping = t_p_inputToGameKeyMapping
 ~ t_l_index = (jm_getMaxMappable_0(t_l_inputToGameKeyMapping) - 1)
-~ t_jfirst_N75745 = true
-~ jh_InputToGameKeyMapping__m_addMapping_1__pO_1(t_jfirst_N75745, t_l_index, t_l_inputToGameKeyMapping, t_this)
+~ t_jfirst_N75823 = true
+~ jh_InputToGameKeyMapping__m_addMapping_1__pO_1(t_jfirst_N75823, t_l_index, t_l_inputToGameKeyMapping, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_InputToGameKeyMapping__m_addMapping_1__pO_1(ref t_jfirst_N75745, ref t_l_index, ref t_l_inputToGameKeyMapping, ref t_this) ===
+=== function jh_InputToGameKeyMapping__m_addMapping_1__pO_1(ref t_jfirst_N75823, ref t_l_index, ref t_l_inputToGameKeyMapping, ref t_this) ===
 ~ temp t_l_input = 0
-{ (not t_jfirst_N75745):
+{ (not t_jfirst_N75823):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N75745 = false
+~ t_jfirst_N75823 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -152,32 +152,32 @@ VAR InputToGameKeyMapping__sv_instance = 0
     ~ return 0
 }
 { (t_l_input != jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(t_this))):
-    ~ jm_addAll_2__hOU(t_this, t_l_input, jm_getMappedInput_1__hO(t_l_inputToGameKeyMapping, t_l_input))
+    ~ jm_addAll_2__hOU(t_this, t_l_input, jm_getMappedInput_1__hO__xInput(t_l_inputToGameKeyMapping, t_l_input))
     { (jexc != 0):
         ~ return 0
     }
 }
-~ return jh_InputToGameKeyMapping__m_addMapping_1__pO_1(t_jfirst_N75745, t_l_index, t_l_inputToGameKeyMapping, t_this)
+~ return jh_InputToGameKeyMapping__m_addMapping_1__pO_1(t_jfirst_N75823, t_l_index, t_l_inputToGameKeyMapping, t_this)
 === function InputToGameKeyMapping__m_addAll_2__pOO(t_this, t_p_input, t_p_list) ===
 ~ temp t_l_input = 0
 ~ temp t_l_list = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N76064 = false
+~ temp t_jfirst_N76142 = false
 ~ t_l_input = t_p_input
 ~ t_l_list = t_p_list
 ~ t_l_index = (jm_size_0(t_l_list) - 1)
-~ t_jfirst_N76064 = true
-~ jh_InputToGameKeyMapping__m_addAll_2__pOO_1(t_jfirst_N76064, t_l_index, t_l_list, t_this, t_l_input)
+~ t_jfirst_N76142 = true
+~ jh_InputToGameKeyMapping__m_addAll_2__pOO_1(t_jfirst_N76142, t_l_index, t_l_list, t_this, t_l_input)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_InputToGameKeyMapping__m_addAll_2__pOO_1(ref t_jfirst_N76064, ref t_l_index, ref t_l_list, ref t_this, ref t_l_input) ===
+=== function jh_InputToGameKeyMapping__m_addAll_2__pOO_1(ref t_jfirst_N76142, ref t_l_index, ref t_l_list, ref t_this, ref t_l_input) ===
 ~ temp t_l_mappedToInput = 0
-{ (not t_jfirst_N76064):
+{ (not t_jfirst_N76142):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N76064 = false
+~ t_jfirst_N76142 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -185,21 +185,21 @@ VAR InputToGameKeyMapping__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_2__hOO(t_this, t_l_input, t_l_mappedToInput)
+~ jm_add_2__hOO__xInput_Input(t_this, t_l_input, t_l_mappedToInput)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_InputToGameKeyMapping__m_addAll_2__pOO_1(t_jfirst_N76064, t_l_index, t_l_list, t_this, t_l_input)
+~ return jh_InputToGameKeyMapping__m_addAll_2__pOO_1(t_jfirst_N76142, t_l_index, t_l_list, t_this, t_l_input)
 === function InputToGameKeyMapping__m_add_2__pOO(t_this, t_p_input, t_p_mappedToInput) ===
 ~ temp t_l_input = 0
 ~ temp t_l_mappedToInput = 0
 ~ t_l_input = t_p_input
 ~ t_l_mappedToInput = t_p_mappedToInput
-~ InputMapping__m_add_2__hOO(t_this, t_l_input, t_l_mappedToInput)
+~ InputMapping__m_add_2__hOO__xInput_Input(t_this, t_l_input, t_l_mappedToInput)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_set_2__hOO(t_this, t_l_input, t_l_mappedToInput)
+~ jm_set_2__hOO__xInput_Input(t_this, t_l_input, t_l_mappedToInput)
 { (jexc != 0):
     ~ return 0
 }
@@ -209,11 +209,11 @@ VAR InputToGameKeyMapping__sv_instance = 0
 ~ temp t_l_mappedToInput = 0
 ~ t_l_input = t_p_input
 ~ t_l_mappedToInput = t_p_mappedToInput
-~ jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_input)), jr_str(jls_815d41df45959717())), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_mappedToInput))), t_this, jr_str(jls_14d61f4b8e4ac383()))
+~ jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), t_l_input)), jr_str(jls_815d41df45959717())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), t_l_mappedToInput))), t_this, jr_str(jls_14d61f4b8e4ac383()))
 { (jexc != 0):
     ~ return 0
 }
-~ InputMapping__m_remove_2__hOO(t_this, t_l_input, t_l_mappedToInput)
+~ InputMapping__m_remove_2__hOO__xInput_Input(t_this, t_l_input, t_l_mappedToInput)
 { (jexc != 0):
     ~ return 0
 }
@@ -252,7 +252,7 @@ VAR InputToGameKeyMapping__sv_instance = 0
 ~ temp t_l_list = 0
 ~ temp t_l_inputFactory = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N77178 = false
+~ temp t_jfirst_N77256 = false
 ~ t_l_id = t_p_id
 ~ t_l_list = BasicArrayListD__new_0()
 { (jexc != 0):
@@ -263,19 +263,19 @@ VAR InputToGameKeyMapping__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N77178 = true
-~ jh_InputToGameKeyMapping__m_getReverseInstance_1__pI_1(t_jfirst_N77178, t_l_index, t_this, t_l_id, t_l_inputFactory, t_l_list)
+~ t_jfirst_N77256 = true
+~ jh_InputToGameKeyMapping__m_getReverseInstance_1__pI_1(t_jfirst_N77256, t_l_index, t_this, t_l_id, t_l_inputFactory, t_l_list)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_l_list
 ~ return 0
-=== function jh_InputToGameKeyMapping__m_getReverseInstance_1__pI_1(ref t_jfirst_N77178, ref t_l_index, ref t_this, ref t_l_id, ref t_l_inputFactory, ref t_l_list) ===
+=== function jh_InputToGameKeyMapping__m_getReverseInstance_1__pI_1(ref t_jfirst_N77256, ref t_l_index, ref t_this, ref t_l_id, ref t_l_inputFactory, ref t_l_list) ===
 ~ temp t_l_input = 0
-{ (not t_jfirst_N77178):
+{ (not t_jfirst_N77256):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N77178 = false
+~ t_jfirst_N77256 = false
 { (not (t_l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(t_this)))):
     ~ return 0
 }
@@ -285,13 +285,13 @@ VAR InputToGameKeyMapping__sv_instance = 0
         ~ return 0
     }
     { (t_l_input != 0):
-        ~ jm_add_1__hO(t_l_list, t_l_input)
+        ~ jm_add_1__hO__xInput(t_l_list, t_l_input)
         { (jexc != 0):
             ~ return 0
         }
     }
 }
-~ return jh_InputToGameKeyMapping__m_getReverseInstance_1__pI_1(t_jfirst_N77178, t_l_index, t_this, t_l_id, t_l_inputFactory, t_l_list)
+~ return jh_InputToGameKeyMapping__m_getReverseInstance_1__pI_1(t_jfirst_N77256, t_l_index, t_this, t_l_id, t_l_inputFactory, t_l_list)
 === function InputToGameKeyMapping__m_initGameKey_2__pOO(t_this, t_p_canvas, t_p_gameKey) ===
 ~ temp t_l_canvas = 0
 ~ temp t_l_gameKey = 0
@@ -333,20 +333,20 @@ VAR InputToGameKeyMapping__sv_instance = 0
 ~ temp t_l_nextKey = 0
 ~ temp t_l_smallestKey = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N78087 = false
+~ temp t_jfirst_N78165 = false
 ~ t_l_canvas = t_p_canvas
 ~ t_l_nextKey = 0
 ~ t_l_smallestKey = 0
 ~ t_l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(t_this))
-~ t_jfirst_N78087 = true
-~ jh_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO_1(t_jfirst_N78087, t_l_index, t_l_canvas, t_this, t_l_nextKey, t_l_smallestKey)
+~ t_jfirst_N78165 = true
+~ jh_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO_1(t_jfirst_N78165, t_l_index, t_l_canvas, t_this, t_l_nextKey, t_l_smallestKey)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_l_smallestKey
 ~ return 0
-=== function jh_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO_1(ref t_jfirst_N78087, ref t_l_index, ref t_l_canvas, ref t_this, ref t_l_nextKey, ref t_l_smallestKey) ===
-~ t_jfirst_N78087 = false
+=== function jh_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO_1(ref t_jfirst_N78165, ref t_l_index, ref t_l_canvas, ref t_this, ref t_l_nextKey, ref t_l_smallestKey) ===
+~ t_jfirst_N78165 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -357,7 +357,7 @@ VAR InputToGameKeyMapping__sv_instance = 0
 { (t_l_nextKey < t_l_smallestKey):
     ~ t_l_smallestKey = t_l_nextKey
 }
-~ return jh_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO_1(t_jfirst_N78087, t_l_index, t_l_canvas, t_this, t_l_nextKey, t_l_smallestKey)
+~ return jh_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO_1(t_jfirst_N78165, t_l_index, t_l_canvas, t_this, t_l_nextKey, t_l_smallestKey)
 === function InputToGameKeyMapping__m_init_1__pO(t_this, t_p_canvas) ===
 ~ temp t_l_canvas = 0
 ~ temp t_l_t = 0
@@ -375,8 +375,8 @@ VAR InputToGameKeyMapping__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_InputToGameKeyMapping__m_init_1__pO_2(ref t_jfirst_N78612, ref t_l_index, ref t_l_negativePlatformToGameKeyMapping, ref t_this) ===
-~ t_jfirst_N78612 = false
+=== function jh_InputToGameKeyMapping__m_init_1__pO_2(ref t_jfirst_N78690, ref t_l_index, ref t_l_negativePlatformToGameKeyMapping, ref t_this) ===
+~ t_jfirst_N78690 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -384,9 +384,9 @@ VAR InputToGameKeyMapping__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_InputToGameKeyMapping__m_init_1__pO_2(t_jfirst_N78612, t_l_index, t_l_negativePlatformToGameKeyMapping, t_this)
-=== function jh_InputToGameKeyMapping__m_init_1__pO_3(ref t_jfirst_N78762, ref t_l_index, ref t_this, ref t_l_canvas) ===
-~ t_jfirst_N78762 = false
+~ return jh_InputToGameKeyMapping__m_init_1__pO_2(t_jfirst_N78690, t_l_index, t_l_negativePlatformToGameKeyMapping, t_this)
+=== function jh_InputToGameKeyMapping__m_init_1__pO_3(ref t_jfirst_N78840, ref t_l_index, ref t_this, ref t_l_canvas) ===
+~ t_jfirst_N78840 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -394,18 +394,18 @@ VAR InputToGameKeyMapping__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_InputToGameKeyMapping__m_init_1__pO_3(t_jfirst_N78762, t_l_index, t_this, t_l_canvas)
+~ return jh_InputToGameKeyMapping__m_init_1__pO_3(t_jfirst_N78840, t_l_index, t_this, t_l_canvas)
 === function jh_InputToGameKeyMapping__m_init_1__pO_1(ref t_this, ref t_l_canvas) ===
 ~ temp t_l_negativePlatformToGameKeyMapping = 0
 ~ temp t_l_smallestKey = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N78612 = false
-~ temp t_jfirst_N78762 = false
+~ temp t_jfirst_N78690 = false
+~ temp t_jfirst_N78840 = false
 ~ t_l_negativePlatformToGameKeyMapping = jr_newArray(0)
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_smallestKey = jm_getSmallestCanvasGameKeyCode_1__hO(t_this, t_l_canvas)
+~ t_l_smallestKey = jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(t_this, t_l_canvas)
 { (jexc != 0):
     ~ return 0
 }
@@ -419,16 +419,16 @@ VAR InputToGameKeyMapping__sv_instance = 0
         ~ return 0
     }
     ~ t_l_index = jr_alen(t_l_negativePlatformToGameKeyMapping)
-    ~ t_jfirst_N78612 = true
-    ~ jh_InputToGameKeyMapping__m_init_1__pO_2(t_jfirst_N78612, t_l_index, t_l_negativePlatformToGameKeyMapping, t_this)
+    ~ t_jfirst_N78690 = true
+    ~ jh_InputToGameKeyMapping__m_init_1__pO_2(t_jfirst_N78690, t_l_index, t_l_negativePlatformToGameKeyMapping, t_this)
     { (jexc != 0):
         ~ return 0
     }
     ~ InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(t_this, t_l_negativePlatformToGameKeyMapping)
 }
 ~ t_l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(t_this))
-~ t_jfirst_N78762 = true
-~ jh_InputToGameKeyMapping__m_init_1__pO_3(t_jfirst_N78762, t_l_index, t_this, t_l_canvas)
+~ t_jfirst_N78840 = true
+~ jh_InputToGameKeyMapping__m_init_1__pO_3(t_jfirst_N78840, t_l_index, t_this, t_l_canvas)
 { (jexc != 0):
     ~ return 0
 }

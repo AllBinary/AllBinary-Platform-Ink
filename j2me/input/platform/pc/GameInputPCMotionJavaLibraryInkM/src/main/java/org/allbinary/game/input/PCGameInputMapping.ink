@@ -64,7 +64,7 @@ VAR PCGameInputMapping__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ PersistentInputMapping__m_init_1__hO(t_this, t_l_abeClientInformation)
+~ PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation)
 { (jexc != 0):
     ~ return 0
 }
@@ -73,7 +73,7 @@ VAR PCGameInputMapping__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_save_1__hO(t_this, t_l_abeClientInformation)
+    ~ jm_save_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation)
     { (jexc != 0):
         ~ return 0
     }

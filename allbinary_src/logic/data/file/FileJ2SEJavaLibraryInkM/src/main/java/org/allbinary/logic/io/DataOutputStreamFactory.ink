@@ -58,7 +58,7 @@ VAR DataOutputStreamFactory__sv_instance = 0
 ~ temp t_l_idFileOutputStream = 0
 ~ temp t_l_idOutData = 0
 ~ t_l_file = t_p_file
-~ t_l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(t_l_file)
+~ t_l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(t_l_file)
 { (jexc != 0):
     ~ return 0
 }

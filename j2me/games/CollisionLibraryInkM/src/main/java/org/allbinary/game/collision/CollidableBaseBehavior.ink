@@ -91,14 +91,14 @@ VAR CollidableBaseBehavior__sinit = 0
 ~ temp t_l_collisionLayer = 0
 ~ t_l_ownerLayer = t_p_ownerLayer
 ~ t_l_collisionLayer = t_p_collisionLayer
-~ return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(t_this), t_l_ownerLayer, t_l_collisionLayer)
+~ return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(t_this), t_l_ownerLayer, t_l_collisionLayer)
 ~ return 0
 === function CollidableBaseBehavior__m_isCollisionInterface_2__pOO(t_this, t_p_ownerLayer, t_p_collidableInterfaceCompositeInterface) ===
 ~ temp t_l_ownerLayer = 0
 ~ temp t_l_collidableInterfaceCompositeInterface = 0
 ~ t_l_ownerLayer = t_p_ownerLayer
 ~ t_l_collidableInterfaceCompositeInterface = t_p_collidableInterfaceCompositeInterface
-~ return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(t_this), t_l_ownerLayer, t_l_collidableInterfaceCompositeInterface)
+~ return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(t_this), t_l_ownerLayer, t_l_collidableInterfaceCompositeInterface)
 ~ return 0
 === function CollidableBaseBehavior__m_collideInterface_2__pOO(t_this, t_p_ownerLayer, t_p_collidableInterfaceCompositeInterface) ===
 ~ temp t_l_ownerLayer = 0

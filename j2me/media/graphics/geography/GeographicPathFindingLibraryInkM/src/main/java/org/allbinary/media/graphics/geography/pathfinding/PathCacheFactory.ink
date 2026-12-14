@@ -71,7 +71,7 @@ VAR PathCacheFactory__sv_pathFactory = 0
 ~ temp t_l_list = 0
 ~ t_l_pathId = t_p_pathId
 ~ t_l_list = t_p_list
-~ jm_put_2__hOO(PathCacheFactory__uget_hashtable(t_this), t_l_pathId, t_l_list)
+~ jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(t_this), t_l_pathId, t_l_list)
 { (jexc != 0):
     ~ return 0
 }
@@ -79,7 +79,7 @@ VAR PathCacheFactory__sv_pathFactory = 0
 === function PathCacheFactory__m_remove_1__pO(t_this, t_p_pathId) ===
 ~ temp t_l_pathId = 0
 ~ t_l_pathId = t_p_pathId
-~ jm_remove_1__hO(PathCacheFactory__uget_hashtable(t_this), t_l_pathId)
+~ jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(t_this), t_l_pathId)
 { (jexc != 0):
     ~ return 0
 }
@@ -100,7 +100,7 @@ VAR PathCacheFactory__sv_pathFactory = 0
 ~ temp t_l_pathIdInteger = 0
 ~ temp t_l_listCanBeNull = 0
 ~ t_l_pathIdInteger = t_p_pathIdInteger
-~ t_l_listCanBeNull = jm_get_1__hO(PathCacheFactory__uget_hashtable(t_this), t_l_pathIdInteger)
+~ t_l_listCanBeNull = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(t_this), t_l_pathIdInteger)
 { (jexc != 0):
     ~ return 0
 }

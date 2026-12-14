@@ -66,7 +66,7 @@ VAR OpenGLESDeviceImageTranslate__sinit = 0
 ~ t_l_openGLESImage = t_p_openGLESImage
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ jm_translate_3__hODD(jgetf_imageProcessor(t_l_openGLESImage), t_l_gl, (OpenGLESDeviceImageTranslate__uget_translateX(t_this) + (jgetf_scaleX(jgetf_openGLESImageProperties(t_l_openGLESImage)) * t_l_x)), (OpenGLESDeviceImageTranslate__uget_translateY(t_this) + (jgetf_scaleY(jgetf_openGLESImageProperties(t_l_openGLESImage)) * t_l_y)))
+~ jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(t_l_openGLESImage), t_l_gl, (OpenGLESDeviceImageTranslate__uget_translateX(t_this) + (jgetf_scaleX(jgetf_openGLESImageProperties(t_l_openGLESImage)) * t_l_x)), (OpenGLESDeviceImageTranslate__uget_translateY(t_this) + (jgetf_scaleY(jgetf_openGLESImageProperties(t_l_openGLESImage)) * t_l_y)))
 { (jexc != 0):
     ~ return 0
 }
@@ -76,7 +76,7 @@ VAR OpenGLESDeviceImageTranslate__sinit = 0
 ~ temp t_l_openGLESImage = 0
 ~ t_l_gl = t_p_gl
 ~ t_l_openGLESImage = t_p_openGLESImage
-~ jm_translate_3__hODD(jgetf_imageProcessor(t_l_openGLESImage), t_l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(t_this), OpenGLESDeviceImageTranslate__uget_translateY2(t_this))
+~ jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(t_l_openGLESImage), t_l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(t_this), OpenGLESDeviceImageTranslate__uget_translateY2(t_this))
 { (jexc != 0):
     ~ return 0
 }

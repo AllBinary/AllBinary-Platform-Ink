@@ -62,7 +62,7 @@ VAR ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = 0
 ~ temp t_l_allBinaryImageRotationAnimationInfo = 0
 ~ temp t_l_imageArrayRotationAnimationCacheable = 0
 ~ t_l_key = t_p_key
-~ t_l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO(t_this, t_l_key)
+~ t_l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO__xAny(t_this, t_l_key)
 { (jexc != 0):
     ~ return 0
 }

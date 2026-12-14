@@ -52,13 +52,13 @@ VAR HighScoreCommandsBaseFactory__sinit = 0
 === function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(t_this, t_p_command) ===
 ~ temp t_l_command = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N69092 = false
+~ temp t_jfirst_N69178 = false
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ t_l_command = t_p_command
 ~ t_l_index = (jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(t_this)) - 1)
-~ t_jfirst_N69092 = true
-~ t_jk = jh_HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO_1(t_jfirst_N69092, t_l_index, t_l_command, t_this, t_jrv)
+~ t_jfirst_N69178 = true
+~ t_jk = jh_HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO_1(t_jfirst_N69178, t_l_index, t_l_command, t_this, t_jrv)
 { t_jk == 2:
     ~ return t_jrv
 }
@@ -67,11 +67,11 @@ VAR HighScoreCommandsBaseFactory__sinit = 0
 }
 ~ return 0
 ~ return 0
-=== function jh_HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO_1(ref t_jfirst_N69092, ref t_l_index, ref t_l_command, ref t_this, ref t_jrv) ===
-{ (not t_jfirst_N69092):
+=== function jh_HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO_1(ref t_jfirst_N69178, ref t_l_index, ref t_l_command, ref t_this, ref t_jrv) ===
+{ (not t_jfirst_N69178):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N69092 = false
+~ t_jfirst_N69178 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -79,17 +79,17 @@ VAR HighScoreCommandsBaseFactory__sinit = 0
     ~ t_jrv = 1
     ~ return 2
 }
-~ return jh_HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO_1(t_jfirst_N69092, t_l_index, t_l_command, t_this, t_jrv)
+~ return jh_HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO_1(t_jfirst_N69178, t_l_index, t_l_command, t_this, t_jrv)
 === function HighScoreCommandsBaseFactory__m_getIndex_1__pO(t_this, t_p_command) ===
 ~ temp t_l_command = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N69295 = false
+~ temp t_jfirst_N69381 = false
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ t_l_command = t_p_command
 ~ t_l_index = (jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(t_this)) - 1)
-~ t_jfirst_N69295 = true
-~ t_jk = jh_HighScoreCommandsBaseFactory__m_getIndex_1__pO_1(t_jfirst_N69295, t_l_index, t_l_command, t_this, t_jrv)
+~ t_jfirst_N69381 = true
+~ t_jk = jh_HighScoreCommandsBaseFactory__m_getIndex_1__pO_1(t_jfirst_N69381, t_l_index, t_l_command, t_this, t_jrv)
 { t_jk == 2:
     ~ return t_jrv
 }
@@ -101,11 +101,11 @@ VAR HighScoreCommandsBaseFactory__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_HighScoreCommandsBaseFactory__m_getIndex_1__pO_1(ref t_jfirst_N69295, ref t_l_index, ref t_l_command, ref t_this, ref t_jrv) ===
-{ (not t_jfirst_N69295):
+=== function jh_HighScoreCommandsBaseFactory__m_getIndex_1__pO_1(ref t_jfirst_N69381, ref t_l_index, ref t_l_command, ref t_this, ref t_jrv) ===
+{ (not t_jfirst_N69381):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N69295 = false
+~ t_jfirst_N69381 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -113,6 +113,6 @@ VAR HighScoreCommandsBaseFactory__sinit = 0
     ~ t_jrv = t_l_index
     ~ return 2
 }
-~ return jh_HighScoreCommandsBaseFactory__m_getIndex_1__pO_1(t_jfirst_N69295, t_l_index, t_l_command, t_this, t_jrv)
+~ return jh_HighScoreCommandsBaseFactory__m_getIndex_1__pO_1(t_jfirst_N69381, t_l_index, t_l_command, t_this, t_jrv)
 // jstr jls_0caa1c003ee707ee 78,111,32,83,117,99,104,32,67,111,109,109,97,110,100
 

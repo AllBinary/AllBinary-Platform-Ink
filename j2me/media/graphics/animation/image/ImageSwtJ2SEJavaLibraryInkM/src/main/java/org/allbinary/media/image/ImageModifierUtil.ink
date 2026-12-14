@@ -88,7 +88,7 @@ VAR ImageModifierUtil__sv_instance = 0
 ~ temp t_l_bx = 0
 ~ temp t_l_index3 = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N74799 = false
+~ temp t_jfirst_N75051 = false
 ~ t_l_unusedOriginalImage = t_p_unusedOriginalImage
 ~ t_l_image = t_p_image
 ~ t_l_imageIndex = t_p_imageIndex
@@ -128,18 +128,18 @@ VAR ImageModifierUtil__sv_instance = 0
     ~ t_l_bx = 0
     ~ t_l_index3 = 0
     ~ t_l_index = 0
-    ~ t_jfirst_N74799 = true
-    ~ jh_ImageModifierUtil__m_setColor_4__pOOIO_1(t_jfirst_N74799, t_l_index, t_l_width, t_l_height, t_l_imageData, t_l_index3, t_l_rx, t_l_gx, t_l_bx, t_l_r, t_l_g, t_l_b)
+    ~ t_jfirst_N75051 = true
+    ~ jh_ImageModifierUtil__m_setColor_4__pOOIO_1(t_jfirst_N75051, t_l_index, t_l_width, t_l_height, t_l_imageData, t_l_index3, t_l_rx, t_l_gx, t_l_bx, t_l_r, t_l_g, t_l_b)
     { (jexc != 0):
         ~ return 0
     }
 }
 ~ return 0
-=== function jh_ImageModifierUtil__m_setColor_4__pOOIO_2(ref t_jfirst_N74807, ref t_l_index2, ref t_l_height, ref t_l_imageData, ref t_l_index, ref t_l_index3, ref t_l_rx, ref t_l_gx, ref t_l_bx, ref t_l_r, ref t_l_g, ref t_l_b) ===
-{ (not t_jfirst_N74807):
+=== function jh_ImageModifierUtil__m_setColor_4__pOOIO_2(ref t_jfirst_N75059, ref t_l_index2, ref t_l_height, ref t_l_imageData, ref t_l_index, ref t_l_index3, ref t_l_rx, ref t_l_gx, ref t_l_bx, ref t_l_r, ref t_l_g, ref t_l_b) ===
+{ (not t_jfirst_N75059):
     ~ t_l_index2 = (t_l_index2 + 1)
 }
-~ t_jfirst_N74807 = false
+~ t_jfirst_N75059 = false
 { (not (t_l_index2 < t_l_height)):
     ~ return 0
 }
@@ -170,24 +170,24 @@ VAR ImageModifierUtil__sv_instance = 0
         ~ return 0
     }
 }
-~ return jh_ImageModifierUtil__m_setColor_4__pOOIO_2(t_jfirst_N74807, t_l_index2, t_l_height, t_l_imageData, t_l_index, t_l_index3, t_l_rx, t_l_gx, t_l_bx, t_l_r, t_l_g, t_l_b)
-=== function jh_ImageModifierUtil__m_setColor_4__pOOIO_1(ref t_jfirst_N74799, ref t_l_index, ref t_l_width, ref t_l_height, ref t_l_imageData, ref t_l_index3, ref t_l_rx, ref t_l_gx, ref t_l_bx, ref t_l_r, ref t_l_g, ref t_l_b) ===
+~ return jh_ImageModifierUtil__m_setColor_4__pOOIO_2(t_jfirst_N75059, t_l_index2, t_l_height, t_l_imageData, t_l_index, t_l_index3, t_l_rx, t_l_gx, t_l_bx, t_l_r, t_l_g, t_l_b)
+=== function jh_ImageModifierUtil__m_setColor_4__pOOIO_1(ref t_jfirst_N75051, ref t_l_index, ref t_l_width, ref t_l_height, ref t_l_imageData, ref t_l_index3, ref t_l_rx, ref t_l_gx, ref t_l_bx, ref t_l_r, ref t_l_g, ref t_l_b) ===
 ~ temp t_l_index2 = 0
-~ temp t_jfirst_N74807 = false
-{ (not t_jfirst_N74799):
+~ temp t_jfirst_N75059 = false
+{ (not t_jfirst_N75051):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N74799 = false
+~ t_jfirst_N75051 = false
 { (not (t_l_index < t_l_width)):
     ~ return 0
 }
 ~ t_l_index2 = 0
-~ t_jfirst_N74807 = true
-~ jh_ImageModifierUtil__m_setColor_4__pOOIO_2(t_jfirst_N74807, t_l_index2, t_l_height, t_l_imageData, t_l_index, t_l_index3, t_l_rx, t_l_gx, t_l_bx, t_l_r, t_l_g, t_l_b)
+~ t_jfirst_N75059 = true
+~ jh_ImageModifierUtil__m_setColor_4__pOOIO_2(t_jfirst_N75059, t_l_index2, t_l_height, t_l_imageData, t_l_index, t_l_index3, t_l_rx, t_l_gx, t_l_bx, t_l_r, t_l_g, t_l_b)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageModifierUtil__m_setColor_4__pOOIO_1(t_jfirst_N74799, t_l_index, t_l_width, t_l_height, t_l_imageData, t_l_index3, t_l_rx, t_l_gx, t_l_bx, t_l_r, t_l_g, t_l_b)
+~ return jh_ImageModifierUtil__m_setColor_4__pOOIO_1(t_jfirst_N75051, t_l_index, t_l_width, t_l_height, t_l_imageData, t_l_index3, t_l_rx, t_l_gx, t_l_bx, t_l_r, t_l_g, t_l_b)
 === function ImageModifierUtil__m_changeColor_4__pOOIO(t_this, t_p_unusedOriginalImage, t_p_image, t_p_imageIndex, t_p_basicColor) ===
 ~ temp t_l_unusedOriginalImage = 0
 ~ temp t_l_image = 0
@@ -206,14 +206,14 @@ VAR ImageModifierUtil__sv_instance = 0
 ~ temp t_l_imageData = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N76794 = false
+~ temp t_jfirst_N77046 = false
 ~ t_l_unusedOriginalImage = t_p_unusedOriginalImage
 ~ t_l_image = t_p_image
 ~ t_l_imageIndex = t_p_imageIndex
 ~ t_l_basicColor = t_p_basicColor
 { (jm_isFeature_1__hU(ImageModifierUtil__uget_features(t_this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0):
     { (jm_getType_0(t_l_image) >= OpenGLESImage__sget_TYPE()):
-        ~ t_l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(t_l_image)
+        ~ t_l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(t_l_image)
         { (jexc != 0):
             ~ return 0
         }
@@ -264,18 +264,18 @@ VAR ImageModifierUtil__sv_instance = 0
 { (jgetf_depth(t_l_imageData) == 24):
     ~ t_l_size = jr_alen(jgetf_data(t_l_imageData))
     ~ t_l_index = 0
-    ~ t_jfirst_N76794 = true
-    ~ jh_ImageModifierUtil__m_changeColor_4__pOOIO_1(t_jfirst_N76794, t_l_index, t_l_size, t_l_imageData, t_l_rx, t_l_gx, t_l_bx, t_l_r, t_l_g, t_l_b)
+    ~ t_jfirst_N77046 = true
+    ~ jh_ImageModifierUtil__m_changeColor_4__pOOIO_1(t_jfirst_N77046, t_l_index, t_l_size, t_l_imageData, t_l_rx, t_l_gx, t_l_bx, t_l_r, t_l_g, t_l_b)
     { (jexc != 0):
         ~ return 0
     }
 }
 ~ return 0
-=== function jh_ImageModifierUtil__m_changeColor_4__pOOIO_1(ref t_jfirst_N76794, ref t_l_index, ref t_l_size, ref t_l_imageData, ref t_l_rx, ref t_l_gx, ref t_l_bx, ref t_l_r, ref t_l_g, ref t_l_b) ===
-{ (not t_jfirst_N76794):
+=== function jh_ImageModifierUtil__m_changeColor_4__pOOIO_1(ref t_jfirst_N77046, ref t_l_index, ref t_l_size, ref t_l_imageData, ref t_l_rx, ref t_l_gx, ref t_l_bx, ref t_l_r, ref t_l_g, ref t_l_b) ===
+{ (not t_jfirst_N77046):
     ~ t_l_index = (t_l_index + 4)
 }
-~ t_jfirst_N76794 = false
+~ t_jfirst_N77046 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -306,7 +306,7 @@ VAR ImageModifierUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageModifierUtil__m_changeColor_4__pOOIO_1(t_jfirst_N76794, t_l_index, t_l_size, t_l_imageData, t_l_rx, t_l_gx, t_l_bx, t_l_r, t_l_g, t_l_b)
+~ return jh_ImageModifierUtil__m_changeColor_4__pOOIO_1(t_jfirst_N77046, t_l_index, t_l_size, t_l_imageData, t_l_rx, t_l_gx, t_l_bx, t_l_r, t_l_g, t_l_b)
 === function ImageModifierUtil__m_setAlpha_4__pOOII(t_this, t_p_unusedOriginalImage, t_p_image, t_p_imageIndex, t_p_alphaInt) ===
 ~ temp t_l_unusedOriginalImage = 0
 ~ temp t_l_image = 0
@@ -319,7 +319,7 @@ VAR ImageModifierUtil__sv_instance = 0
 ~ t_l_alphaInt = t_p_alphaInt
 { (jm_isFeature_1__hU(ImageModifierUtil__uget_features(t_this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0):
     { (jm_getType_0(t_l_image) >= OpenGLESImage__sget_TYPE()):
-        ~ t_l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(t_l_image)
+        ~ t_l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(t_l_image)
         { (jexc != 0):
             ~ return 0
         }
@@ -331,7 +331,7 @@ VAR ImageModifierUtil__sv_instance = 0
         ~ return 0
     }
 }
-~ jm_setAlphaSWT_2__hOI(t_this, t_l_image, t_l_alphaInt)
+~ jm_setAlphaSWT_2__hOI__xImage_int(t_this, t_l_image, t_l_alphaInt)
 { (jexc != 0):
     ~ return 0
 }
@@ -392,12 +392,12 @@ VAR ImageModifierUtil__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_ImageModifierUtil__m_getImageArray_1__pA_2(ref t_jfirst_N78557, ref t_l_index, ref t_l_size, ref t_l_originalImageArray, ref t_l_originalImage, ref t_this, ref t_l_newImageArray) ===
+=== function jh_ImageModifierUtil__m_getImageArray_1__pA_2(ref t_jfirst_N78809, ref t_l_index, ref t_l_size, ref t_l_originalImageArray, ref t_l_originalImage, ref t_this, ref t_l_newImageArray) ===
 ~ temp t_l_image = 0
-{ (not t_jfirst_N78557):
+{ (not t_jfirst_N78809):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N78557 = false
+~ t_jfirst_N78809 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -405,7 +405,7 @@ VAR ImageModifierUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_image = jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(t_this), t_l_originalImage)
+~ t_l_image = jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(t_this), t_l_originalImage)
 { (jexc != 0):
     ~ return 0
 }
@@ -413,13 +413,13 @@ VAR ImageModifierUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageModifierUtil__m_getImageArray_1__pA_2(t_jfirst_N78557, t_l_index, t_l_size, t_l_originalImageArray, t_l_originalImage, t_this, t_l_newImageArray)
+~ return jh_ImageModifierUtil__m_getImageArray_1__pA_2(t_jfirst_N78809, t_l_index, t_l_size, t_l_originalImageArray, t_l_originalImage, t_this, t_l_newImageArray)
 === function jh_ImageModifierUtil__m_getImageArray_1__pA_1(ref t_l_originalImageArray, ref t_this, ref t_jrv) ===
 ~ temp t_l_newImageArray = 0
 ~ temp t_l_size = 0
 ~ temp t_l_originalImage = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N78557 = false
+~ temp t_jfirst_N78809 = false
 ~ t_l_newImageArray = jr_newArray(jr_alen(t_l_originalImageArray))
 { (jexc != 0):
     ~ return 0
@@ -427,8 +427,8 @@ VAR ImageModifierUtil__sv_instance = 0
 ~ t_l_size = jr_alen(t_l_newImageArray)
 ~ t_l_originalImage = 0
 ~ t_l_index = 0
-~ t_jfirst_N78557 = true
-~ jh_ImageModifierUtil__m_getImageArray_1__pA_2(t_jfirst_N78557, t_l_index, t_l_size, t_l_originalImageArray, t_l_originalImage, t_this, t_l_newImageArray)
+~ t_jfirst_N78809 = true
+~ jh_ImageModifierUtil__m_getImageArray_1__pA_2(t_jfirst_N78809, t_l_index, t_l_size, t_l_originalImageArray, t_l_originalImage, t_this, t_l_newImageArray)
 { (jexc != 0):
     ~ return 0
 }

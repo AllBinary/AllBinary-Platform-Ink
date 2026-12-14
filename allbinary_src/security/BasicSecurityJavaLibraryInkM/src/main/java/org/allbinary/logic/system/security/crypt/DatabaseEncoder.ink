@@ -70,11 +70,11 @@ VAR DatabaseEncoder__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_DatabaseEncoder__s_encode_1__pA_2(ref t_jfirst_N67942, ref t_l_index, ref t_l_array, ref t_l_stringBuffer) ===
-{ (not t_jfirst_N67942):
+=== function jh_DatabaseEncoder__s_encode_1__pA_2(ref t_jfirst_N69125, ref t_l_index, ref t_l_array, ref t_l_stringBuffer) ===
+{ (not t_jfirst_N69125):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N67942 = false
+~ t_jfirst_N69125 = false
 { (not (t_l_index < jr_alen(t_l_array))):
     ~ return 0
 }
@@ -88,20 +88,20 @@ VAR DatabaseEncoder__sinit = 0
         ~ return 0
     }
 }
-~ return jh_DatabaseEncoder__s_encode_1__pA_2(t_jfirst_N67942, t_l_index, t_l_array, t_l_stringBuffer)
+~ return jh_DatabaseEncoder__s_encode_1__pA_2(t_jfirst_N69125, t_l_index, t_l_array, t_l_stringBuffer)
 === function jh_DatabaseEncoder__s_encode_1__pA_1(ref t_l_value, ref t_jrv) ===
 ~ temp t_l_array = 0
 ~ temp t_l_stringBuffer = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N67942 = false
+~ temp t_jfirst_N69125 = false
 ~ t_l_array = t_l_value
 ~ t_l_stringBuffer = StringMaker__new_0()
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N67942 = true
-~ jh_DatabaseEncoder__s_encode_1__pA_2(t_jfirst_N67942, t_l_index, t_l_array, t_l_stringBuffer)
+~ t_jfirst_N69125 = true
+~ jh_DatabaseEncoder__s_encode_1__pA_2(t_jfirst_N69125, t_l_index, t_l_array, t_l_stringBuffer)
 { (jexc != 0):
     ~ return 0
 }
@@ -143,11 +143,11 @@ VAR DatabaseEncoder__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_DatabaseEncoder__s_decode_1__pS_2(ref t_jfirst_N68725, ref t_l_index, ref t_l_size, ref t_l_vector, ref t_l_byteOfData, ref t_l_decode) ===
-{ (not t_jfirst_N68725):
+=== function jh_DatabaseEncoder__s_decode_1__pS_2(ref t_jfirst_N69908, ref t_l_index, ref t_l_size, ref t_l_vector, ref t_l_byteOfData, ref t_l_decode) ===
+{ (not t_jfirst_N69908):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N68725 = false
+~ t_jfirst_N69908 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -159,7 +159,7 @@ VAR DatabaseEncoder__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_DatabaseEncoder__s_decode_1__pS_2(t_jfirst_N68725, t_l_index, t_l_size, t_l_vector, t_l_byteOfData, t_l_decode)
+~ return jh_DatabaseEncoder__s_decode_1__pS_2(t_jfirst_N69908, t_l_index, t_l_size, t_l_vector, t_l_byteOfData, t_l_decode)
 === function jh_DatabaseEncoder__s_decode_1__pS_1(ref t_l_value, ref t_jrv) ===
 ~ temp t_l_tokenizer = 0
 ~ temp t_l_vector = 0
@@ -167,12 +167,12 @@ VAR DatabaseEncoder__sinit = 0
 ~ temp t_l_decode = 0
 ~ temp t_l_byteOfData = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N68725 = false
+~ temp t_jfirst_N69908 = false
 ~ t_l_tokenizer = Tokenizer__new_1(jgetf_SPACE(CommonSeps__s_getInstance_0()))
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_vector = jm_getTokensFromString_2__hSO(t_l_tokenizer, t_l_value, BasicArrayListD__new_0())
+~ t_l_vector = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(t_l_tokenizer, t_l_value, BasicArrayListD__new_0())
 { (jexc != 0):
     ~ return 0
 }
@@ -186,8 +186,8 @@ VAR DatabaseEncoder__sinit = 0
 }
 ~ t_l_byteOfData = 0
 ~ t_l_index = 0
-~ t_jfirst_N68725 = true
-~ jh_DatabaseEncoder__s_decode_1__pS_2(t_jfirst_N68725, t_l_index, t_l_size, t_l_vector, t_l_byteOfData, t_l_decode)
+~ t_jfirst_N69908 = true
+~ jh_DatabaseEncoder__s_decode_1__pS_2(t_jfirst_N69908, t_l_index, t_l_size, t_l_vector, t_l_byteOfData, t_l_decode)
 { (jexc != 0):
     ~ return 0
 }

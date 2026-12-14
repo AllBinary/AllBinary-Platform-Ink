@@ -96,7 +96,7 @@ VAR MyFormUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_width = MyFontProcessor__s_defaultStringWidth_2__hOI(t_l_font, t_l_TOTAL_CHAR_WIDTH)
+~ t_l_width = MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(t_l_font, t_l_TOTAL_CHAR_WIDTH)
 { (jexc != 0):
     ~ return 0
 }

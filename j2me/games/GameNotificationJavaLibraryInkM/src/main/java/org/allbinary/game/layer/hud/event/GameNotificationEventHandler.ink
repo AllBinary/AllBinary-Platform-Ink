@@ -71,7 +71,7 @@ VAR GameNotificationEventHandler__sv_instance = 0
     ~ return 0
 }
 { (t_l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER()):
-    ~ jm_addListenerInterface_1__hO(t_this, t_l_eventListenerInterface)
+    ~ jm_addListenerInterface_1__hO__xEventListenerInterface(t_this, t_l_eventListenerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -91,7 +91,7 @@ VAR GameNotificationEventHandler__sv_instance = 0
     ~ return 0
 }
 ~ t_l_gameNotificationListenerInterface = t_l_eventListenerInterface
-~ jm_onGameNotificationEvent_1__hO(t_l_gameNotificationListenerInterface, t_l_eventObject)
+~ jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(t_l_gameNotificationListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

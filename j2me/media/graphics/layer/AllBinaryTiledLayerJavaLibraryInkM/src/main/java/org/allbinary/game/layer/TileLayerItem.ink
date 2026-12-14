@@ -92,7 +92,7 @@ VAR TileLayerItem__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(TileLayerItem__uget_tiledLayer(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

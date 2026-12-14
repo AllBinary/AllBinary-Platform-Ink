@@ -63,11 +63,11 @@ VAR MusicThreadPool__sv_THREAD_POOL = 0
 === function MusicThreadPool__m_runTask_1__pO(t_this, t_p_task) ===
 ~ temp t_l_task = 0
 ~ t_l_task = t_p_task
-~ jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(t_this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_task)), System__s_currentTimeMillis_0())), t_this, jgetf_ADD_TASK(MusicThreadPool__uget_threadPoolStrings(t_this)))
+~ jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(t_this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), t_l_task)), System__s_currentTimeMillis_0())), t_this, jgetf_ADD_TASK(MusicThreadPool__uget_threadPoolStrings(t_this)))
 { (jexc != 0):
     ~ return 0
 }
-~ ThreadPool__m_runTask_1__hO(t_this, t_l_task)
+~ ThreadPool__m_runTask_1__hO__xRunnable(t_this, t_l_task)
 { (jexc != 0):
     ~ return 0
 }
@@ -75,7 +75,7 @@ VAR MusicThreadPool__sv_THREAD_POOL = 0
 === function MusicThreadPool__m_startTask_1__pO(t_this, t_p_task) ===
 ~ temp t_l_task = 0
 ~ t_l_task = t_p_task
-~ jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(t_this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(MusicThreadPool__uget_threadPoolStrings(t_this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_task)), System__s_currentTimeMillis_0())), t_this, jgetf_RUN(MusicThreadPool__uget_commonStrings(t_this)))
+~ jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(t_this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(MusicThreadPool__uget_threadPoolStrings(t_this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), t_l_task)), System__s_currentTimeMillis_0())), t_this, jgetf_RUN(MusicThreadPool__uget_commonStrings(t_this)))
 { (jexc != 0):
     ~ return 0
 }
@@ -83,7 +83,7 @@ VAR MusicThreadPool__sv_THREAD_POOL = 0
 === function MusicThreadPool__m_completedTask_1__pO(t_this, t_p_task) ===
 ~ temp t_l_task = 0
 ~ t_l_task = t_p_task
-~ jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(t_this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(MusicThreadPool__uget_threadPoolStrings(t_this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_task)), System__s_currentTimeMillis_0())), t_this, jgetf_RUN(MusicThreadPool__uget_commonStrings(t_this)))
+~ jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(t_this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(MusicThreadPool__uget_threadPoolStrings(t_this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), t_l_task)), System__s_currentTimeMillis_0())), t_this, jgetf_RUN(MusicThreadPool__uget_commonStrings(t_this)))
 { (jexc != 0):
     ~ return 0
 }

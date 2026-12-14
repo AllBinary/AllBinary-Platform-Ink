@@ -150,7 +150,7 @@ VAR BaseRaceTrackGeographicMap__sinit = 0
 === function BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(t_this, t_p_cellPosition) ===
 ~ temp t_l_cellPosition = 0
 ~ t_l_cellPosition = t_p_cellPosition
-~ return BasicGeographicMap__m_getCellTypeAt_1__hO(t_this, t_l_cellPosition)
+~ return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(t_this, t_l_cellPosition)
 ~ return 0
 === function BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0(t_this) ===
 ~ return BasicGeographicMap__m_getForegroundBasicColor_0(t_this)

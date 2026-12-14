@@ -97,7 +97,7 @@ VAR PooledImageArrayRotationAnimationFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_imageArray = jm_generate_3__hOII(ImageToRotationImageArrayUtil__s_getInstance_0(), t_l_image, t_l_angleIncrement, t_l_totalAngle)
+~ t_l_imageArray = jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), t_l_image, t_l_angleIncrement, t_l_totalAngle)
 { (jexc != 0):
     ~ return 0
 }

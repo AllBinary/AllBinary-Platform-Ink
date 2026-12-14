@@ -48,7 +48,7 @@ VAR RTSPlayerFireGameInputProcessor__sinit = 0
 ~ temp t_l_gameKeyEvent = 0
 ~ t_l_allbinaryLayerManager = t_p_allbinaryLayerManager
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
-~ jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(t_this), t_l_gameKeyEvent)
+~ jm_addForRemoval_1__hO__xGameKeyEvent(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(t_this), t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }

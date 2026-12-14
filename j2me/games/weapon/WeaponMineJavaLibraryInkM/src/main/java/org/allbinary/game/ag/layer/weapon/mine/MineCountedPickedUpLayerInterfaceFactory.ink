@@ -89,11 +89,11 @@ VAR MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryIn
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
 ~ t_l_z = t_p_z
-~ t_l_sourceLayerInterface = jm_get_1__hO(t_l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(t_this), 0))
+~ t_l_sourceLayerInterface = jm_get_1__hO__xAny(t_l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(t_this), 0))
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_angle = jm_get_1__hO(t_l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(t_this), 1))
+~ t_l_angle = jm_get_1__hO__xAny(t_l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(t_this), 1))
 { (jexc != 0):
     ~ return 0
 }

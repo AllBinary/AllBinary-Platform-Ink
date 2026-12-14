@@ -53,7 +53,7 @@ VAR HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setPoint_1__hO(t_this, t_l_point)
+~ jm_setPoint_1__hO__xGPoint(t_this, t_l_point)
 { (jexc != 0):
     ~ return 0
 }

@@ -58,7 +58,7 @@ VAR InGameMenuBehavior__sv_instanceC = 0
 ~ temp t_l_displayChangeEvent = 0
 ~ t_l_allBinaryGameCanvas = t_p_allBinaryGameCanvas
 ~ t_l_displayChangeEvent = t_p_displayChangeEvent
-~ jm_updateMenuFromEvent_1__hO(t_l_allBinaryGameCanvas, t_l_displayChangeEvent)
+~ jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(t_l_allBinaryGameCanvas, t_l_displayChangeEvent)
 { (jexc != 0):
     ~ return 0
 }
@@ -66,7 +66,7 @@ VAR InGameMenuBehavior__sv_instanceC = 0
 === function InGameMenuBehavior__m_initSpecialPaint_1__pO(t_this, t_p_allBinaryGameCanvas) ===
 ~ temp t_l_allBinaryGameCanvas = 0
 ~ t_l_allBinaryGameCanvas = t_p_allBinaryGameCanvas
-~ jm_setNonBotPaintableP_1__hO(t_l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(t_l_allBinaryGameCanvas))
+~ jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(t_l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(t_l_allBinaryGameCanvas))
 { (jexc != 0):
     ~ return 0
 }

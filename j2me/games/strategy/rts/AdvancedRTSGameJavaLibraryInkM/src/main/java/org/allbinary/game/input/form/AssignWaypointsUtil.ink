@@ -86,12 +86,12 @@ VAR AssignWaypointsUtil__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_AssignWaypointsUtil__m_set_2__pOO_2(ref t_jfirst_N79143, ref t_l_index, ref t_l_list, ref t_this, ref t_l_unitWaypointBehavior) ===
+=== function jh_AssignWaypointsUtil__m_set_2__pOO_2(ref t_jfirst_N79158, ref t_l_index, ref t_l_list, ref t_this, ref t_l_unitWaypointBehavior) ===
 ~ temp t_l_ownedWaypointLayer = 0
-{ (not t_jfirst_N79143):
+{ (not t_jfirst_N79158):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N79143 = false
+~ t_jfirst_N79158 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -99,7 +99,7 @@ VAR AssignWaypointsUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(t_this), t_l_ownedWaypointLayer)
+~ jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(t_this), t_l_ownedWaypointLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -107,12 +107,12 @@ VAR AssignWaypointsUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_AssignWaypointsUtil__m_set_2__pOO_2(t_jfirst_N79143, t_l_index, t_l_list, t_this, t_l_unitWaypointBehavior)
+~ return jh_AssignWaypointsUtil__m_set_2__pOO_2(t_jfirst_N79158, t_l_index, t_l_list, t_this, t_l_unitWaypointBehavior)
 === function jh_AssignWaypointsUtil__m_set_2__pOO_1(ref t_l_ownerAdvancedRTSGameLayer, ref t_l_unitLayer, ref t_this) ===
 ~ temp t_l_list = 0
 ~ temp t_l_unitWaypointBehavior = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N79143 = false
+~ temp t_jfirst_N79158 = false
 ~ temp t_l_waypointLayer = 0
 ~ t_l_list = jm_getOwnedWaypointList_0(jm_getWaypointBehavior_0(t_l_ownerAdvancedRTSGameLayer))
 { (jexc != 0):
@@ -123,8 +123,8 @@ VAR AssignWaypointsUtil__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = (jm_size_0(t_l_list) - 1)
-~ t_jfirst_N79143 = true
-~ jh_AssignWaypointsUtil__m_set_2__pOO_2(t_jfirst_N79143, t_l_index, t_l_list, t_this, t_l_unitWaypointBehavior)
+~ t_jfirst_N79158 = true
+~ jh_AssignWaypointsUtil__m_set_2__pOO_2(t_jfirst_N79158, t_l_index, t_l_list, t_this, t_l_unitWaypointBehavior)
 { (jexc != 0):
     ~ return 0
 }
@@ -133,7 +133,7 @@ VAR AssignWaypointsUtil__sv_instance = 0
     ~ return 0
 }
 { (t_l_waypointLayer != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()):
-    ~ jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(t_this), t_l_waypointLayer)
+    ~ jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(t_this), t_l_waypointLayer)
     { (jexc != 0):
         ~ return 0
     }

@@ -83,7 +83,7 @@ VAR SingleKeyPressGameKeyFromMotionGestureEventListener__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), t_l_gameKeyEvent)
+~ jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }

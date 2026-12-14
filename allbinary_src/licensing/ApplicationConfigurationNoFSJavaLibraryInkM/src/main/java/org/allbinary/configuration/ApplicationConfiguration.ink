@@ -122,7 +122,7 @@ VAR ApplicationConfiguration__sv_instance = 0
     { (jexc != 0):
         ~ return 0
     }
-    { (jm_isFeature_1__hO(t_l_features, t_l_gameFeature) != 0):
+    { (jm_isFeature_1__hO__xFeature(t_l_features, t_l_gameFeature) != 0):
         { (jm_isFullscreen_0(t_this) == 0):
             ~ jm_setFullscreen_1__hZ(t_this, 1)
             { (jexc != 0):

@@ -59,7 +59,7 @@ VAR CommonGameInitialization__sinit = 0
 ~ t_l_abeClientInformation = t_p_abeClientInformation
 ~ t_l_commandListener = t_p_commandListener
 ~ t_l_level = t_p_level
-~ BaseGameInitialization__m_init_3__hOOI(t_this, t_l_abeClientInformation, t_l_commandListener, t_l_level)
+~ BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(t_this, t_l_abeClientInformation, t_l_commandListener, t_l_level)
 { (jexc != 0):
     ~ return 0
 }

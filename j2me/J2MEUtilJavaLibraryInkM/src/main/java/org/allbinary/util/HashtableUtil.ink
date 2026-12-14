@@ -78,21 +78,21 @@ VAR HashtableUtil__sv_instance = 0
 }
 ~ return 0
 === function jh_HashtableUtil__m_putAll_2__pOO_1(ref t_this, ref t_l_enumeration, ref t_l_keyCanBeNull, ref t_l_hashtable, ref t_l_valueCanBeNull) ===
-{ not (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
+{ not (jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
     ~ return 0
 }
-~ t_l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(t_this), t_l_enumeration)
+~ t_l_keyCanBeNull = jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(t_this), t_l_enumeration)
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_valueCanBeNull = jm_get_1__hO(t_l_hashtable, t_l_keyCanBeNull)
+~ t_l_valueCanBeNull = jm_get_1__hO__xAny(t_l_hashtable, t_l_keyCanBeNull)
 { (jexc != 0):
     ~ return 0
 }
 { (t_l_valueCanBeNull == 0):
     ~ jdisc = 0
 - else:
-    ~ jm_put_2__hOO(t_l_hashtable, t_l_keyCanBeNull, t_l_valueCanBeNull)
+    ~ jm_put_2__hOO__xAny_Any(t_l_hashtable, t_l_keyCanBeNull, t_l_valueCanBeNull)
     { (jexc != 0):
         ~ return 0
     }
@@ -120,10 +120,10 @@ VAR HashtableUtil__sv_instance = 0
 ~ return t_l_objectArray
 ~ return 0
 === function jh_HashtableUtil__m_getKeysAsArray_1__pO_1(ref t_this, ref t_l_enumeration, ref t_l_objectArray, ref t_l_index) ===
-{ not (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
+{ not (jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
     ~ return 0
 }
-~ jr_aset(t_l_objectArray, jr_postinc(t_l_index), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(t_this), t_l_enumeration))
+~ jr_aset(t_l_objectArray, jr_postinc(t_l_index), jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(t_this), t_l_enumeration))
 { (jexc != 0):
     ~ return 0
 }
@@ -148,10 +148,10 @@ VAR HashtableUtil__sv_instance = 0
 ~ return t_l_list
 ~ return 0
 === function jh_HashtableUtil__m_getKeysAsList_1__pO_1(ref t_this, ref t_l_enumeration, ref t_l_list) ===
-{ not (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
+{ not (jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
     ~ return 0
 }
-~ jm_add_1__hU(t_l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(t_this), t_l_enumeration))
+~ jm_add_1__hU(t_l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(t_this), t_l_enumeration))
 { (jexc != 0):
     ~ return 0
 }

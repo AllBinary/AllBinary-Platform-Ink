@@ -46,7 +46,7 @@ VAR AllAnimationsEverywhereTileMapPlacementVisitor__sinit = 0
 ~ temp t_l_size = 0
 ~ temp t_l_size2 = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N67621 = false
+~ temp t_jfirst_N67648 = false
 ~ t_l_lastMap = t_p_lastMap
 ~ t_l_mapData = t_p_mapData
 ~ t_l_size = jr_alen(t_l_mapData)
@@ -55,17 +55,17 @@ VAR AllAnimationsEverywhereTileMapPlacementVisitor__sinit = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N67621 = true
-~ jh_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA_1(t_jfirst_N67621, t_l_index, t_l_size, t_l_size2, t_l_mapData)
+~ t_jfirst_N67648 = true
+~ jh_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA_1(t_jfirst_N67648, t_l_index, t_l_size, t_l_size2, t_l_mapData)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA_2(ref t_jfirst_N67629, ref t_l_index2, ref t_l_size2, ref t_l_mapData, ref t_l_index) ===
-{ (not t_jfirst_N67629):
+=== function jh_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA_2(ref t_jfirst_N67656, ref t_l_index2, ref t_l_size2, ref t_l_mapData, ref t_l_index) ===
+{ (not t_jfirst_N67656):
     ~ t_l_index2 = (t_l_index2 + 7)
 }
-~ t_jfirst_N67629 = false
+~ t_jfirst_N67656 = false
 { (not (t_l_index2 < t_l_size2)):
     ~ return 0
 }
@@ -97,22 +97,22 @@ VAR AllAnimationsEverywhereTileMapPlacementVisitor__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA_2(t_jfirst_N67629, t_l_index2, t_l_size2, t_l_mapData, t_l_index)
-=== function jh_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA_1(ref t_jfirst_N67621, ref t_l_index, ref t_l_size, ref t_l_size2, ref t_l_mapData) ===
+~ return jh_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA_2(t_jfirst_N67656, t_l_index2, t_l_size2, t_l_mapData, t_l_index)
+=== function jh_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA_1(ref t_jfirst_N67648, ref t_l_index, ref t_l_size, ref t_l_size2, ref t_l_mapData) ===
 ~ temp t_l_index2 = 0
-~ temp t_jfirst_N67629 = false
-{ (not t_jfirst_N67621):
+~ temp t_jfirst_N67656 = false
+{ (not t_jfirst_N67648):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N67621 = false
+~ t_jfirst_N67648 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
 ~ t_l_index2 = 0
-~ t_jfirst_N67629 = true
-~ jh_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA_2(t_jfirst_N67629, t_l_index2, t_l_size2, t_l_mapData, t_l_index)
+~ t_jfirst_N67656 = true
+~ jh_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA_2(t_jfirst_N67656, t_l_index2, t_l_size2, t_l_mapData, t_l_index)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA_1(t_jfirst_N67621, t_l_index, t_l_size, t_l_size2, t_l_mapData)
+~ return jh_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA_1(t_jfirst_N67648, t_l_index, t_l_size, t_l_size2, t_l_mapData)
 

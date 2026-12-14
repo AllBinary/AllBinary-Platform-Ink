@@ -54,7 +54,7 @@ VAR SelectAdvancedRTSLayerVisitor__sinit = 0
 ~ temp t_l_currentRTSLayer = 0
 ~ temp t_l_unitLayer = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N78922 = false
+~ temp t_jfirst_N78937 = false
 ~ t_l_anyType = t_p_anyType
 ~ t_l_selectedLayer = t_l_anyType
 { jh_SelectAdvancedRTSLayerVisitor__m_visit_1__pO_1(t_l_selectedLayer):
@@ -70,8 +70,8 @@ VAR SelectAdvancedRTSLayerVisitor__sinit = 0
     ~ t_l_currentRTSLayer = 0
     ~ t_l_unitLayer = 0
     ~ t_l_index = (jm_size_0(t_l_list) - 1)
-    ~ t_jfirst_N78922 = true
-    ~ jh_SelectAdvancedRTSLayerVisitor__m_visit_1__pO_2(t_jfirst_N78922, t_l_index, t_l_list, t_l_currentRTSLayer, t_l_unitLayer, t_l_rtsGameLayer, t_l_assignWaypointsUtil)
+    ~ t_jfirst_N78937 = true
+    ~ jh_SelectAdvancedRTSLayerVisitor__m_visit_1__pO_2(t_jfirst_N78937, t_l_index, t_l_list, t_l_currentRTSLayer, t_l_unitLayer, t_l_rtsGameLayer, t_l_assignWaypointsUtil)
     { (jexc != 0):
         ~ return 0
     }
@@ -83,11 +83,11 @@ VAR SelectAdvancedRTSLayerVisitor__sinit = 0
     ~ return (jm_getType_0(t_l_selectedLayer) == BuildingLayer__s_getStaticType_0())
 }
 ~ return false
-=== function jh_SelectAdvancedRTSLayerVisitor__m_visit_1__pO_2(ref t_jfirst_N78922, ref t_l_index, ref t_l_list, ref t_l_currentRTSLayer, ref t_l_unitLayer, ref t_l_rtsGameLayer, ref t_l_assignWaypointsUtil) ===
-{ (not t_jfirst_N78922):
+=== function jh_SelectAdvancedRTSLayerVisitor__m_visit_1__pO_2(ref t_jfirst_N78937, ref t_l_index, ref t_l_list, ref t_l_currentRTSLayer, ref t_l_unitLayer, ref t_l_rtsGameLayer, ref t_l_assignWaypointsUtil) ===
+{ (not t_jfirst_N78937):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N78922 = false
+~ t_jfirst_N78937 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -97,14 +97,14 @@ VAR SelectAdvancedRTSLayerVisitor__sinit = 0
 }
 { (jm_getType_0(t_l_currentRTSLayer) == UnitLayer__s_getStaticType_0()):
     ~ t_l_unitLayer = t_l_currentRTSLayer
-    ~ jm_setParentLayer_1__hO(t_l_unitLayer, t_l_rtsGameLayer)
+    ~ jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(t_l_unitLayer, t_l_rtsGameLayer)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_set_2__hOO(t_l_assignWaypointsUtil, t_l_unitLayer, t_l_rtsGameLayer)
+    ~ jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(t_l_assignWaypointsUtil, t_l_unitLayer, t_l_rtsGameLayer)
     { (jexc != 0):
         ~ return 0
     }
 }
-~ return jh_SelectAdvancedRTSLayerVisitor__m_visit_1__pO_2(t_jfirst_N78922, t_l_index, t_l_list, t_l_currentRTSLayer, t_l_unitLayer, t_l_rtsGameLayer, t_l_assignWaypointsUtil)
+~ return jh_SelectAdvancedRTSLayerVisitor__m_visit_1__pO_2(t_jfirst_N78937, t_l_index, t_l_list, t_l_currentRTSLayer, t_l_unitLayer, t_l_rtsGameLayer, t_l_assignWaypointsUtil)
 

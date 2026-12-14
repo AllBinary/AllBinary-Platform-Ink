@@ -70,7 +70,7 @@ VAR HealthBar__sinit = 0
 === function HealthBar__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paintXY_3__hOII(HealthBar__uget_animationInterface(t_this), t_l_graphics, 0, 0)
+~ jm_paintXY_3__hOII__xGraphics_int_int(HealthBar__uget_animationInterface(t_this), t_l_graphics, 0, 0)
 { (jexc != 0):
     ~ return 0
 }
@@ -78,7 +78,7 @@ VAR HealthBar__sinit = 0
 === function HealthBar__m_paintThreed_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paintThreedXYZ_4__hOIII(HealthBar__uget_animationInterface(t_this), t_l_graphics, 0, 0, 0)
+~ jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthBar__uget_animationInterface(t_this), t_l_graphics, 0, 0, 0)
 { (jexc != 0):
     ~ return 0
 }

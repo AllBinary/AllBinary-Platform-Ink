@@ -196,7 +196,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_waitForImage_2__hOS(t_l_imageCompleteUtil, t_l_touchButtonBlankResourceImage, jgetf_RESOURCE(t_l_touchButtonBlankResource))
+~ jm_waitForImage_2__hOS__xImage_String(t_l_imageCompleteUtil, t_l_touchButtonBlankResourceImage, jgetf_RESOURCE(t_l_touchButtonBlankResource))
 { (jexc != 0):
     ~ return 0
 }
@@ -204,7 +204,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_2__hSO(t_this, jgetf_HINT(t_l_touchButtonBlankResource), t_l_nullAnimationFactory)
+~ jm_add_2__hSO__xString_NullAnimationFactory(t_this, jgetf_HINT(t_l_touchButtonBlankResource), t_l_nullAnimationFactory)
 { (jexc != 0):
     ~ return 0
 }
@@ -212,7 +212,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_waitForImage_2__hOS(t_l_imageCompleteUtil, t_l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(t_l_touchButtonGenericActionResource))
+~ jm_waitForImage_2__hOS__xImage_String(t_l_imageCompleteUtil, t_l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(t_l_touchButtonGenericActionResource))
 { (jexc != 0):
     ~ return 0
 }
@@ -220,7 +220,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_2__hSO(t_this, jgetf_HINT(t_l_touchButtonGenericActionResource), t_l_nullAnimationFactory)
+~ jm_add_2__hSO__xString_NullAnimationFactory(t_this, jgetf_HINT(t_l_touchButtonGenericActionResource), t_l_nullAnimationFactory)
 { (jexc != 0):
     ~ return 0
 }
@@ -228,7 +228,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_waitForImage_2__hOS(t_l_imageCompleteUtil, t_l_touchButtonStartResourceImage, jgetf_RESOURCE(t_l_touchButtonStartResource))
+~ jm_waitForImage_2__hOS__xImage_String(t_l_imageCompleteUtil, t_l_touchButtonStartResourceImage, jgetf_RESOURCE(t_l_touchButtonStartResource))
 { (jexc != 0):
     ~ return 0
 }
@@ -240,7 +240,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_waitForImage_2__hOS(t_l_imageCompleteUtil, t_l_touchButtonUpResourceImage, jgetf_RESOURCE(t_l_touchButtonUpResource))
+~ jm_waitForImage_2__hOS__xImage_String(t_l_imageCompleteUtil, t_l_touchButtonUpResourceImage, jgetf_RESOURCE(t_l_touchButtonUpResource))
 { (jexc != 0):
     ~ return 0
 }
@@ -248,7 +248,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_2__hSO(t_this, jgetf_HINT(t_l_touchButtonUpResource), t_l_nullAnimationFactory)
+~ jm_add_2__hSO__xString_NullAnimationFactory(t_this, jgetf_HINT(t_l_touchButtonUpResource), t_l_nullAnimationFactory)
 { (jexc != 0):
     ~ return 0
 }
@@ -256,7 +256,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_waitForImage_2__hOS(t_l_imageCompleteUtil, t_l_touchButtonDownResourceImage, jgetf_RESOURCE(t_l_touchButtonDownResource))
+~ jm_waitForImage_2__hOS__xImage_String(t_l_imageCompleteUtil, t_l_touchButtonDownResourceImage, jgetf_RESOURCE(t_l_touchButtonDownResource))
 { (jexc != 0):
     ~ return 0
 }
@@ -264,7 +264,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_2__hSO(t_this, jgetf_HINT(t_l_touchButtonDownResource), t_l_nullAnimationFactory)
+~ jm_add_2__hSO__xString_NullAnimationFactory(t_this, jgetf_HINT(t_l_touchButtonDownResource), t_l_nullAnimationFactory)
 { (jexc != 0):
     ~ return 0
 }
@@ -272,7 +272,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_waitForImage_2__hOS(t_l_imageCompleteUtil, t_l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(t_l_touchButtonTurnLeftResource))
+~ jm_waitForImage_2__hOS__xImage_String(t_l_imageCompleteUtil, t_l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(t_l_touchButtonTurnLeftResource))
 { (jexc != 0):
     ~ return 0
 }
@@ -280,7 +280,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_2__hSO(t_this, jgetf_HINT(t_l_touchButtonTurnLeftResource), t_l_nullAnimationFactory)
+~ jm_add_2__hSO__xString_NullAnimationFactory(t_this, jgetf_HINT(t_l_touchButtonTurnLeftResource), t_l_nullAnimationFactory)
 { (jexc != 0):
     ~ return 0
 }
@@ -288,7 +288,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_waitForImage_2__hOS(t_l_imageCompleteUtil, t_l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(t_l_touchButtonTurnRightResource))
+~ jm_waitForImage_2__hOS__xImage_String(t_l_imageCompleteUtil, t_l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(t_l_touchButtonTurnRightResource))
 { (jexc != 0):
     ~ return 0
 }
@@ -296,7 +296,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_2__hSO(t_this, jgetf_HINT(t_l_touchButtonTurnRightResource), t_l_nullAnimationFactory)
+~ jm_add_2__hSO__xString_NullAnimationFactory(t_this, jgetf_HINT(t_l_touchButtonTurnRightResource), t_l_nullAnimationFactory)
 { (jexc != 0):
     ~ return 0
 }
@@ -304,7 +304,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_waitForImage_2__hOS(t_l_imageCompleteUtil, t_l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(t_l_touchButtonStrafeLeftResource))
+~ jm_waitForImage_2__hOS__xImage_String(t_l_imageCompleteUtil, t_l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(t_l_touchButtonStrafeLeftResource))
 { (jexc != 0):
     ~ return 0
 }
@@ -312,7 +312,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_2__hSO(t_this, jgetf_HINT(t_l_touchButtonStrafeLeftResource), t_l_nullAnimationFactory)
+~ jm_add_2__hSO__xString_NullAnimationFactory(t_this, jgetf_HINT(t_l_touchButtonStrafeLeftResource), t_l_nullAnimationFactory)
 { (jexc != 0):
     ~ return 0
 }
@@ -320,7 +320,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_waitForImage_2__hOS(t_l_imageCompleteUtil, t_l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(t_l_touchButtonStrafeRightResource))
+~ jm_waitForImage_2__hOS__xImage_String(t_l_imageCompleteUtil, t_l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(t_l_touchButtonStrafeRightResource))
 { (jexc != 0):
     ~ return 0
 }
@@ -328,7 +328,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_2__hSO(t_this, jgetf_HINT(t_l_touchButtonStrafeRightResource), t_l_nullAnimationFactory)
+~ jm_add_2__hSO__xString_NullAnimationFactory(t_this, jgetf_HINT(t_l_touchButtonStrafeRightResource), t_l_nullAnimationFactory)
 { (jexc != 0):
     ~ return 0
 }
@@ -342,7 +342,7 @@ VAR TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
         ~ return 0
     }
 - else:
-    ~ jm_add_2__hSO(t_this, jgetf_HINT(t_l_touchButtonStartResource), t_l_nullAnimationFactory)
+    ~ jm_add_2__hSO__xString_NullAnimationFactory(t_this, jgetf_HINT(t_l_touchButtonStartResource), t_l_nullAnimationFactory)
     { (jexc != 0):
         ~ return 0
     }

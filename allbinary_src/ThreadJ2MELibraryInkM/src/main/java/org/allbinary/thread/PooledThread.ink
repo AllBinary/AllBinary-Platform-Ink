@@ -85,7 +85,7 @@ VAR PooledThread__sinit = 0
     ~ return 0
 }
 ~ jsetf_runningTask(PooledThread__uget_threadPool(t_this), 1)
-~ jm_startTask_1__hO(PooledThread__uget_threadPool(t_this), t_l_task2)
+~ jm_startTask_1__hO__xRunnable(PooledThread__uget_threadPool(t_this), t_l_task2)
 { (jexc != 0):
     ~ return 0
 }
@@ -101,7 +101,7 @@ VAR PooledThread__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_completedTask_1__hO(PooledThread__uget_threadPool(t_this), t_l_task2)
+~ jm_completedTask_1__hO__xRunnable(PooledThread__uget_threadPool(t_this), t_l_task2)
 { (jexc != 0):
     ~ return 0
 }
@@ -150,7 +150,7 @@ VAR PooledThread__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_put_4__hSOSU(t_l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(t_this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_task2))), t_this, jgetf_RUN(PooledThread__uget_commonStrings(t_this)), t_l_e)
+    ~ jm_put_4__hSOSU(t_l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(t_this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), t_l_task2))), t_this, jgetf_RUN(PooledThread__uget_commonStrings(t_this)), t_l_e)
     { (jexc != 0):
         ~ return 0
     }

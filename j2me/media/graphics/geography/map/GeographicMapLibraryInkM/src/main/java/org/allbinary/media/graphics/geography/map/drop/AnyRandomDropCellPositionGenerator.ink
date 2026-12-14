@@ -107,8 +107,8 @@ VAR AnyRandomDropCellPositionGenerator__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_isDropAllowedAt_1__hO(t_this, t_l_geographicMapCellPosition) != 0):
-    ~ jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(t_this), t_l_geographicMapCellPosition)
+{ (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(t_this, t_l_geographicMapCellPosition) != 0):
+    ~ jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(t_this), t_l_geographicMapCellPosition)
     { (jexc != 0):
         ~ return 0
     }

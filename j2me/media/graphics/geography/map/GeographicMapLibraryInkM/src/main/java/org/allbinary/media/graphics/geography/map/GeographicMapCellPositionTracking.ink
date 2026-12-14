@@ -64,7 +64,7 @@ VAR GeographicMapCellPositionTracking__sinit = 0
 ~ t_l_geographicMap = t_p_geographicMap
 ~ t_l_geographicMapCellPosition = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(t_this)
 { (t_l_geographicMapCellPosition != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(t_this)):
-    ~ GeographicMapCellPositionTracking__uset_currentCellType(t_this, jm_getCellTypeAt_1__hO(t_l_geographicMap, t_l_geographicMapCellPosition))
+    ~ GeographicMapCellPositionTracking__uset_currentCellType(t_this, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(t_l_geographicMap, t_l_geographicMapCellPosition))
     { (jexc != 0):
         ~ return 0
     }

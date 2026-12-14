@@ -99,8 +99,8 @@ VAR GameFeatureItemStateListener__sv_toggleList = 0
 ~ temp t_l_gameFeature = 0
 ~ GameFeatureItemStateListener__clinit()
 ~ t_l_gameFeature = t_p_gameFeature
-{ (jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), t_l_gameFeature) == 0):
-    ~ jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), t_l_gameFeature)
+{ (jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), t_l_gameFeature) == 0):
+    ~ jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), t_l_gameFeature)
     { (jexc != 0):
         ~ return 0
     }
@@ -151,12 +151,12 @@ VAR GameFeatureItemStateListener__sv_toggleList = 0
             ~ return 0
         }
         { (jm_isExclusive_1__hS(t_l_gameFeatureUtil, t_l_itemLabel) != 0):
-            ~ jm_updateExclusiveForChoiceGroup_1__hO(t_l_gameFeatureUtil, t_l_item)
+            ~ jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(t_l_gameFeatureUtil, t_l_item)
             { (jexc != 0):
                 ~ return 0
             }
         - else:
-            ~ jm_updateMultiple_1__hO(t_l_gameFeatureUtil, t_l_item)
+            ~ jm_updateMultiple_1__hO__xChoiceGroup(t_l_gameFeatureUtil, t_l_item)
             { (jexc != 0):
                 ~ return 0
             }

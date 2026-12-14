@@ -32,7 +32,7 @@ VAR ImageAnimationSingletonInterfaceFactory__sinit = 0
 ~ t_l_animationInterface = t_p_animationInterface
 ~ t_l_width = t_p_width
 ~ t_l_height = t_p_height
-~ SingletonAnimationInterfaceFactory__init_1(t_this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), t_l_width, t_l_height, t_l_animationInterface), AnimationBehavior__s_getInstance_0()))
+~ SingletonAnimationInterfaceFactory__init_1(t_this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO__xint_int_Animation(AnimationFrameToImageUtil__s_getInstance_0(), t_l_width, t_l_height, t_l_animationInterface), AnimationBehavior__s_getInstance_0()))
 { (jexc != 0):
     ~ return 0
 }

@@ -44,7 +44,7 @@ VAR DemoCanvasProgressUtil__sinit = 0
 ~ temp t_l_demoCanvas = 0
 ~ DemoCanvasProgressUtil__clinit()
 ~ t_l_demoCanvas = t_p_demoCanvas
-~ DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(t_l_demoCanvas, 0)
+~ DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean(t_l_demoCanvas, 0)
 { (jexc != 0):
     ~ return 0
 }
@@ -77,7 +77,7 @@ VAR DemoCanvasProgressUtil__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setDefaultPaintableInterface_1__hO(t_l_demoCanvas, PaintableComposite__new_1(t_l_paintableArray))
+~ jm_setDefaultPaintableInterface_1__hO__xPaintableComposite(t_l_demoCanvas, PaintableComposite__new_1(t_l_paintableArray))
 { (jexc != 0):
     ~ return 0
 }

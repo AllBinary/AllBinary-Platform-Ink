@@ -83,7 +83,7 @@ VAR ExceptionUtil__sv_PRETEND_EXCEPTION = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_printStackTrace_1__hO(t_l_e, t_l_printStream)
+    ~ jm_printStackTrace_1__hO__xPrintStream(t_l_e, t_l_printStream)
     { (jexc != 0):
         ~ return 0
     }

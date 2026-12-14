@@ -86,6 +86,6 @@ VAR LayerCollisionUtil__sv_instance = 0
 ~ temp t_l_myLayer2 = 0
 ~ t_l_myLayer = t_p_myLayer
 ~ t_l_myLayer2 = t_p_myLayer2
-~ return jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(t_this), t_l_myLayer, t_l_myLayer2)
+~ return jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(t_this), t_l_myLayer, t_l_myLayer2)
 ~ return 0
 

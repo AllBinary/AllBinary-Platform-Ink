@@ -56,11 +56,11 @@ VAR PlayerGameInput__sinit = 0
 === function PlayerGameInput__m_onPressGameKeyEvent_1__pO(t_this, t_p_gameKeyEvent) ===
 ~ temp t_l_gameKeyEvent = 0
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
-~ jm_add_1__hO(t_this, t_l_gameKeyEvent)
+~ jm_add_1__hO__xGameKeyEvent(t_this, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addForRemoval_1__hO(t_this, t_l_gameKeyEvent)
+~ jm_addForRemoval_1__hO__xGameKeyEvent(t_this, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
@@ -68,7 +68,7 @@ VAR PlayerGameInput__sinit = 0
 === function PlayerGameInput__m_onDownGameKeyEvent_1__pO(t_this, t_p_gameKeyEvent) ===
 ~ temp t_l_gameKeyEvent = 0
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
-~ jm_add_1__hO(t_this, t_l_gameKeyEvent)
+~ jm_add_1__hO__xGameKeyEvent(t_this, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
@@ -76,11 +76,11 @@ VAR PlayerGameInput__sinit = 0
 === function PlayerGameInput__m_onDownKeyEvent_1__pO(t_this, t_p_gameKeyEvent) ===
 ~ temp t_l_gameKeyEvent = 0
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
-~ jm_add_1__hO(t_this, t_l_gameKeyEvent)
+~ jm_add_1__hO__xGameKeyEvent(t_this, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addForRemoval_1__hO(t_this, t_l_gameKeyEvent)
+~ jm_addForRemoval_1__hO__xGameKeyEvent(t_this, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
@@ -96,7 +96,7 @@ VAR PlayerGameInput__sinit = 0
 === function PlayerGameInput__m_onUpGameKeyEvent_1__pO(t_this, t_p_gameKeyEvent) ===
 ~ temp t_l_gameKeyEvent = 0
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
-~ jm_addForRemoval_1__hO(t_this, t_l_gameKeyEvent)
+~ jm_addForRemoval_1__hO__xGameKeyEvent(t_this, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }

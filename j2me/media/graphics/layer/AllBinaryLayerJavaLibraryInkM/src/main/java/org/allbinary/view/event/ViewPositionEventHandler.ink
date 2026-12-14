@@ -62,8 +62,8 @@ VAR ViewPositionEventHandler__sv_SINGLETON = 0
 === function ViewPositionEventHandler__m_addListener_1__pO(t_this, t_p_layerInterface) ===
 ~ temp t_l_layerInterface = 0
 ~ t_l_layerInterface = t_p_layerInterface
-{ (jm_contains_1__hO(ViewPositionEventHandler__uget_list(t_this), t_l_layerInterface) == 0):
-    ~ jm_add_1__hO(ViewPositionEventHandler__uget_list(t_this), t_l_layerInterface)
+{ (jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(t_this), t_l_layerInterface) == 0):
+    ~ jm_add_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(t_this), t_l_layerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -82,11 +82,11 @@ VAR ViewPositionEventHandler__sv_SINGLETON = 0
 === function ViewPositionEventHandler__m_removeListener_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_remove_1__hO(ViewPositionEventHandler__uget_list(t_this), t_l_eventListenerInterface)
+~ jm_remove_1__hO__xEventListenerInterface(ViewPositionEventHandler__uget_list(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_removeListener_1__hO(t_this, t_l_eventListenerInterface)
+~ BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(t_this, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -94,15 +94,15 @@ VAR ViewPositionEventHandler__sv_SINGLETON = 0
 === function ViewPositionEventHandler__m_fireEvent_1__pO(t_this, t_p_eventObject) ===
 ~ temp t_l_eventObject = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N69686 = false
+~ temp t_jfirst_N69701 = false
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_index = jm_size_0(ViewPositionEventHandler__uget_list(t_this))
-~ t_jfirst_N69686 = true
-~ jh_ViewPositionEventHandler__m_fireEvent_1__pO_1(t_jfirst_N69686, t_l_index, t_this, t_l_eventObject)
+~ t_jfirst_N69701 = true
+~ jh_ViewPositionEventHandler__m_fireEvent_1__pO_1(t_jfirst_N69701, t_l_index, t_this, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_fireEvent_1__hO(t_this, t_l_eventObject)
+~ BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(t_this, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -113,7 +113,7 @@ VAR ViewPositionEventHandler__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_onChangeEvent_1__hO(t_l_layerInterface, t_l_eventObject)
+~ jm_onChangeEvent_1__hO__xViewPositionEvent(t_l_layerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -124,9 +124,9 @@ VAR ViewPositionEventHandler__sv_SINGLETON = 0
     ~ return jr_catch(jcid_Exception)
 }
 ~ return false
-=== function jh_ViewPositionEventHandler__m_fireEvent_1__pO_1(ref t_jfirst_N69686, ref t_l_index, ref t_this, ref t_l_eventObject) ===
+=== function jh_ViewPositionEventHandler__m_fireEvent_1__pO_1(ref t_jfirst_N69701, ref t_l_index, ref t_this, ref t_l_eventObject) ===
 ~ temp t_l_e = 0
-~ t_jfirst_N69686 = false
+~ t_jfirst_N69701 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -142,7 +142,7 @@ VAR ViewPositionEventHandler__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ViewPositionEventHandler__m_fireEvent_1__pO_1(t_jfirst_N69686, t_l_index, t_this, t_l_eventObject)
+~ return jh_ViewPositionEventHandler__m_fireEvent_1__pO_1(t_jfirst_N69701, t_l_index, t_this, t_l_eventObject)
 === function ViewPositionEventHandler__m_process_2__pOO(t_this, t_p_eventObject, t_p_eventListenerInterface) ===
 ~ temp t_l_eventObject = 0
 ~ temp t_l_eventListenerInterface = 0
@@ -150,7 +150,7 @@ VAR ViewPositionEventHandler__sv_SINGLETON = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_viewPositionEventListenerInterface = t_l_eventListenerInterface
-~ jm_onChangeEvent_1__hO(t_l_viewPositionEventListenerInterface, t_l_eventObject)
+~ jm_onChangeEvent_1__hO__xViewPositionEvent(t_l_viewPositionEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

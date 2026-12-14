@@ -67,7 +67,7 @@ VAR FlockingAI__sinit = 0
 ~ temp t_l_allBinaryLayer = 0
 ~ temp t_l_ownerLayerInterface = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N80771 = false
+~ temp t_jfirst_N80907 = false
 ~ t_l_allBinaryLayerManager = t_p_allBinaryLayerManager
 ~ t_l_maxDistance = 0
 ~ t_l_farAllbinaryLayer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()
@@ -86,8 +86,8 @@ VAR FlockingAI__sinit = 0
 ~ t_l_allBinaryLayer = 0
 ~ t_l_ownerLayerInterface = 0
 ~ t_l_index = 0
-~ t_jfirst_N80771 = true
-~ jh_FlockingAI__m_processAI_1__pO_1(t_jfirst_N80771, t_l_index, t_l_size, t_l_list, t_l_allBinaryLayer, t_this, t_l_maxDistance, t_l_farAllbinaryLayer)
+~ t_jfirst_N80907 = true
+~ jh_FlockingAI__m_processAI_1__pO_1(t_jfirst_N80907, t_l_index, t_l_size, t_l_list, t_l_allBinaryLayer, t_this, t_l_maxDistance, t_l_farAllbinaryLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -127,12 +127,12 @@ VAR FlockingAI__sinit = 0
     }
 }
 ~ return 0
-=== function jh_FlockingAI__m_processAI_1__pO_1(ref t_jfirst_N80771, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_allBinaryLayer, ref t_this, ref t_l_maxDistance, ref t_l_farAllbinaryLayer) ===
+=== function jh_FlockingAI__m_processAI_1__pO_1(ref t_jfirst_N80907, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_allBinaryLayer, ref t_this, ref t_l_maxDistance, ref t_l_farAllbinaryLayer) ===
 ~ temp t_l_distance = 0
-{ (not t_jfirst_N80771):
+{ (not t_jfirst_N80907):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N80771 = false
+~ t_jfirst_N80907 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -141,7 +141,7 @@ VAR FlockingAI__sinit = 0
     ~ return 0
 }
 { (jm_getType_0(t_l_allBinaryLayer) != WeaponLayer__s_getStaticType_0()):
-    ~ t_l_distance = jm_getXYDistance_1__hO(t_this, t_l_allBinaryLayer)
+    ~ t_l_distance = jm_getXYDistance_1__hO__xAllBinaryLayer(t_this, t_l_allBinaryLayer)
     { (jexc != 0):
         ~ return 0
     }
@@ -153,7 +153,7 @@ VAR FlockingAI__sinit = 0
         }
     }
 }
-~ return jh_FlockingAI__m_processAI_1__pO_1(t_jfirst_N80771, t_l_index, t_l_size, t_l_list, t_l_allBinaryLayer, t_this, t_l_maxDistance, t_l_farAllbinaryLayer)
+~ return jh_FlockingAI__m_processAI_1__pO_1(t_jfirst_N80907, t_l_index, t_l_size, t_l_list, t_l_allBinaryLayer, t_this, t_l_maxDistance, t_l_farAllbinaryLayer)
 === function FlockingAI__m_getXYDistance_1__pO(t_this, t_p_allBinaryLayer) ===
 ~ temp t_l_allBinaryLayer = 0
 ~ temp t_l_ownerLayerInterface = 0

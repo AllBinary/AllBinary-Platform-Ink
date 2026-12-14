@@ -106,7 +106,7 @@ VAR BasicGraphicsPipeline__sinit = 0
         ~ return 0
     }
 - else:
-    ~ jm_add_1__hO(t_l_newBasicArrayList, t_l_secondPoint)
+    ~ jm_add_1__hO__xGPoint(t_l_newBasicArrayList, t_l_secondPoint)
     { (jexc != 0):
         ~ return 0
     }
@@ -199,12 +199,12 @@ VAR BasicGraphicsPipeline__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(t_l_newBasicArrayList, t_l_point)
+    ~ jm_add_1__hO__xGPoint(t_l_newBasicArrayList, t_l_point)
     { (jexc != 0):
         ~ return 0
     }
 - else:
-    ~ jm_add_1__hO(t_l_newBasicArrayList, t_l_secondPoint)
+    ~ jm_add_1__hO__xGPoint(t_l_newBasicArrayList, t_l_secondPoint)
     { (jexc != 0):
         ~ return 0
     }
@@ -275,12 +275,12 @@ VAR BasicGraphicsPipeline__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(t_l_newBasicArrayList, t_l_point)
+    ~ jm_add_1__hO__xGPoint(t_l_newBasicArrayList, t_l_point)
     { (jexc != 0):
         ~ return 0
     }
 - else:
-    ~ jm_add_1__hO(t_l_newBasicArrayList, t_l_secondPoint)
+    ~ jm_add_1__hO__xGPoint(t_l_newBasicArrayList, t_l_secondPoint)
     { (jexc != 0):
         ~ return 0
     }

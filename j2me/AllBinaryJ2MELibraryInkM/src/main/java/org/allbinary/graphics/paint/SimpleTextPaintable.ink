@@ -97,7 +97,7 @@ VAR SimpleTextPaintable__sinit = 0
 ~ temp t_l_graphics = 0
 ~ temp t_l_width = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

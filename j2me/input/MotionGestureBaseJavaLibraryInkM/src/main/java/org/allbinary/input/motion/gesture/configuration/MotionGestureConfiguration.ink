@@ -79,7 +79,7 @@ VAR MotionGestureConfiguration__sinit = 0
 ~ temp t_l_commandAction = 0
 ~ t_l_list = t_p_list
 ~ t_l_commandAction = t_p_commandAction
-~ jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(t_this), MotionGestureToMotionGestureActionAssociation__new_2(t_l_list, t_l_commandAction))
+~ jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(t_this), MotionGestureToMotionGestureActionAssociation__new_2(t_l_list, t_l_commandAction))
 { (jexc != 0):
     ~ return 0
 }

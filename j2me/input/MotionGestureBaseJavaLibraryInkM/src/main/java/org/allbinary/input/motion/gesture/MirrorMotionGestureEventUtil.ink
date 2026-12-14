@@ -90,11 +90,11 @@ VAR MirrorMotionGestureEventUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setPreviousPoint_1__hO(t_l_event, t_l_mirroredPreviousPoint)
+~ jm_setPreviousPoint_1__hO__xGPoint(t_l_event, t_l_mirroredPreviousPoint)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCurrentPoint_1__hO(t_l_event, t_l_mirroredCurrentPoint)
+~ jm_setCurrentPoint_1__hO__xGPoint(t_l_event, t_l_mirroredCurrentPoint)
 { (jexc != 0):
     ~ return 0
 }

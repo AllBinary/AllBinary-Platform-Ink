@@ -287,7 +287,7 @@ VAR OpenGLConfiguration__sv_instance = 0
 === function OpenGLConfiguration__m_write_0(t_this) ===
 ~ temp t_l_closeable = 0
 ~ temp t_l_e = 0
-~ temp t_jsave_N75077 = 0
+~ temp t_jsave_N75197 = 0
 ~ t_l_closeable = NullCloseable__sget_NULL_CLOSEABLE()
 ~ jh_OpenGLConfiguration__m_write_0_1(t_this, t_l_closeable)
 { jh_OpenGLConfiguration__m_write_0_2():
@@ -298,14 +298,14 @@ VAR OpenGLConfiguration__sv_instance = 0
         ~ return 0
     }
 }
-~ t_jsave_N75077 = jexc
+~ t_jsave_N75197 = jexc
 ~ jexc = 0
-~ jm_close_1__hO(StreamUtil__s_getInstance_0(), t_l_closeable)
+~ jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), t_l_closeable)
 { (jexc != 0):
     ~ return 0
 }
 { (jexc == 0):
-    ~ jexc = t_jsave_N75077
+    ~ jexc = t_jsave_N75197
 }
 { (jexc != 0):
     ~ return 0
@@ -383,7 +383,7 @@ VAR OpenGLConfiguration__sv_instance = 0
         ~ return 0
     }
     { (jm_isOpenGL_0(t_this) != 0):
-        { jh_OpenGLConfiguration__m_init_0_2(t_l_features, t_l_openGLFeatureFactory):
+        { jh_OpenGLConfiguration__m_init_0_1(t_l_features, t_l_openGLFeatureFactory):
             { (jm_isDefault_1__hU(t_l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) == 0):
                 ~ jm_putF_3__hSOS(OpenGLConfiguration__uget_logUtil(t_this), jr_str(jls_2b8aa10090685199()), t_this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(t_this)))
                 { (jexc != 0):
@@ -439,7 +439,7 @@ VAR OpenGLConfiguration__sv_instance = 0
         }
     }
 - else:
-    { jh_OpenGLConfiguration__m_init_0_4(t_this, t_l_features):
+    { jh_OpenGLConfiguration__m_init_0_3(t_this, t_l_features):
         ~ PreLogUtil__s_put_3__hSOS(jr_str(jls_8ceee8b0af54e982()), t_this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(t_this)))
         { (jexc != 0):
             ~ return 0
@@ -451,22 +451,17 @@ VAR OpenGLConfiguration__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_OpenGLConfiguration__m_init_0_1(ref t_l_features, ref t_l_openGLFeatureFactory) ===
-{ (jm_isFeature_1__hU(t_l_features, jgetf_OPENGL_2D(t_l_openGLFeatureFactory)) != 0):
-    ~ return true
-}
-~ return (jm_isFeature_1__hU(t_l_features, jgetf_OPENGL_3D(t_l_openGLFeatureFactory)) != 0)
-=== function jh_OpenGLConfiguration__m_init_0_3(ref t_l_features, ref t_l_openGLFeatureFactory) ===
-{ (jm_isFeature_1__hU(t_l_features, jgetf_OPENGL_2D(t_l_openGLFeatureFactory)) != 0):
-    ~ return true
-}
-~ return (jm_isFeature_1__hU(t_l_features, jgetf_OPENGL_3D(t_l_openGLFeatureFactory)) != 0)
 === function jh_OpenGLConfiguration__m_init_0_2(ref t_l_features, ref t_l_openGLFeatureFactory) ===
-{ jh_OpenGLConfiguration__m_init_0_3(t_l_features, t_l_openGLFeatureFactory):
+{ (jm_isFeature_1__hU(t_l_features, jgetf_OPENGL_2D(t_l_openGLFeatureFactory)) != 0):
+    ~ return true
+}
+~ return (jm_isFeature_1__hU(t_l_features, jgetf_OPENGL_3D(t_l_openGLFeatureFactory)) != 0)
+=== function jh_OpenGLConfiguration__m_init_0_1(ref t_l_features, ref t_l_openGLFeatureFactory) ===
+{ jh_OpenGLConfiguration__m_init_0_2(t_l_features, t_l_openGLFeatureFactory):
     ~ return true
 }
 ~ return (jm_isFeature_1__hU(t_l_features, jgetf_OPENGL_2D_AND_3D(t_l_openGLFeatureFactory)) != 0)
-=== function jh_OpenGLConfiguration__m_init_0_4(ref t_this, ref t_l_features) ===
+=== function jh_OpenGLConfiguration__m_init_0_3(ref t_this, ref t_l_features) ===
 { (jm_isOpenGL_0(t_this) != 0):
     ~ return (jm_isDefault_1__hU(t_l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) == 0)
 }
@@ -489,7 +484,7 @@ VAR OpenGLConfiguration__sv_instance = 0
 }
 ~ t_l_modified = 0
 { (t_l_gameFeature == jgetf_OPENGL(t_l_openGLFeatureFactory)):
-    { (jm_isFeature_1__hO(t_l_features, t_l_gameFeature) != 0):
+    { (jm_isFeature_1__hO__xFeature(t_l_features, t_l_gameFeature) != 0):
         { (jm_isOpenGL_0(t_this) == 0):
             ~ jm_setOpenGL_1__hZ(t_this, 1)
             { (jexc != 0):
@@ -508,9 +503,9 @@ VAR OpenGLConfiguration__sv_instance = 0
     }
 }
 { jh_OpenGLConfiguration__m_update_2__pOZ_1(t_l_gameFeature, t_l_openGLFeatureFactory):
-    { (jm_isFeature_1__hO(t_l_features, t_l_gameFeature) != 0):
+    { (jm_isFeature_1__hO__xFeature(t_l_features, t_l_gameFeature) != 0):
         { (t_l_gameFeature != jm_getType_0(t_this)):
-            ~ jm_setType_1__hO(t_this, t_l_gameFeature)
+            ~ jm_setType_1__hO__xOpenGLFeature(t_this, t_l_gameFeature)
             { (jexc != 0):
                 ~ return 0
             }
@@ -518,10 +513,10 @@ VAR OpenGLConfiguration__sv_instance = 0
         }
     }
 }
-{ jh_OpenGLConfiguration__m_update_2__pOZ_3(t_l_gameFeature, t_l_openGLFeatureFactory):
-    { (jm_isFeature_1__hO(t_l_features, t_l_gameFeature) != 0):
+{ jh_OpenGLConfiguration__m_update_2__pOZ_2(t_l_gameFeature, t_l_openGLFeatureFactory):
+    { (jm_isFeature_1__hO__xFeature(t_l_features, t_l_gameFeature) != 0):
         { (jm_getImageColor_0(t_this) != t_l_gameFeature):
-            ~ jm_setImageColor_1__hO(t_this, t_l_gameFeature)
+            ~ jm_setImageColor_1__hO__xOpenGLFeature(t_this, t_l_gameFeature)
             { (jexc != 0):
                 ~ return 0
             }
@@ -551,10 +546,10 @@ VAR OpenGLConfiguration__sv_instance = 0
         }
     }
 }
-{ jh_OpenGLConfiguration__m_update_2__pOZ_6(t_l_gameFeature, t_l_openGLFeatureFactory):
-    { (jm_isFeature_1__hO(t_l_features, t_l_gameFeature) != 0):
+{ jh_OpenGLConfiguration__m_update_2__pOZ_4(t_l_gameFeature, t_l_openGLFeatureFactory):
+    { (jm_isFeature_1__hO__xFeature(t_l_features, t_l_gameFeature) != 0):
         { (jm_getColor_0(t_this) != t_l_gameFeature):
-            ~ jm_setColor_1__hO(t_this, t_l_gameFeature)
+            ~ jm_setColor_1__hO__xOpenGLFeature(t_this, t_l_gameFeature)
             { (jexc != 0):
                 ~ return 0
             }
@@ -562,9 +557,9 @@ VAR OpenGLConfiguration__sv_instance = 0
         }
     }
 }
-{ jh_OpenGLConfiguration__m_update_2__pOZ_8(t_l_gameFeature, t_l_openGLFeatureFactory):
-    { (jm_isFeature_1__hO(t_l_features, t_l_gameFeature) != 0):
-        ~ jm_setVersionSelector_1__hO(t_this, t_l_gameFeature)
+{ jh_OpenGLConfiguration__m_update_2__pOZ_6(t_l_gameFeature, t_l_openGLFeatureFactory):
+    { (jm_isFeature_1__hO__xFeature(t_l_features, t_l_gameFeature) != 0):
+        ~ jm_setVersionSelector_1__hO__xOpenGLFeature(t_this, t_l_gameFeature)
         { (jexc != 0):
             ~ return 0
         }
@@ -583,18 +578,13 @@ VAR OpenGLConfiguration__sv_instance = 0
     ~ return true
 }
 ~ return (t_l_gameFeature == jgetf_OPENGL_AS_GAME_THREAD(t_l_openGLFeatureFactory))
-=== function jh_OpenGLConfiguration__m_update_2__pOZ_2(ref t_l_gameFeature, ref t_l_openGLFeatureFactory) ===
-{ (t_l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(t_l_openGLFeatureFactory)):
-    ~ return true
-}
-~ return (t_l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(t_l_openGLFeatureFactory))
-=== function jh_OpenGLConfiguration__m_update_2__pOZ_4(ref t_l_gameFeature, ref t_l_openGLFeatureFactory) ===
-{ (t_l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(t_l_openGLFeatureFactory)):
-    ~ return true
-}
-~ return (t_l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(t_l_openGLFeatureFactory))
 === function jh_OpenGLConfiguration__m_update_2__pOZ_3(ref t_l_gameFeature, ref t_l_openGLFeatureFactory) ===
-{ jh_OpenGLConfiguration__m_update_2__pOZ_4(t_l_gameFeature, t_l_openGLFeatureFactory):
+{ (t_l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(t_l_openGLFeatureFactory)):
+    ~ return true
+}
+~ return (t_l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(t_l_openGLFeatureFactory))
+=== function jh_OpenGLConfiguration__m_update_2__pOZ_2(ref t_l_gameFeature, ref t_l_openGLFeatureFactory) ===
+{ jh_OpenGLConfiguration__m_update_2__pOZ_3(t_l_gameFeature, t_l_openGLFeatureFactory):
     ~ return true
 }
 ~ return (t_l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(t_l_openGLFeatureFactory))
@@ -603,17 +593,12 @@ VAR OpenGLConfiguration__sv_instance = 0
     ~ return true
 }
 ~ return (t_l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_565(t_l_openGLFeatureFactory))
-=== function jh_OpenGLConfiguration__m_update_2__pOZ_7(ref t_l_gameFeature, ref t_l_openGLFeatureFactory) ===
-{ (t_l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_4444(t_l_openGLFeatureFactory)):
-    ~ return true
-}
-~ return (t_l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_565(t_l_openGLFeatureFactory))
-=== function jh_OpenGLConfiguration__m_update_2__pOZ_6(ref t_l_gameFeature, ref t_l_openGLFeatureFactory) ===
-{ jh_OpenGLConfiguration__m_update_2__pOZ_7(t_l_gameFeature, t_l_openGLFeatureFactory):
+=== function jh_OpenGLConfiguration__m_update_2__pOZ_4(ref t_l_gameFeature, ref t_l_openGLFeatureFactory) ===
+{ jh_OpenGLConfiguration__m_update_2__pOZ_5(t_l_gameFeature, t_l_openGLFeatureFactory):
     ~ return true
 }
 ~ return (t_l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_8888(t_l_openGLFeatureFactory))
-=== function jh_OpenGLConfiguration__m_update_2__pOZ_8(ref t_l_gameFeature, ref t_l_openGLFeatureFactory) ===
+=== function jh_OpenGLConfiguration__m_update_2__pOZ_6(ref t_l_gameFeature, ref t_l_openGLFeatureFactory) ===
 { (t_l_gameFeature == jgetf_OPENGL_AUTO_SELECT(t_l_openGLFeatureFactory)):
     ~ return true
 }

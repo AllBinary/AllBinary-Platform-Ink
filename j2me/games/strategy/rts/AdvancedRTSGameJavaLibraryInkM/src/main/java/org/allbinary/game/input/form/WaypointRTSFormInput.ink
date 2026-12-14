@@ -94,7 +94,7 @@ VAR WaypointRTSFormInput__sinit = 0
 ~ temp t_l_geographicMapCompositeInterface = 0
 ~ temp t_l_geographicMapInterface = 0
 ~ t_l_allBinaryGameLayerManager = t_p_allBinaryGameLayerManager
-~ RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(t_this, t_l_allBinaryGameLayerManager)
+~ RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(t_this, t_l_allBinaryGameLayerManager)
 { (jexc != 0):
     ~ return 0
 }
@@ -143,7 +143,7 @@ VAR WaypointRTSFormInput__sinit = 0
 ~ t_l_rtsPlayerLayerInterface = t_p_rtsPlayerLayerInterface
 ~ t_l_layerManager = t_p_layerManager
 ~ t_l_point = t_p_point
-~ RTSFormInput__m_process_1__hO(t_this, t_l_layerManager)
+~ RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(t_this, t_l_layerManager)
 { (jexc != 0):
     ~ return 0
 }
@@ -170,7 +170,7 @@ VAR WaypointRTSFormInput__sinit = 0
         { (jexc != 0):
             ~ return 0
         }
-        ~ jm_processCellPosition_3__hOOO(t_this, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_geographicMapCellPosition)
+        ~ jm_processCellPosition_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition(t_this, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_geographicMapCellPosition)
         { (jexc != 0):
             ~ return 0
         }
@@ -240,12 +240,12 @@ VAR WaypointRTSFormInput__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_update_1__hO(jgetf_geographicMapCellPositionAreaBase(t_l_rtsLayer), t_l_geographicMapInterface)
+    ~ jm_update_1__hO__xBasicGeographicMap(jgetf_geographicMapCellPositionAreaBase(t_l_rtsLayer), t_l_geographicMapInterface)
     { (jexc != 0):
         ~ return 0
     }
 }
-~ jm_attemptBuild_4__hOOOI(t_this, t_l_rtsPlayerLayerInterface, t_l_layerManager, jr_aget(WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(t_this), t_l_itemIndex), t_l_itemIndex)
+~ jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(t_this, t_l_rtsPlayerLayerInterface, t_l_layerManager, jr_aget(WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(t_this), t_l_itemIndex), t_l_itemIndex)
 { (jexc != 0):
     ~ return 0
 }
@@ -265,7 +265,7 @@ VAR WaypointRTSFormInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setSelectedStickyItem_1__hO(t_this, t_l_item)
+~ jm_setSelectedStickyItem_1__hO__xABCustomItem(t_this, t_l_item)
 { (jexc != 0):
     ~ return 0
 }
@@ -295,7 +295,7 @@ VAR WaypointRTSFormInput__sinit = 0
 ~ temp t_l_raceTrackGeographicMapCellTypeFactory = 0
 ~ temp t_l_geographicMapCellType = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N92894 = false
+~ temp t_jfirst_N93658 = false
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ temp t_l_cost = 0
@@ -350,8 +350,8 @@ VAR WaypointRTSFormInput__sinit = 0
 }
 ~ t_l_geographicMapCellType = 0
 ~ t_l_index = jm_size_0(t_l_list)
-~ t_jfirst_N92894 = true
-~ t_jk = jh_WaypointRTSFormInput__m_attemptBuild_4__pOOOI_2(t_jfirst_N92894, t_l_index, t_l_geographicMapInterface, t_l_list, t_l_geographicMapCellType, t_l_raceTrackGeographicMapCellTypeFactory, t_l_rtsPlayerLayerInterface, t_this, t_jrv)
+~ t_jfirst_N93658 = true
+~ t_jk = jh_WaypointRTSFormInput__m_attemptBuild_4__pOOOI_2(t_jfirst_N93658, t_l_index, t_l_geographicMapInterface, t_l_list, t_l_geographicMapCellType, t_l_raceTrackGeographicMapCellTypeFactory, t_l_rtsPlayerLayerInterface, t_this, t_jrv)
 { t_jk == 2:
     ~ return t_jrv
 }
@@ -399,7 +399,7 @@ VAR WaypointRTSFormInput__sinit = 0
     ~ return 0
 }
 { (t_l_cost <= jm_getTotalMoney_0(t_l_capital)):
-    ~ jm_construct_1__hO(t_l_layerInterface, t_l_rtsPlayerLayerInterface)
+    ~ jm_construct_1__hO__xRTSPlayerLayerInterface(t_l_layerInterface, t_l_rtsPlayerLayerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -411,7 +411,7 @@ VAR WaypointRTSFormInput__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_addList_2__hOO(WaypointCellPositionHistory__s_getInstance_0(), t_l_list, t_l_layerInterface)
+    ~ jm_addList_2__hOO__xBasicArrayList_RTSLayer(WaypointCellPositionHistory__s_getInstance_0(), t_l_list, t_l_layerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -420,7 +420,7 @@ VAR WaypointRTSFormInput__sinit = 0
         ~ return 0
     }
     ~ t_l_waypointLayer = t_l_layerInterface
-    ~ jm_addWayPoint_1__hO(t_this, t_l_waypointLayer)
+    ~ jm_addWayPoint_1__hO__xWaypointLayer(t_this, t_l_waypointLayer)
     { (jexc != 0):
         ~ return 0
     }
@@ -428,12 +428,12 @@ VAR WaypointRTSFormInput__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_setSelectedRTSLayer_2__hOO(t_l_rtsPlayerGameInput, t_l_layerInterface, t_l_geographicMapCellPosition)
+    ~ jm_setSelectedRTSLayer_2__hOO__xRTSLayer_GeographicMapCellPosition(t_l_rtsPlayerGameInput, t_l_layerInterface, t_l_geographicMapCellPosition)
     { (jexc != 0):
         ~ return 0
     }
     ~ t_l_advancedRTSPlayerLayerInterface = t_l_rtsPlayerLayerInterface
-    ~ jm_addWaypoint_1__hO(jm_getAdvancedPlayerOwnedRTSLayers_0(t_l_advancedRTSPlayerLayerInterface), t_l_layerInterface)
+    ~ jm_addWaypoint_1__hO__xRTSLayer(jm_getAdvancedPlayerOwnedRTSLayers_0(t_l_advancedRTSPlayerLayerInterface), t_l_layerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -468,20 +468,20 @@ VAR WaypointRTSFormInput__sinit = 0
 }
 ~ return 0
 === function jh_WaypointRTSFormInput__m_attemptBuild_4__pOOOI_1(ref t_l_list) ===
-{ (jm_anyCellPositionWithDrop_1__hO(DropCellPositionHistory__s_getInstance_0(), t_l_list) != 0):
+{ (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(DropCellPositionHistory__s_getInstance_0(), t_l_list) != 0):
     ~ return true
 }
-~ return (jm_anyCellPositionWithDrop_1__hO(WaypointCellPositionHistory__s_getInstance_0(), t_l_list) != 0)
-=== function jh_WaypointRTSFormInput__m_attemptBuild_4__pOOOI_2(ref t_jfirst_N92894, ref t_l_index, ref t_l_geographicMapInterface, ref t_l_list, ref t_l_geographicMapCellType, ref t_l_raceTrackGeographicMapCellTypeFactory, ref t_l_rtsPlayerLayerInterface, ref t_this, ref t_jrv) ===
-~ t_jfirst_N92894 = false
+~ return (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(WaypointCellPositionHistory__s_getInstance_0(), t_l_list) != 0)
+=== function jh_WaypointRTSFormInput__m_attemptBuild_4__pOOOI_2(ref t_jfirst_N93658, ref t_l_index, ref t_l_geographicMapInterface, ref t_l_list, ref t_l_geographicMapCellType, ref t_l_raceTrackGeographicMapCellTypeFactory, ref t_l_rtsPlayerLayerInterface, ref t_this, ref t_jrv) ===
+~ t_jfirst_N93658 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
-~ t_l_geographicMapCellType = jm_getCellTypeAt_1__hO(t_l_geographicMapInterface, jm_get_1__hI(t_l_list, t_l_index))
+~ t_l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(t_l_geographicMapInterface, jm_get_1__hI(t_l_list, t_l_index))
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_isPath_1__hO(t_l_raceTrackGeographicMapCellTypeFactory, t_l_geographicMapCellType) != 0):
+{ (jm_isPath_1__hO__xGeographicMapCellType(t_l_raceTrackGeographicMapCellTypeFactory, t_l_geographicMapCellType) != 0):
     ~ jm_add_1__hU(t_l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
     { (jexc != 0):
         ~ return 0
@@ -495,7 +495,7 @@ VAR WaypointRTSFormInput__sinit = 0
     ~ t_jrv = 0
     ~ return 2
 }
-~ return jh_WaypointRTSFormInput__m_attemptBuild_4__pOOOI_2(t_jfirst_N92894, t_l_index, t_l_geographicMapInterface, t_l_list, t_l_geographicMapCellType, t_l_raceTrackGeographicMapCellTypeFactory, t_l_rtsPlayerLayerInterface, t_this, t_jrv)
+~ return jh_WaypointRTSFormInput__m_attemptBuild_4__pOOOI_2(t_jfirst_N93658, t_l_index, t_l_geographicMapInterface, t_l_list, t_l_geographicMapCellType, t_l_raceTrackGeographicMapCellTypeFactory, t_l_rtsPlayerLayerInterface, t_this, t_jrv)
 === function WaypointRTSFormInput__m_addWayPoint_1__pO(t_this, t_p_layerInterface) ===
 ~ temp t_l_layerInterface = 0
 ~ temp t_l_stickyAssociatedAdvandedRtsLayer = 0
@@ -506,21 +506,21 @@ VAR WaypointRTSFormInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_destroyAndClear_1__hO(RTSLayerUtil__s_getInstance_0(), t_l_list)
+~ jm_destroyAndClear_1__hO__xBasicArrayList(RTSLayerUtil__s_getInstance_0(), t_l_list)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(t_l_list, t_l_layerInterface)
+~ jm_add_1__hO__xWaypointLayer(t_l_list, t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
 { (WaypointRTSFormInput__uget_isPrimaryWaypointCreator(t_this) != 0):
-    ~ jm_setWaypointLayer_1__hO(PrimaryWaypointHelper__s_getInstance_0(), t_l_layerInterface)
+    ~ jm_setWaypointLayer_1__hO__xWaypointLayer(PrimaryWaypointHelper__s_getInstance_0(), t_l_layerInterface)
     { (jexc != 0):
         ~ return 0
     }
 }
-~ jm_setRtsLayer_1__hO(WaypointRTSFormInput__uget_WAYPOINT_EVENT(t_this), t_l_layerInterface)
+~ jm_setRtsLayer_1__hO__xWaypointLayer(WaypointRTSFormInput__uget_WAYPOINT_EVENT(t_this), t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }

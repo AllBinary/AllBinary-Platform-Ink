@@ -163,7 +163,7 @@ VAR AbFile__sv_NULL_FILE = 0
 === function AbFile__m_listWithFilter_1__pO(t_this, t_p_filter) ===
 ~ temp t_l_filter = 0
 ~ t_l_filter = t_p_filter
-~ return jm_list_1__hO(AbFile__uget_file(t_this), t_l_filter)
+~ return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(t_this), t_l_filter)
 ~ return 0
 === function AbFile__m_listFiles_0(t_this) ===
 ~ return jm_listFiles_0(AbFile__uget_file(t_this))
@@ -171,12 +171,12 @@ VAR AbFile__sv_NULL_FILE = 0
 === function AbFile__m_listFilesFileNameFilter_1__pO(t_this, t_p_filter) ===
 ~ temp t_l_filter = 0
 ~ t_l_filter = t_p_filter
-~ return jm_listFiles_1__hO(AbFile__uget_file(t_this), t_l_filter)
+~ return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(t_this), t_l_filter)
 ~ return 0
 === function AbFile__m_listFilesFileFilter_1__pO(t_this, t_p_filter) ===
 ~ temp t_l_filter = 0
 ~ t_l_filter = t_p_filter
-~ return jm_listFiles_1__hO(AbFile__uget_file(t_this), t_l_filter)
+~ return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(t_this), t_l_filter)
 ~ return 0
 === function AbFile__m_mkdir_0(t_this) ===
 ~ return jm_mkdir_0(AbFile__uget_file(t_this))
@@ -248,7 +248,7 @@ VAR AbFile__sv_NULL_FILE = 0
 === function AbFile__m_compareTo_1__pO(t_this, t_p_pathname) ===
 ~ temp t_l_pathname = 0
 ~ t_l_pathname = t_p_pathname
-~ return jm_compareTo_1__hO(AbFile__uget_file(t_this), t_l_pathname)
+~ return jm_compareTo_1__hO__xFile(AbFile__uget_file(t_this), t_l_pathname)
 ~ return 0
 === function AbFile__m_equals_1__pO(t_this, t_p_obj) ===
 ~ temp t_l_obj = 0

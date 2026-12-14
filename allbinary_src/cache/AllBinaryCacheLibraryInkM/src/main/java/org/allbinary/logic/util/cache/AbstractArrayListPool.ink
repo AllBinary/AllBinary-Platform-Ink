@@ -70,7 +70,7 @@ VAR AbstractArrayListPool__sinit = 0
 === function AbstractArrayListPool__m_add_1__pO(t_this, t_p_cacheableInterface) ===
 ~ temp t_l_cacheableInterface = 0
 ~ t_l_cacheableInterface = t_p_cacheableInterface
-~ jm_add_1__hO(AbstractArrayListPool__uget_buffers(t_this), t_l_cacheableInterface)
+~ jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(t_this), t_l_cacheableInterface)
 { (jexc != 0):
     ~ return 0
 }

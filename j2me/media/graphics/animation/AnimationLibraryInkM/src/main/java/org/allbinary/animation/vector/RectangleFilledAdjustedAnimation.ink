@@ -44,7 +44,7 @@ VAR RectangleFilledAdjustedAnimation__sinit = 0
 ~ RectangleFilledAdjustedAnimation__initFields(t_this)
 ~ RectangleFilledAdjustedAnimation__uset_offsetX(t_this, t_l_offsetX)
 ~ RectangleFilledAdjustedAnimation__uset_offsetY(t_this, t_l_offsetY)
-~ jm_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -71,7 +71,7 @@ VAR RectangleFilledAdjustedAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ RectangleFilledAnimation__m_paintXY_3__hOII(t_this, t_l_graphics, (t_l_x + RectangleFilledAdjustedAnimation__uget_offsetX(t_this)), (t_l_y + RectangleFilledAdjustedAnimation__uget_offsetY(t_this)))
+~ RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(t_this, t_l_graphics, (t_l_x + RectangleFilledAdjustedAnimation__uget_offsetX(t_this)), (t_l_y + RectangleFilledAdjustedAnimation__uget_offsetY(t_this)))
 { (jexc != 0):
     ~ return 0
 }
@@ -92,7 +92,7 @@ VAR RectangleFilledAdjustedAnimation__sinit = 0
 === function RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO(t_this, t_p_basicColor) ===
 ~ temp t_l_basicColor = 0
 ~ t_l_basicColor = t_p_basicColor
-~ RectangleFilledAnimation__m_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }

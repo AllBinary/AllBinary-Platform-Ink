@@ -68,7 +68,7 @@ VAR StupidTimer__sinit = 0
 ~ t_l_timeDelayHelper = t_p_timeDelayHelper
 ~ t_l_tookTooLong = 0
 ~ t_l_WAITING_FOR = jr_str(jls_be102b0d45b86bae())
-~ PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), t_l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_visitorInterface))), t_this, jgetf_VISIT(StupidTimer__uget_commonStrings(t_this)))
+~ PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), t_l_WAITING_FOR), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), t_l_visitorInterface))), t_this, jgetf_VISIT(StupidTimer__uget_commonStrings(t_this)))
 { (jexc != 0):
     ~ return 0
 }
@@ -78,7 +78,7 @@ VAR StupidTimer__sinit = 0
     ~ return 0
 }
 { (t_l_tookTooLong != 0):
-    ~ jm_put_4__hSOSO(StupidTimer__uget_logUtil(t_this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(t_this)), t_this, jgetf_VISIT(StupidTimer__uget_commonStrings(t_this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_ab76a1a7b554897a())), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_visitorInterface)))))
+    ~ jm_put_4__hSOSO(StupidTimer__uget_logUtil(t_this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(t_this)), t_this, jgetf_VISIT(StupidTimer__uget_commonStrings(t_this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_ab76a1a7b554897a())), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), t_l_visitorInterface)))))
     { (jexc != 0):
         ~ return 0
     }
@@ -90,7 +90,7 @@ VAR StupidTimer__sinit = 0
 }
 ~ return 0
 === function jh_StupidTimer__m_visit_2__pOO_1(ref t_this, ref t_l_visitorInterface, ref t_l_index, ref t_l_WAITING_FOR, ref t_l_timeDelayHelper, ref t_l_tookTooLong) ===
-{ not (jm_visitBool_1__hO(t_this, t_l_visitorInterface) != 0):
+{ not (jm_visitBool_1__hO__xVisitor(t_this, t_l_visitorInterface) != 0):
     ~ return 0
 }
 { (jirem(t_l_index, 10) == 0):

@@ -63,7 +63,7 @@ VAR FullScreenUtil__sv_instance = 0
     ~ return 0
 }
 { (t_l_commandListener != 0):
-    ~ jm_init_1__hO(t_this, t_l_fullScreenInterface)
+    ~ jm_init_1__hO__xCanvas(t_this, t_l_fullScreenInterface)
     { (jexc != 0):
         ~ return 0
     }

@@ -110,7 +110,7 @@ VAR TextNotificationUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(t_this), t_l_gameNotificationEvent)
+~ jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(t_this), t_l_gameNotificationEvent)
 { (jexc != 0):
     ~ return 0
 }

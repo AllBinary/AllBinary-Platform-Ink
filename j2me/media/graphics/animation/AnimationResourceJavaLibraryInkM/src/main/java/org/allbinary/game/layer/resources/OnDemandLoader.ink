@@ -68,7 +68,7 @@ VAR OnDemandLoader__sinit = 0
     { (jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(t_this)) != 0):
         ~ return 0
     }
-    ~ jm_initAll_2__hOS(t_this, t_l_imageCache, t_l_loadingString)
+    ~ jm_initAll_2__hOS__xImageCache_String(t_this, t_l_imageCache, t_l_loadingString)
     { (jexc != 0):
         ~ return 0
     }
@@ -78,7 +78,7 @@ VAR OnDemandLoader__sinit = 0
         { (jexc != 0):
             ~ return 0
         }
-        ~ jm_initLevel_4__hOOIS(t_this, t_l_layerPlacementInterfaceBasicArrayListFactoryInterface, t_l_imageCache, t_l_level, t_l_loadingString)
+        ~ jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(t_this, t_l_layerPlacementInterfaceBasicArrayListFactoryInterface, t_l_imageCache, t_l_level, t_l_loadingString)
         { (jexc != 0):
             ~ return 0
         }
@@ -92,21 +92,21 @@ VAR OnDemandLoader__sinit = 0
 ~ temp t_l_portion = 0
 ~ temp t_l_onDemandResources = 0
 ~ temp t_l_onDemandIndex = 0
-~ temp t_jfirst_N70714 = false
+~ temp t_jfirst_N70819 = false
 ~ t_l_imageCache = t_p_imageCache
 ~ t_l_loadingString = t_p_loadingString
 ~ t_l_index = 0
 ~ t_l_portion = 120
 ~ t_l_onDemandResources = 0
 ~ t_l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(t_this))
-~ t_jfirst_N70714 = true
-~ jh_OnDemandLoader__m_initAll_2__pOS_1(t_jfirst_N70714, t_l_onDemandIndex, t_this, t_l_onDemandResources, t_l_imageCache, t_l_portion, t_l_loadingString, t_l_index)
+~ t_jfirst_N70819 = true
+~ jh_OnDemandLoader__m_initAll_2__pOS_1(t_jfirst_N70819, t_l_onDemandIndex, t_this, t_l_onDemandResources, t_l_imageCache, t_l_portion, t_l_loadingString, t_l_index)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_OnDemandLoader__m_initAll_2__pOS_1(ref t_jfirst_N70714, ref t_l_onDemandIndex, ref t_this, ref t_l_onDemandResources, ref t_l_imageCache, ref t_l_portion, ref t_l_loadingString, ref t_l_index) ===
-~ t_jfirst_N70714 = false
+=== function jh_OnDemandLoader__m_initAll_2__pOS_1(ref t_jfirst_N70819, ref t_l_onDemandIndex, ref t_this, ref t_l_onDemandResources, ref t_l_imageCache, ref t_l_portion, ref t_l_loadingString, ref t_l_index) ===
+~ t_jfirst_N70819 = false
 { (not (jr_predec(t_l_onDemandIndex) >= 0)):
     ~ return 0
 }
@@ -120,7 +120,7 @@ VAR OnDemandLoader__sinit = 0
         ~ return 0
     }
 }
-~ return jh_OnDemandLoader__m_initAll_2__pOS_1(t_jfirst_N70714, t_l_onDemandIndex, t_this, t_l_onDemandResources, t_l_imageCache, t_l_portion, t_l_loadingString, t_l_index)
+~ return jh_OnDemandLoader__m_initAll_2__pOS_1(t_jfirst_N70819, t_l_onDemandIndex, t_this, t_l_onDemandResources, t_l_imageCache, t_l_portion, t_l_loadingString, t_l_index)
 === function OnDemandLoader__m_initLevel_4__pOOIS(t_this, t_p_layerPlacementInterfaceBasicArrayListFactoryInterface, t_p_imageCache, t_p_level, t_p_loadingString) ===
 ~ temp t_l_layerPlacementInterfaceBasicArrayListFactoryInterface = 0
 ~ temp t_l_imageCache = 0
@@ -132,7 +132,7 @@ VAR OnDemandLoader__sinit = 0
 ~ temp t_l_onDemandArray = 0
 ~ temp t_l_onDemandResources = 0
 ~ temp t_l_onDemandIndex = 0
-~ temp t_jfirst_N71338 = false
+~ temp t_jfirst_N71443 = false
 ~ t_l_layerPlacementInterfaceBasicArrayListFactoryInterface = t_p_layerPlacementInterfaceBasicArrayListFactoryInterface
 ~ t_l_imageCache = t_p_imageCache
 ~ t_l_level = t_p_level
@@ -153,14 +153,14 @@ VAR OnDemandLoader__sinit = 0
 }
 ~ t_l_onDemandResources = 0
 ~ t_l_onDemandIndex = jr_alen(t_l_onDemandArray)
-~ t_jfirst_N71338 = true
-~ jh_OnDemandLoader__m_initLevel_4__pOOIS_1(t_jfirst_N71338, t_l_onDemandIndex, t_this, t_l_onDemandArray, t_l_onDemandResources, t_l_imageCache, t_l_portion, t_l_loadingString, t_l_index)
+~ t_jfirst_N71443 = true
+~ jh_OnDemandLoader__m_initLevel_4__pOOIS_1(t_jfirst_N71443, t_l_onDemandIndex, t_this, t_l_onDemandArray, t_l_onDemandResources, t_l_imageCache, t_l_portion, t_l_loadingString, t_l_index)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_OnDemandLoader__m_initLevel_4__pOOIS_1(ref t_jfirst_N71338, ref t_l_onDemandIndex, ref t_this, ref t_l_onDemandArray, ref t_l_onDemandResources, ref t_l_imageCache, ref t_l_portion, ref t_l_loadingString, ref t_l_index) ===
-~ t_jfirst_N71338 = false
+=== function jh_OnDemandLoader__m_initLevel_4__pOOIS_1(ref t_jfirst_N71443, ref t_l_onDemandIndex, ref t_this, ref t_l_onDemandArray, ref t_l_onDemandResources, ref t_l_imageCache, ref t_l_portion, ref t_l_loadingString, ref t_l_index) ===
+~ t_jfirst_N71443 = false
 { (not (jr_predec(t_l_onDemandIndex) >= 0)):
     ~ return 0
 }
@@ -174,6 +174,6 @@ VAR OnDemandLoader__sinit = 0
         ~ return 0
     }
 }
-~ return jh_OnDemandLoader__m_initLevel_4__pOOIS_1(t_jfirst_N71338, t_l_onDemandIndex, t_this, t_l_onDemandArray, t_l_onDemandResources, t_l_imageCache, t_l_portion, t_l_loadingString, t_l_index)
+~ return jh_OnDemandLoader__m_initLevel_4__pOOIS_1(t_jfirst_N71443, t_l_onDemandIndex, t_this, t_l_onDemandArray, t_l_onDemandResources, t_l_imageCache, t_l_portion, t_l_loadingString, t_l_index)
 // jstr jls_5632319ebe8cb016 105,110,105,116,76,101,118,101,108
 

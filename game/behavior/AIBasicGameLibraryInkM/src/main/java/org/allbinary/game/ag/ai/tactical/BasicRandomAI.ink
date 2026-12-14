@@ -83,7 +83,7 @@ VAR BasicRandomAI__sinit = 0
 ~ temp t_l_size = 0
 ~ temp t_l_likelyhoodIntegerKeyArray = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N78216 = false
+~ temp t_jfirst_N78309 = false
 ~ t_l_allBinaryLayerManager = t_p_allBinaryLayerManager
 { (jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(t_this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0):
     ~ BasicRandomAI__uset_i_random(t_this, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(t_this), jm_getMax_0(BasicRandomAI__uget_inputProbability(t_this))))
@@ -110,8 +110,8 @@ VAR BasicRandomAI__sinit = 0
         ~ t_l_size = jr_alen(BasicRandomAI__uget_keyArray(t_this))
         ~ t_l_likelyhoodIntegerKeyArray = 0
         ~ t_l_index = 0
-        ~ t_jfirst_N78216 = true
-        ~ jh_BasicRandomAI__m_processAI_1__pO_2(t_jfirst_N78216, t_l_index, t_l_size, t_this, t_l_likelyhoodIntegerArray, t_l_likelyhoodIntegerKeyArray)
+        ~ t_jfirst_N78309 = true
+        ~ jh_BasicRandomAI__m_processAI_1__pO_2(t_jfirst_N78309, t_l_index, t_l_size, t_this, t_l_likelyhoodIntegerArray, t_l_likelyhoodIntegerKeyArray)
         { (jexc != 0):
             ~ return 0
         }
@@ -137,12 +137,12 @@ VAR BasicRandomAI__sinit = 0
     ~ return (BasicRandomAI__uget_i_random(t_this) < jm_intValue_0(jr_aget(t_l_likelyhoodIntegerKeyArray, 1)))
 }
 ~ return false
-=== function jh_BasicRandomAI__m_processAI_1__pO_2(ref t_jfirst_N78216, ref t_l_index, ref t_l_size, ref t_this, ref t_l_likelyhoodIntegerArray, ref t_l_likelyhoodIntegerKeyArray) ===
+=== function jh_BasicRandomAI__m_processAI_1__pO_2(ref t_jfirst_N78309, ref t_l_index, ref t_l_size, ref t_this, ref t_l_likelyhoodIntegerArray, ref t_l_likelyhoodIntegerKeyArray) ===
 ~ temp t_l_key = 0
-{ (not t_jfirst_N78216):
+{ (not t_jfirst_N78309):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N78216 = false
+~ t_jfirst_N78309 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -163,5 +163,5 @@ VAR BasicRandomAI__sinit = 0
         ~ return 0
     }
 }
-~ return jh_BasicRandomAI__m_processAI_1__pO_2(t_jfirst_N78216, t_l_index, t_l_size, t_this, t_l_likelyhoodIntegerArray, t_l_likelyhoodIntegerKeyArray)
+~ return jh_BasicRandomAI__m_processAI_1__pO_2(t_jfirst_N78309, t_l_index, t_l_size, t_this, t_l_likelyhoodIntegerArray, t_l_likelyhoodIntegerKeyArray)
 

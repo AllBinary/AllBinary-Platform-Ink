@@ -75,7 +75,7 @@ VAR LockedFeatureNotificationUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(t_this), t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(LockedFeatureNotificationUtil__uget_gameNotificationEvent(t_this), t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }

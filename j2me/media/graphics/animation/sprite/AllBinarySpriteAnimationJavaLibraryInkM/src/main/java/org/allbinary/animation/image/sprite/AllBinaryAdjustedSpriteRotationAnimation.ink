@@ -65,7 +65,7 @@ VAR AllBinaryAdjustedSpriteRotationAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(t_this, t_l_g)
+~ jm_paint_1__hO__xGraphics(t_this, t_l_g)
 { (jexc != 0):
     ~ return 0
 }

@@ -80,7 +80,7 @@ VAR UnitItemArrayFactory__sv_ITEMS = 0
         ~ return 0
     }
 }
-~ return jm_createNamedFlagItem_3__hOSO(t_this, t_l_flagResources, t_l_name, t_l_layerInterfaceFactoryInterface)
+~ return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(t_this, t_l_flagResources, t_l_name, t_l_layerInterfaceFactoryInterface)
 ~ return 0
 === function UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(t_this, t_p_flagResources, t_p_name, t_p_layerInterfaceFactoryInterface) ===
 ~ temp t_l_flagResources = 0
@@ -120,13 +120,13 @@ VAR UnitItemArrayFactory__sv_ITEMS = 0
 === function UnitItemArrayFactory__m_indexOf_1__pO(t_this, t_p_basicGameResources) ===
 ~ temp t_l_basicGameResources = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N78789 = false
+~ temp t_jfirst_N79033 = false
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ t_l_basicGameResources = t_p_basicGameResources
 ~ t_l_index = (jr_alen(UnitItemArrayFactory__uget_resources(t_this)) - 1)
-~ t_jfirst_N78789 = true
-~ t_jk = jh_UnitItemArrayFactory__m_indexOf_1__pO_1(t_jfirst_N78789, t_l_index, t_this, t_l_basicGameResources, t_jrv)
+~ t_jfirst_N79033 = true
+~ t_jk = jh_UnitItemArrayFactory__m_indexOf_1__pO_1(t_jfirst_N79033, t_l_index, t_this, t_l_basicGameResources, t_jrv)
 { t_jk == 2:
     ~ return t_jrv
 }
@@ -135,11 +135,11 @@ VAR UnitItemArrayFactory__sv_ITEMS = 0
 }
 ~ return -1
 ~ return 0
-=== function jh_UnitItemArrayFactory__m_indexOf_1__pO_1(ref t_jfirst_N78789, ref t_l_index, ref t_this, ref t_l_basicGameResources, ref t_jrv) ===
-{ (not t_jfirst_N78789):
+=== function jh_UnitItemArrayFactory__m_indexOf_1__pO_1(ref t_jfirst_N79033, ref t_l_index, ref t_this, ref t_l_basicGameResources, ref t_jrv) ===
+{ (not t_jfirst_N79033):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N78789 = false
+~ t_jfirst_N79033 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -147,5 +147,5 @@ VAR UnitItemArrayFactory__sv_ITEMS = 0
     ~ t_jrv = t_l_index
     ~ return 2
 }
-~ return jh_UnitItemArrayFactory__m_indexOf_1__pO_1(t_jfirst_N78789, t_l_index, t_this, t_l_basicGameResources, t_jrv)
+~ return jh_UnitItemArrayFactory__m_indexOf_1__pO_1(t_jfirst_N79033, t_l_index, t_this, t_l_basicGameResources, t_jrv)
 

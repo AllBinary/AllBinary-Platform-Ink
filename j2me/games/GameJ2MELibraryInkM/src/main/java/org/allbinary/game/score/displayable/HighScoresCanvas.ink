@@ -119,7 +119,7 @@ VAR HighScoresCanvas__sv_NAME = 0
         ~ return 0
     }
 }
-~ jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(t_this))
+~ jm_runTask_1__hO__xHighScoreRunnable(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(t_this))
 { (jexc != 0):
     ~ return 0
 }
@@ -144,7 +144,7 @@ VAR HighScoresCanvas__sv_NAME = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCommandListener_1__hO(t_this, t_l_cmdListener)
+~ jm_setCommandListener_1__hO__xCommandListener(t_this, t_l_cmdListener)
 { (jexc != 0):
     ~ return 0
 }
@@ -172,21 +172,21 @@ VAR HighScoresCanvas__sv_NAME = 0
 === function HighScoresCanvas__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paint_1__hO(HighScoresCanvas__uget_colorFillPaintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_colorFillPaintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(HighScoresCanvas__uget_paintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_paintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
 { (HighScoresCanvas__uget_waitPaintable(t_this) != HighScoresCanvas__uget_paintable(t_this)):
-    ~ jm_paint_1__hO(HighScoresCanvas__uget_highScoresCanvasInputProcessor(t_this), t_l_graphics)
+    ~ jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_highScoresCanvasInputProcessor(t_this), t_l_graphics)
     { (jexc != 0):
         ~ return 0
     }
 }
-~ GameCommandCanvas__m_paint_1__hO(t_this, t_l_graphics)
+~ GameCommandCanvas__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -277,7 +277,7 @@ VAR HighScoresCanvas__sv_NAME = 0
 ~ temp t_l_nextIndex = 0
 ~ temp t_l_highScoresArray = 0
 ~ t_l_command = t_p_command
-~ jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(t_this))), jm_toString_1__hO(HighScoresCanvas__uget_stringUtil(t_this), t_l_command))), t_this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(t_this)))
+~ jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(t_this))), jm_toString_1__hO__xCommand(HighScoresCanvas__uget_stringUtil(t_this), t_l_command))), t_this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(t_this)))
 { (jexc != 0):
     ~ return 0
 }
@@ -285,8 +285,8 @@ VAR HighScoresCanvas__sv_NAME = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_isHighScoreCommand_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(t_this), t_l_command) != 0):
-    ~ t_l_index = jm_getIndex_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(t_this), t_l_command)
+{ (jm_isHighScoreCommand_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(t_this), t_l_command) != 0):
+    ~ t_l_index = jm_getIndex_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(t_this), t_l_command)
     { (jexc != 0):
         ~ return 0
     }

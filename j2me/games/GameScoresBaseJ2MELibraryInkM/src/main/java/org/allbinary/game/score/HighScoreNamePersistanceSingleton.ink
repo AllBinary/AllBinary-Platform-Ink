@@ -124,7 +124,7 @@ VAR HighScoreNamePersistanceSingleton__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_delete_3__hOOI(t_this, t_l_abeClientInformation, t_l_gameInfo, jm_intValue_0(t_l_integer))
+~ jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(t_this, t_l_abeClientInformation, t_l_gameInfo, jm_intValue_0(t_l_integer))
 { (jexc != 0):
     ~ return 0
 }
@@ -132,7 +132,7 @@ VAR HighScoreNamePersistanceSingleton__sv_SINGLETON = 0
 === function HighScoreNamePersistanceSingleton__m_getRecordId_1__pO(t_this, t_p_abeClientInformation) ===
 ~ temp t_l_abeClientInformation = 0
 ~ t_l_abeClientInformation = t_p_abeClientInformation
-~ return jm_getRecordId_2__hOS(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(t_this), t_l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(t_this))
+~ return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(t_this), t_l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(t_this))
 ~ return 0
 === function HighScoreNamePersistanceSingleton__m_delete_3__pOOI(t_this, t_p_abeClientInformation, t_p_gameInfo, t_p_deleteId) ===
 ~ temp t_l_abeClientInformation = 0
@@ -178,7 +178,7 @@ VAR HighScoreNamePersistanceSingleton__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(t_this, t_l_abeClientInformation), 1)
+~ t_l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation), 1)
 { (jexc != 0):
     ~ return 0
 }
@@ -209,7 +209,7 @@ VAR HighScoreNamePersistanceSingleton__sv_SINGLETON = 0
 { jh_HighScoreNamePersistanceSingleton__m_load_2__pOO_4():
     ~ t_l_e = jexc
     ~ jexc = 0
-    ~ jm_save_3__hOOS(t_this, t_l_abeClientInformation, t_l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(t_this))
+    ~ jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(t_this, t_l_abeClientInformation, t_l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(t_this))
     { (jexc != 0):
         ~ return 0
     }
@@ -262,7 +262,7 @@ VAR HighScoreNamePersistanceSingleton__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_recordAsBytes = jm_getRecord_2__hOI(HighScoreNamePersistanceSingleton__uget_tsUtil(t_this), t_l_recordStore, t_l_id)
+~ t_l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(HighScoreNamePersistanceSingleton__uget_tsUtil(t_this), t_l_recordStore, t_l_id)
 { (jexc != 0):
     ~ return 0
 }
@@ -292,7 +292,7 @@ VAR HighScoreNamePersistanceSingleton__sv_SINGLETON = 0
 ~ temp t_l_inputStream = 0
 { (HighScoreNamePersistanceSingleton__uget_name(t_this) == jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())):
     ~ t_l_LOADING_ID = jr_str(jls_3d590cfae4e4b7d7())
-    ~ t_l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(t_this, t_l_abeClientInformation), 1)
+    ~ t_l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation), 1)
     { (jexc != 0):
         ~ return 0
     }
@@ -386,7 +386,7 @@ VAR HighScoreNamePersistanceSingleton__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(t_this, t_l_abeClientInformation), 1)
+~ t_l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation), 1)
 { (jexc != 0):
     ~ return 0
 }

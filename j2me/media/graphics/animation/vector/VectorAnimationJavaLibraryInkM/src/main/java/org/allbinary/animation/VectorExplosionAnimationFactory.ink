@@ -45,7 +45,7 @@ VAR VectorExplosionAnimationFactory__sinit = 0
 }
 ~ VectorExplosionAnimationFactory__initFields(t_this)
 ~ VectorExplosionAnimationFactory__uset_animationBehaviorFactory(t_this, t_l_animationBehaviorFactory)
-~ jm_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }

@@ -67,8 +67,8 @@ VAR UpKeyEventHandlerBase__sv_LISTENER_LABEL = 0
 === function UpKeyEventHandlerBase__m_addListener_1__pO(t_this, t_p_playerGameInput) ===
 ~ temp t_l_playerGameInput = 0
 ~ t_l_playerGameInput = t_p_playerGameInput
-{ (jm_contains_1__hO(UpKeyEventHandlerBase__uget_list(t_this), t_l_playerGameInput) == 0):
-    ~ jm_add_1__hO(UpKeyEventHandlerBase__uget_list(t_this), t_l_playerGameInput)
+{ (jm_contains_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(t_this), t_l_playerGameInput) == 0):
+    ~ jm_add_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(t_this), t_l_playerGameInput)
     { (jexc != 0):
         ~ return 0
     }
@@ -87,11 +87,11 @@ VAR UpKeyEventHandlerBase__sv_LISTENER_LABEL = 0
 === function UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(t_this), t_l_eventListenerInterface)
+~ jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_removeListenerSingleThreaded_1__hO(t_this, t_l_eventListenerInterface)
+~ BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(t_this, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -99,11 +99,11 @@ VAR UpKeyEventHandlerBase__sv_LISTENER_LABEL = 0
 === function UpKeyEventHandlerBase__m_removeListener_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(t_this), t_l_eventListenerInterface)
+~ jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_removeListener_1__hO(t_this, t_l_eventListenerInterface)
+~ BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(t_this, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -133,7 +133,7 @@ VAR UpKeyEventHandlerBase__sv_LISTENER_LABEL = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_onUpKeyEvent_1__hO(t_l_playerGameInput, t_l_eventObject)
+~ jm_onUpKeyEvent_1__hO__xInteger(t_l_playerGameInput, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -168,7 +168,7 @@ VAR UpKeyEventHandlerBase__sv_LISTENER_LABEL = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_processForInteger_2__hOO(t_this, t_l_eventObject, t_l_eventListenerInterface)
+~ jm_processForInteger_2__hOO__xInteger_EventListenerInterface(t_this, t_l_eventObject, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -205,7 +205,7 @@ VAR UpKeyEventHandlerBase__sv_LISTENER_LABEL = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_upKeyEventListenerInterface = t_l_eventListenerInterface
-~ jm_onUpKeyEvent_1__hO(t_l_upKeyEventListenerInterface, t_l_eventObject)
+~ jm_onUpKeyEvent_1__hO__xInteger(t_l_upKeyEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

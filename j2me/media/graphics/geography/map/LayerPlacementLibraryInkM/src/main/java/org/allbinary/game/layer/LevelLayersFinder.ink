@@ -89,14 +89,14 @@ VAR LevelLayersFinder__sv_instance = 0
 ~ return t_l_list
 ~ return 0
 === function jh_LevelLayersFinder__m_get_1__pO_1(ref t_this, ref t_l_enumeration, ref t_l_hashtable, ref t_l_layerHashtableCanBeNull, ref t_l_integerCanBeNull, ref t_l_smallIntegerSingletonFactory, ref t_l_cachedIntegerCanBeNull, ref t_l_list) ===
-{ not (jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
+{ not (jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
     ~ return 0
 }
-~ t_l_layerHashtableCanBeNull = jm_get_1__hO(t_l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(t_this), t_l_enumeration))
+~ t_l_layerHashtableCanBeNull = jm_get_1__hO__xAny(t_l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(t_this), t_l_enumeration))
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_integerCanBeNull = jm_get_1__hO(t_l_layerHashtableCanBeNull, Layer__sget_ID())
+~ t_l_integerCanBeNull = jm_get_1__hO__xAny(t_l_layerHashtableCanBeNull, Layer__sget_ID())
 { (jexc != 0):
     ~ return 0
 }
@@ -104,8 +104,8 @@ VAR LevelLayersFinder__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_contains_1__hO(t_l_list, t_l_cachedIntegerCanBeNull) == 0):
-    ~ jm_add_1__hO(t_l_list, t_l_cachedIntegerCanBeNull)
+{ (jm_contains_1__hO__xInteger(t_l_list, t_l_cachedIntegerCanBeNull) == 0):
+    ~ jm_add_1__hO__xInteger(t_l_list, t_l_cachedIntegerCanBeNull)
     { (jexc != 0):
         ~ return 0
     }

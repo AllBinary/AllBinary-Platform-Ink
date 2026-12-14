@@ -93,13 +93,13 @@ VAR BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 ~ temp t_l_animationInterfaceFactoryInterface = 0
 ~ t_l_resource = t_p_resource
 ~ t_l_animationInterfaceFactoryInterface = t_p_animationInterfaceFactoryInterface
-{ (jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(t_this), t_l_resource) != 0):
+{ (jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(t_this), t_l_resource) != 0):
     ~ jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_9fc360d59df4fcfb())), t_l_resource))))
     { (jexc != 0):
         ~ return 0
     }
 }
-~ jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(t_this), t_l_resource, t_l_animationInterfaceFactoryInterface)
+~ jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(t_this), t_l_resource, t_l_animationInterfaceFactoryInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -135,7 +135,7 @@ VAR BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 ~ temp t_l_rectangle = 0
 ~ t_l_resource = t_p_resource
 ~ t_l_rectangle = t_p_rectangle
-~ jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(t_this), t_l_resource, t_l_rectangle)
+~ jm_put_2__hSO__xString_Rectangle(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(t_this), t_l_resource, t_l_rectangle)
 { (jexc != 0):
     ~ return 0
 }

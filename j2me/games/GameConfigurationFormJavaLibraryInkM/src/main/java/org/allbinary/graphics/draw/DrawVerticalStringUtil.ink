@@ -276,7 +276,7 @@ VAR DrawVerticalStringUtil__sv_instance = 0
         ~ t_l_currentLength = t_l_linePortion
     }
 }
-~ jm_drawCenterString_6__hOSIIII(t_this, t_l_graphics, t_l_string, t_l_offset, t_l_currentLength, t_l_x, (t_l_y + ((t_l_index + jr_postinc(t_l_extraLines)) * DrawVerticalStringUtil__uget_charHeight(t_this))))
+~ jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(t_this, t_l_graphics, t_l_string, t_l_offset, t_l_currentLength, t_l_x, (t_l_y + ((t_l_index + jr_postinc(t_l_extraLines)) * DrawVerticalStringUtil__uget_charHeight(t_this))))
 { (jexc != 0):
     ~ return 0
 }

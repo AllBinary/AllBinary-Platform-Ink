@@ -115,7 +115,7 @@ VAR DamageUtil__sv_instance = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_putF_3__hSOS(DamageUtil__uget_logUtil(t_this), jm_toString_0(t_l_stringBuffer), t_l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(t_this))
+    ~ jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(t_this), jm_toString_0(t_l_stringBuffer), t_l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(t_this))
     { (jexc != 0):
         ~ return 0
     }

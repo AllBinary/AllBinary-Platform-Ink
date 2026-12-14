@@ -77,7 +77,7 @@ VAR ImageMiniMapLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintDots_1__hO(t_this, t_l_graphics)
+~ jm_paintDots_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

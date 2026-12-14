@@ -97,7 +97,7 @@ VAR BaseGameBehavior__sv_instanceC = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_setDisplayable_1__hO(t_l_currentDisplayableFactory, t_l_allBinaryGameCanvas)
+    ~ jm_setDisplayable_1__hO__xAllBinaryGameCanvas(t_l_currentDisplayableFactory, t_l_allBinaryGameCanvas)
     { (jexc != 0):
         ~ return 0
     }
@@ -172,7 +172,7 @@ VAR BaseGameBehavior__sv_instanceC = 0
 ~ t_l_score = t_p_score
 ~ t_l_autoSubmit = t_p_autoSubmit
 ~ t_l_isLast = t_p_isLast
-~ jm_setHighScore2_5__hOSLZZ(t_l_allBinaryGameCanvas, t_l_abeClientInformation, t_l_name, t_l_score, t_l_autoSubmit, t_l_isLast)
+~ jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(t_l_allBinaryGameCanvas, t_l_abeClientInformation, t_l_name, t_l_score, t_l_autoSubmit, t_l_isLast)
 { (jexc != 0):
     ~ return 0
 }

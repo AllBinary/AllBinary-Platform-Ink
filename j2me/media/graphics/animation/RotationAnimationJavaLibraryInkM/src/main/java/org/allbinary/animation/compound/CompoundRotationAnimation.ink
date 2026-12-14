@@ -106,7 +106,7 @@ VAR CompoundRotationAnimation__sinit = 0
 ~ t_l_graphics = t_p_graphics
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ jm_paintXY_3__hOII(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(t_this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(t_this))), t_l_graphics, t_l_x, t_l_y)
+~ jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(t_this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(t_this))), t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }
@@ -120,7 +120,7 @@ VAR CompoundRotationAnimation__sinit = 0
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
 ~ t_l_z = t_p_z
-~ jm_paintThreedXYZ_4__hOIII(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(t_this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(t_this))), t_l_graphics, t_l_x, t_l_y, t_l_z)
+~ jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(t_this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(t_this))), t_l_graphics, t_l_x, t_l_y, t_l_z)
 { (jexc != 0):
     ~ return 0
 }
@@ -178,7 +178,7 @@ VAR CompoundRotationAnimation__sinit = 0
 === function CompoundRotationAnimation__m_setFrameByDirection_1__pO(t_this, t_p_direction) ===
 ~ temp t_l_direction = 0
 ~ t_l_direction = t_p_direction
-~ jm_setFrameByDirection_1__hO(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(t_this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(t_this))), t_l_direction)
+~ jm_setFrameByDirection_1__hO__xDirection(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(t_this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(t_this))), t_l_direction)
 { (jexc != 0):
     ~ return 0
 }
@@ -186,7 +186,7 @@ VAR CompoundRotationAnimation__sinit = 0
 === function CompoundRotationAnimation__m_setFrameToAngle_1__pO(t_this, t_p_angle) ===
 ~ temp t_l_angle = 0
 ~ t_l_angle = t_p_angle
-~ jm_setFrameToAngle_1__hO(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(t_this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(t_this))), t_l_angle)
+~ jm_setFrameToAngle_1__hO__xAngle(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(t_this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(t_this))), t_l_angle)
 { (jexc != 0):
     ~ return 0
 }
@@ -235,7 +235,7 @@ VAR CompoundRotationAnimation__sinit = 0
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
-~ jm_set_1__hO(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_gl)
+~ jm_set_1__hO__xGL(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_gl)
 { (jexc != 0):
     ~ return 0
 }

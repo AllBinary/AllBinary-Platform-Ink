@@ -49,7 +49,7 @@ VAR TouchJ2ME__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListenerInterface_1__hO(t_l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()))
+~ jm_addListenerInterface_1__hO__xGameMotionGestureListener(t_l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()))
 { (jexc != 0):
     ~ return 0
 }

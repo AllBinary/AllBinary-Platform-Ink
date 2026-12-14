@@ -76,7 +76,7 @@ VAR PathFindingInfo__sv_NULL_PATH_FINDING_INFO = 0
 === function PathFindingInfo__m_addStartPathFindingNode_1__pO(t_this, t_p_startPathFindingNode) ===
 ~ temp t_l_startPathFindingNode = 0
 ~ t_l_startPathFindingNode = t_p_startPathFindingNode
-~ jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(t_this), t_l_startPathFindingNode)
+~ jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(t_this), t_l_startPathFindingNode)
 { (jexc != 0):
     ~ return 0
 }
@@ -84,7 +84,7 @@ VAR PathFindingInfo__sv_NULL_PATH_FINDING_INFO = 0
 === function PathFindingInfo__m_addEndPathFindingNode_1__pO(t_this, t_p_endPathFindingNode) ===
 ~ temp t_l_endPathFindingNode = 0
 ~ t_l_endPathFindingNode = t_p_endPathFindingNode
-~ jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(t_this), t_l_endPathFindingNode)
+~ jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(t_this), t_l_endPathFindingNode)
 { (jexc != 0):
     ~ return 0
 }

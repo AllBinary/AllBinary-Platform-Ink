@@ -71,7 +71,7 @@ VAR UpgradableRTSLayerHudPaintable__sv_instance = 0
 ~ temp t_l_graphics = 0
 ~ temp t_l_font = 0
 ~ t_l_graphics = t_p_graphics
-~ SelectionHudPaintable__m_updateMeasurement_1__hO(t_this, t_l_graphics)
+~ SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -83,7 +83,7 @@ VAR UpgradableRTSLayerHudPaintable__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ UpgradableRTSLayerHudPaintable__uset_charWidth(t_this, MyFontProcessor__s_defaultCharWidth_1__hO(t_l_font))
+~ UpgradableRTSLayerHudPaintable__uset_charWidth(t_this, MyFontProcessor__s_defaultCharWidth_1__hO__xFont(t_l_font))
 { (jexc != 0):
     ~ return 0
 }
@@ -124,7 +124,7 @@ VAR UpgradableRTSLayerHudPaintable__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_update_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(t_this), t_l_rtsLayer)
+~ jm_update_1__hO__xRTSLayer(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(t_this), t_l_rtsLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -168,11 +168,11 @@ VAR UpgradableRTSLayerHudPaintable__sv_instance = 0
 === function UpgradableRTSLayerHudPaintable__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ SelectionHudPaintable__m_paint_1__hO(t_this, t_l_graphics)
+~ SelectionHudPaintable__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

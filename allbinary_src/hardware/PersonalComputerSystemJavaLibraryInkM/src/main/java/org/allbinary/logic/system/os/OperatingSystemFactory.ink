@@ -178,7 +178,7 @@ VAR OperatingSystemFactory__sv_instance = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_putL_1__hO(OperatingSystemFactory__uget_logUtil(t_this), t_l_log)
+    ~ jm_putL_1__hO__xLog(OperatingSystemFactory__uget_logUtil(t_this), t_l_log)
     { (jexc != 0):
         ~ return 0
     }

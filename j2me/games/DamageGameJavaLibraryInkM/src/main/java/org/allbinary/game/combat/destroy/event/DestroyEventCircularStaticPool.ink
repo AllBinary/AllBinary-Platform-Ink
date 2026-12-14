@@ -62,7 +62,7 @@ VAR DestroyEventCircularStaticPool__sv_instance = 0
 === function DestroyEventCircularStaticPool__m_init_1__pO(t_this, t_p_combatGameCanvas) ===
 ~ temp t_l_combatGameCanvas = 0
 ~ t_l_combatGameCanvas = t_p_combatGameCanvas
-~ jm_initAllBinaryEventCircularPool_1__hO(DestroyEventCircularStaticPool__uget_EVENT_POOL(t_this), DestroyEventFactory__new_1(t_l_combatGameCanvas))
+~ jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory(DestroyEventCircularStaticPool__uget_EVENT_POOL(t_this), DestroyEventFactory__new_1(t_l_combatGameCanvas))
 { (jexc != 0):
     ~ return 0
 }
@@ -75,7 +75,7 @@ VAR DestroyEventCircularStaticPool__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setLayerInterfaceForCircularStaticPool_1__hO(t_l_destroyedEvent, t_l_layerInterface)
+~ jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(t_l_destroyedEvent, t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }

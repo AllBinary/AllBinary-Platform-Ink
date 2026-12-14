@@ -62,7 +62,7 @@ VAR LayerManager__sinit = 0
 === function LayerManager__m_contains_1__pO(t_this, t_p_layerInterface) ===
 ~ temp t_l_layerInterface = 0
 ~ t_l_layerInterface = t_p_layerInterface
-~ return jm_contains_1__hO(LayerManager__uget_list(t_this), t_l_layerInterface)
+~ return jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(t_this), t_l_layerInterface)
 ~ return 0
 === function LayerManager__m_update_1__pO(t_this, t_p_layerInterface) ===
 ~ temp t_l_layerInterface = 0
@@ -70,11 +70,11 @@ VAR LayerManager__sinit = 0
 ~ temp t_l_nextLayerInterface = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N71513 = false
+~ temp t_jfirst_N71528 = false
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ t_l_layerInterface = t_p_layerInterface
-~ t_l_had = jm_remove_1__hO(LayerManager__uget_list(t_this), t_l_layerInterface)
+~ t_l_had = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(t_this), t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -85,25 +85,25 @@ VAR LayerManager__sinit = 0
         ~ return 0
     }
     ~ t_l_index = 0
-    ~ t_jfirst_N71513 = true
-    ~ t_jk = jh_LayerManager__m_update_1__pO_1(t_jfirst_N71513, t_l_index, t_l_size, t_this, t_l_nextLayerInterface, t_l_layerInterface, t_jrv)
+    ~ t_jfirst_N71528 = true
+    ~ t_jk = jh_LayerManager__m_update_1__pO_1(t_jfirst_N71528, t_l_index, t_l_size, t_this, t_l_nextLayerInterface, t_l_layerInterface, t_jrv)
     { t_jk == 2:
         ~ return t_jrv
     }
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(LayerManager__uget_list(t_this), t_l_layerInterface)
+    ~ jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(t_this), t_l_layerInterface)
     { (jexc != 0):
         ~ return 0
     }
 }
 ~ return 0
-=== function jh_LayerManager__m_update_1__pO_1(ref t_jfirst_N71513, ref t_l_index, ref t_l_size, ref t_this, ref t_l_nextLayerInterface, ref t_l_layerInterface, ref t_jrv) ===
-{ (not t_jfirst_N71513):
+=== function jh_LayerManager__m_update_1__pO_1(ref t_jfirst_N71528, ref t_l_index, ref t_l_size, ref t_this, ref t_l_nextLayerInterface, ref t_l_layerInterface, ref t_jrv) ===
+{ (not t_jfirst_N71528):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N71513 = false
+~ t_jfirst_N71528 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -112,20 +112,20 @@ VAR LayerManager__sinit = 0
     ~ return 0
 }
 { (jm_getZP_0(t_l_layerInterface) > jm_getZP_0(t_l_nextLayerInterface)):
-    ~ jm_addAt_2__hIO(LayerManager__uget_list(t_this), t_l_index, t_l_layerInterface)
+    ~ jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(t_this), t_l_index, t_l_layerInterface)
     { (jexc != 0):
         ~ return 0
     }
     ~ t_jrv = 0
     ~ return 2
 }
-~ return jh_LayerManager__m_update_1__pO_1(t_jfirst_N71513, t_l_index, t_l_size, t_this, t_l_nextLayerInterface, t_l_layerInterface, t_jrv)
+~ return jh_LayerManager__m_update_1__pO_1(t_jfirst_N71528, t_l_index, t_l_size, t_this, t_l_nextLayerInterface, t_l_layerInterface, t_jrv)
 === function LayerManager__m_insert_1__pO(t_this, t_p_layerInterface) ===
 ~ temp t_l_layerInterface = 0
 ~ temp t_l_nextLayerInterface = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N71915 = false
+~ temp t_jfirst_N71930 = false
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ t_l_layerInterface = t_p_layerInterface
@@ -135,24 +135,24 @@ VAR LayerManager__sinit = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N71915 = true
-~ t_jk = jh_LayerManager__m_insert_1__pO_1(t_jfirst_N71915, t_l_index, t_l_size, t_this, t_l_nextLayerInterface, t_l_layerInterface, t_jrv)
+~ t_jfirst_N71930 = true
+~ t_jk = jh_LayerManager__m_insert_1__pO_1(t_jfirst_N71930, t_l_index, t_l_size, t_this, t_l_nextLayerInterface, t_l_layerInterface, t_jrv)
 { t_jk == 2:
     ~ return t_jrv
 }
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hO(t_this, t_l_layerInterface)
+~ jm_append_1__hO__xAllBinaryLayer(t_this, t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_LayerManager__m_insert_1__pO_1(ref t_jfirst_N71915, ref t_l_index, ref t_l_size, ref t_this, ref t_l_nextLayerInterface, ref t_l_layerInterface, ref t_jrv) ===
-{ (not t_jfirst_N71915):
+=== function jh_LayerManager__m_insert_1__pO_1(ref t_jfirst_N71930, ref t_l_index, ref t_l_size, ref t_this, ref t_l_nextLayerInterface, ref t_l_layerInterface, ref t_jrv) ===
+{ (not t_jfirst_N71930):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N71915 = false
+~ t_jfirst_N71930 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -161,22 +161,22 @@ VAR LayerManager__sinit = 0
     ~ return 0
 }
 { (jm_getZP_0(t_l_layerInterface) > jm_getZP_0(t_l_nextLayerInterface)):
-    ~ jm_appendAt_2__hOI(t_this, t_l_layerInterface, t_l_index)
+    ~ jm_appendAt_2__hOI__xAllBinaryLayer_int(t_this, t_l_layerInterface, t_l_index)
     { (jexc != 0):
         ~ return 0
     }
     ~ t_jrv = 0
     ~ return 2
 }
-~ return jh_LayerManager__m_insert_1__pO_1(t_jfirst_N71915, t_l_index, t_l_size, t_this, t_l_nextLayerInterface, t_l_layerInterface, t_jrv)
+~ return jh_LayerManager__m_insert_1__pO_1(t_jfirst_N71930, t_l_index, t_l_size, t_this, t_l_nextLayerInterface, t_l_layerInterface, t_jrv)
 === function LayerManager__m_append_1__pO(t_this, t_p_layerInterface) ===
 ~ temp t_l_layerInterface = 0
 ~ t_l_layerInterface = t_p_layerInterface
-~ jm_append_1__hO(LayerManager__uget_layerManagerLogging(t_this), t_l_layerInterface)
+~ jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(t_this), t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(LayerManager__uget_list(t_this), t_l_layerInterface)
+~ jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(t_this), t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -186,11 +186,11 @@ VAR LayerManager__sinit = 0
 ~ temp t_l_index = 0
 ~ t_l_layerInterface = t_p_layerInterface
 ~ t_l_index = t_p_index
-~ jm_appendAt_2__hOI(LayerManager__uget_layerManagerLogging(t_this), t_l_layerInterface, t_l_index)
+~ jm_appendAt_2__hOI__xAllBinaryLayer_int(LayerManager__uget_layerManagerLogging(t_this), t_l_layerInterface, t_l_index)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addAt_2__hIO(LayerManager__uget_list(t_this), t_l_index, t_l_layerInterface)
+~ jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(t_this), t_l_index, t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -199,11 +199,11 @@ VAR LayerManager__sinit = 0
 ~ temp t_l_layerInterface = 0
 ~ temp t_l_result = 0
 ~ t_l_layerInterface = t_p_layerInterface
-~ jm_remove_1__hO(LayerManager__uget_layerManagerLogging(t_this), t_l_layerInterface)
+~ jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(t_this), t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_result = jm_remove_1__hO(LayerManager__uget_list(t_this), t_l_layerInterface)
+~ t_l_result = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(t_this), t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -244,14 +244,14 @@ VAR LayerManager__sinit = 0
 ~ temp t_l_y = 0
 ~ temp t_l_comp = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N73086 = false
+~ temp t_jfirst_N73101 = false
 ~ t_l_g = t_p_g
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
 ~ t_l_comp = 0
 ~ t_l_index = jm_size_0(LayerManager__uget_list(t_this))
-~ t_jfirst_N73086 = true
-~ jh_LayerManager__m_paint_3__pOII_1(t_jfirst_N73086, t_l_index, t_this, t_l_comp, t_l_g)
+~ t_jfirst_N73101 = true
+~ jh_LayerManager__m_paint_3__pOII_1(t_jfirst_N73101, t_l_index, t_this, t_l_comp, t_l_g)
 { (jexc != 0):
     ~ return 0
 }
@@ -261,8 +261,8 @@ VAR LayerManager__sinit = 0
     ~ return (jm_isVisible_0(t_l_comp) != 0)
 }
 ~ return false
-=== function jh_LayerManager__m_paint_3__pOII_1(ref t_jfirst_N73086, ref t_l_index, ref t_this, ref t_l_comp, ref t_l_g) ===
-~ t_jfirst_N73086 = false
+=== function jh_LayerManager__m_paint_3__pOII_1(ref t_jfirst_N73101, ref t_l_index, ref t_this, ref t_l_comp, ref t_l_g) ===
+~ t_jfirst_N73101 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -271,10 +271,10 @@ VAR LayerManager__sinit = 0
     ~ return 0
 }
 { jh_LayerManager__m_paint_3__pOII_2(t_l_comp):
-    ~ jm_paint_1__hO(t_l_comp, t_l_g)
+    ~ jm_paint_1__hO__xGraphics(t_l_comp, t_l_g)
     { (jexc != 0):
         ~ return 0
     }
 }
-~ return jh_LayerManager__m_paint_3__pOII_1(t_jfirst_N73086, t_l_index, t_this, t_l_comp, t_l_g)
+~ return jh_LayerManager__m_paint_3__pOII_1(t_jfirst_N73101, t_l_index, t_this, t_l_comp, t_l_g)
 

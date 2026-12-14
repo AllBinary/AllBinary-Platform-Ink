@@ -80,11 +80,11 @@ VAR Globals__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ URLGLOBALS__s_init_1__hO(t_l_appUrlGlobals)
+~ URLGLOBALS__s_init_1__hO__xAppUrlGlobals(t_l_appUrlGlobals)
 { (jexc != 0):
     ~ return 0
 }
-~ WebappClassLoaderInfo__s_setLoader_1__hO(t_l_classLoader)
+~ WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(t_l_classLoader)
 { (jexc != 0):
     ~ return 0
 }

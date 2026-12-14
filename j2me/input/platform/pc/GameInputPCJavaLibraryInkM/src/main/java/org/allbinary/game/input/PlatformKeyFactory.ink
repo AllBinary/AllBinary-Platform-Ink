@@ -67,41 +67,41 @@ VAR PlatformKeyFactory__sv_instance = 0
 === function PlatformKeyFactory__m_isSubmission_1__pO(t_this, t_p_input) ===
 ~ temp t_l_input = 0
 ~ t_l_input = t_p_input
-~ return jm_isSubmission_1__hO(PCKeyFactory__s_getInstance_0(), t_l_input)
+~ return jm_isSubmission_1__hO__xInput(PCKeyFactory__s_getInstance_0(), t_l_input)
 ~ return 0
 === function PlatformKeyFactory__m_isDelete_1__pO(t_this, t_p_input) ===
 ~ temp t_l_input = 0
 ~ t_l_input = t_p_input
-~ return jm_isDelete_1__hO(PCKeyFactory__s_getInstance_0(), t_l_input)
+~ return jm_isDelete_1__hO__xInput(PCKeyFactory__s_getInstance_0(), t_l_input)
 ~ return 0
 === function PlatformKeyFactory__m_isBackSpace_1__pO(t_this, t_p_input) ===
 ~ temp t_l_input = 0
 ~ t_l_input = t_p_input
-~ return jm_isBackSpace_1__hO(PCKeyFactory__s_getInstance_0(), t_l_input)
+~ return jm_isBackSpace_1__hO__xInput(PCKeyFactory__s_getInstance_0(), t_l_input)
 ~ return 0
 === function PlatformKeyFactory__m_isUp_1__pO(t_this, t_p_input) ===
 ~ temp t_l_input = 0
 ~ t_l_input = t_p_input
-~ return jm_isUp_1__hO(PCKeyFactory__s_getInstance_0(), t_l_input)
+~ return jm_isUp_1__hO__xInput(PCKeyFactory__s_getInstance_0(), t_l_input)
 ~ return 0
 === function PlatformKeyFactory__m_isDown_1__pO(t_this, t_p_input) ===
 ~ temp t_l_input = 0
 ~ t_l_input = t_p_input
-~ return jm_isDown_1__hO(PCKeyFactory__s_getInstance_0(), t_l_input)
+~ return jm_isDown_1__hO__xInput(PCKeyFactory__s_getInstance_0(), t_l_input)
 ~ return 0
 === function PlatformKeyFactory__m_isEnter_1__pO(t_this, t_p_input) ===
 ~ temp t_l_input = 0
 ~ t_l_input = t_p_input
-~ return jm_isEnter_1__hO(PCKeyFactory__s_getInstance_0(), t_l_input)
+~ return jm_isEnter_1__hO__xInput(PCKeyFactory__s_getInstance_0(), t_l_input)
 ~ return 0
 === function PlatformKeyFactory__m_isLeft_1__pO(t_this, t_p_input) ===
 ~ temp t_l_input = 0
 ~ t_l_input = t_p_input
-~ return jm_isLeft_1__hO(PCKeyFactory__s_getInstance_0(), t_l_input)
+~ return jm_isLeft_1__hO__xInput(PCKeyFactory__s_getInstance_0(), t_l_input)
 ~ return 0
 === function PlatformKeyFactory__m_isRight_1__pO(t_this, t_p_input) ===
 ~ temp t_l_input = 0
 ~ t_l_input = t_p_input
-~ return jm_isRight_1__hO(PCKeyFactory__s_getInstance_0(), t_l_input)
+~ return jm_isRight_1__hO__xInput(PCKeyFactory__s_getInstance_0(), t_l_input)
 ~ return 0
 

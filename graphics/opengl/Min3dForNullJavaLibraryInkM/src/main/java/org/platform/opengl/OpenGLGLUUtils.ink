@@ -49,7 +49,7 @@ VAR OpenGLGLUUtils__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(t_this, t_p_gl, t_p_glVersion, t_p_target, t_p_level, t_p_generateMipMap, t_p_openGLESImage, t_p_border, t_p_flip) ===
+=== function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean(t_this, t_p_gl, t_p_glVersion, t_p_target, t_p_level, t_p_generateMipMap, t_p_openGLESImage, t_p_border, t_p_flip) ===
 ~ temp t_l_gl = 0
 ~ temp t_l_glVersion = 0
 ~ temp t_l_target = 0
@@ -71,7 +71,7 @@ VAR OpenGLGLUUtils__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(t_this, t_p_gl, t_p_glVersion, t_p_target, t_p_level, t_p_generateMipMap, t_p_bitmap, t_p_border, t_p_flip) ===
+=== function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean(t_this, t_p_gl, t_p_glVersion, t_p_target, t_p_level, t_p_generateMipMap, t_p_bitmap, t_p_border, t_p_flip) ===
 ~ temp t_l_gl = 0
 ~ temp t_l_glVersion = 0
 ~ temp t_l_target = 0

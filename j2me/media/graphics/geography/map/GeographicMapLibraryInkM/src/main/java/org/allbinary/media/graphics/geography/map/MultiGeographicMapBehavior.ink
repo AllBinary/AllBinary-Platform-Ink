@@ -66,7 +66,7 @@ VAR MultiGeographicMapBehavior__sinit = 0
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
-~ t_l_cellType = jm_getCellTypeAt_1__hO(jr_aget(t_l_geographicMapInterfaceArray, t_l_index), t_l_geographicMapCellPosition)
+~ t_l_cellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(jr_aget(t_l_geographicMapInterfaceArray, t_l_index), t_l_geographicMapCellPosition)
 { (jexc != 0):
     ~ return 0
 }

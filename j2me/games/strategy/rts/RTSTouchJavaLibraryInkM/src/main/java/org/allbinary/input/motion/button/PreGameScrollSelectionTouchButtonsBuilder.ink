@@ -106,15 +106,15 @@ VAR PreGameScrollSelectionTouchButtonsBuilder__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(t_l_list, t_l_LEFT)
+~ jm_add_1__hO__xTouchButton(t_l_list, t_l_LEFT)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(t_l_list, t_l_RIGHT)
+~ jm_add_1__hO__xTouchButton(t_l_list, t_l_RIGHT)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(t_l_list, t_l_START)
+~ jm_add_1__hO__xTouchButton(t_l_list, t_l_START)
 { (jexc != 0):
     ~ return 0
 }

@@ -185,7 +185,7 @@ VAR BasicGeographicMapCellPositionFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_visit_2__hOO(t_l_geographicMapCelPositionFactoryInitVisitorInterface, t_l_tiledLayer, t_l_cellPosition)
+~ jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(t_l_geographicMapCelPositionFactoryInitVisitorInterface, t_l_tiledLayer, t_l_cellPosition)
 { (jexc != 0):
     ~ return 0
 }

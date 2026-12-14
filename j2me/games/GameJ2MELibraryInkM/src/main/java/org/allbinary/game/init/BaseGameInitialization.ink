@@ -83,7 +83,7 @@ VAR BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION = 0
 ~ t_l_abeClientInformation = t_p_abeClientInformation
 ~ t_l_portion = t_p_portion
 { (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())) != 0):
-    ~ jm_init_1__hO(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), t_l_abeClientInformation)
+    ~ jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), t_l_abeClientInformation)
     { (jexc != 0):
         ~ return 0
     }
@@ -124,7 +124,7 @@ VAR BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_initKeyMapping_2__hOI(t_this, t_l_abeClientInformation, jm_getPortion_0(t_this))
+    ~ jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(t_this, t_l_abeClientInformation, jm_getPortion_0(t_this))
     { (jexc != 0):
         ~ return 0
     }

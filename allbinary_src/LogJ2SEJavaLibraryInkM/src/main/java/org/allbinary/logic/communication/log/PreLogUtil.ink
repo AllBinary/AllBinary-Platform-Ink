@@ -85,7 +85,7 @@ VAR PreLogUtil__sv_LOG_SUCCESS = 0
         ~ return 0
     }
 }
-~ t_l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), t_l_className, t_l_functionName, t_l_specialMessage, t_l_exception)
+~ t_l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), t_l_className, t_l_functionName, t_l_specialMessage, t_l_exception)
 { (jexc != 0):
     ~ return 0
 }
@@ -122,7 +122,7 @@ VAR PreLogUtil__sv_LOG_SUCCESS = 0
 ~ t_l_className = t_p_className
 ~ t_l_functionName = t_p_functionName
 ~ t_l_exception = t_p_exception
-~ t_l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), t_l_className, t_l_functionName, t_l_specialMessage, t_l_exception)
+~ t_l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), t_l_className, t_l_functionName, t_l_specialMessage, t_l_exception)
 { (jexc != 0):
     ~ return 0
 }

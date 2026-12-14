@@ -140,11 +140,11 @@ VAR MotionGestureRecognizer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCurrentPoint_1__hO(t_l_event, t_l_current)
+~ jm_setCurrentPoint_1__hO__xGPoint(t_l_event, t_l_current)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(t_this), t_l_event)
+~ jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(t_this), t_l_event)
 { (jexc != 0):
     ~ return 0
 }
@@ -166,11 +166,11 @@ VAR MotionGestureRecognizer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCurrentPoint_1__hO(t_l_event, t_l_current)
+~ jm_setCurrentPoint_1__hO__xGPoint(t_l_event, t_l_current)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(t_this), t_l_event)
+~ jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(t_this), t_l_event)
 { (jexc != 0):
     ~ return 0
 }
@@ -201,7 +201,7 @@ VAR MotionGestureRecognizer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setP2_1__hO(MotionGestureRecognizer__uget_line(t_this), t_l_current)
+~ jm_setP2_1__hO__xGPoint(MotionGestureRecognizer__uget_line(t_this), t_l_current)
 { (jexc != 0):
     ~ return 0
 }
@@ -273,7 +273,7 @@ VAR MotionGestureRecognizer__sinit = 0
 }
 ~ MotionGestureRecognizer__uset_previous(t_this, t_l_current)
 ~ MotionGestureRecognizer__uset_intermediate(t_this, t_l_current)
-~ t_l_event = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(t_this), t_l_newMotionGesture)
+~ t_l_event = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(t_this), t_l_newMotionGesture)
 { (jexc != 0):
     ~ return 0
 }
@@ -281,11 +281,11 @@ VAR MotionGestureRecognizer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCurrentPoint_1__hO(t_l_event, t_l_current)
+~ jm_setCurrentPoint_1__hO__xGPoint(t_l_event, t_l_current)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(t_this), t_l_event)
+~ jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(t_this), t_l_event)
 { (jexc != 0):
     ~ return 0
 }
@@ -317,11 +317,11 @@ VAR MotionGestureRecognizer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCurrentPoint_1__hO(t_l_event, t_l_current)
+~ jm_setCurrentPoint_1__hO__xGPoint(t_l_event, t_l_current)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_fireEvent_1__hO(MotionGestureRecognizer__uget_movedMotionGesturesHandler(t_this), t_l_event)
+~ jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_movedMotionGesturesHandler(t_this), t_l_event)
 { (jexc != 0):
     ~ return 0
 }
@@ -349,7 +349,7 @@ VAR MotionGestureRecognizer__sinit = 0
         ~ t_l_newMotionGesture = jgetf_SCROLL_DOWN(t_l_touchMotionGestureFactory)
     }
 }
-~ t_l_event = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(t_this), t_l_newMotionGesture)
+~ t_l_event = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(t_this), t_l_newMotionGesture)
 { (jexc != 0):
     ~ return 0
 }
@@ -357,11 +357,11 @@ VAR MotionGestureRecognizer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCurrentPoint_1__hO(t_l_event, t_l_current)
+~ jm_setCurrentPoint_1__hO__xGPoint(t_l_event, t_l_current)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_fireEvent_1__hO(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(t_this), t_l_event)
+~ jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(t_this), t_l_event)
 { (jexc != 0):
     ~ return 0
 }

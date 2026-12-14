@@ -57,7 +57,7 @@ VAR AllBinarySpriteRotationAnimationFactory__sinit = 0
 ~ AllBinarySpriteRotationAnimationFactory__clinit()
 ~ t_l_image = t_p_image
 ~ t_l_animationBehaviorFactory = t_p_animationBehaviorFactory
-~ return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(t_l_image, 0, 0, t_l_animationBehaviorFactory)
+~ return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(t_l_image, 0, 0, t_l_animationBehaviorFactory)
 ~ return 0
 === function AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(t_p_image, t_p_dx, t_p_dy, t_p_animationBehaviorFactory) ===
 ~ temp t_l_image = 0

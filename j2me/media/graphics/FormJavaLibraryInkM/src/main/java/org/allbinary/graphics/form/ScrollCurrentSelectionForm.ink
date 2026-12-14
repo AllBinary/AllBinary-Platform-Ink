@@ -85,7 +85,7 @@ VAR ScrollCurrentSelectionForm__sinit = 0
 ~ temp t_l_formTypeFactory = 0
 ~ t_l_rectangle = t_p_rectangle
 ~ t_l_formType = t_p_formType
-~ ScrollSelectionForm__m_init_2__hOO(t_this, t_l_rectangle, t_l_formType)
+~ ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(t_this, t_l_rectangle, t_l_formType)
 { (jexc != 0):
     ~ return 0
 }
@@ -156,7 +156,7 @@ VAR ScrollCurrentSelectionForm__sinit = 0
 ~ temp t_l_totalWidth = 0
 ~ temp t_l_item = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N75084 = false
+~ temp t_jfirst_N75104 = false
 ~ temp t_l_maxTitleHeight = 0
 ~ t_l_size = jm_size_0(t_this)
 { (jexc != 0):
@@ -165,8 +165,8 @@ VAR ScrollCurrentSelectionForm__sinit = 0
 ~ t_l_totalWidth = 0
 ~ t_l_item = 0
 ~ t_l_index = 0
-~ t_jfirst_N75084 = true
-~ jh_ScrollCurrentSelectionForm__m_processHorizontalForm_0_1(t_jfirst_N75084, t_l_index, t_l_size, t_this, t_l_item, t_l_totalWidth)
+~ t_jfirst_N75104 = true
+~ jh_ScrollCurrentSelectionForm__m_processHorizontalForm_0_1(t_jfirst_N75104, t_l_index, t_l_size, t_this, t_l_item, t_l_totalWidth)
 { (jexc != 0):
     ~ return 0
 }
@@ -185,11 +185,11 @@ VAR ScrollCurrentSelectionForm__sinit = 0
     }
 }
 ~ return 0
-=== function jh_ScrollCurrentSelectionForm__m_processHorizontalForm_0_1(ref t_jfirst_N75084, ref t_l_index, ref t_l_size, ref t_this, ref t_l_item, ref t_l_totalWidth) ===
-{ (not t_jfirst_N75084):
+=== function jh_ScrollCurrentSelectionForm__m_processHorizontalForm_0_1(ref t_jfirst_N75104, ref t_l_index, ref t_l_size, ref t_this, ref t_l_item, ref t_l_totalWidth) ===
+{ (not t_jfirst_N75104):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N75084 = false
+~ t_jfirst_N75104 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -201,13 +201,13 @@ VAR ScrollCurrentSelectionForm__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ScrollCurrentSelectionForm__m_processHorizontalForm_0_1(t_jfirst_N75084, t_l_index, t_l_size, t_this, t_l_item, t_l_totalWidth)
+~ return jh_ScrollCurrentSelectionForm__m_processHorizontalForm_0_1(t_jfirst_N75104, t_l_index, t_l_size, t_this, t_l_item, t_l_totalWidth)
 === function ScrollCurrentSelectionForm__m_processVerticalForm_0(t_this) ===
 ~ temp t_l_totalHeight = 0
 ~ temp t_l_size = 0
 ~ temp t_l_item2 = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N75641 = false
+~ temp t_jfirst_N75661 = false
 ~ temp t_l_maxTitleHeight = 0
 ~ t_l_totalHeight = 0
 ~ t_l_size = jm_size_0(t_this)
@@ -216,8 +216,8 @@ VAR ScrollCurrentSelectionForm__sinit = 0
 }
 ~ t_l_item2 = 0
 ~ t_l_index = 0
-~ t_jfirst_N75641 = true
-~ jh_ScrollCurrentSelectionForm__m_processVerticalForm_0_1(t_jfirst_N75641, t_l_index, t_l_size, t_this, t_l_item2, t_l_totalHeight)
+~ t_jfirst_N75661 = true
+~ jh_ScrollCurrentSelectionForm__m_processVerticalForm_0_1(t_jfirst_N75661, t_l_index, t_l_size, t_this, t_l_item2, t_l_totalHeight)
 { (jexc != 0):
     ~ return 0
 }
@@ -240,11 +240,11 @@ VAR ScrollCurrentSelectionForm__sinit = 0
     ~ ScrollCurrentSelectionForm__uset_dy(t_this, ScrollCurrentSelectionForm__uget_y(t_this))
 }
 ~ return 0
-=== function jh_ScrollCurrentSelectionForm__m_processVerticalForm_0_1(ref t_jfirst_N75641, ref t_l_index, ref t_l_size, ref t_this, ref t_l_item2, ref t_l_totalHeight) ===
-{ (not t_jfirst_N75641):
+=== function jh_ScrollCurrentSelectionForm__m_processVerticalForm_0_1(ref t_jfirst_N75661, ref t_l_index, ref t_l_size, ref t_this, ref t_l_item2, ref t_l_totalHeight) ===
+{ (not t_jfirst_N75661):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N75641 = false
+~ t_jfirst_N75661 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -262,7 +262,7 @@ VAR ScrollCurrentSelectionForm__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ScrollCurrentSelectionForm__m_processVerticalForm_0_1(t_jfirst_N75641, t_l_index, t_l_size, t_this, t_l_item2, t_l_totalHeight)
+~ return jh_ScrollCurrentSelectionForm__m_processVerticalForm_0_1(t_jfirst_N75661, t_l_index, t_l_size, t_this, t_l_item2, t_l_totalHeight)
 === function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(t_this, t_p_index, t_p_item, t_p_dx, t_p_dy) ===
 ~ temp t_l_index = 0
 ~ temp t_l_item = 0
@@ -272,7 +272,7 @@ VAR ScrollCurrentSelectionForm__sinit = 0
 ~ t_l_item = t_p_item
 ~ t_l_dx = t_p_dx
 ~ t_l_dy = t_p_dy
-~ return jm_getDiffX_1__hO(t_this, t_l_item)
+~ return jm_getDiffX_1__hO__xABCustomItem(t_this, t_l_item)
 ~ return 0
 === function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(t_this, t_p_index, t_p_item, t_p_dx, t_p_dy) ===
 ~ temp t_l_index = 0
@@ -294,7 +294,7 @@ VAR ScrollCurrentSelectionForm__sinit = 0
 ~ t_l_item = t_p_item
 ~ t_l_dx = t_p_dx
 ~ t_l_dy = t_p_dy
-~ return (jm_getDiffX_1__hO(t_this, t_l_item) + ScrollCurrentSelectionForm__uget_halfBorder(t_this))
+~ return (jm_getDiffX_1__hO__xABCustomItem(t_this, t_l_item) + ScrollCurrentSelectionForm__uget_halfBorder(t_this))
 ~ return 0
 === function ScrollCurrentSelectionForm__m_getDiffX_1__pO(t_this, t_p_item) ===
 ~ temp t_l_item = 0
@@ -324,12 +324,12 @@ VAR ScrollCurrentSelectionForm__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_ScrollCurrentSelectionForm__m_paint_1__pO_2(ref t_jfirst_N77097, ref t_l_index, ref t_l_size, ref t_this, ref t_l_item, ref t_l_graphics, ref t_l_deltaX, ref t_l_deltaY, ref t_l_delta, ref t_l_formTypeFactory) ===
+=== function jh_ScrollCurrentSelectionForm__m_paint_1__pO_2(ref t_jfirst_N77117, ref t_l_index, ref t_l_size, ref t_this, ref t_l_item, ref t_l_graphics, ref t_l_deltaX, ref t_l_deltaY, ref t_l_delta, ref t_l_formTypeFactory) ===
 ~ temp t_l_diffX = 0
-{ (not t_jfirst_N77097):
+{ (not t_jfirst_N77117):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N77097 = false
+~ t_jfirst_N77117 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -337,25 +337,25 @@ VAR ScrollCurrentSelectionForm__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_diffX = jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(t_this), t_l_index, t_l_item, ScrollCurrentSelectionForm__uget_dx(t_this), ScrollCurrentSelectionForm__uget_dy(t_this))
+~ t_l_diffX = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollCurrentSelectionForm__uget_preItemIndexDx(t_this), t_l_index, t_l_item, ScrollCurrentSelectionForm__uget_dx(t_this), ScrollCurrentSelectionForm__uget_dy(t_this))
 { (jexc != 0):
     ~ return 0
 }
 { (t_l_index == jm_getSelectedIndex_0(t_this)):
-    ~ t_l_delta = jm_paintItem_5__hOIOII(t_this, t_l_graphics, t_l_index, t_l_item, (t_l_deltaX + t_l_diffX), t_l_deltaY)
+    ~ t_l_delta = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(t_this, t_l_graphics, t_l_index, t_l_item, (t_l_deltaX + t_l_diffX), t_l_deltaY)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(t_this), t_l_graphics, t_l_index, (t_l_deltaX + t_l_diffX), t_l_deltaY)
+    ~ jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(t_this), t_l_graphics, t_l_index, (t_l_deltaX + t_l_diffX), t_l_deltaY)
     { (jexc != 0):
         ~ return 0
     }
 - else:
-    ~ t_l_delta = jm_paintUnselectedItem_5__hOIOII(t_this, t_l_graphics, t_l_index, t_l_item, (t_l_deltaX + t_l_diffX), t_l_deltaY)
+    ~ t_l_delta = jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(t_this, t_l_graphics, t_l_index, t_l_item, (t_l_deltaX + t_l_diffX), t_l_deltaY)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(t_this), t_l_graphics, t_l_index, (t_l_deltaX + t_l_diffX), t_l_deltaY)
+    ~ jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(t_this), t_l_graphics, t_l_index, (t_l_deltaX + t_l_diffX), t_l_deltaY)
     { (jexc != 0):
         ~ return 0
     }
@@ -376,7 +376,7 @@ VAR ScrollCurrentSelectionForm__sinit = 0
         }
     }
 }
-~ return jh_ScrollCurrentSelectionForm__m_paint_1__pO_2(t_jfirst_N77097, t_l_index, t_l_size, t_this, t_l_item, t_l_graphics, t_l_deltaX, t_l_deltaY, t_l_delta, t_l_formTypeFactory)
+~ return jh_ScrollCurrentSelectionForm__m_paint_1__pO_2(t_jfirst_N77117, t_l_index, t_l_size, t_this, t_l_item, t_l_graphics, t_l_deltaX, t_l_deltaY, t_l_delta, t_l_formTypeFactory)
 === function jh_ScrollCurrentSelectionForm__m_paint_1__pO_1(ref t_this, ref t_l_graphics) ===
 ~ temp t_l_delta = 0
 ~ temp t_l_deltaX = 0
@@ -385,7 +385,7 @@ VAR ScrollCurrentSelectionForm__sinit = 0
 ~ temp t_l_formTypeFactory = 0
 ~ temp t_l_item = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N77097 = false
+~ temp t_jfirst_N77117 = false
 ~ jm_process_0(ScrollCurrentSelectionForm__uget_processor(t_this))
 { (jexc != 0):
     ~ return 0
@@ -409,8 +409,8 @@ VAR ScrollCurrentSelectionForm__sinit = 0
 }
 ~ t_l_item = 0
 ~ t_l_index = 0
-~ t_jfirst_N77097 = true
-~ jh_ScrollCurrentSelectionForm__m_paint_1__pO_2(t_jfirst_N77097, t_l_index, t_l_size, t_this, t_l_item, t_l_graphics, t_l_deltaX, t_l_deltaY, t_l_delta, t_l_formTypeFactory)
+~ t_jfirst_N77117 = true
+~ jh_ScrollCurrentSelectionForm__m_paint_1__pO_2(t_jfirst_N77117, t_l_index, t_l_size, t_this, t_l_item, t_l_graphics, t_l_deltaX, t_l_deltaY, t_l_delta, t_l_formTypeFactory)
 { (jexc != 0):
     ~ return 0
 }

@@ -59,7 +59,7 @@ VAR TerrainEventCircularStaticPool__sv_instance = 0
 ~ return TerrainEventCircularStaticPool__sget_instance()
 ~ return 0
 === function TerrainEventCircularStaticPool__m_init_0(t_this) ===
-~ jm_initAllBinaryEventCircularPool_1__hO(TerrainEventCircularStaticPool__uget_EVENT_POOL(t_this), TerrainEventFactory__new_0())
+~ jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory(TerrainEventCircularStaticPool__uget_EVENT_POOL(t_this), TerrainEventFactory__new_0())
 { (jexc != 0):
     ~ return 0
 }
@@ -72,7 +72,7 @@ VAR TerrainEventCircularStaticPool__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setBasicTerrainInfoForCircularStaticPool_1__hO(t_l_trackingEvent, t_l_basicTerrainInfo)
+~ jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(t_l_trackingEvent, t_l_basicTerrainInfo)
 { (jexc != 0):
     ~ return 0
 }

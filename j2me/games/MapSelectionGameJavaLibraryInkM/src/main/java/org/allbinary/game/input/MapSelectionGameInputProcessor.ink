@@ -93,11 +93,6 @@ VAR MapSelectionGameInputProcessor__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_MapSelectionGameInputProcessor__m_onInput_1__pO_2(ref t_l_key) ===
-{ (t_l_key == Canvas__sget_LEFT()):
-    ~ return true
-}
-~ return (t_l_key == Canvas__sget_RIGHT())
 === function jh_MapSelectionGameInputProcessor__m_onInput_1__pO_4(ref t_l_key) ===
 { (t_l_key == Canvas__sget_LEFT()):
     ~ return true
@@ -108,27 +103,12 @@ VAR MapSelectionGameInputProcessor__sinit = 0
     ~ return true
 }
 ~ return (t_l_key == Canvas__sget_UP())
-=== function jh_MapSelectionGameInputProcessor__m_onInput_1__pO_6(ref t_l_key) ===
-{ (t_l_key == Canvas__sget_LEFT()):
-    ~ return true
-}
-~ return (t_l_key == Canvas__sget_RIGHT())
-=== function jh_MapSelectionGameInputProcessor__m_onInput_1__pO_8(ref t_l_key) ===
-{ (t_l_key == Canvas__sget_LEFT()):
-    ~ return true
-}
-~ return (t_l_key == Canvas__sget_RIGHT())
-=== function jh_MapSelectionGameInputProcessor__m_onInput_1__pO_7(ref t_l_key) ===
-{ jh_MapSelectionGameInputProcessor__m_onInput_1__pO_8(t_l_key):
-    ~ return true
-}
-~ return (t_l_key == Canvas__sget_UP())
-=== function jh_MapSelectionGameInputProcessor__m_onInput_1__pO_5(ref t_l_key) ===
-{ jh_MapSelectionGameInputProcessor__m_onInput_1__pO_7(t_l_key):
+=== function jh_MapSelectionGameInputProcessor__m_onInput_1__pO_2(ref t_l_key) ===
+{ jh_MapSelectionGameInputProcessor__m_onInput_1__pO_3(t_l_key):
     ~ return true
 }
 ~ return (t_l_key == Canvas__sget_DOWN())
-=== function jh_MapSelectionGameInputProcessor__m_onInput_1__pO_9(ref t_l_selectedIndex, ref t_this) ===
+=== function jh_MapSelectionGameInputProcessor__m_onInput_1__pO_5(ref t_l_selectedIndex, ref t_this) ===
 { (t_l_selectedIndex < MapSelectionGameInputProcessor__uget_lockedIndex(t_this)):
     ~ return true
 }
@@ -148,11 +128,11 @@ VAR MapSelectionGameInputProcessor__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_key = GameKeyEventUtil__s_getKey_1__hO(t_l_anyType)
+~ t_l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(t_l_anyType)
 { (jexc != 0):
     ~ return 0
 }
-{ jh_MapSelectionGameInputProcessor__m_onInput_1__pO_5(t_l_key):
+{ jh_MapSelectionGameInputProcessor__m_onInput_1__pO_2(t_l_key):
     { (jm_isTimeTNT_0(MapSelectionGameInputProcessor__uget_inputTimeHelper(t_this)) != 0):
         ~ jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
         { (jexc != 0):
@@ -170,13 +150,13 @@ VAR MapSelectionGameInputProcessor__sinit = 0
         { (jexc != 0):
             ~ return 0
         }
-        { jh_MapSelectionGameInputProcessor__m_onInput_1__pO_9(t_l_selectedIndex, t_this):
+        { jh_MapSelectionGameInputProcessor__m_onInput_1__pO_5(t_l_selectedIndex, t_this):
             { (jm_isRunning_0(MapSelectionGameInputProcessor__uget_abRunnable(t_this)) == 0):
                 ~ jm_setRunning_1__hZ(MapSelectionGameInputProcessor__uget_abRunnable(t_this), 1)
                 { (jexc != 0):
                     ~ return 0
                 }
-                ~ jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(t_this))
+                ~ jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(t_this))
                 { (jexc != 0):
                     ~ return 0
                 }
@@ -207,7 +187,7 @@ VAR MapSelectionGameInputProcessor__sinit = 0
 === function MapSelectionGameInputProcessor__m_getPlayerGameInput_0(t_this) ===
 ~ return MapSelectionGameInputProcessor__uget_playerGameInput(t_this)
 ~ return 0
-// jclass MapSelectionRunnable extends Processor
+// jclass MapSelectionRunnable extends ABRunnable
 // jfield MapSelectionRunnable jouter inputProcessor
 // jouter MapSelectionRunnable MapSelectionGameInputProcessor
 VAR MapSelectionRunnable__sinit = 0
@@ -216,35 +196,36 @@ VAR MapSelectionRunnable__sinit = 0
     ~ return 0
 }
 ~ MapSelectionRunnable__sinit = 1
-~ Processor__clinit()
+~ ABRunnable__clinit()
 ~ return 0
 === function MapSelectionRunnable__initFields(t_this) ===
 ~ return 0
-=== function MapSelectionGameInputProcessor__init_1(t_this, t_p_inputProcessor) ===
+=== function MapSelectionRunnable__init_2(t_this, t_p_jouter, t_p_inputProcessor) ===
 ~ temp t_l_inputProcessor = 0
+~ MapSelectionRunnable__uset_jouter(t_this, t_p_jouter)
 ~ t_l_inputProcessor = t_p_inputProcessor
-~ Processor__init_0(t_this)
+~ ABRunnable__init_0(t_this)
 { (jexc != 0):
     ~ return 0
 }
-~ MapSelectionGameInputProcessor__initFields(t_this)
-~ MapSelectionGameInputProcessor__uset_inputProcessor(t_this, t_l_inputProcessor)
+~ MapSelectionRunnable__initFields(t_this)
+~ MapSelectionRunnable__uset_inputProcessor(t_this, t_l_inputProcessor)
 ~ return 0
-=== function MapSelectionGameInputProcessor__new_1(t_p_inputProcessor) ===
+=== function MapSelectionRunnable__new_2(t_p_jouter, t_p_inputProcessor) ===
 ~ temp t_this = 0
-~ MapSelectionGameInputProcessor__clinit()
-~ t_this = jnew(jcid_MapSelectionGameInputProcessor, jsize_MapSelectionGameInputProcessor)
-~ MapSelectionGameInputProcessor__init_1(t_this, t_p_inputProcessor)
+~ MapSelectionRunnable__clinit()
+~ t_this = jnew(jcid_MapSelectionRunnable, jsize_MapSelectionRunnable)
+~ MapSelectionRunnable__init_2(t_this, t_p_jouter, t_p_inputProcessor)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_this
-=== function MapSelectionGameInputProcessor__m_run_0(t_this) ===
+=== function MapSelectionRunnable__m_run_0(t_this) ===
 ~ temp t_l_e = 0
 ~ temp t_l_logUtil = 0
 ~ temp t_l_commonStrings = 0
-~ jh_MapSelectionGameInputProcessor__m_run_0_1(t_this)
-{ jh_MapSelectionGameInputProcessor__m_run_0_2():
+~ jh_MapSelectionRunnable__m_run_0_1(t_this)
+{ jh_MapSelectionRunnable__m_run_0_2():
     ~ t_l_e = jexc
     ~ jexc = 0
     ~ jm_setRunning_1__hZ(t_this, 0)
@@ -268,7 +249,7 @@ VAR MapSelectionRunnable__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_MapSelectionGameInputProcessor__m_run_0_1(ref t_this) ===
+=== function jh_MapSelectionRunnable__m_run_0_1(ref t_this) ===
 ~ temp t_l_track = 0
 ~ temp t_l_wave = 0
 ~ jm_setRunning_1__hZ(t_this, 1)
@@ -279,23 +260,23 @@ VAR MapSelectionRunnable__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_track = (jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionGameInputProcessor__uget_inputProcessor(t_this)))) + 1)
+~ t_l_track = (jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionRunnable__uget_inputProcessor(t_this)))) + 1)
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_wave = jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionGameInputProcessor__uget_inputProcessor(t_this)), t_l_track)
+~ t_l_wave = jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionRunnable__uget_inputProcessor(t_this)), t_l_track)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(t_this)))), t_l_wave)
+~ jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(t_this)))), t_l_wave)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(t_this)), 0)
+~ jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(t_this)), 0)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionGameInputProcessor__uget_inputProcessor(t_this)))
+~ jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionRunnable__uget_inputProcessor(t_this)))
 { (jexc != 0):
     ~ return 0
 }
@@ -304,8 +285,8 @@ VAR MapSelectionRunnable__sinit = 0
     ~ return 0
 }
 ~ return 0
-~ return jh_MapSelectionGameInputProcessor__m_run_0_1(t_this)
-=== function jh_MapSelectionGameInputProcessor__m_run_0_2() ===
+~ return jh_MapSelectionRunnable__m_run_0_1(t_this)
+=== function jh_MapSelectionRunnable__m_run_0_2() ===
 { (jexc != 0):
     ~ return jr_catch(jcid_Exception)
 }

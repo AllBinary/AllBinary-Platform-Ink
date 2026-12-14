@@ -67,7 +67,7 @@ VAR PlayerComposite__sinit = 0
 === function PlayerComposite__m_addPlayerListener_1__pO(t_this, t_p_playerListener) ===
 ~ temp t_l_playerListener = 0
 ~ t_l_playerListener = t_p_playerListener
-~ jm_addPlayerListener_1__hO(PlayerComposite__uget_player(t_this), t_l_playerListener)
+~ jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(t_this), t_l_playerListener)
 { (jexc != 0):
     ~ return 0
 }
@@ -75,7 +75,7 @@ VAR PlayerComposite__sinit = 0
 === function PlayerComposite__m_removePlayerListener_1__pO(t_this, t_p_playerListener) ===
 ~ temp t_l_playerListener = 0
 ~ t_l_playerListener = t_p_playerListener
-~ jm_removePlayerListener_1__hO(PlayerComposite__uget_player(t_this), t_l_playerListener)
+~ jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(t_this), t_l_playerListener)
 { (jexc != 0):
     ~ return 0
 }

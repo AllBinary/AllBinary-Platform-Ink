@@ -45,7 +45,7 @@ VAR PathFindingNode__sinit = 0
 }
 ~ PathFindingNode__initFields(t_this)
 ~ PathFindingNode__uset_parent(t_this, t_l_parent)
-~ jm_setGeographicMapCellPositionP_1__hO(t_this, t_l_geographicMapCellPosition)
+~ jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(t_this, t_l_geographicMapCellPosition)
 { (jexc != 0):
     ~ return 0
 }

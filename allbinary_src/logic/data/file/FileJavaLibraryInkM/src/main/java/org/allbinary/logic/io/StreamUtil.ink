@@ -119,7 +119,7 @@ VAR StreamUtil__sv_instance = 0
 }
 ~ t_jsave_N69233 = jexc
 ~ jexc = 0
-~ jm_close_1__hO(t_this, t_l_outputStream)
+~ jm_close_1__hO__xByteArrayOutputStream(t_this, t_l_outputStream)
 { (jexc != 0):
     ~ return 0
 }

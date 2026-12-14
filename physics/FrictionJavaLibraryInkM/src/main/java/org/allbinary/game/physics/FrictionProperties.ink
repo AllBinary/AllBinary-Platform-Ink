@@ -46,7 +46,7 @@ VAR FrictionProperties__sinit = 0
 ~ temp t_l_nominator = 0
 ~ t_l_velocityProperties = t_p_velocityProperties
 ~ t_l_nominator = t_p_nominator
-~ jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), t_l_velocityProperties, t_l_nominator, FrictionData__s_getFrictionDenominator_0())
+~ jm_reduce_3__hOII__xVelocityProperties_int_int(DragVelocityBehavior__sget_instance(), t_l_velocityProperties, t_l_nominator, FrictionData__s_getFrictionDenominator_0())
 { (jexc != 0):
     ~ return 0
 }

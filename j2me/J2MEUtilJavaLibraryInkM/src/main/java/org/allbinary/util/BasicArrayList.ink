@@ -583,7 +583,7 @@ VAR BasicArrayList__sv_SIZE = 0
 === function BasicArrayList__m_contains_1__pO(t_this, t_p_anyType) ===
 ~ temp t_l_anyType = 0
 ~ t_l_anyType = t_p_anyType
-~ return jr_b((jm_indexOf_1__hO(t_this, t_l_anyType) >= 0))
+~ return jr_b((jm_indexOf_1__hO__xAny(t_this, t_l_anyType) >= 0))
 ~ return 0
 === function BasicArrayList__m_toArray_0(t_this) ===
 ~ return jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(t_this), BasicArrayList__uget_objectArray(t_this), BasicArrayList__uget_currentIndex(t_this))
@@ -641,7 +641,7 @@ VAR BasicArrayList__sv_SIZE = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(t_l_list, t_l_anyType)
+~ jm_add_1__hO__xAny(t_l_list, t_l_anyType)
 { (jexc != 0):
     ~ return 0
 }

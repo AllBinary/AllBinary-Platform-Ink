@@ -120,7 +120,7 @@ VAR ImageSwtRotationUtil__sv_instance = 0
 ~ t_l_newSwtImage = t_p_newSwtImage
 ~ t_l_gc = t_p_gc
 ~ t_l_totalAngle = t_p_totalAngle
-~ return jm_getRotatedImage2_4__hOOOI(t_this, t_l_originalSwtImage, t_l_newSwtImage, t_l_gc, t_l_totalAngle)
+~ return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(t_this, t_l_originalSwtImage, t_l_newSwtImage, t_l_gc, t_l_totalAngle)
 ~ return 0
 === function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(t_this, t_p_bufferedImage, t_p_newSwtImage, t_p_gc, t_p_totalAngle) ===
 ~ temp t_l_bufferedImage = 0
@@ -131,7 +131,7 @@ VAR ImageSwtRotationUtil__sv_instance = 0
 ~ t_l_newSwtImage = t_p_newSwtImage
 ~ t_l_gc = t_p_gc
 ~ t_l_totalAngle = t_p_totalAngle
-~ return jm_getRotatedImage2_4__hOOOI(t_this, t_l_bufferedImage, t_l_newSwtImage, t_l_gc, t_l_totalAngle)
+~ return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(t_this, t_l_bufferedImage, t_l_newSwtImage, t_l_gc, t_l_totalAngle)
 ~ return 0
 === function ImageSwtRotationUtil__m_getRotatedImages_3__pOII(t_this, t_p_bufferedImage, t_p_numberOfFrames, t_p_totalAngle) ===
 ~ temp t_l_bufferedImage = 0
@@ -141,7 +141,7 @@ VAR ImageSwtRotationUtil__sv_instance = 0
 ~ temp t_l_angle = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N76485 = false
+~ temp t_jfirst_N76648 = false
 ~ t_l_bufferedImage = t_p_bufferedImage
 ~ t_l_numberOfFrames = t_p_numberOfFrames
 ~ t_l_totalAngle = t_p_totalAngle
@@ -152,27 +152,27 @@ VAR ImageSwtRotationUtil__sv_instance = 0
 ~ t_l_angle = 0
 ~ t_l_size = jr_alen(t_l_bufferedImageArray)
 ~ t_l_index = 0
-~ t_jfirst_N76485 = true
-~ jh_ImageSwtRotationUtil__m_getRotatedImages_3__pOII_1(t_jfirst_N76485, t_l_index, t_l_size, t_l_totalAngle, t_l_angle, t_l_bufferedImageArray, t_this, t_l_bufferedImage)
+~ t_jfirst_N76648 = true
+~ jh_ImageSwtRotationUtil__m_getRotatedImages_3__pOII_1(t_jfirst_N76648, t_l_index, t_l_size, t_l_totalAngle, t_l_angle, t_l_bufferedImageArray, t_this, t_l_bufferedImage)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_l_bufferedImageArray
 ~ return 0
-=== function jh_ImageSwtRotationUtil__m_getRotatedImages_3__pOII_1(ref t_jfirst_N76485, ref t_l_index, ref t_l_size, ref t_l_totalAngle, ref t_l_angle, ref t_l_bufferedImageArray, ref t_this, ref t_l_bufferedImage) ===
-{ (not t_jfirst_N76485):
+=== function jh_ImageSwtRotationUtil__m_getRotatedImages_3__pOII_1(ref t_jfirst_N76648, ref t_l_index, ref t_l_size, ref t_l_totalAngle, ref t_l_angle, ref t_l_bufferedImageArray, ref t_this, ref t_l_bufferedImage) ===
+{ (not t_jfirst_N76648):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N76485 = false
+~ t_jfirst_N76648 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
 ~ t_l_angle = (jidiv(t_l_totalAngle, t_l_size) * t_l_index)
-~ jr_aset(t_l_bufferedImageArray, t_l_index, jm_getRotatedImage_2__hOI(t_this, t_l_bufferedImage, t_l_angle))
+~ jr_aset(t_l_bufferedImageArray, t_l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(t_this, t_l_bufferedImage, t_l_angle))
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageSwtRotationUtil__m_getRotatedImages_3__pOII_1(t_jfirst_N76485, t_l_index, t_l_size, t_l_totalAngle, t_l_angle, t_l_bufferedImageArray, t_this, t_l_bufferedImage)
+~ return jh_ImageSwtRotationUtil__m_getRotatedImages_3__pOII_1(t_jfirst_N76648, t_l_index, t_l_size, t_l_totalAngle, t_l_angle, t_l_bufferedImageArray, t_this, t_l_bufferedImage)
 === function ImageSwtRotationUtil__m_createSpriteImage_1__pA(t_this, t_p_bufferedImageArray) ===
 ~ temp t_l_bufferedImageArray = 0
 ~ temp t_l_columns = 0
@@ -186,7 +186,7 @@ VAR ImageSwtRotationUtil__sv_instance = 0
 ~ temp t_l_rowIndex = 0
 ~ temp t_l_nextBufferedImage = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N77475 = false
+~ temp t_jfirst_N77638 = false
 ~ t_l_bufferedImageArray = t_p_bufferedImageArray
 ~ t_l_columns = 9
 ~ t_l_rows = 0
@@ -226,8 +226,8 @@ VAR ImageSwtRotationUtil__sv_instance = 0
 ~ t_l_rowIndex = 0
 ~ t_l_nextBufferedImage = 0
 ~ t_l_index = 0
-~ t_jfirst_N77475 = true
-~ jh_ImageSwtRotationUtil__m_createSpriteImage_1__pA_1(t_jfirst_N77475, t_l_index, t_l_size, t_l_rowIndex, t_l_columnIndex, t_l_bufferedImageArray, t_l_nextBufferedImage, t_l_imageData, t_l_gc, t_l_bufferedImage)
+~ t_jfirst_N77638 = true
+~ jh_ImageSwtRotationUtil__m_createSpriteImage_1__pA_1(t_jfirst_N77638, t_l_index, t_l_size, t_l_rowIndex, t_l_columnIndex, t_l_bufferedImageArray, t_l_nextBufferedImage, t_l_imageData, t_l_gc, t_l_bufferedImage)
 { (jexc != 0):
     ~ return 0
 }
@@ -242,11 +242,11 @@ VAR ImageSwtRotationUtil__sv_instance = 0
     ~ return (jirem(t_l_index, 9) == 0)
 }
 ~ return false
-=== function jh_ImageSwtRotationUtil__m_createSpriteImage_1__pA_1(ref t_jfirst_N77475, ref t_l_index, ref t_l_size, ref t_l_rowIndex, ref t_l_columnIndex, ref t_l_bufferedImageArray, ref t_l_nextBufferedImage, ref t_l_imageData, ref t_l_gc, ref t_l_bufferedImage) ===
-{ (not t_jfirst_N77475):
+=== function jh_ImageSwtRotationUtil__m_createSpriteImage_1__pA_1(ref t_jfirst_N77638, ref t_l_index, ref t_l_size, ref t_l_rowIndex, ref t_l_columnIndex, ref t_l_bufferedImageArray, ref t_l_nextBufferedImage, ref t_l_imageData, ref t_l_gc, ref t_l_bufferedImage) ===
+{ (not t_jfirst_N77638):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N77475 = false
+~ t_jfirst_N77638 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -267,6 +267,6 @@ VAR ImageSwtRotationUtil__sv_instance = 0
     ~ return 0
 }
 ~ t_l_columnIndex = (t_l_columnIndex + 1)
-~ return jh_ImageSwtRotationUtil__m_createSpriteImage_1__pA_1(t_jfirst_N77475, t_l_index, t_l_size, t_l_rowIndex, t_l_columnIndex, t_l_bufferedImageArray, t_l_nextBufferedImage, t_l_imageData, t_l_gc, t_l_bufferedImage)
+~ return jh_ImageSwtRotationUtil__m_createSpriteImage_1__pA_1(t_jfirst_N77638, t_l_index, t_l_size, t_l_rowIndex, t_l_columnIndex, t_l_bufferedImageArray, t_l_nextBufferedImage, t_l_imageData, t_l_gc, t_l_bufferedImage)
 // jstr jls_d75bed807f918899 83,87,84,32,115,104,111,117,108,100,32,110,111,116,32,99,111,112,121,32,105,109,97,103,101,115,32,97,102,116,101,114,32,105,110,105,116,105,97,108,32,108,111,97,100,105,110,103,32,97,115,32,116,104,101,32,97,108,112,104,97,32,105,115,32,110,111,116,32,104,111,110,111,114,101,100
 

@@ -31,17 +31,12 @@ VAR Collision2DProcessor__sinit = 0
 ~ temp t_l_myLayer2 = 0
 ~ t_l_myLayer = t_p_myLayer
 ~ t_l_myLayer2 = t_p_myLayer2
-{ jh_Collision2DProcessor__m_isCollision_2__pOO_4(t_l_myLayer2, t_l_myLayer):
+{ jh_Collision2DProcessor__m_isCollision_2__pOO_1(t_l_myLayer2, t_l_myLayer):
     ~ return 0
 - else:
     ~ return 1
 }
 ~ return 0
-=== function jh_Collision2DProcessor__m_isCollision_2__pOO_1(ref t_l_myLayer2, ref t_l_myLayer) ===
-{ (jm_getXP_0(t_l_myLayer2) >= jm_getX2_0(t_l_myLayer)):
-    ~ return true
-}
-~ return (jm_getYP_0(t_l_myLayer2) >= jm_getY2_0(t_l_myLayer))
 === function jh_Collision2DProcessor__m_isCollision_2__pOO_3(ref t_l_myLayer2, ref t_l_myLayer) ===
 { (jm_getXP_0(t_l_myLayer2) >= jm_getX2_0(t_l_myLayer)):
     ~ return true
@@ -52,23 +47,8 @@ VAR Collision2DProcessor__sinit = 0
     ~ return true
 }
 ~ return (jm_getX2_0(t_l_myLayer2) <= jm_getXP_0(t_l_myLayer))
-=== function jh_Collision2DProcessor__m_isCollision_2__pOO_5(ref t_l_myLayer2, ref t_l_myLayer) ===
-{ (jm_getXP_0(t_l_myLayer2) >= jm_getX2_0(t_l_myLayer)):
-    ~ return true
-}
-~ return (jm_getYP_0(t_l_myLayer2) >= jm_getY2_0(t_l_myLayer))
-=== function jh_Collision2DProcessor__m_isCollision_2__pOO_7(ref t_l_myLayer2, ref t_l_myLayer) ===
-{ (jm_getXP_0(t_l_myLayer2) >= jm_getX2_0(t_l_myLayer)):
-    ~ return true
-}
-~ return (jm_getYP_0(t_l_myLayer2) >= jm_getY2_0(t_l_myLayer))
-=== function jh_Collision2DProcessor__m_isCollision_2__pOO_6(ref t_l_myLayer2, ref t_l_myLayer) ===
-{ jh_Collision2DProcessor__m_isCollision_2__pOO_7(t_l_myLayer2, t_l_myLayer):
-    ~ return true
-}
-~ return (jm_getX2_0(t_l_myLayer2) <= jm_getXP_0(t_l_myLayer))
-=== function jh_Collision2DProcessor__m_isCollision_2__pOO_4(ref t_l_myLayer2, ref t_l_myLayer) ===
-{ jh_Collision2DProcessor__m_isCollision_2__pOO_6(t_l_myLayer2, t_l_myLayer):
+=== function jh_Collision2DProcessor__m_isCollision_2__pOO_1(ref t_l_myLayer2, ref t_l_myLayer) ===
+{ jh_Collision2DProcessor__m_isCollision_2__pOO_2(t_l_myLayer2, t_l_myLayer):
     ~ return true
 }
 ~ return (jm_getY2_0(t_l_myLayer2) <= jm_getYP_0(t_l_myLayer))

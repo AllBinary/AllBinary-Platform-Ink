@@ -60,7 +60,7 @@ VAR BasicMenuInputProcessor__sinit = 0
 === function BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(t_this, t_p_motionGestureEvent) ===
 ~ temp t_l_motionGestureEvent = 0
 ~ t_l_motionGestureEvent = t_p_motionGestureEvent
-~ jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(t_this), t_l_motionGestureEvent)
+~ jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(t_this), t_l_motionGestureEvent)
 { (jexc != 0):
     ~ return 0
 }

@@ -111,7 +111,7 @@ VAR IndexedBasicArrayListCache__sinit = 0
 === function IndexedBasicArrayListCache__m_addObject_1__pO(t_this, t_p_anyType) ===
 ~ temp t_l_anyType = 0
 ~ t_l_anyType = t_p_anyType
-~ jm_add_1__hO(IndexedBasicArrayListCache__uget_list(t_this), t_l_anyType)
+~ jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(t_this), t_l_anyType)
 { (jexc != 0):
     ~ return 0
 }
@@ -119,7 +119,7 @@ VAR IndexedBasicArrayListCache__sinit = 0
 === function IndexedBasicArrayListCache__m_add_1__pO(t_this, t_p_cacheableInterface) ===
 ~ temp t_l_cacheableInterface = 0
 ~ t_l_cacheableInterface = t_p_cacheableInterface
-~ jm_add_1__hO(IndexedBasicArrayListCache__uget_list(t_this), t_l_cacheableInterface)
+~ jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(t_this), t_l_cacheableInterface)
 { (jexc != 0):
     ~ return 0
 }

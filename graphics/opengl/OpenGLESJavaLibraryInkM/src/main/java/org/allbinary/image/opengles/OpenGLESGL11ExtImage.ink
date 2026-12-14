@@ -110,7 +110,7 @@ VAR OpenGLESGL11ExtImage__sinit = 0
     ~ return 0
 }
 ~ t_l_gl11 = t_l_gl
-{ (OpenGLESImage__m_initTexture_1__hO(t_this, t_l_gl11) != 0):
+{ (OpenGLESImage__m_initTexture_1__hO__xGL11(t_this, t_l_gl11) != 0):
     ~ jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(t_this), t_l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, t_this, 0, 1)
     { (jexc != 0):
         ~ return 0

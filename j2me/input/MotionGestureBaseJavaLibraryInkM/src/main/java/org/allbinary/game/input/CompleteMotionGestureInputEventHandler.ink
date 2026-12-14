@@ -62,8 +62,8 @@ VAR CompleteMotionGestureInputEventHandler__sv_SINGLETON = 0
 === function CompleteMotionGestureInputEventHandler__m_addListener_1__pO(t_this, t_p_completeMotionGestureInputEventListener) ===
 ~ temp t_l_completeMotionGestureInputEventListener = 0
 ~ t_l_completeMotionGestureInputEventListener = t_p_completeMotionGestureInputEventListener
-{ (jm_contains_1__hO(CompleteMotionGestureInputEventHandler__uget_list(t_this), t_l_completeMotionGestureInputEventListener) == 0):
-    ~ jm_add_1__hO(CompleteMotionGestureInputEventHandler__uget_list(t_this), t_l_completeMotionGestureInputEventListener)
+{ (jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(t_this), t_l_completeMotionGestureInputEventListener) == 0):
+    ~ jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(t_this), t_l_completeMotionGestureInputEventListener)
     { (jexc != 0):
         ~ return 0
     }
@@ -82,11 +82,11 @@ VAR CompleteMotionGestureInputEventHandler__sv_SINGLETON = 0
 === function CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_remove_1__hO(CompleteMotionGestureInputEventHandler__uget_list(t_this), t_l_eventListenerInterface)
+~ jm_remove_1__hO__xEventListenerInterface(CompleteMotionGestureInputEventHandler__uget_list(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_removeListener_1__hO(t_this, t_l_eventListenerInterface)
+~ BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(t_this, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -102,7 +102,7 @@ VAR CompleteMotionGestureInputEventHandler__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_fireEvent_1__hO(t_this, t_l_eventObject)
+~ BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(t_this, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -113,7 +113,7 @@ VAR CompleteMotionGestureInputEventHandler__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_onCompleteMotionGestureInputEvent_1__hO(t_l_completeMotionGestureInputEventListener, t_l_eventObject)
+~ jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(t_l_completeMotionGestureInputEventListener, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -150,7 +150,7 @@ VAR CompleteMotionGestureInputEventHandler__sv_SINGLETON = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_completeMotionGestureInputEventListenerInterface = t_l_eventListenerInterface
-~ jm_onCompleteMotionGestureInputEvent_1__hO(t_l_completeMotionGestureInputEventListenerInterface, t_l_eventObject)
+~ jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(t_l_completeMotionGestureInputEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

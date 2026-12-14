@@ -79,7 +79,7 @@ VAR ThreadUtil__sv_instance = 0
 === function ThreadUtil__m_join_1__pO(t_this, t_p_thread) ===
 ~ temp t_l_thread = 0
 ~ t_l_thread = t_p_thread
-{ (jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), t_l_thread) != 0):
+{ (jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), t_l_thread) != 0):
     ~ jm_putF_3__hSOS(ThreadUtil__uget_logUtil(t_this), jr_str(jls_e6ea3b22ccb90065()), t_this, ThreadUtil__uget_JOIN(t_this))
     { (jexc != 0):
         ~ return 0

@@ -84,12 +84,12 @@ VAR Features__sv_SINGLETON = 0
 === function Features__m_addDefault_1__pO(t_this, t_p_gameFeature) ===
 ~ temp t_l_gameFeature = 0
 ~ t_l_gameFeature = t_p_gameFeature
-~ jm_add_1__hO(t_this, t_l_gameFeature)
+~ jm_add_1__hO__xFeature(t_this, t_l_gameFeature)
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_contains_1__hO(Features__uget_defaultList(t_this), t_l_gameFeature) == 0):
-    ~ jm_add_1__hO(Features__uget_defaultList(t_this), t_l_gameFeature)
+{ (jm_contains_1__hO__xFeature(Features__uget_defaultList(t_this), t_l_gameFeature) == 0):
+    ~ jm_add_1__hO__xFeature(Features__uget_defaultList(t_this), t_l_gameFeature)
     { (jexc != 0):
         ~ return 0
     }
@@ -98,16 +98,16 @@ VAR Features__sv_SINGLETON = 0
 === function Features__m_add_1__pO(t_this, t_p_gameFeature) ===
 ~ temp t_l_gameFeature = 0
 ~ t_l_gameFeature = t_p_gameFeature
-{ (jm_contains_1__hO(Features__uget_list(t_this), t_l_gameFeature) == 0):
+{ (jm_contains_1__hO__xFeature(Features__uget_list(t_this), t_l_gameFeature) == 0):
     ~ jm_putF_3__hSOS(Features__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(t_l_gameFeature))), t_this, jgetf_ADD(Features__uget_commonStrings(t_this)))
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(Features__uget_list(t_this), t_l_gameFeature)
+    ~ jm_add_1__hO__xFeature(Features__uget_list(t_this), t_l_gameFeature)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(t_l_gameFeature, jm_toString_0(t_l_gameFeature)))
+    ~ jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(t_l_gameFeature, jm_toString_0(t_l_gameFeature)))
     { (jexc != 0):
         ~ return 0
     }
@@ -120,11 +120,11 @@ VAR Features__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_remove_1__hO(t_this, t_l_gameFeature)
+~ jm_remove_1__hO__xFeature(t_this, t_l_gameFeature)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_remove_1__hO(Features__uget_defaultList(t_this), t_l_gameFeature)
+~ jm_remove_1__hO__xFeature(Features__uget_defaultList(t_this), t_l_gameFeature)
 { (jexc != 0):
     ~ return 0
 }
@@ -132,16 +132,16 @@ VAR Features__sv_SINGLETON = 0
 === function Features__m_remove_1__pO(t_this, t_p_gameFeature) ===
 ~ temp t_l_gameFeature = 0
 ~ t_l_gameFeature = t_p_gameFeature
-{ (jm_contains_1__hO(Features__uget_list(t_this), t_l_gameFeature) != 0):
+{ (jm_contains_1__hO__xFeature(Features__uget_list(t_this), t_l_gameFeature) != 0):
     ~ jm_putF_3__hSOS(Features__uget_logUtil(t_this), jgetf_START(Features__uget_commonStrings(t_this)), t_this, jgetf_REMOVE(Features__uget_commonStrings(t_this)))
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_remove_1__hO(Features__uget_list(t_this), t_l_gameFeature)
+    ~ jm_remove_1__hO__xFeature(Features__uget_list(t_this), t_l_gameFeature)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(t_l_gameFeature, jm_toString_0(t_l_gameFeature)))
+    ~ jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(t_l_gameFeature, jm_toString_0(t_l_gameFeature)))
     { (jexc != 0):
         ~ return 0
     }
@@ -261,23 +261,23 @@ VAR Features__sv_SINGLETON = 0
 === function Features__m_isDefault_1__pO(t_this, t_p_gameFeature) ===
 ~ temp t_l_gameFeature = 0
 ~ t_l_gameFeature = t_p_gameFeature
-~ return jm_contains_1__hO(Features__uget_defaultList(t_this), t_l_gameFeature)
+~ return jm_contains_1__hO__xFeature(Features__uget_defaultList(t_this), t_l_gameFeature)
 ~ return 0
 === function Features__m_isFeature_1__pO(t_this, t_p_gameFeature) ===
 ~ temp t_l_gameFeature = 0
 ~ t_l_gameFeature = t_p_gameFeature
-~ return jm_contains_1__hO(Features__uget_list(t_this), t_l_gameFeature)
+~ return jm_contains_1__hO__xFeature(Features__uget_list(t_this), t_l_gameFeature)
 ~ return 0
 === function Features__m_toggle_1__pO(t_this, t_p_gameFeature) ===
 ~ temp t_l_gameFeature = 0
 ~ t_l_gameFeature = t_p_gameFeature
-{ (jm_isFeature_1__hO(t_this, t_l_gameFeature) != 0):
-    ~ jm_remove_1__hO(t_this, t_l_gameFeature)
+{ (jm_isFeature_1__hO__xFeature(t_this, t_l_gameFeature) != 0):
+    ~ jm_remove_1__hO__xFeature(t_this, t_l_gameFeature)
     { (jexc != 0):
         ~ return 0
     }
 - else:
-    ~ jm_add_1__hO(t_this, t_l_gameFeature)
+    ~ jm_add_1__hO__xFeature(t_this, t_l_gameFeature)
     { (jexc != 0):
         ~ return 0
     }

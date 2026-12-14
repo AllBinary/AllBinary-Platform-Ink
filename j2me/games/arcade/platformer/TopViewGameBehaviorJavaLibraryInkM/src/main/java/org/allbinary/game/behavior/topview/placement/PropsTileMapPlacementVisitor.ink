@@ -58,7 +58,7 @@ VAR PropsTileMapPlacementVisitor__sinit = 0
 ~ temp t_l_size = 0
 ~ temp t_l_size2 = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N70340 = false
+~ temp t_jfirst_N70367 = false
 ~ t_l_lastMap = t_p_lastMap
 ~ t_l_mapData = t_p_mapData
 ~ t_l_layerIndex = 0
@@ -76,18 +76,18 @@ VAR PropsTileMapPlacementVisitor__sinit = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N70340 = true
-~ jh_PropsTileMapPlacementVisitor__m_visit_2__pOA_1(t_jfirst_N70340, t_l_index, t_l_size, t_l_size2, t_l_mapArray, t_this, t_l_mapData)
+~ t_jfirst_N70367 = true
+~ jh_PropsTileMapPlacementVisitor__m_visit_2__pOA_1(t_jfirst_N70367, t_l_index, t_l_size, t_l_size2, t_l_mapArray, t_this, t_l_mapData)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_PropsTileMapPlacementVisitor__m_visit_2__pOA_2(ref t_jfirst_N70348, ref t_l_index2, ref t_l_size2, ref t_l_mapArray, ref t_l_index, ref t_this, ref t_l_mapData) ===
+=== function jh_PropsTileMapPlacementVisitor__m_visit_2__pOA_2(ref t_jfirst_N70375, ref t_l_index2, ref t_l_size2, ref t_l_mapArray, ref t_l_index, ref t_this, ref t_l_mapData) ===
 ~ temp t_l_randomInt = 0
-{ (not t_jfirst_N70348):
+{ (not t_jfirst_N70375):
     ~ t_l_index2 = (t_l_index2 + 1)
 }
-~ t_jfirst_N70348 = false
+~ t_jfirst_N70375 = false
 { (not (t_l_index2 < t_l_size2)):
     ~ return 0
 }
@@ -189,24 +189,24 @@ VAR PropsTileMapPlacementVisitor__sinit = 0
         }
     }
 }
-~ return jh_PropsTileMapPlacementVisitor__m_visit_2__pOA_2(t_jfirst_N70348, t_l_index2, t_l_size2, t_l_mapArray, t_l_index, t_this, t_l_mapData)
-=== function jh_PropsTileMapPlacementVisitor__m_visit_2__pOA_1(ref t_jfirst_N70340, ref t_l_index, ref t_l_size, ref t_l_size2, ref t_l_mapArray, ref t_this, ref t_l_mapData) ===
+~ return jh_PropsTileMapPlacementVisitor__m_visit_2__pOA_2(t_jfirst_N70375, t_l_index2, t_l_size2, t_l_mapArray, t_l_index, t_this, t_l_mapData)
+=== function jh_PropsTileMapPlacementVisitor__m_visit_2__pOA_1(ref t_jfirst_N70367, ref t_l_index, ref t_l_size, ref t_l_size2, ref t_l_mapArray, ref t_this, ref t_l_mapData) ===
 ~ temp t_l_index2 = 0
-~ temp t_jfirst_N70348 = false
-{ (not t_jfirst_N70340):
+~ temp t_jfirst_N70375 = false
+{ (not t_jfirst_N70367):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N70340 = false
+~ t_jfirst_N70367 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
 ~ t_l_index2 = 0
-~ t_jfirst_N70348 = true
-~ jh_PropsTileMapPlacementVisitor__m_visit_2__pOA_2(t_jfirst_N70348, t_l_index2, t_l_size2, t_l_mapArray, t_l_index, t_this, t_l_mapData)
+~ t_jfirst_N70375 = true
+~ jh_PropsTileMapPlacementVisitor__m_visit_2__pOA_2(t_jfirst_N70375, t_l_index2, t_l_size2, t_l_mapArray, t_l_index, t_this, t_l_mapData)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PropsTileMapPlacementVisitor__m_visit_2__pOA_1(t_jfirst_N70340, t_l_index, t_l_size, t_l_size2, t_l_mapArray, t_this, t_l_mapData)
+~ return jh_PropsTileMapPlacementVisitor__m_visit_2__pOA_1(t_jfirst_N70367, t_l_index, t_l_size, t_l_size2, t_l_mapArray, t_this, t_l_mapData)
 === function PropsTileMapPlacementVisitor__m_visit2_4__pAAII(t_this, t_p_mapArray, t_p_mapData, t_p_index, t_p_index2) ===
 ~ temp t_l_mapArray = 0
 ~ temp t_l_mapData = 0
@@ -217,7 +217,7 @@ VAR PropsTileMapPlacementVisitor__sinit = 0
 ~ temp t_l_countY = 0
 ~ temp t_l_index3 = 0
 ~ temp t_l_index4 = 0
-~ temp t_jfirst_N71962 = false
+~ temp t_jfirst_N71989 = false
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ t_l_mapArray = t_p_mapArray
@@ -232,8 +232,8 @@ VAR PropsTileMapPlacementVisitor__sinit = 0
 ~ t_l_countY = 0
 ~ t_l_index3 = (t_l_index - 1)
 ~ t_l_index4 = (t_l_index2 - 1)
-~ t_jfirst_N71962 = true
-~ t_jk = jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_1(t_jfirst_N71962, t_l_index4, t_l_index3, t_jrv, t_l_mapArray, t_l_mapData, t_l_countX, t_l_countY, t_l_index, t_l_index2)
+~ t_jfirst_N71989 = true
+~ t_jk = jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_1(t_jfirst_N71989, t_l_index4, t_l_index3, t_jrv, t_l_mapArray, t_l_mapData, t_l_countX, t_l_countY, t_l_index, t_l_index2)
 { t_jk == 2:
     ~ return t_jrv
 }
@@ -251,11 +251,11 @@ VAR PropsTileMapPlacementVisitor__sinit = 0
     ~ return true
 }
 ~ return (jr_aget(jr_aget(t_l_mapData, t_l_index5), t_l_index6) != 0)
-=== function jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_4(ref t_jfirst_N72190, ref t_l_index6, ref t_l_index2, ref t_l_mapArray, ref t_l_index5, ref t_l_mapData, ref t_jrv) ===
-{ (not t_jfirst_N72190):
+=== function jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_4(ref t_jfirst_N72217, ref t_l_index6, ref t_l_index2, ref t_l_mapArray, ref t_l_index5, ref t_l_mapData, ref t_jrv) ===
+{ (not t_jfirst_N72217):
     ~ t_l_index6 = (t_l_index6 + 1)
 }
-~ t_jfirst_N72190 = false
+~ t_jfirst_N72217 = false
 { (not (t_l_index6 < (t_l_index2 - 1))):
     ~ return 0
 }
@@ -263,53 +263,48 @@ VAR PropsTileMapPlacementVisitor__sinit = 0
     ~ t_jrv = 0
     ~ return 2
 }
-~ return jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_4(t_jfirst_N72190, t_l_index6, t_l_index2, t_l_mapArray, t_l_index5, t_l_mapData, t_jrv)
-=== function jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_3(ref t_jfirst_N72182, ref t_l_index5, ref t_l_index, ref t_l_index4, ref t_l_index2, ref t_l_mapArray, ref t_l_mapData, ref t_jrv) ===
+~ return jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_4(t_jfirst_N72217, t_l_index6, t_l_index2, t_l_mapArray, t_l_index5, t_l_mapData, t_jrv)
+=== function jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_3(ref t_jfirst_N72209, ref t_l_index5, ref t_l_index, ref t_l_index4, ref t_l_index2, ref t_l_mapArray, ref t_l_mapData, ref t_jrv) ===
 ~ temp t_l_index6 = 0
-~ temp t_jfirst_N72190 = false
+~ temp t_jfirst_N72217 = false
 ~ temp t_jk = 0
-{ (not t_jfirst_N72182):
+{ (not t_jfirst_N72209):
     ~ t_l_index5 = (t_l_index5 + 1)
 }
-~ t_jfirst_N72182 = false
+~ t_jfirst_N72209 = false
 { (not (t_l_index5 < (t_l_index - 1))):
     ~ return 0
 }
 ~ t_l_index6 = (t_l_index4 + 1)
-~ t_jfirst_N72190 = true
-~ t_jk = jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_4(t_jfirst_N72190, t_l_index6, t_l_index2, t_l_mapArray, t_l_index5, t_l_mapData, t_jrv)
+~ t_jfirst_N72217 = true
+~ t_jk = jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_4(t_jfirst_N72217, t_l_index6, t_l_index2, t_l_mapArray, t_l_index5, t_l_mapData, t_jrv)
 { t_jk == 2:
     ~ return 2
 }
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_3(t_jfirst_N72182, t_l_index5, t_l_index, t_l_index4, t_l_index2, t_l_mapArray, t_l_mapData, t_jrv)
-=== function jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_6(ref t_l_x, ref t_l_y, ref t_l_mapData) ===
-{ ((t_l_x >= 0) and (t_l_y >= 0)):
-    ~ return (t_l_x < jr_alen(t_l_mapData))
-}
-~ return false
-=== function jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_8(ref t_l_x, ref t_l_y, ref t_l_mapData) ===
-{ ((t_l_x >= 0) and (t_l_y >= 0)):
-    ~ return (t_l_x < jr_alen(t_l_mapData))
-}
-~ return false
+~ return jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_3(t_jfirst_N72209, t_l_index5, t_l_index, t_l_index4, t_l_index2, t_l_mapArray, t_l_mapData, t_jrv)
 === function jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_7(ref t_l_x, ref t_l_y, ref t_l_mapData) ===
-{ jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_8(t_l_x, t_l_y, t_l_mapData):
+{ ((t_l_x >= 0) and (t_l_y >= 0)):
+    ~ return (t_l_x < jr_alen(t_l_mapData))
+}
+~ return false
+=== function jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_6(ref t_l_x, ref t_l_y, ref t_l_mapData) ===
+{ jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_7(t_l_x, t_l_y, t_l_mapData):
     ~ return (t_l_y < jr_alen(jr_aget(t_l_mapData, 0)))
 }
 ~ return false
-=== function jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_1(ref t_jfirst_N71962, ref t_l_index4, ref t_l_index3, ref t_jrv, ref t_l_mapArray, ref t_l_mapData, ref t_l_countX, ref t_l_countY, ref t_l_index, ref t_l_index2) ===
+=== function jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_1(ref t_jfirst_N71989, ref t_l_index4, ref t_l_index3, ref t_jrv, ref t_l_mapArray, ref t_l_mapData, ref t_l_countX, ref t_l_countY, ref t_l_index, ref t_l_index2) ===
 ~ temp t_l_index5 = 0
-~ temp t_jfirst_N72182 = false
+~ temp t_jfirst_N72209 = false
 ~ temp t_jk = 0
 ~ temp t_l_x = 0
 ~ temp t_l_y = 0
-{ (not t_jfirst_N71962):
+{ (not t_jfirst_N71989):
     ~ t_l_index4 = (t_l_index4 - 1)
 }
-~ t_jfirst_N71962 = false
+~ t_jfirst_N71989 = false
 { (not (t_l_index4 > 0)):
     ~ return 0
 }
@@ -321,8 +316,8 @@ VAR PropsTileMapPlacementVisitor__sinit = 0
 { jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_2(t_l_mapArray, t_l_index3, t_l_index4, t_l_mapData):
     { ((t_l_countX > 10) and (t_l_countY > 10)):
         ~ t_l_index5 = (t_l_index3 + 1)
-        ~ t_jfirst_N72182 = true
-        ~ t_jk = jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_3(t_jfirst_N72182, t_l_index5, t_l_index, t_l_index4, t_l_index2, t_l_mapArray, t_l_mapData, t_jrv)
+        ~ t_jfirst_N72209 = true
+        ~ t_jk = jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_3(t_jfirst_N72209, t_l_index5, t_l_index, t_l_index4, t_l_index2, t_l_mapArray, t_l_mapData, t_jrv)
         { t_jk == 2:
             ~ return 2
         }
@@ -331,7 +326,7 @@ VAR PropsTileMapPlacementVisitor__sinit = 0
         }
         ~ t_l_x = (t_l_index - jidiv(t_l_countX, 2))
         ~ t_l_y = (t_l_index2 - jidiv(t_l_countY, 2))
-        { jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_7(t_l_x, t_l_y, t_l_mapData):
+        { jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_6(t_l_x, t_l_y, t_l_mapData):
             ~ jdisc = 0
         }
     }
@@ -340,5 +335,5 @@ VAR PropsTileMapPlacementVisitor__sinit = 0
 }
 ~ t_l_countY = (t_l_countY + 1)
 ~ t_l_countX = (t_l_countX + 1)
-~ return jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_1(t_jfirst_N71962, t_l_index4, t_l_index3, t_jrv, t_l_mapArray, t_l_mapData, t_l_countX, t_l_countY, t_l_index, t_l_index2)
+~ return jh_PropsTileMapPlacementVisitor__m_visit2_4__pAAII_1(t_jfirst_N71989, t_l_index4, t_l_index3, t_jrv, t_l_mapArray, t_l_mapData, t_l_countX, t_l_countY, t_l_index, t_l_index2)
 

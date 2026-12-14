@@ -62,7 +62,7 @@ VAR TempExplosionWeaponLayer__sinit = 0
         ~ return 0
     }
 }
-~ SimpleWeaponLayer__m_processTick_1__hO(t_this, t_l_allBinaryLayerManager)
+~ SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(t_this, t_l_allBinaryLayerManager)
 { (jexc != 0):
     ~ return 0
 }

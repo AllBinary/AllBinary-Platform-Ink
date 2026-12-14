@@ -60,24 +60,24 @@ VAR CollidableVehicleBehavior__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(t_l_collidableInterfaceCompositeInterface), t_l_ownerLayer)
+~ t_l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(t_l_collidableInterfaceCompositeInterface), t_l_ownerLayer)
 { (jexc != 0):
     ~ return 0
 }
 { (t_l_collisionType == jgetf_PICKUP(t_l_collisionTypeFactory)):
     ~ t_l_collidableDestroyableDamageableLayer = t_l_ownerLayer
-    ~ jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(t_l_collidableDestroyableDamageableLayer), t_l_collidableInterfaceCompositeInterface)
+    ~ jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(t_l_collidableDestroyableDamageableLayer), t_l_collidableInterfaceCompositeInterface)
     { (jexc != 0):
         ~ return 0
     }
 - else:
     { (t_l_collisionType == jgetf_COLLISION(t_l_collisionTypeFactory)):
-        ~ CollidableDestroyableDamageableBehavior__m_collide_2__hOO(t_this, t_l_ownerLayer, t_l_collidableInterfaceCompositeInterface)
+        ~ CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(t_this, t_l_ownerLayer, t_l_collidableInterfaceCompositeInterface)
         { (jexc != 0):
             ~ return 0
         }
     - else:
-        ~ jm_collideVehicle_2__hOO(t_this, t_l_ownerLayer, t_l_collidableInterfaceCompositeInterface)
+        ~ jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(t_this, t_l_ownerLayer, t_l_collidableInterfaceCompositeInterface)
         { (jexc != 0):
             ~ return 0
         }
@@ -143,11 +143,11 @@ VAR CollidableVehicleBehavior__sinit = 0
         ~ return 0
     }
 }
-~ jm_collideFriction_1__hO(t_this, t_l_ownerVehicleLayerInterface)
+~ jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(t_this, t_l_ownerVehicleLayerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_collideFriction_1__hO(t_this, t_l_vehiclePropertiesCompositeInterface)
+~ jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(t_this, t_l_vehiclePropertiesCompositeInterface)
 { (jexc != 0):
     ~ return 0
 }

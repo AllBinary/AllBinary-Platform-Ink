@@ -54,7 +54,7 @@ VAR CollidableDestroyableDamageableBehavior__sinit = 0
 ~ t_l_ownerLayer = t_p_ownerLayer
 ~ t_l_collisionLayer = t_p_collisionLayer
 { (jr_aget(jm_getGroupInterface_0(t_l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(t_l_collisionLayer), 0)):
-    ~ return CollidableBaseBehavior__m_isCollision_2__hOO(t_this, t_l_ownerLayer, t_l_collisionLayer)
+    ~ return CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(t_this, t_l_ownerLayer, t_l_collisionLayer)
 }
 ~ return 0
 ~ return 0

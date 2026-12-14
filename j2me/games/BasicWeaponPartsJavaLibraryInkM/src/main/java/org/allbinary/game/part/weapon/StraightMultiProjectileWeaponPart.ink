@@ -89,7 +89,7 @@ VAR StraightMultiProjectileWeaponPart__sinit = 0
 ~ temp t_l_increment = 0
 ~ temp t_l_next = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N74354 = false
+~ temp t_jfirst_N74369 = false
 ~ t_l_allbinaryLayerManager = t_p_allbinaryLayerManager
 ~ t_l_angle = t_p_angle
 ~ t_l_otherAngle = t_p_otherAngle
@@ -120,17 +120,17 @@ VAR StraightMultiProjectileWeaponPart__sinit = 0
 ~ t_l_increment = jidiv(t_l_reducedWidth, (StraightMultiProjectileWeaponPart__uget_total(t_this) - 1))
 ~ t_l_next = (0 - t_l_halfWidth)
 ~ t_l_index = 0
-~ t_jfirst_N74354 = true
-~ jh_StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO_1(t_jfirst_N74354, t_l_index, t_this, t_l_next, t_l_angle, t_l_sine, t_l_beamX, t_l_cosine, t_l_beamY, t_l_sourceLayerInterface, t_l_x, t_l_y, t_l_otherAngle, t_l_weaponProperties, t_l_scoreableInterface, t_l_weaponLayer, t_l_allbinaryLayerManager, t_l_increment)
+~ t_jfirst_N74369 = true
+~ jh_StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO_1(t_jfirst_N74369, t_l_index, t_this, t_l_next, t_l_angle, t_l_sine, t_l_beamX, t_l_cosine, t_l_beamY, t_l_sourceLayerInterface, t_l_x, t_l_y, t_l_otherAngle, t_l_weaponProperties, t_l_scoreableInterface, t_l_weaponLayer, t_l_allbinaryLayerManager, t_l_increment)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO_1(ref t_jfirst_N74354, ref t_l_index, ref t_this, ref t_l_next, ref t_l_angle, ref t_l_sine, ref t_l_beamX, ref t_l_cosine, ref t_l_beamY, ref t_l_sourceLayerInterface, ref t_l_x, ref t_l_y, ref t_l_otherAngle, ref t_l_weaponProperties, ref t_l_scoreableInterface, ref t_l_weaponLayer, ref t_l_allbinaryLayerManager, ref t_l_increment) ===
-{ (not t_jfirst_N74354):
+=== function jh_StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO_1(ref t_jfirst_N74369, ref t_l_index, ref t_this, ref t_l_next, ref t_l_angle, ref t_l_sine, ref t_l_beamX, ref t_l_cosine, ref t_l_beamY, ref t_l_sourceLayerInterface, ref t_l_x, ref t_l_y, ref t_l_otherAngle, ref t_l_weaponProperties, ref t_l_scoreableInterface, ref t_l_weaponLayer, ref t_l_allbinaryLayerManager, ref t_l_increment) ===
+{ (not t_jfirst_N74369):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N74354 = false
+~ t_jfirst_N74369 = false
 { (not (t_l_index < StraightMultiProjectileWeaponPart__uget_total(t_this))):
     ~ return 0
 }
@@ -144,7 +144,7 @@ VAR StraightMultiProjectileWeaponPart__sinit = 0
     ~ return 0
 }
 ~ t_l_beamY = (0 - jldiv(t_l_cosine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(t_this))))
-~ t_l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(t_this), t_l_sourceLayerInterface, (t_l_x + t_l_beamX), (t_l_y + t_l_beamY), 0, t_l_angle, t_l_otherAngle, t_l_weaponProperties, t_l_scoreableInterface)
+~ t_l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(t_this), t_l_sourceLayerInterface, (t_l_x + t_l_beamX), (t_l_y + t_l_beamY), 0, t_l_angle, t_l_otherAngle, t_l_weaponProperties, t_l_scoreableInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -153,5 +153,5 @@ VAR StraightMultiProjectileWeaponPart__sinit = 0
     ~ return 0
 }
 ~ t_l_next = (t_l_next + t_l_increment)
-~ return jh_StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO_1(t_jfirst_N74354, t_l_index, t_this, t_l_next, t_l_angle, t_l_sine, t_l_beamX, t_l_cosine, t_l_beamY, t_l_sourceLayerInterface, t_l_x, t_l_y, t_l_otherAngle, t_l_weaponProperties, t_l_scoreableInterface, t_l_weaponLayer, t_l_allbinaryLayerManager, t_l_increment)
+~ return jh_StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO_1(t_jfirst_N74369, t_l_index, t_this, t_l_next, t_l_angle, t_l_sine, t_l_beamX, t_l_cosine, t_l_beamY, t_l_sourceLayerInterface, t_l_x, t_l_y, t_l_otherAngle, t_l_weaponProperties, t_l_scoreableInterface, t_l_weaponLayer, t_l_allbinaryLayerManager, t_l_increment)
 

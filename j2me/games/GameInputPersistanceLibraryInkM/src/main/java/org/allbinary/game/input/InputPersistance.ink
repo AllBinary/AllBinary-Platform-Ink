@@ -56,7 +56,7 @@ VAR InputPersistance__sinit = 0
 ~ temp t_l_abeClientInformation = 0
 ~ temp t_l_recordStore = 0
 ~ temp t_l_e = 0
-~ temp t_jsave_N72849 = 0
+~ temp t_jsave_N72892 = 0
 ~ t_l_abeClientInformation = t_p_abeClientInformation
 ~ t_l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
 ~ jh_InputPersistance__m_loadAll_1__pO_1(t_this, t_l_abeClientInformation, t_l_recordStore)
@@ -68,7 +68,7 @@ VAR InputPersistance__sinit = 0
         ~ return 0
     }
 }
-~ t_jsave_N72849 = jexc
+~ t_jsave_N72892 = jexc
 ~ jexc = 0
 { (t_l_recordStore != 0):
     ~ PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(t_this)), t_this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(t_this)))
@@ -81,7 +81,7 @@ VAR InputPersistance__sinit = 0
     }
 }
 { (jexc == 0):
-    ~ jexc = t_jsave_N72849
+    ~ jexc = t_jsave_N72892
 }
 { (jexc != 0):
     ~ return 0
@@ -172,7 +172,7 @@ VAR InputPersistance__sinit = 0
         }
     }
 }
-~ jm_put_2__hOO(t_l_hashtable, t_l_input, t_l_gameActionInput)
+~ jm_put_2__hOO__xInput_Input(t_l_hashtable, t_l_input, t_l_gameActionInput)
 { (jexc != 0):
     ~ return 0
 }
@@ -195,7 +195,7 @@ VAR InputPersistance__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_recordAsBytes = jm_getRecord_2__hOI(InputPersistance__uget_tsUtil(t_this), t_l_recordStore, t_l_id)
+~ t_l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(InputPersistance__uget_tsUtil(t_this), t_l_recordStore, t_l_id)
 { (jexc != 0):
     ~ return 0
 }
@@ -217,7 +217,7 @@ VAR InputPersistance__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(InputPersistance__uget_valueList(t_this), t_l_hashtable)
+    ~ jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(t_this), t_l_hashtable)
     { (jexc != 0):
         ~ return 0
     }
@@ -242,7 +242,7 @@ VAR InputPersistance__sinit = 0
 ~ temp t_l_recordAsBytes = 0
 ~ temp t_l_byteArrayInputStream = 0
 ~ temp t_l_inputStream = 0
-~ t_l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(t_this, t_l_abeClientInformation), 1)
+~ t_l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation), 1)
 { (jexc != 0):
     ~ return 0
 }
@@ -294,7 +294,7 @@ VAR InputPersistance__sinit = 0
 ~ temp t_l_hashtable = 0
 ~ temp t_l_recordStore = 0
 ~ temp t_l_e = 0
-~ temp t_jsave_N75367 = 0
+~ temp t_jsave_N75410 = 0
 ~ t_l_abeClientInformation = t_p_abeClientInformation
 ~ t_l_hashtable = t_p_hashtable
 ~ t_l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -307,7 +307,7 @@ VAR InputPersistance__sinit = 0
         ~ return 0
     }
 }
-~ t_jsave_N75367 = jexc
+~ t_jsave_N75410 = jexc
 ~ jexc = 0
 { (t_l_recordStore != 0):
     ~ PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(t_this)), t_this, jgetf_SAVE(InputPersistance__uget_commonStrings(t_this)))
@@ -320,19 +320,19 @@ VAR InputPersistance__sinit = 0
     }
 }
 { (jexc == 0):
-    ~ jexc = t_jsave_N75367
+    ~ jexc = t_jsave_N75410
 }
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_InputPersistance__m_save_2__pOO_3(ref t_jfirst_N76292, ref t_l_index2, ref t_l_list, ref t_l_smallIntegerSingletonFactory, ref t_l_gameActionInput, ref t_l_outputStream, ref t_l_commonSeps, ref t_l_input) ===
+=== function jh_InputPersistance__m_save_2__pOO_3(ref t_jfirst_N76335, ref t_l_index2, ref t_l_list, ref t_l_smallIntegerSingletonFactory, ref t_l_gameActionInput, ref t_l_outputStream, ref t_l_commonSeps, ref t_l_input) ===
 ~ temp t_l_gameActionInputIdAsString = 0
 ~ temp t_l_inputIdAsString = 0
-{ (not t_jfirst_N76292):
+{ (not t_jfirst_N76335):
     ~ t_l_index2 = (t_l_index2 + 1)
 }
-~ t_jfirst_N76292 = false
+~ t_jfirst_N76335 = false
 { (not (t_l_index2 < jm_size_0(t_l_list))):
     ~ return 0
 }
@@ -360,14 +360,14 @@ VAR InputPersistance__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_InputPersistance__m_save_2__pOO_3(t_jfirst_N76292, t_l_index2, t_l_list, t_l_smallIntegerSingletonFactory, t_l_gameActionInput, t_l_outputStream, t_l_commonSeps, t_l_input)
-=== function jh_InputPersistance__m_save_2__pOO_2(ref t_jfirst_N76155, ref t_l_index, ref t_l_size, ref t_l_inputObjectArray, ref t_l_gameActionInput, ref t_l_hashtable, ref t_l_list, ref t_l_smallIntegerSingletonFactory, ref t_l_outputStream, ref t_l_commonSeps, ref t_l_input) ===
+~ return jh_InputPersistance__m_save_2__pOO_3(t_jfirst_N76335, t_l_index2, t_l_list, t_l_smallIntegerSingletonFactory, t_l_gameActionInput, t_l_outputStream, t_l_commonSeps, t_l_input)
+=== function jh_InputPersistance__m_save_2__pOO_2(ref t_jfirst_N76198, ref t_l_index, ref t_l_size, ref t_l_inputObjectArray, ref t_l_gameActionInput, ref t_l_hashtable, ref t_l_list, ref t_l_smallIntegerSingletonFactory, ref t_l_outputStream, ref t_l_commonSeps, ref t_l_input) ===
 ~ temp t_l_index2 = 0
-~ temp t_jfirst_N76292 = false
-{ (not t_jfirst_N76155):
+~ temp t_jfirst_N76335 = false
+{ (not t_jfirst_N76198):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N76155 = false
+~ t_jfirst_N76198 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -375,17 +375,17 @@ VAR InputPersistance__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_list = jm_get_1__hO(t_l_hashtable, jr_aget(t_l_inputObjectArray, t_l_index))
+~ t_l_list = jm_get_1__hO__xAny(t_l_hashtable, jr_aget(t_l_inputObjectArray, t_l_index))
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index2 = 0
-~ t_jfirst_N76292 = true
-~ jh_InputPersistance__m_save_2__pOO_3(t_jfirst_N76292, t_l_index2, t_l_list, t_l_smallIntegerSingletonFactory, t_l_gameActionInput, t_l_outputStream, t_l_commonSeps, t_l_input)
+~ t_jfirst_N76335 = true
+~ jh_InputPersistance__m_save_2__pOO_3(t_jfirst_N76335, t_l_index2, t_l_list, t_l_smallIntegerSingletonFactory, t_l_gameActionInput, t_l_outputStream, t_l_commonSeps, t_l_input)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_InputPersistance__m_save_2__pOO_2(t_jfirst_N76155, t_l_index, t_l_size, t_l_inputObjectArray, t_l_gameActionInput, t_l_hashtable, t_l_list, t_l_smallIntegerSingletonFactory, t_l_outputStream, t_l_commonSeps, t_l_input)
+~ return jh_InputPersistance__m_save_2__pOO_2(t_jfirst_N76198, t_l_index, t_l_size, t_l_inputObjectArray, t_l_gameActionInput, t_l_hashtable, t_l_list, t_l_smallIntegerSingletonFactory, t_l_outputStream, t_l_commonSeps, t_l_input)
 === function jh_InputPersistance__m_save_2__pOO_1(ref t_this, ref t_l_hashtable, ref t_l_abeClientInformation, ref t_l_recordStore) ===
 ~ temp t_l_stringBuffer = 0
 ~ temp t_l_byteArrayOutputStream = 0
@@ -399,16 +399,16 @@ VAR InputPersistance__sinit = 0
 ~ temp t_l_inputObjectArray = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N76155 = false
+~ temp t_jfirst_N76198 = false
 ~ t_l_stringBuffer = StringMaker__new_0()
 { (jexc != 0):
     ~ return 0
 }
-~ PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(t_l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(t_this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_hashtable))), t_this, jgetf_SAVE(InputPersistance__uget_commonStrings(t_this)))
+~ PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(t_l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(t_this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), t_l_hashtable))), t_this, jgetf_SAVE(InputPersistance__uget_commonStrings(t_this)))
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(t_this, t_l_abeClientInformation), 1)
+~ t_l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation), 1)
 { (jexc != 0):
     ~ return 0
 }
@@ -432,14 +432,14 @@ VAR InputPersistance__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_inputObjectArray = jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(t_this), t_l_hashtable)
+~ t_l_inputObjectArray = jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(t_this), t_l_hashtable)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_size = jr_alen(t_l_inputObjectArray)
 ~ t_l_index = 0
-~ t_jfirst_N76155 = true
-~ jh_InputPersistance__m_save_2__pOO_2(t_jfirst_N76155, t_l_index, t_l_size, t_l_inputObjectArray, t_l_gameActionInput, t_l_hashtable, t_l_list, t_l_smallIntegerSingletonFactory, t_l_outputStream, t_l_commonSeps, t_l_input)
+~ t_jfirst_N76198 = true
+~ jh_InputPersistance__m_save_2__pOO_2(t_jfirst_N76198, t_l_index, t_l_size, t_l_inputObjectArray, t_l_gameActionInput, t_l_hashtable, t_l_list, t_l_smallIntegerSingletonFactory, t_l_outputStream, t_l_commonSeps, t_l_input)
 { (jexc != 0):
     ~ return 0
 }

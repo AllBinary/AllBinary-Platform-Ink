@@ -112,11 +112,11 @@ VAR UpgradeDowngradeTouchButtonsBuilder__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(t_l_list, t_l_UP)
+    ~ jm_add_1__hO__xTouchButton(t_l_list, t_l_UP)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(t_l_list, t_l_DOWN)
+    ~ jm_add_1__hO__xTouchButton(t_l_list, t_l_DOWN)
     { (jexc != 0):
         ~ return 0
     }

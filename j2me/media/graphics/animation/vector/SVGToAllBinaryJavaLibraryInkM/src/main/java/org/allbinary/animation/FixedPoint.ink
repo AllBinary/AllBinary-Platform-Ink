@@ -44,12 +44,12 @@ VAR FixedPoint__sv_instance = 0
 ~ FixedPoint__clinit()
 ~ return FixedPoint__sget_instance()
 ~ return 0
-=== function FixedPoint__m_toFixed_1__pD(t_this, t_p_val) ===
+=== function FixedPoint__m_toFixed_1__pD__xdouble(t_this, t_p_val) ===
 ~ temp t_l_val = 0
 ~ t_l_val = t_p_val
 ~ return jr_d2i((t_l_val * 65536.0))
 ~ return 0
-=== function FixedPoint__m_toFixed_1__pD(t_this, t_p_val) ===
+=== function FixedPoint__m_toFixed_1__pD__xfloat(t_this, t_p_val) ===
 ~ temp t_l_val = 0
 ~ t_l_val = t_p_val
 ~ return jr_d2i((t_l_val * 65536.0))

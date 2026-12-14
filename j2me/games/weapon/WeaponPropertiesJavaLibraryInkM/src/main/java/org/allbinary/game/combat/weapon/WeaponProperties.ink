@@ -132,7 +132,7 @@ VAR WeaponProperties__sv_RELOAD = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setSpeed_1__hO(t_this, BasicDecimal__new_1(t_l_speed))
+~ jm_setSpeed_1__hO__xBasicDecimal(t_this, BasicDecimal__new_1(t_l_speed))
 { (jexc != 0):
     ~ return 0
 }

@@ -61,7 +61,7 @@ VAR AnalogLocationInputFactory__sv_instance = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(AnalogLocationInputFactory__uget_list(t_this), t_l_analogLocationInput)
+    ~ jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(t_this), t_l_analogLocationInput)
     { (jexc != 0):
         ~ return 0
     }

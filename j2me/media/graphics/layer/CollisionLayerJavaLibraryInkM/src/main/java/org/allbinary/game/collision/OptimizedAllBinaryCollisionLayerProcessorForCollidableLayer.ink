@@ -52,7 +52,7 @@ VAR OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit = 0
 ~ temp t_l_collidableInterfaceCompositeInterface2 = 0
 ~ temp t_l_collidableBase2 = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N70569 = false
+~ temp t_jfirst_N70584 = false
 ~ t_l_allBinaryLayerManager = t_p_allBinaryLayerManager
 ~ t_l_layerInterface = t_p_layerInterface
 ~ t_l_startIndex = t_p_startIndex
@@ -61,7 +61,7 @@ VAR OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_isCollidable_1__hO(t_l_collidableBase, t_l_collidableInterfaceCompositeInterface) != 0):
+{ (jm_isCollidable_1__hO__xCollidableCompositeLayer(t_l_collidableBase, t_l_collidableInterfaceCompositeInterface) != 0):
     ~ t_l_layerManager = jm_getLayerManager_0(t_this)
     { (jexc != 0):
         ~ return 0
@@ -73,23 +73,23 @@ VAR OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit = 0
     ~ t_l_collidableInterfaceCompositeInterface2 = 0
     ~ t_l_collidableBase2 = 0
     ~ t_l_index = (t_l_startIndex + 1)
-    ~ t_jfirst_N70569 = true
-    ~ jh_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI_1(t_jfirst_N70569, t_l_index, t_l_size, t_l_layerManager, t_l_collidableInterfaceCompositeInterface2, t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface, t_l_collidableBase)
+    ~ t_jfirst_N70584 = true
+    ~ jh_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI_1(t_jfirst_N70584, t_l_index, t_l_size, t_l_layerManager, t_l_collidableInterfaceCompositeInterface2, t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface, t_l_collidableBase)
     { (jexc != 0):
         ~ return 0
     }
 }
 ~ return 0
 === function jh_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI_2(ref t_l_collidableBase2, ref t_l_collidableInterfaceCompositeInterface, ref t_l_collidableBase, ref t_l_collidableInterfaceCompositeInterface2) ===
-{ (jm_isCollidable_1__hO(t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface) != 0):
-    ~ return (jm_isCollision_2__hOO(t_l_collidableBase, t_l_collidableInterfaceCompositeInterface, t_l_collidableInterfaceCompositeInterface2) != 0)
+{ (jm_isCollidable_1__hO__xCollidableCompositeLayer(t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface) != 0):
+    ~ return (jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(t_l_collidableBase, t_l_collidableInterfaceCompositeInterface, t_l_collidableInterfaceCompositeInterface2) != 0)
 }
 ~ return false
-=== function jh_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI_1(ref t_jfirst_N70569, ref t_l_index, ref t_l_size, ref t_l_layerManager, ref t_l_collidableInterfaceCompositeInterface2, ref t_l_collidableBase2, ref t_l_collidableInterfaceCompositeInterface, ref t_l_collidableBase) ===
-{ (not t_jfirst_N70569):
+=== function jh_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI_1(ref t_jfirst_N70584, ref t_l_index, ref t_l_size, ref t_l_layerManager, ref t_l_collidableInterfaceCompositeInterface2, ref t_l_collidableBase2, ref t_l_collidableInterfaceCompositeInterface, ref t_l_collidableBase) ===
+{ (not t_jfirst_N70584):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N70569 = false
+~ t_jfirst_N70584 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -102,16 +102,16 @@ VAR OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit = 0
     ~ return 0
 }
 { jh_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI_2(t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface, t_l_collidableBase, t_l_collidableInterfaceCompositeInterface2):
-    ~ jm_collide_2__hOO(t_l_collidableBase, t_l_collidableInterfaceCompositeInterface, t_l_collidableInterfaceCompositeInterface2)
+    ~ jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(t_l_collidableBase, t_l_collidableInterfaceCompositeInterface, t_l_collidableInterfaceCompositeInterface2)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_collide_2__hOO(t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface2, t_l_collidableInterfaceCompositeInterface)
+    ~ jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface2, t_l_collidableInterfaceCompositeInterface)
     { (jexc != 0):
         ~ return 0
     }
 }
-~ return jh_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI_1(t_jfirst_N70569, t_l_index, t_l_size, t_l_layerManager, t_l_collidableInterfaceCompositeInterface2, t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface, t_l_collidableBase)
+~ return jh_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI_1(t_jfirst_N70584, t_l_index, t_l_size, t_l_layerManager, t_l_collidableInterfaceCompositeInterface2, t_l_collidableBase2, t_l_collidableInterfaceCompositeInterface, t_l_collidableBase)
 === function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(t_this, t_p_layerInterface) ===
 ~ temp t_l_layerInterface = 0
 ~ t_l_layerInterface = t_p_layerInterface

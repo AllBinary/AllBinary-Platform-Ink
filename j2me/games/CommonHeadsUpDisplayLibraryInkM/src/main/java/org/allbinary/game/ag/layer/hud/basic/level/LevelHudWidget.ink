@@ -95,7 +95,7 @@ VAR LevelHudWidget__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ BasicHud__m_updateMeasurement_1__hO(t_this, t_l_graphics)
+~ BasicHud__m_updateMeasurement_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

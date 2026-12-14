@@ -125,15 +125,15 @@ VAR AllBinaryMediaManager__sv_CREATE_PLAYER = 0
 ~ temp t_l_commonString = 0
 ~ AllBinaryMediaManager__clinit()
 ~ t_l_resource = t_p_resource
-{ (jm_startsWith_1__hS(t_l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) != 0):
-    ~ return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())))
+{ jh_AllBinaryMediaManager__s_createPlayer_1__pS_1(t_l_resource):
+    ~ return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())))
 - else:
     { (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0):
-        ~ t_jk = jh_AllBinaryMediaManager__s_createPlayer_1__pS_1(t_l_resource, t_jrv)
+        ~ t_jk = jh_AllBinaryMediaManager__s_createPlayer_1__pS_3(t_l_resource, t_jrv)
         { t_jk == 2:
             ~ return t_jrv
         }
-        { jh_AllBinaryMediaManager__s_createPlayer_1__pS_2():
+        { jh_AllBinaryMediaManager__s_createPlayer_1__pS_4():
             ~ t_l_e = jexc
             ~ jexc = 0
             ~ t_l_logUtil = LogUtil__s_getInstance_0()
@@ -158,7 +158,17 @@ VAR AllBinaryMediaManager__sv_CREATE_PLAYER = 0
     }
 }
 ~ return 0
-=== function jh_AllBinaryMediaManager__s_createPlayer_1__pS_1(ref t_l_resource, ref t_jrv) ===
+=== function jh_AllBinaryMediaManager__s_createPlayer_1__pS_2(ref t_l_resource) ===
+{ (t_l_resource != 0):
+    ~ return (Manager__sget_TONE_DEVICE_LOCATOR() != 0)
+}
+~ return false
+=== function jh_AllBinaryMediaManager__s_createPlayer_1__pS_1(ref t_l_resource) ===
+{ jh_AllBinaryMediaManager__s_createPlayer_1__pS_2(t_l_resource):
+    ~ return (jm_startsWith_1__hS(t_l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) != 0)
+}
+~ return false
+=== function jh_AllBinaryMediaManager__s_createPlayer_1__pS_3(ref t_l_resource, ref t_jrv) ===
 ~ temp t_l_inputStream = 0
 ~ temp t_l_bufferedInputStream = 0
 ~ t_l_inputStream = jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), t_l_resource)
@@ -172,8 +182,8 @@ VAR AllBinaryMediaManager__sv_CREATE_PLAYER = 0
 ~ t_jrv = PCClipWavPlayer__new_1(t_l_bufferedInputStream)
 ~ return 2
 ~ return 0
-~ return jh_AllBinaryMediaManager__s_createPlayer_1__pS_1(t_l_resource, t_jrv)
-=== function jh_AllBinaryMediaManager__s_createPlayer_1__pS_2() ===
+~ return jh_AllBinaryMediaManager__s_createPlayer_1__pS_3(t_l_resource, t_jrv)
+=== function jh_AllBinaryMediaManager__s_createPlayer_1__pS_4() ===
 { (jexc != 0):
     ~ return jr_catch(jcid_Exception)
 }

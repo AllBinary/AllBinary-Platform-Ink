@@ -60,7 +60,7 @@ VAR SequenceAI__sv_SEQUENCE_AI = 0
 === function SequenceAI__m_processAI_1__pO(t_this, t_p_allBinaryLayerManager) ===
 ~ temp t_l_allBinaryLayerManager = 0
 ~ t_l_allBinaryLayerManager = t_p_allBinaryLayerManager
-~ jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(t_this), SequenceAI__uget_index(t_this)), t_l_allBinaryLayerManager)
+~ jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(t_this), SequenceAI__uget_index(t_this)), t_l_allBinaryLayerManager)
 { (jexc != 0):
     ~ return 0
 }

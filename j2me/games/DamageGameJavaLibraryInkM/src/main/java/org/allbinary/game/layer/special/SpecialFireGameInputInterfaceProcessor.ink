@@ -48,7 +48,7 @@ VAR SpecialFireGameInputInterfaceProcessor__sinit = 0
 ~ temp t_l_gameKeyEvent = 0
 ~ t_l_allbinaryLayerManager = t_p_allbinaryLayerManager
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
-~ jm_fire_2__hOO(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(t_this), t_l_allbinaryLayerManager, t_l_gameKeyEvent)
+~ jm_fire_2__hOO__xAllBinaryLayerManager_GameKeyEvent(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(t_this), t_l_allbinaryLayerManager, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }

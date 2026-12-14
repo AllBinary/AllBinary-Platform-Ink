@@ -79,7 +79,7 @@ VAR ImageRotationUtil__sv_instance = 0
 ~ t_l_originalImage2 = t_l_originalImage
 { (jm_isFeature_1__hU(ImageRotationUtil__uget_features(t_this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0):
     { (jm_getType_0(t_l_image) >= OpenGLESImage__sget_TYPE()):
-        ~ t_l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(t_l_image)
+        ~ t_l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(t_l_image)
         { (jexc != 0):
             ~ return 0
         }
@@ -108,7 +108,7 @@ VAR ImageRotationUtil__sv_instance = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(t_this), t_l_originalSwtImage, t_l_copySwtImage, t_l_gc, t_l_totalAngle)
+    ~ jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(t_this), t_l_originalSwtImage, t_l_copySwtImage, t_l_gc, t_l_totalAngle)
     { (jexc != 0):
         ~ return 0
     }

@@ -80,8 +80,8 @@ VAR PlayerQueue__sv_TOTAL = 0
 }
 ~ return 0
 === function jh_PlayerQueue__m_add_1__pO_1(ref t_this, ref t_l_sound) ===
-{ (jm_contains_1__hO(PlayerQueue__uget_list(t_this), t_l_sound) == 0):
-    ~ jm_add_1__hO(PlayerQueue__uget_list(t_this), t_l_sound)
+{ (jm_contains_1__hO__xSound(PlayerQueue__uget_list(t_this), t_l_sound) == 0):
+    ~ jm_add_1__hO__xSound(PlayerQueue__uget_list(t_this), t_l_sound)
     { (jexc != 0):
         ~ return 0
     }

@@ -202,7 +202,7 @@ VAR Waypoint2SelectedLogHelper__sv_instanceC = 0
 ~ return 0
 === function jh_Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ_1(ref t_l_waypointBehaviorBase, ref t_l_layerInterface, ref t_l_anotherTargetDistance) ===
 { (jm_isWaypointListEmptyOrOnlyTargets_0(t_l_waypointBehaviorBase) != 0):
-    ~ return (jm_isInSensorRange_2__hOI(t_l_waypointBehaviorBase, t_l_layerInterface, t_l_anotherTargetDistance) != 0)
+    ~ return (jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int(t_l_waypointBehaviorBase, t_l_layerInterface, t_l_anotherTargetDistance) != 0)
 }
 ~ return false
 === function Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI(t_this, t_p_associatedAdvancedRTSGameLayer, t_p_waypointBehaviorBase, t_p_layerInterface, t_p_anotherTargetDistance) ===
@@ -521,7 +521,7 @@ VAR Waypoint2SelectedLogHelper__sv_instanceC = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(t_this), t_l_geographicMapCellPosition))
+~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(Waypoint2SelectedLogHelper__uget_stringUtil(t_this), t_l_geographicMapCellPosition))
 { (jexc != 0):
     ~ return 0
 }
@@ -721,7 +721,7 @@ VAR Waypoint2SelectedLogHelper__sv_instanceC = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(t_this), t_l_list))
+~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xBasicArrayList(Waypoint2SelectedLogHelper__uget_stringUtil(t_this), t_l_list))
 { (jexc != 0):
     ~ return 0
 }

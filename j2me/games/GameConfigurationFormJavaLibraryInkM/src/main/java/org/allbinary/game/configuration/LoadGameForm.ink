@@ -52,7 +52,7 @@ VAR LoadGameForm__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_initCommands_1__hO(t_this, t_l_commandListener)
+~ jm_initCommands_1__hO__xCommandListener(t_this, t_l_commandListener)
 { (jexc != 0):
     ~ return 0
 }
@@ -90,7 +90,7 @@ VAR LoadGameForm__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCommandListener_1__hO(t_this, t_l_cmdListener)
+~ jm_setCommandListener_1__hO__xCommandListener(t_this, t_l_cmdListener)
 { (jexc != 0):
     ~ return 0
 }
@@ -106,7 +106,7 @@ VAR LoadGameForm__sinit = 0
     ~ return 0
 }
 { (jm_size_0(t_l_list) > 0):
-    ~ jm_add_3__hOSI(t_this, t_l_list, jr_str(jls_7f56c56c29be0eb9()), Choice__sget_EXCLUSIVE())
+    ~ jm_add_3__hOSI__xBasicArrayList_String_int(t_this, t_l_list, jr_str(jls_7f56c56c29be0eb9()), Choice__sget_EXCLUSIVE())
     { (jexc != 0):
         ~ return 0
     }
@@ -131,7 +131,7 @@ VAR LoadGameForm__sinit = 0
 ~ t_l_list = t_p_list
 ~ t_l_name = t_p_name
 ~ t_l_option = t_p_option
-~ t_l_choiceGroup = jm_getChoiceGroup_3__hOSI(t_this, t_l_list, t_l_name, t_l_option)
+~ t_l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(t_this, t_l_list, t_l_name, t_l_option)
 { (jexc != 0):
     ~ return 0
 }
@@ -155,7 +155,7 @@ VAR LoadGameForm__sinit = 0
 ~ temp t_l_choiceGroup = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N80747 = false
+~ temp t_jfirst_N81226 = false
 ~ t_l_list = t_p_list
 ~ t_l_name = t_p_name
 ~ t_l_option = t_p_option
@@ -170,19 +170,19 @@ VAR LoadGameForm__sinit = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N80747 = true
-~ jh_LoadGameForm__m_getChoiceGroup_3__pOSI_1(t_jfirst_N80747, t_l_index, t_l_size, t_l_list, t_this, t_l_ADDING_CHOICE, t_l_METHOD_NAME, t_l_choiceGroup)
+~ t_jfirst_N81226 = true
+~ jh_LoadGameForm__m_getChoiceGroup_3__pOSI_1(t_jfirst_N81226, t_l_index, t_l_size, t_l_list, t_this, t_l_ADDING_CHOICE, t_l_METHOD_NAME, t_l_choiceGroup)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_l_choiceGroup
 ~ return 0
-=== function jh_LoadGameForm__m_getChoiceGroup_3__pOSI_1(ref t_jfirst_N80747, ref t_l_index, ref t_l_size, ref t_l_list, ref t_this, ref t_l_ADDING_CHOICE, ref t_l_METHOD_NAME, ref t_l_choiceGroup) ===
+=== function jh_LoadGameForm__m_getChoiceGroup_3__pOSI_1(ref t_jfirst_N81226, ref t_l_index, ref t_l_size, ref t_l_list, ref t_this, ref t_l_ADDING_CHOICE, ref t_l_METHOD_NAME, ref t_l_choiceGroup) ===
 ~ temp t_l_anyType = 0
-{ (not t_jfirst_N80747):
+{ (not t_jfirst_N81226):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N80747 = false
+~ t_jfirst_N81226 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -198,7 +198,7 @@ VAR LoadGameForm__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_LoadGameForm__m_getChoiceGroup_3__pOSI_1(t_jfirst_N80747, t_l_index, t_l_size, t_l_list, t_this, t_l_ADDING_CHOICE, t_l_METHOD_NAME, t_l_choiceGroup)
+~ return jh_LoadGameForm__m_getChoiceGroup_3__pOSI_1(t_jfirst_N81226, t_l_index, t_l_size, t_l_list, t_this, t_l_ADDING_CHOICE, t_l_METHOD_NAME, t_l_choiceGroup)
 === function LoadGameForm__m_getSelectedId_0(t_this) ===
 ~ temp t_l_choiceGroup = 0
 { (LoadGameForm__uget_areChoices(t_this) != 0):

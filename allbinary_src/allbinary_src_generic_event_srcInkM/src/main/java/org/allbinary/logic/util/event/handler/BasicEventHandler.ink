@@ -94,7 +94,7 @@ VAR BasicEventHandler__sv_PERFORMANCE_MESSAGE = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_eventListenerInterface))
+~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xEventListenerInterface(StringUtil__s_getInstance_0(), t_l_eventListenerInterface))
 { (jexc != 0):
     ~ return 0
 }
@@ -138,8 +138,8 @@ VAR BasicEventHandler__sv_PERFORMANCE_MESSAGE = 0
 === function BasicEventHandler__m_addListenerSingleThreaded_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-{ (jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface) == 0):
-    ~ jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
+{ (jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface) == 0):
+    ~ jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -148,8 +148,8 @@ VAR BasicEventHandler__sv_PERFORMANCE_MESSAGE = 0
 === function BasicEventHandler__m_addListenerInterface_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-{ (jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface) == 0):
-    ~ jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
+{ (jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface) == 0):
+    ~ jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -158,7 +158,7 @@ VAR BasicEventHandler__sv_PERFORMANCE_MESSAGE = 0
 === function BasicEventHandler__m_removeListenerSingleThreaded_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
+~ jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -166,7 +166,7 @@ VAR BasicEventHandler__sv_PERFORMANCE_MESSAGE = 0
 === function BasicEventHandler__m_removeListener_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
+~ jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -188,7 +188,7 @@ VAR BasicEventHandler__sv_PERFORMANCE_MESSAGE = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_process_2__hOO(t_this, t_l_eventObject, t_l_eventListenerInterface)
+~ jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(t_this, t_l_eventObject, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -228,7 +228,7 @@ VAR BasicEventHandler__sv_PERFORMANCE_MESSAGE = 0
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_onEvent_1__hO(t_l_eventListenerInterface, t_l_eventObject)
+~ jm_onEvent_1__hO__xAllBinaryEventObject(t_l_eventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

@@ -66,29 +66,29 @@ VAR LayerInterfaceFactoryImageItem__sinit = 0
 ~ temp t_l_x = 0
 ~ temp t_l_y = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N75991 = false
+~ temp t_jfirst_N76026 = false
 ~ t_l_graphics = t_p_graphics
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ ABCustomImageItem__m_paintXY_3__hOII(t_this, t_l_graphics, t_l_x, t_l_y)
+~ ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(t_this, t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(t_this))
-~ t_jfirst_N75991 = true
-~ jh_LayerInterfaceFactoryImageItem__m_paintXY_3__pOII_1(t_jfirst_N75991, t_l_index, t_this, t_l_graphics, t_l_x, t_l_y)
+~ t_jfirst_N76026 = true
+~ jh_LayerInterfaceFactoryImageItem__m_paintXY_3__pOII_1(t_jfirst_N76026, t_l_index, t_this, t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_LayerInterfaceFactoryImageItem__m_paintXY_3__pOII_1(ref t_jfirst_N75991, ref t_l_index, ref t_this, ref t_l_graphics, ref t_l_x, ref t_l_y) ===
-~ t_jfirst_N75991 = false
+=== function jh_LayerInterfaceFactoryImageItem__m_paintXY_3__pOII_1(ref t_jfirst_N76026, ref t_l_index, ref t_this, ref t_l_graphics, ref t_l_x, ref t_l_y) ===
+~ t_jfirst_N76026 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y)
+~ jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_LayerInterfaceFactoryImageItem__m_paintXY_3__pOII_1(t_jfirst_N75991, t_l_index, t_this, t_l_graphics, t_l_x, t_l_y)
+~ return jh_LayerInterfaceFactoryImageItem__m_paintXY_3__pOII_1(t_jfirst_N76026, t_l_index, t_this, t_l_graphics, t_l_x, t_l_y)
 

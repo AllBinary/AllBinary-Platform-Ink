@@ -102,7 +102,7 @@ VAR BuildingRTSFormInput__sinit = 0
 ~ temp t_l_geographicMapCompositeInterface = 0
 ~ temp t_l_geographicMapInterface = 0
 ~ t_l_allBinaryGameLayerManager = t_p_allBinaryGameLayerManager
-~ RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(t_this, t_l_allBinaryGameLayerManager)
+~ RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(t_this, t_l_allBinaryGameLayerManager)
 { (jexc != 0):
     ~ return 0
 }
@@ -159,11 +159,11 @@ VAR BuildingRTSFormInput__sinit = 0
 ~ t_l_layerManager = t_p_layerManager
 ~ t_l_item = t_p_item
 ~ t_l_itemIndex = t_p_itemIndex
-~ RTSFormInput__m_process_1__hO(t_this, t_l_layerManager)
+~ RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(t_this, t_l_layerManager)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_buildFromMotionInput_4__hOOOI(t_this, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_item, t_l_itemIndex)
+~ jm_buildFromMotionInput_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(t_this, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_item, t_l_itemIndex)
 { (jexc != 0):
     ~ return 0
 }
@@ -229,7 +229,7 @@ VAR BuildingRTSFormInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_isDemoLocked_1__hO(t_this, t_l_item) != 0):
+{ (jm_isDemoLocked_1__hO__xABCustomItem(t_this, t_l_item) != 0):
     ~ jm_add_1__hU(t_l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
     { (jexc != 0):
         ~ return 0
@@ -246,7 +246,7 @@ VAR BuildingRTSFormInput__sinit = 0
 }
 { (t_l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()):
     { (jm_isPositionBlocked_0(t_this) == 0):
-        ~ t_l_geographicMapCellType = jm_getCellTypeAt_1__hO(t_l_geographicMapInterface, t_l_geographicMapCellPosition)
+        ~ t_l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(t_l_geographicMapInterface, t_l_geographicMapCellPosition)
         { (jexc != 0):
             ~ return 0
         }
@@ -254,9 +254,9 @@ VAR BuildingRTSFormInput__sinit = 0
         { (jexc != 0):
             ~ return 0
         }
-        { (jm_isPath_1__hO(t_l_raceTrackGeographicMapCellTypeFactory, t_l_geographicMapCellType) == 0):
+        { (jm_isPath_1__hO__xGeographicMapCellType(t_l_raceTrackGeographicMapCellTypeFactory, t_l_geographicMapCellType) == 0):
             { (jr_aget(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(t_this), t_l_itemIndex) == CollidableDestroyableDamageableLayer__s_getNullInstance_0()):
-                ~ jr_aset(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(t_this), t_l_itemIndex, jm_getInstance_3__hOOO(t_this, t_l_layerManager, t_l_item, t_l_geographicMapCellPosition))
+                ~ jr_aset(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(t_this), t_l_itemIndex, jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition(t_this, t_l_layerManager, t_l_item, t_l_geographicMapCellPosition))
                 { (jexc != 0):
                     ~ return 0
                 }
@@ -273,7 +273,7 @@ VAR BuildingRTSFormInput__sinit = 0
                 { (jexc != 0):
                     ~ return 0
                 }
-                ~ jm_update_1__hO(jgetf_geographicMapCellPositionAreaBase(t_l_positionedLayer), t_l_geographicMapInterface)
+                ~ jm_update_1__hO__xBasicGeographicMap(jgetf_geographicMapCellPositionAreaBase(t_l_positionedLayer), t_l_geographicMapInterface)
                 { (jexc != 0):
                     ~ return 0
                 }
@@ -282,7 +282,7 @@ VAR BuildingRTSFormInput__sinit = 0
             { (jexc != 0):
                 ~ return 0
             }
-            ~ jm_attemptBuild_4__hOOOI(t_this, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_rtsLayer, t_l_itemIndex)
+            ~ jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(t_this, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_rtsLayer, t_l_itemIndex)
             { (jexc != 0):
                 ~ return 0
             }
@@ -332,7 +332,7 @@ VAR BuildingRTSFormInput__sinit = 0
 ~ temp t_l_occupyList = 0
 ~ temp t_l_geographicMapCellType = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N92558 = false
+~ temp t_jfirst_N93322 = false
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ temp t_l_cost = 0
@@ -342,7 +342,7 @@ VAR BuildingRTSFormInput__sinit = 0
 ~ t_l_layerManager = t_p_layerManager
 ~ t_l_layerInterface = t_p_layerInterface
 ~ t_l_itemIndex = t_p_itemIndex
-~ jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_a9212c26491fab79())), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_layerInterface))), t_this, jr_str(jls_62db4ecc9d559372()))
+~ jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_a9212c26491fab79())), jm_toString_1__hO__xRTSLayer(StringUtil__s_getInstance_0(), t_l_layerInterface))), t_this, jr_str(jls_62db4ecc9d559372()))
 { (jexc != 0):
     ~ return 0
 }
@@ -351,13 +351,13 @@ VAR BuildingRTSFormInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_isBuildAttemptValid_2__hOO(t_this, t_l_rtsPlayerLayerInterface, t_l_layerInterface) == 0):
+{ (jm_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(t_this, t_l_rtsPlayerLayerInterface, t_l_layerInterface) == 0):
     ~ return 0
 }
 ~ t_l_geographicMapCellType = 0
 ~ t_l_index = (jm_size_0(t_l_occupyList) - 1)
-~ t_jfirst_N92558 = true
-~ t_jk = jh_BuildingRTSFormInput__m_attemptBuild_4__pOOOI_1(t_jfirst_N92558, t_l_index, t_l_layerManager, t_l_occupyList, t_l_geographicMapCellType, t_l_rtsPlayerLayerInterface, t_this, t_jrv)
+~ t_jfirst_N93322 = true
+~ t_jk = jh_BuildingRTSFormInput__m_attemptBuild_4__pOOOI_1(t_jfirst_N93322, t_l_index, t_l_layerManager, t_l_occupyList, t_l_geographicMapCellType, t_l_rtsPlayerLayerInterface, t_this, t_jrv)
 { t_jk == 2:
     ~ return t_jrv
 }
@@ -405,7 +405,7 @@ VAR BuildingRTSFormInput__sinit = 0
     ~ return 0
 }
 { (t_l_cost <= jm_getTotalMoney_0(t_l_capital)):
-    ~ jm_construct_1__hO(t_l_layerInterface, t_l_rtsPlayerLayerInterface)
+    ~ jm_construct_1__hO__xRTSPlayerLayerInterface(t_l_layerInterface, t_l_rtsPlayerLayerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -417,7 +417,7 @@ VAR BuildingRTSFormInput__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_3__hOOO(t_this, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_layerInterface)
+    ~ jm_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(t_this, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_layerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -436,14 +436,14 @@ VAR BuildingRTSFormInput__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_BuildingRTSFormInput__m_attemptBuild_4__pOOOI_1(ref t_jfirst_N92558, ref t_l_index, ref t_l_layerManager, ref t_l_occupyList, ref t_l_geographicMapCellType, ref t_l_rtsPlayerLayerInterface, ref t_this, ref t_jrv) ===
+=== function jh_BuildingRTSFormInput__m_attemptBuild_4__pOOOI_1(ref t_jfirst_N93322, ref t_l_index, ref t_l_layerManager, ref t_l_occupyList, ref t_l_geographicMapCellType, ref t_l_rtsPlayerLayerInterface, ref t_this, ref t_jrv) ===
 ~ temp t_l_geographicMapCompositeInterface = 0
 ~ temp t_l_geographicMapInterface = 0
 ~ temp t_l_raceTrackGeographicMapCellTypeFactory = 0
-{ (not t_jfirst_N92558):
+{ (not t_jfirst_N93322):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N92558 = false
+~ t_jfirst_N93322 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -452,7 +452,7 @@ VAR BuildingRTSFormInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_geographicMapCellType = jm_getCellTypeAt_1__hO(t_l_geographicMapInterface, jm_get_1__hI(t_l_occupyList, t_l_index))
+~ t_l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(t_l_geographicMapInterface, jm_get_1__hI(t_l_occupyList, t_l_index))
 { (jexc != 0):
     ~ return 0
 }
@@ -460,7 +460,7 @@ VAR BuildingRTSFormInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_isPath_1__hO(t_l_raceTrackGeographicMapCellTypeFactory, t_l_geographicMapCellType) != 0):
+{ (jm_isPath_1__hO__xGeographicMapCellType(t_l_raceTrackGeographicMapCellTypeFactory, t_l_geographicMapCellType) != 0):
     ~ jm_add_1__hU(t_l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
     { (jexc != 0):
         ~ return 0
@@ -474,7 +474,7 @@ VAR BuildingRTSFormInput__sinit = 0
     ~ t_jrv = 0
     ~ return 2
 }
-~ return jh_BuildingRTSFormInput__m_attemptBuild_4__pOOOI_1(t_jfirst_N92558, t_l_index, t_l_layerManager, t_l_occupyList, t_l_geographicMapCellType, t_l_rtsPlayerLayerInterface, t_this, t_jrv)
+~ return jh_BuildingRTSFormInput__m_attemptBuild_4__pOOOI_1(t_jfirst_N93322, t_l_index, t_l_layerManager, t_l_occupyList, t_l_geographicMapCellType, t_l_rtsPlayerLayerInterface, t_this, t_jrv)
 === function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(t_this, t_p_rtsPlayerLayerInterface, t_p_layerInterface) ===
 ~ temp t_l_rtsPlayerLayerInterface = 0
 ~ temp t_l_layerInterface = 0
@@ -487,7 +487,7 @@ VAR BuildingRTSFormInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_anyCellPositionWithDrop_1__hO(BuildingRTSFormInput__uget_dropCellPositionHistory(t_this), t_l_occupyList) != 0):
+{ (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(BuildingRTSFormInput__uget_dropCellPositionHistory(t_this), t_l_occupyList) != 0):
     ~ jm_add_1__hU(t_l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
     { (jexc != 0):
         ~ return 0
@@ -513,7 +513,7 @@ VAR BuildingRTSFormInput__sinit = 0
     }
     ~ return 0
 - else:
-    { (jm_isSurroundingCellsOffMap_1__hO(t_this, t_l_layerInterface) != 0):
+    { (jm_isSurroundingCellsOffMap_1__hO__xRTSLayer(t_this, t_l_layerInterface) != 0):
         ~ jm_add_1__hU(t_l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
         { (jexc != 0):
             ~ return 0
@@ -549,7 +549,7 @@ VAR BuildingRTSFormInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addAll_2__hOO(BuildingRTSFormInput__uget_dropCellPositionHistory(t_this), t_l_occupyList, t_l_layerInterface)
+~ jm_addAll_2__hOO__xBasicArrayList_RTSLayer(BuildingRTSFormInput__uget_dropCellPositionHistory(t_this), t_l_occupyList, t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -627,7 +627,7 @@ VAR BuildingRTSFormInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_surroundList))
+~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), t_l_surroundList))
 { (jexc != 0):
     ~ return 0
 }

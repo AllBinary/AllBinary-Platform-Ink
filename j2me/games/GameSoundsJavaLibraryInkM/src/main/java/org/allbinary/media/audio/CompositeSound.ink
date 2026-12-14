@@ -44,7 +44,7 @@ VAR CompositeSound__sinit = 0
 }
 ~ return t_this
 === function CompositeSound__m_init_0(t_this) ===
-~ jm_setPlayerP_1__hO(t_this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(t_this)), 570))
+~ jm_setPlayerP_1__hO__xPlayerComposite(t_this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(t_this)), 570))
 { (jexc != 0):
     ~ return 0
 }

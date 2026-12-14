@@ -127,7 +127,7 @@ VAR BufferedWriterUtil__sv_instance = 0
         }
     }
 }
-~ jm_write_2__hOS(t_this, t_l_abFile, t_l_data)
+~ jm_write_2__hOS__xAbFile_String(t_this, t_l_abFile, t_l_data)
 { (jexc != 0):
     ~ return 0
 }
@@ -184,7 +184,7 @@ VAR BufferedWriterUtil__sv_instance = 0
         }
     }
 }
-~ jm_write_2__hOS(t_this, t_l_abFile, t_l_data)
+~ jm_write_2__hOS__xAbFile_String(t_this, t_l_abFile, t_l_data)
 { (jexc != 0):
     ~ return 0
 }
@@ -195,7 +195,7 @@ VAR BufferedWriterUtil__sv_instance = 0
 ~ temp t_l_fileOut = 0
 ~ t_l_abFile = t_p_abFile
 ~ t_l_data = t_p_data
-~ t_l_fileOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(t_l_abFile)))
+~ t_l_fileOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(t_l_abFile)))
 { (jexc != 0):
     ~ return 0
 }

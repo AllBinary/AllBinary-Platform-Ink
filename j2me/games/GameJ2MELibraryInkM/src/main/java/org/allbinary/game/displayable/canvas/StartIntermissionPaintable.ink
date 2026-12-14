@@ -86,7 +86,7 @@ VAR StartIntermissionPaintable__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -132,9 +132,9 @@ VAR StartIntermissionPaintable__sinit = 0
 ~ temp t_l_displayInfo = 0
 ~ temp t_l_beginWidth = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N83722 = false
+~ temp t_jfirst_N83800 = false
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -156,22 +156,22 @@ VAR StartIntermissionPaintable__sinit = 0
 }
 ~ t_l_beginWidth = 0
 ~ t_l_index = (jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(t_this)) - 1)
-~ t_jfirst_N83722 = true
-~ jh_StartIntermissionPaintable__m_paint_1__pO_1(t_jfirst_N83722, t_l_index, t_this, t_l_graphics, t_l_beginWidth, t_l_displayInfo)
+~ t_jfirst_N83800 = true
+~ jh_StartIntermissionPaintable__m_paint_1__pO_1(t_jfirst_N83800, t_l_index, t_this, t_l_graphics, t_l_beginWidth, t_l_displayInfo)
 { (jexc != 0):
     ~ return 0
 }
 ~ StartIntermissionPaintable__uset_hasChanged(t_this, 0)
-~ jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(t_this), t_l_existingFont, t_l_graphics)
+~ jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(t_this), t_l_existingFont, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_StartIntermissionPaintable__m_paint_1__pO_1(ref t_jfirst_N83722, ref t_l_index, ref t_this, ref t_l_graphics, ref t_l_beginWidth, ref t_l_displayInfo) ===
-{ (not t_jfirst_N83722):
+=== function jh_StartIntermissionPaintable__m_paint_1__pO_1(ref t_jfirst_N83800, ref t_l_index, ref t_this, ref t_l_graphics, ref t_l_beginWidth, ref t_l_displayInfo) ===
+{ (not t_jfirst_N83800):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N83722 = false
+~ t_jfirst_N83800 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -189,11 +189,11 @@ VAR StartIntermissionPaintable__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_StartIntermissionPaintable__m_paint_1__pO_1(t_jfirst_N83722, t_l_index, t_this, t_l_graphics, t_l_beginWidth, t_l_displayInfo)
+~ return jh_StartIntermissionPaintable__m_paint_1__pO_1(t_jfirst_N83800, t_l_index, t_this, t_l_graphics, t_l_beginWidth, t_l_displayInfo)
 === function StartIntermissionPaintable__m_update_0(t_this) ===
 ~ temp t_l_level = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N84468 = false
+~ temp t_jfirst_N84546 = false
 ~ t_l_level = jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(t_this))))
 { (jexc != 0):
     ~ return 0
@@ -203,17 +203,17 @@ VAR StartIntermissionPaintable__sinit = 0
     ~ return 0
 }
 ~ t_l_index = (jr_alen(StartIntermissionPaintable__uget_stringArray(t_this)) - 1)
-~ t_jfirst_N84468 = true
-~ jh_StartIntermissionPaintable__m_update_0_1(t_jfirst_N84468, t_l_index, t_this)
+~ t_jfirst_N84546 = true
+~ jh_StartIntermissionPaintable__m_update_0_1(t_jfirst_N84546, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_StartIntermissionPaintable__m_update_0_1(ref t_jfirst_N84468, ref t_l_index, ref t_this) ===
-{ (not t_jfirst_N84468):
+=== function jh_StartIntermissionPaintable__m_update_0_1(ref t_jfirst_N84546, ref t_l_index, ref t_this) ===
+{ (not t_jfirst_N84546):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N84468 = false
+~ t_jfirst_N84546 = false
 { (not (t_l_index >= 1)):
     ~ return 0
 }
@@ -221,7 +221,7 @@ VAR StartIntermissionPaintable__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_StartIntermissionPaintable__m_update_0_1(t_jfirst_N84468, t_l_index, t_this)
+~ return jh_StartIntermissionPaintable__m_update_0_1(t_jfirst_N84546, t_l_index, t_this)
 === function StartIntermissionPaintable__m_setBasicColorP_1__pO(t_this, t_p_basicColor) ===
 ~ temp t_l_basicColor = 0
 ~ t_l_basicColor = t_p_basicColor

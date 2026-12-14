@@ -48,7 +48,7 @@ VAR AllBinaryTiledLayerFactory__sinit = 0
 ~ t_l_raceTrackInfo = t_p_raceTrackInfo
 ~ t_l_raceTrackData = t_p_raceTrackData
 ~ t_l_allbinaryTiledLayer = 0
-~ t_l_tiledLayer = jm_getInstance_1__hO(TiledLayerFactory__new_0(), t_l_raceTrackData)
+~ t_l_tiledLayer = jm_getInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), t_l_raceTrackData)
 { (jexc != 0):
     ~ return 0
 }
@@ -72,7 +72,7 @@ VAR AllBinaryTiledLayerFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_tiledLayer = jm_getMiniInstance_1__hO(TiledLayerFactory__new_0(), t_l_raceTrackData)
+~ t_l_tiledLayer = jm_getMiniInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), t_l_raceTrackData)
 { (jexc != 0):
     ~ return 0
 }

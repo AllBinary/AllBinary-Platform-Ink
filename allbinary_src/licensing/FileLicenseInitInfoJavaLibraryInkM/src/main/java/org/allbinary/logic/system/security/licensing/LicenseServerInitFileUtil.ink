@@ -99,7 +99,7 @@ VAR LicenseServerInitFileUtil__sinit = 0
 === function LicenseServerInitFileUtil__m_write_0(t_this) ===
 ~ temp t_l_fileOutputStream = 0
 ~ temp t_l_e = 0
-~ temp t_jsave_N71670 = 0
+~ temp t_jsave_N72461 = 0
 ~ t_l_fileOutputStream = LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(t_this)
 ~ jh_LicenseServerInitFileUtil__m_write_0_1(t_this, t_l_fileOutputStream)
 { jh_LicenseServerInitFileUtil__m_write_0_3():
@@ -110,14 +110,14 @@ VAR LicenseServerInitFileUtil__sinit = 0
         ~ return 0
     }
 }
-~ t_jsave_N71670 = jexc
+~ t_jsave_N72461 = jexc
 ~ jexc = 0
-~ jm_close_1__hO(StreamUtil__s_getInstance_0(), t_l_fileOutputStream)
+~ jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), t_l_fileOutputStream)
 { (jexc != 0):
     ~ return 0
 }
 { (jexc == 0):
-    ~ jexc = t_jsave_N71670
+    ~ jexc = t_jsave_N72461
 }
 { (jexc != 0):
     ~ return 0

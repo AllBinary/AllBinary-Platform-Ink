@@ -140,11 +140,11 @@ VAR OpenGLUtil__sv_instance = 0
 }
 ~ return 0
 === function jh_OpenGLUtil__m_onSurfaceCreated_2__pOO_1(ref t_l_loadTextures, ref t_l_gl) ===
-~ jm_load_1__hO(t_l_loadTextures, t_l_gl)
+~ jm_load_1__hO__xGL10(t_l_loadTextures, t_l_gl)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_logError_1__hO(OpenGLLogUtil__s_getInstance_0(), t_l_gl)
+~ jm_logError_1__hO__xGL10(OpenGLLogUtil__s_getInstance_0(), t_l_gl)
 { (jexc != 0):
     ~ return 0
 }
@@ -176,11 +176,11 @@ VAR OpenGLUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_update_1__hO(t_l_progressCanvas, t_l_graphics)
+~ jm_update_1__hO__xOpenGLESGraphics(t_l_progressCanvas, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_update_1__hO(OpenGLImageCacheFactory__s_getInstance_0(), t_l_gl)
+~ jm_update_1__hO__xGL10(OpenGLImageCacheFactory__s_getInstance_0(), t_l_gl)
 { (jexc != 0):
     ~ return 0
 }
@@ -188,7 +188,7 @@ VAR OpenGLUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_set_1__hO(t_this, t_l_gl)
+~ jm_set_1__hO__xGL10(t_this, t_l_gl)
 { (jexc != 0):
     ~ return 0
 }
@@ -197,12 +197,12 @@ VAR OpenGLUtil__sv_instance = 0
 ~ temp t_l_image = 0
 ~ temp t_l_encapsulateImage = 0
 ~ t_l_image = t_p_image
-~ t_l_encapsulateImage = jm_encapsulate_1__hO(OpenGLUtil__uget_preResourceImageUtil(t_this), t_l_image)
+~ t_l_encapsulateImage = jm_encapsulate_1__hO__xImage(OpenGLUtil__uget_preResourceImageUtil(t_this), t_l_image)
 { (jexc != 0):
     ~ return 0
 }
 { (t_l_encapsulateImage != t_l_image):
-    ~ jm_add_1__hO(OpenGLUtil__uget_list(t_this), t_l_encapsulateImage)
+    ~ jm_add_1__hO__xImage(OpenGLUtil__uget_list(t_this), t_l_encapsulateImage)
     { (jexc != 0):
         ~ return 0
     }
@@ -219,8 +219,8 @@ VAR OpenGLUtil__sv_instance = 0
 === function OpenGLUtil__m_addRunnable_1__pO(t_this, t_p_runnable) ===
 ~ temp t_l_runnable = 0
 ~ t_l_runnable = t_p_runnable
-{ (jm_contains_1__hO(OpenGLUtil__uget_runnableList(t_this), t_l_runnable) == 0):
-    ~ jm_add_1__hO(OpenGLUtil__uget_runnableList(t_this), t_l_runnable)
+{ (jm_contains_1__hO__xRunnable(OpenGLUtil__uget_runnableList(t_this), t_l_runnable) == 0):
+    ~ jm_add_1__hO__xRunnable(OpenGLUtil__uget_runnableList(t_this), t_l_runnable)
     { (jexc != 0):
         ~ return 0
     }
@@ -234,15 +234,15 @@ VAR OpenGLUtil__sv_instance = 0
 ~ temp t_l_runnable = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N88818 = false
+~ temp t_jfirst_N88931 = false
 ~ t_l_runnable = 0
 ~ t_l_size = jm_size_0(OpenGLUtil__uget_runnableList(t_this))
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N88818 = true
-~ jh_OpenGLUtil__m_processRunnables_0_1(t_jfirst_N88818, t_l_index, t_l_size, t_this, t_l_runnable)
+~ t_jfirst_N88931 = true
+~ jh_OpenGLUtil__m_processRunnables_0_1(t_jfirst_N88931, t_l_index, t_l_size, t_this, t_l_runnable)
 { (jexc != 0):
     ~ return 0
 }
@@ -251,11 +251,11 @@ VAR OpenGLUtil__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_OpenGLUtil__m_processRunnables_0_1(ref t_jfirst_N88818, ref t_l_index, ref t_l_size, ref t_this, ref t_l_runnable) ===
-{ (not t_jfirst_N88818):
+=== function jh_OpenGLUtil__m_processRunnables_0_1(ref t_jfirst_N88931, ref t_l_index, ref t_l_size, ref t_this, ref t_l_runnable) ===
+{ (not t_jfirst_N88931):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N88818 = false
+~ t_jfirst_N88931 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -267,13 +267,13 @@ VAR OpenGLUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_OpenGLUtil__m_processRunnables_0_1(t_jfirst_N88818, t_l_index, t_l_size, t_this, t_l_runnable)
+~ return jh_OpenGLUtil__m_processRunnables_0_1(t_jfirst_N88931, t_l_index, t_l_size, t_this, t_l_runnable)
 === function OpenGLUtil__m_set_1__pO(t_this, t_p_gl) ===
 ~ temp t_l_gl = 0
 ~ temp t_l_size = 0
 ~ temp t_l_image = 0
 ~ temp t_l_index2 = 0
-~ temp t_jfirst_N89117 = false
+~ temp t_jfirst_N89230 = false
 ~ t_l_gl = t_p_gl
 ~ t_l_size = jm_size_0(OpenGLUtil__uget_list(t_this))
 { (jexc != 0):
@@ -281,17 +281,17 @@ VAR OpenGLUtil__sv_instance = 0
 }
 ~ t_l_image = 0
 ~ t_l_index2 = 0
-~ t_jfirst_N89117 = true
-~ jh_OpenGLUtil__m_set_1__pO_1(t_jfirst_N89117, t_l_index2, t_l_size, t_this, t_l_image, t_l_gl)
+~ t_jfirst_N89230 = true
+~ jh_OpenGLUtil__m_set_1__pO_1(t_jfirst_N89230, t_l_index2, t_l_size, t_this, t_l_image, t_l_gl)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_OpenGLUtil__m_set_1__pO_1(ref t_jfirst_N89117, ref t_l_index2, ref t_l_size, ref t_this, ref t_l_image, ref t_l_gl) ===
-{ (not t_jfirst_N89117):
+=== function jh_OpenGLUtil__m_set_1__pO_1(ref t_jfirst_N89230, ref t_l_index2, ref t_l_size, ref t_this, ref t_l_image, ref t_l_gl) ===
+{ (not t_jfirst_N89230):
     ~ t_l_index2 = (t_l_index2 + 1)
 }
-~ t_jfirst_N89117 = false
+~ t_jfirst_N89230 = false
 { (not (t_l_index2 < t_l_size)):
     ~ return 0
 }
@@ -299,9 +299,9 @@ VAR OpenGLUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_set_1__hO(t_l_image, t_l_gl)
+~ jm_set_1__hO__xGL10(t_l_image, t_l_gl)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_OpenGLUtil__m_set_1__pO_1(t_jfirst_N89117, t_l_index2, t_l_size, t_this, t_l_image, t_l_gl)
+~ return jh_OpenGLUtil__m_set_1__pO_1(t_jfirst_N89230, t_l_index2, t_l_size, t_this, t_l_image, t_l_gl)
 

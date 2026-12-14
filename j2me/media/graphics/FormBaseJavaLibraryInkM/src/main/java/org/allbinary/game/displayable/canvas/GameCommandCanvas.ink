@@ -120,7 +120,7 @@ VAR GameCommandCanvas__sv_id = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_initCommands_1__hO(t_this, t_l_cmdListener)
+~ jm_initCommands_1__hO__xCommandListener(t_this, t_l_cmdListener)
 { (jexc != 0):
     ~ return 0
 }
@@ -192,7 +192,7 @@ VAR GameCommandCanvas__sv_id = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(t_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(t_this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(t_this))), MyFontProcessor__s_defaultCharWidth_1__hO(t_l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(t_this))), jm_getHeight_0(t_l_font))), t_this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(t_this)))
+~ jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(t_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(t_this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(t_this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(t_l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(t_this))), jm_getHeight_0(t_l_font))), t_this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(t_this)))
 { (jexc != 0):
     ~ return 0
 }
@@ -247,7 +247,7 @@ VAR GameCommandCanvas__sv_id = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCommandListener_1__hO(t_this, t_l_cmdListener)
+~ jm_setCommandListener_1__hO__xCommandListener(t_this, t_l_cmdListener)
 { (jexc != 0):
     ~ return 0
 }
@@ -260,7 +260,7 @@ VAR GameCommandCanvas__sv_id = 0
 }
 ~ GameCommandCanvas__uset_menuForm(t_this, t_l_form)
 { (t_l_form != ScrollSelectionFormNoneFactory__s_getInstance_0()):
-    ~ jm_setMenuInputProcessor_1__hO(t_this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), -1, t_this, t_l_form))
+    ~ jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor(t_this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), -1, t_this, t_l_form))
     { (jexc != 0):
         ~ return 0
     }
@@ -447,11 +447,11 @@ VAR GameCommandCanvas__sv_id = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_fireEvent_1__hO(GameCommandCanvas__uget_downGameKeyEventHandler(t_this), t_l_gameKeyEvent)
+    ~ jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_downGameKeyEventHandler(t_this), t_l_gameKeyEvent)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(t_this), t_l_deviceId), t_l_gameKeyEvent)
+    ~ jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(t_this), t_l_deviceId), t_l_gameKeyEvent)
     { (jexc != 0):
         ~ return 0
     }
@@ -501,11 +501,11 @@ VAR GameCommandCanvas__sv_id = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_fireEvent_1__hO(GameCommandCanvas__uget_upGameKeyEventHandler(t_this), t_l_gameKeyEvent)
+    ~ jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_upGameKeyEventHandler(t_this), t_l_gameKeyEvent)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(t_this), t_l_deviceId), t_l_gameKeyEvent)
+    ~ jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(t_this), t_l_deviceId), t_l_gameKeyEvent)
     { (jexc != 0):
         ~ return 0
     }
@@ -525,11 +525,11 @@ VAR GameCommandCanvas__sv_id = 0
 === function GameCommandCanvas__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(GameCommandCanvas__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(GameCommandCanvas__uget_menuPaintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(GameCommandCanvas__uget_menuPaintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

@@ -49,7 +49,7 @@ VAR BasicRandomAIFactory__sinit = 0
 ~ t_l_hashtable = t_p_hashtable
 ~ t_l_ownerLayerInterface = t_p_ownerLayerInterface
 ~ t_l_gameInput = t_p_gameInput
-~ t_l_visitor = jm_get_1__hO(t_l_hashtable, BasicAI__sget_AI_VISITOR())
+~ t_l_visitor = jm_get_1__hO__xAny(t_l_hashtable, BasicAI__sget_AI_VISITOR())
 { (jexc != 0):
     ~ return 0
 }
@@ -59,7 +59,7 @@ VAR BasicRandomAIFactory__sinit = 0
         ~ return 0
     }
 }
-~ t_l_inputProbability = jm_get_1__hO(t_l_hashtable, InputProbability__sget_INPUT_PROBABILITY())
+~ t_l_inputProbability = jm_get_1__hO__xAny(t_l_hashtable, InputProbability__sget_INPUT_PROBABILITY())
 { (jexc != 0):
     ~ return 0
 }

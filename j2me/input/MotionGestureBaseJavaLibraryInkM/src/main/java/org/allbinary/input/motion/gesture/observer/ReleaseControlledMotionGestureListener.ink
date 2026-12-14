@@ -80,7 +80,7 @@ VAR ReleaseControlledMotionGestureListener__sinit = 0
 === function ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(t_this, t_p_ev) ===
 ~ temp t_l_ev = 0
 ~ t_l_ev = t_p_ev
-~ jm_onMotionGestureEvent_1__hO(t_this, t_l_ev)
+~ jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(t_this, t_l_ev)
 { (jexc != 0):
     ~ return 0
 }
@@ -88,7 +88,7 @@ VAR ReleaseControlledMotionGestureListener__sinit = 0
 === function ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(t_this, t_p_ev) ===
 ~ temp t_l_ev = 0
 ~ t_l_ev = t_p_ev
-~ jm_onMotionGestureEvent_1__hO(t_this, t_l_ev)
+~ jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(t_this, t_l_ev)
 { (jexc != 0):
     ~ return 0
 }
@@ -96,7 +96,7 @@ VAR ReleaseControlledMotionGestureListener__sinit = 0
 === function ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(t_this, t_p_ev) ===
 ~ temp t_l_ev = 0
 ~ t_l_ev = t_p_ev
-~ jm_onMotionGestureEvent_1__hO(t_this, t_l_ev)
+~ jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(t_this, t_l_ev)
 { (jexc != 0):
     ~ return 0
 }
@@ -104,7 +104,7 @@ VAR ReleaseControlledMotionGestureListener__sinit = 0
 === function ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(t_this, t_p_ev) ===
 ~ temp t_l_ev = 0
 ~ t_l_ev = t_p_ev
-~ jm_onMotionGestureEvent_1__hO(t_this, t_l_ev)
+~ jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(t_this, t_l_ev)
 { (jexc != 0):
     ~ return 0
 }
@@ -112,7 +112,7 @@ VAR ReleaseControlledMotionGestureListener__sinit = 0
 === function ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(t_this, t_p_ev) ===
 ~ temp t_l_ev = 0
 ~ t_l_ev = t_p_ev
-~ jm_onMotionGestureEvent_1__hO(t_this, t_l_ev)
+~ jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(t_this, t_l_ev)
 { (jexc != 0):
     ~ return 0
 }
@@ -120,7 +120,7 @@ VAR ReleaseControlledMotionGestureListener__sinit = 0
 === function ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(t_this, t_p_ev) ===
 ~ temp t_l_ev = 0
 ~ t_l_ev = t_p_ev
-~ jm_onMotionGestureEvent_1__hO(t_this, t_l_ev)
+~ jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(t_this, t_l_ev)
 { (jexc != 0):
     ~ return 0
 }
@@ -128,7 +128,7 @@ VAR ReleaseControlledMotionGestureListener__sinit = 0
 === function ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(t_this, t_p_ev) ===
 ~ temp t_l_ev = 0
 ~ t_l_ev = t_p_ev
-~ jm_onMotionGestureEvent_1__hO(t_this, t_l_ev)
+~ jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(t_this, t_l_ev)
 { (jexc != 0):
     ~ return 0
 }
@@ -136,7 +136,7 @@ VAR ReleaseControlledMotionGestureListener__sinit = 0
 === function ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(t_this, t_p_ev) ===
 ~ temp t_l_ev = 0
 ~ t_l_ev = t_p_ev
-~ jm_onMotionGestureEvent_1__hO(t_this, t_l_ev)
+~ jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(t_this, t_l_ev)
 { (jexc != 0):
     ~ return 0
 }
@@ -149,7 +149,7 @@ VAR ReleaseControlledMotionGestureListener__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_onMotionGestureEvent_1__hO(t_this, t_l_ev)
+~ jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(t_this, t_l_ev)
 { (jexc != 0):
     ~ return 0
 }
@@ -213,13 +213,13 @@ VAR ReleaseControlledMotionGestureListener__sinit = 0
     ~ return 0
 }
 { (t_l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())):
-    ~ jm_onPressedMotionGestureEvent_1__hO(t_this, t_l_ev)
+    ~ jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(t_this, t_l_ev)
     { (jexc != 0):
         ~ return 0
     }
 - else:
     { (t_l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())):
-        ~ jm_released_1__hO(t_this, t_l_ev)
+        ~ jm_released_1__hO__xMotionGestureEvent(t_this, t_l_ev)
         { (jexc != 0):
             ~ return 0
         }

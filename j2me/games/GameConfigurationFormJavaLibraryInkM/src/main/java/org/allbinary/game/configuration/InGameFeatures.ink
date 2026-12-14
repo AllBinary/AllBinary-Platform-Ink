@@ -55,7 +55,7 @@ VAR InGameFeatures__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_exclusiveOrientationSensorVector = jm_get_1__hO(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(t_l_orientationData))
+~ t_l_exclusiveOrientationSensorVector = jm_get_1__hO__xAny(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(t_l_orientationData))
 { (jexc != 0):
     ~ return 0
 }
@@ -64,7 +64,7 @@ VAR InGameFeatures__sinit = 0
     ~ return 0
 }
 { (t_l_exclusiveOrientationSensorVector != 0):
-    ~ t_l_inGameExclusiveOrientationSensorVectorCanBeNull = jm_get_1__hO(jm_get_0(t_l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT(t_l_orientationData))
+    ~ t_l_inGameExclusiveOrientationSensorVectorCanBeNull = jm_get_1__hO__xAny(jm_get_0(t_l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT(t_l_orientationData))
     { (jexc != 0):
         ~ return 0
     }
@@ -87,7 +87,7 @@ VAR InGameFeatures__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ jh_InGameFeatures__m_init_0_2(t_l_features):
+{ jh_InGameFeatures__m_init_0_1(t_l_features):
     ~ t_l_exclusiveScreenButtonsVector = BasicArrayListD__new_0()
     { (jexc != 0):
         ~ return 0
@@ -108,24 +108,19 @@ VAR InGameFeatures__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_2__hSO(t_l_inGameFeatureChoiceGroups, t_l_LABEL, t_l_exclusiveScreenButtonsVector)
+    ~ jm_add_2__hSO__xString_BasicArrayList(t_l_inGameFeatureChoiceGroups, t_l_LABEL, t_l_exclusiveScreenButtonsVector)
     { (jexc != 0):
         ~ return 0
     }
 }
 ~ return 0
-=== function jh_InGameFeatures__m_init_0_1(ref t_l_features) ===
-{ (jm_isFeature_1__hU(t_l_features, jgetf_SHOW_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0):
-    ~ return true
-}
-~ return (jm_isFeature_1__hU(t_l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0)
-=== function jh_InGameFeatures__m_init_0_3(ref t_l_features) ===
-{ (jm_isFeature_1__hU(t_l_features, jgetf_SHOW_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0):
-    ~ return true
-}
-~ return (jm_isFeature_1__hU(t_l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0)
 === function jh_InGameFeatures__m_init_0_2(ref t_l_features) ===
-{ jh_InGameFeatures__m_init_0_3(t_l_features):
+{ (jm_isFeature_1__hU(t_l_features, jgetf_SHOW_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0):
+    ~ return true
+}
+~ return (jm_isFeature_1__hU(t_l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0)
+=== function jh_InGameFeatures__m_init_0_1(ref t_l_features) ===
+{ jh_InGameFeatures__m_init_0_2(t_l_features):
     ~ return true
 }
 ~ return (jm_isFeature_1__hU(t_l_features, jgetf_HIDE_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0)
@@ -148,7 +143,7 @@ VAR InGameFeatures__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_2__hSO(InGameFeatureChoiceGroups__s_getExclusiveInstance_0(), jgetf_ORIENTATION_SENSOR_INPUT(t_l_orientationData), t_l_inGameExclusiveOrientationSensorVector)
+~ jm_add_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__s_getExclusiveInstance_0(), jgetf_ORIENTATION_SENSOR_INPUT(t_l_orientationData), t_l_inGameExclusiveOrientationSensorVector)
 { (jexc != 0):
     ~ return 0
 }
@@ -165,10 +160,10 @@ VAR InGameFeatures__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ jh_InGameFeatures__m_isAny_0_2(t_l_features, t_l_touchFeatureFactory):
+{ jh_InGameFeatures__m_isAny_0_1(t_l_features, t_l_touchFeatureFactory):
     ~ return 1
 }
-~ t_l_exclusiveOrientationSensorVector = jm_get_1__hO(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(OrientationData__s_getInstance_0()))
+~ t_l_exclusiveOrientationSensorVector = jm_get_1__hO__xAny(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(OrientationData__s_getInstance_0()))
 { (jexc != 0):
     ~ return 0
 }
@@ -177,18 +172,13 @@ VAR InGameFeatures__sinit = 0
 }
 ~ return 0
 ~ return 0
-=== function jh_InGameFeatures__m_isAny_0_1(ref t_l_features, ref t_l_touchFeatureFactory) ===
-{ (jm_isFeature_1__hU(t_l_features, jgetf_SHOW_SCREEN_BUTTONS(t_l_touchFeatureFactory)) != 0):
-    ~ return true
-}
-~ return (jm_isFeature_1__hU(t_l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(t_l_touchFeatureFactory)) != 0)
-=== function jh_InGameFeatures__m_isAny_0_3(ref t_l_features, ref t_l_touchFeatureFactory) ===
-{ (jm_isFeature_1__hU(t_l_features, jgetf_SHOW_SCREEN_BUTTONS(t_l_touchFeatureFactory)) != 0):
-    ~ return true
-}
-~ return (jm_isFeature_1__hU(t_l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(t_l_touchFeatureFactory)) != 0)
 === function jh_InGameFeatures__m_isAny_0_2(ref t_l_features, ref t_l_touchFeatureFactory) ===
-{ jh_InGameFeatures__m_isAny_0_3(t_l_features, t_l_touchFeatureFactory):
+{ (jm_isFeature_1__hU(t_l_features, jgetf_SHOW_SCREEN_BUTTONS(t_l_touchFeatureFactory)) != 0):
+    ~ return true
+}
+~ return (jm_isFeature_1__hU(t_l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(t_l_touchFeatureFactory)) != 0)
+=== function jh_InGameFeatures__m_isAny_0_1(ref t_l_features, ref t_l_touchFeatureFactory) ===
+{ jh_InGameFeatures__m_isAny_0_2(t_l_features, t_l_touchFeatureFactory):
     ~ return true
 }
 ~ return (jm_isFeature_1__hU(t_l_features, jgetf_HIDE_SCREEN_BUTTONS(t_l_touchFeatureFactory)) != 0)

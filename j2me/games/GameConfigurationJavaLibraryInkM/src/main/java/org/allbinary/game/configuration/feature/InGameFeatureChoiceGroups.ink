@@ -80,7 +80,7 @@ VAR InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = 0
 ~ temp t_l_list = 0
 ~ t_l_name = t_p_name
 ~ t_l_list = t_p_list
-~ jm_put_2__hSO(InGameFeatureChoiceGroups__uget_hashtable(t_this), t_l_name, t_l_list)
+~ jm_put_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__uget_hashtable(t_this), t_l_name, t_l_list)
 { (jexc != 0):
     ~ return 0
 }

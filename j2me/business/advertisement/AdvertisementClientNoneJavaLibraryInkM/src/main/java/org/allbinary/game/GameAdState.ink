@@ -54,7 +54,7 @@ VAR GameAdState__sinit = 0
 === function GameAdState__m_onEvent_1__pO(t_this, t_p_eventObject) ===
 ~ temp t_l_eventObject = 0
 ~ t_l_eventObject = t_p_eventObject
-~ GameAdStateBase__m_onEvent_1__hO(t_this, t_l_eventObject)
+~ GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(t_this, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

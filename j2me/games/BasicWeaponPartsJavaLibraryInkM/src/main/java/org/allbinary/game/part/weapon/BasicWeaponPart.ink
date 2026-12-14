@@ -77,11 +77,11 @@ VAR BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = 0
     ~ return 0
 }
 ~ BasicWeaponPart__initFields(t_this)
-~ jm_init_4__hOOOO(t_this, t_l_sourceLayerInterface, t_l_weaponProperties, t_l_scoreableInterface, t_l_relativeRelationship)
+~ jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(t_this, t_l_sourceLayerInterface, t_l_weaponProperties, t_l_scoreableInterface, t_l_relativeRelationship)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setAnimationInterface_1__hO(t_this, t_l_animationInterface)
+~ jm_setAnimationInterface_1__hO__xAnimation(t_this, t_l_animationInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -104,11 +104,11 @@ VAR BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = 0
 ~ t_l_weaponProperties = t_p_weaponProperties
 ~ t_l_scoreableInterface = t_p_scoreableInterface
 ~ t_l_relativeRelationship = t_p_relativeRelationship
-~ jm_setOwnerLayerInterface_1__hO(t_this, t_l_sourceLayerInterface)
+~ jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(t_this, t_l_sourceLayerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setWeaponProperties_1__hO(t_this, t_l_weaponProperties)
+~ jm_setWeaponProperties_1__hO__xWeaponProperties(t_this, t_l_weaponProperties)
 { (jexc != 0):
     ~ return 0
 }
@@ -177,7 +177,7 @@ VAR BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(BasicWeaponPart__uget_animationInterface(t_this), t_l_graphics, t_l_viewX, t_l_viewY)
+~ jm_paintXY_3__hOII__xGraphics_int_int(BasicWeaponPart__uget_animationInterface(t_this), t_l_graphics, t_l_viewX, t_l_viewY)
 { (jexc != 0):
     ~ return 0
 }

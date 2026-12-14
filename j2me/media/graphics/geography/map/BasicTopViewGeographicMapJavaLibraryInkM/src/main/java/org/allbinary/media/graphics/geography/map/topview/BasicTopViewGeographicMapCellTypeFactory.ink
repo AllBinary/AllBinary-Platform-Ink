@@ -47,7 +47,7 @@ VAR BasicTopViewGeographicMapCellTypeFactory__sinit = 0
 ~ temp t_l_key = 0
 ~ temp t_l_basicPlatormGeographicMapCellType = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N69310 = false
+~ temp t_jfirst_N69353 = false
 ~ t_l_tileTypeToTileIdsMap = t_p_tileTypeToTileIdsMap
 ~ t_l_maxTileId = t_p_maxTileId
 ~ GeographicMapCellTypeFactory__init_0(t_this)
@@ -93,7 +93,7 @@ VAR BasicTopViewGeographicMapCellTypeFactory__sinit = 0
 ~ t_l_STAIRS_UP_CELL_TYPE = t_l_BLOCK_CELL_TYPE
 ~ t_l_STAIRS_DOWN_CELL_TYPE = t_l_BLOCK_CELL_TYPE
 ~ t_l_OTHER_CELL_TYPE = t_l_BLOCK_CELL_TYPE
-~ t_l_keyArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), t_l_tileTypeToTileIdsMap)
+~ t_l_keyArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), t_l_tileTypeToTileIdsMap)
 { (jexc != 0):
     ~ return 0
 }
@@ -102,8 +102,8 @@ VAR BasicTopViewGeographicMapCellTypeFactory__sinit = 0
 ~ t_l_key = 0
 ~ t_l_basicPlatormGeographicMapCellType = 0
 ~ t_l_index = 0
-~ t_jfirst_N69310 = true
-~ jh_BasicTopViewGeographicMapCellTypeFactory__init_2_1(t_jfirst_N69310, t_l_index, t_l_size, t_l_keyArray, t_l_key, t_l_tileTypeToTileIdsMap, t_l_idsWithTypeList, t_l_basicTopViewGeographicMapStrings, t_l_basicPlatormGeographicMapCellType, t_l_BLOCK_CELL_TYPE, t_l_OFF_MAP_CELL_TYPE, t_l_FLOOR_CELL_TYPE, t_l_DOOR_CELL_TYPE, t_l_STAIRS_UP_CELL_TYPE, t_l_STAIRS_DOWN_CELL_TYPE, t_l_OTHER_CELL_TYPE)
+~ t_jfirst_N69353 = true
+~ jh_BasicTopViewGeographicMapCellTypeFactory__init_2_1(t_jfirst_N69353, t_l_index, t_l_size, t_l_keyArray, t_l_key, t_l_tileTypeToTileIdsMap, t_l_idsWithTypeList, t_l_basicTopViewGeographicMapStrings, t_l_basicPlatormGeographicMapCellType, t_l_BLOCK_CELL_TYPE, t_l_OFF_MAP_CELL_TYPE, t_l_FLOOR_CELL_TYPE, t_l_DOOR_CELL_TYPE, t_l_STAIRS_UP_CELL_TYPE, t_l_STAIRS_DOWN_CELL_TYPE, t_l_OTHER_CELL_TYPE)
 { (jexc != 0):
     ~ return 0
 }
@@ -129,11 +129,11 @@ VAR BasicTopViewGeographicMapCellTypeFactory__sinit = 0
     }
 }
 ~ return 0
-=== function jh_BasicTopViewGeographicMapCellTypeFactory__init_2_1(ref t_jfirst_N69310, ref t_l_index, ref t_l_size, ref t_l_keyArray, ref t_l_key, ref t_l_tileTypeToTileIdsMap, ref t_l_idsWithTypeList, ref t_l_basicTopViewGeographicMapStrings, ref t_l_basicPlatormGeographicMapCellType, ref t_l_BLOCK_CELL_TYPE, ref t_l_OFF_MAP_CELL_TYPE, ref t_l_FLOOR_CELL_TYPE, ref t_l_DOOR_CELL_TYPE, ref t_l_STAIRS_UP_CELL_TYPE, ref t_l_STAIRS_DOWN_CELL_TYPE, ref t_l_OTHER_CELL_TYPE) ===
-{ (not t_jfirst_N69310):
+=== function jh_BasicTopViewGeographicMapCellTypeFactory__init_2_1(ref t_jfirst_N69353, ref t_l_index, ref t_l_size, ref t_l_keyArray, ref t_l_key, ref t_l_tileTypeToTileIdsMap, ref t_l_idsWithTypeList, ref t_l_basicTopViewGeographicMapStrings, ref t_l_basicPlatormGeographicMapCellType, ref t_l_BLOCK_CELL_TYPE, ref t_l_OFF_MAP_CELL_TYPE, ref t_l_FLOOR_CELL_TYPE, ref t_l_DOOR_CELL_TYPE, ref t_l_STAIRS_UP_CELL_TYPE, ref t_l_STAIRS_DOWN_CELL_TYPE, ref t_l_OTHER_CELL_TYPE) ===
+{ (not t_jfirst_N69353):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N69310 = false
+~ t_jfirst_N69353 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -200,7 +200,7 @@ VAR BasicTopViewGeographicMapCellTypeFactory__sinit = 0
         }
     }
 }
-~ return jh_BasicTopViewGeographicMapCellTypeFactory__init_2_1(t_jfirst_N69310, t_l_index, t_l_size, t_l_keyArray, t_l_key, t_l_tileTypeToTileIdsMap, t_l_idsWithTypeList, t_l_basicTopViewGeographicMapStrings, t_l_basicPlatormGeographicMapCellType, t_l_BLOCK_CELL_TYPE, t_l_OFF_MAP_CELL_TYPE, t_l_FLOOR_CELL_TYPE, t_l_DOOR_CELL_TYPE, t_l_STAIRS_UP_CELL_TYPE, t_l_STAIRS_DOWN_CELL_TYPE, t_l_OTHER_CELL_TYPE)
+~ return jh_BasicTopViewGeographicMapCellTypeFactory__init_2_1(t_jfirst_N69353, t_l_index, t_l_size, t_l_keyArray, t_l_key, t_l_tileTypeToTileIdsMap, t_l_idsWithTypeList, t_l_basicTopViewGeographicMapStrings, t_l_basicPlatormGeographicMapCellType, t_l_BLOCK_CELL_TYPE, t_l_OFF_MAP_CELL_TYPE, t_l_FLOOR_CELL_TYPE, t_l_DOOR_CELL_TYPE, t_l_STAIRS_UP_CELL_TYPE, t_l_STAIRS_DOWN_CELL_TYPE, t_l_OTHER_CELL_TYPE)
 === function BasicTopViewGeographicMapCellTypeFactory__new_2(t_p_tileTypeToTileIdsMap, t_p_maxTileId) ===
 ~ temp t_this = 0
 ~ BasicTopViewGeographicMapCellTypeFactory__clinit()
@@ -222,7 +222,7 @@ VAR BasicTopViewGeographicMapCellTypeFactory__sinit = 0
 === function BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(t_this, t_p_cellType) ===
 ~ temp t_l_cellType = 0
 ~ t_l_cellType = t_p_cellType
-{ (jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(t_this), t_l_cellType) != 0):
+{ (jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(t_this), t_l_cellType) != 0):
     ~ return 1
 }
 ~ return 0

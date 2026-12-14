@@ -69,7 +69,7 @@ VAR ImageScaleUtil__sv_instance = 0
 ~ t_l_scaleNominatorY = t_p_scaleNominatorY
 ~ t_l_scaleDenominatorY = t_p_scaleDenominatorY
 ~ t_l_cached = t_p_cached
-~ return jm_createImage3_8__hOODDDDZZ(t_this, t_l_imageCache, t_l_originalImage, t_l_scaleNominatorX, t_l_scaleDenominatorX, t_l_scaleNominatorY, t_l_scaleDenominatorY, t_l_cached, 1)
+~ return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(t_this, t_l_imageCache, t_l_originalImage, t_l_scaleNominatorX, t_l_scaleDenominatorX, t_l_scaleNominatorY, t_l_scaleDenominatorY, t_l_cached, 1)
 ~ return 0
 === function ImageScaleUtil__m_createImage3_8__pOODDDDZZ(t_this, t_p_imageCache, t_p_originalImage, t_p_scaleNominatorX, t_p_scaleDenominatorX, t_p_scaleNominatorY, t_p_scaleDenominatorY, t_p_cached, t_p_mutable) ===
 ~ temp t_l_imageCache = 0

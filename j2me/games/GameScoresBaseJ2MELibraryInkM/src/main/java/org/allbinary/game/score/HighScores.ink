@@ -76,7 +76,7 @@ VAR HighScores__sinit = 0
 === function HighScores__m_addHighScore_1__pO(t_this, t_p_newHighScore) ===
 ~ temp t_l_newHighScore = 0
 ~ t_l_newHighScore = t_p_newHighScore
-~ jm_add_1__hO(HighScores__uget_orderedHighScoresList(t_this), t_l_newHighScore)
+~ jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(t_this), t_l_newHighScore)
 { (jexc != 0):
     ~ return 0
 }

@@ -167,7 +167,7 @@ VAR AboutPaintable__sinit = 0
 ~ temp t_l_size = 0
 ~ temp t_jfirst_N71377 = false
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(AboutPaintable__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

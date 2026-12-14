@@ -62,7 +62,7 @@ VAR TechRTSFormInput__sinit = 0
 ~ temp t_l_geographicMapCompositeInterface = 0
 ~ temp t_l_geographicMapInterface = 0
 ~ t_l_allBinaryGameLayerManager = t_p_allBinaryGameLayerManager
-~ RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(t_this, t_l_allBinaryGameLayerManager)
+~ RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(t_this, t_l_allBinaryGameLayerManager)
 { (jexc != 0):
     ~ return 0
 }
@@ -93,7 +93,7 @@ VAR TechRTSFormInput__sinit = 0
 ~ t_l_layerManager = t_p_layerManager
 ~ t_l_item = t_p_item
 ~ t_l_itemIndex = t_p_itemIndex
-~ RTSFormInput__m_process_1__hO(t_this, t_l_layerManager)
+~ RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(t_this, t_l_layerManager)
 { (jexc != 0):
     ~ return 0
 }

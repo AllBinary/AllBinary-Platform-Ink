@@ -65,7 +65,7 @@ VAR ThreadObjectUtil__sv_instance = 0
 ~ temp t_l_delay = 0
 ~ t_l_anyType = t_p_anyType
 ~ t_l_delay = t_p_delay
-~ jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), t_l_anyType, t_l_delay)
+~ jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), t_l_anyType, t_l_delay)
 { (jexc != 0):
     ~ return 0
 }

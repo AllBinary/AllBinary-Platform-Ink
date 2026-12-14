@@ -51,7 +51,7 @@ VAR TerrainEventHandler__sv_hashtable = 0
 ~ temp t_l_eventHandlerCanBeNull = 0
 ~ TerrainEventHandler__clinit()
 ~ t_l_anyType = t_p_anyType
-~ t_l_eventHandlerCanBeNull = jm_get_1__hO(TerrainEventHandler__sget_hashtable(), t_l_anyType)
+~ t_l_eventHandlerCanBeNull = jm_get_1__hO__xAny(TerrainEventHandler__sget_hashtable(), t_l_anyType)
 { (jexc != 0):
     ~ return 0
 }
@@ -60,7 +60,7 @@ VAR TerrainEventHandler__sv_hashtable = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), t_l_anyType, t_l_eventHandlerCanBeNull)
+    ~ jm_put_2__hOO__xAny_Any(TerrainEventHandler__sget_hashtable(), t_l_anyType, t_l_eventHandlerCanBeNull)
     { (jexc != 0):
         ~ return 0
     }
@@ -86,8 +86,8 @@ VAR TerrainEventHandler__sv_hashtable = 0
 === function TerrainEventHandler__m_addListener_1__pO(t_this, t_p_terrainEventListener) ===
 ~ temp t_l_terrainEventListener = 0
 ~ t_l_terrainEventListener = t_p_terrainEventListener
-{ (jm_contains_1__hO(TerrainEventHandler__uget_list(t_this), t_l_terrainEventListener) == 0):
-    ~ jm_add_1__hO(TerrainEventHandler__uget_list(t_this), t_l_terrainEventListener)
+{ (jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(t_this), t_l_terrainEventListener) == 0):
+    ~ jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(t_this), t_l_terrainEventListener)
     { (jexc != 0):
         ~ return 0
     }
@@ -106,11 +106,11 @@ VAR TerrainEventHandler__sv_hashtable = 0
 === function TerrainEventHandler__m_removeListener_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_remove_1__hO(TerrainEventHandler__uget_list(t_this), t_l_eventListenerInterface)
+~ jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_removeListener_1__hO(t_this, t_l_eventListenerInterface)
+~ BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(t_this, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -118,15 +118,15 @@ VAR TerrainEventHandler__sv_hashtable = 0
 === function TerrainEventHandler__m_fireEvent_1__pO(t_this, t_p_eventObject) ===
 ~ temp t_l_eventObject = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N69420 = false
+~ temp t_jfirst_N69463 = false
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_index = jm_size_0(TerrainEventHandler__uget_list(t_this))
-~ t_jfirst_N69420 = true
-~ jh_TerrainEventHandler__m_fireEvent_1__pO_1(t_jfirst_N69420, t_l_index, t_this, t_l_eventObject)
+~ t_jfirst_N69463 = true
+~ jh_TerrainEventHandler__m_fireEvent_1__pO_1(t_jfirst_N69463, t_l_index, t_this, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_fireEvent_1__hO(t_this, t_l_eventObject)
+~ BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(t_this, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -137,7 +137,7 @@ VAR TerrainEventHandler__sv_hashtable = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_onTerrainEvent_1__hO(t_l_terrainEventListener, t_l_eventObject)
+~ jm_onTerrainEvent_1__hO__xTerrainEvent(t_l_terrainEventListener, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -148,9 +148,9 @@ VAR TerrainEventHandler__sv_hashtable = 0
     ~ return jr_catch(jcid_Exception)
 }
 ~ return false
-=== function jh_TerrainEventHandler__m_fireEvent_1__pO_1(ref t_jfirst_N69420, ref t_l_index, ref t_this, ref t_l_eventObject) ===
+=== function jh_TerrainEventHandler__m_fireEvent_1__pO_1(ref t_jfirst_N69463, ref t_l_index, ref t_this, ref t_l_eventObject) ===
 ~ temp t_l_e = 0
-~ t_jfirst_N69420 = false
+~ t_jfirst_N69463 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -166,7 +166,7 @@ VAR TerrainEventHandler__sv_hashtable = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TerrainEventHandler__m_fireEvent_1__pO_1(t_jfirst_N69420, t_l_index, t_this, t_l_eventObject)
+~ return jh_TerrainEventHandler__m_fireEvent_1__pO_1(t_jfirst_N69463, t_l_index, t_this, t_l_eventObject)
 === function TerrainEventHandler__m_process_2__pOO(t_this, t_p_eventObject, t_p_eventListenerInterface) ===
 ~ temp t_l_eventObject = 0
 ~ temp t_l_eventListenerInterface = 0
@@ -174,7 +174,7 @@ VAR TerrainEventHandler__sv_hashtable = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_terrainEventListenerInterface = t_l_eventListenerInterface
-~ jm_onTerrainEvent_1__hO(t_l_terrainEventListenerInterface, t_l_eventObject)
+~ jm_onTerrainEvent_1__hO__xTerrainEvent(t_l_terrainEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

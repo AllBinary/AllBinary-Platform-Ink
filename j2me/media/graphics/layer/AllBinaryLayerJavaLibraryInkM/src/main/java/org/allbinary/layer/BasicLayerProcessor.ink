@@ -62,8 +62,8 @@ VAR BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR = 0
 === function BasicLayerProcessor__m_add_1__pO(t_this, t_p_layerInterface) ===
 ~ temp t_l_layerInterface = 0
 ~ t_l_layerInterface = t_p_layerInterface
-{ (jm_contains_1__hO(BasicLayerProcessor__uget_list(t_this), t_l_layerInterface) == 0):
-    ~ jm_add_1__hO(BasicLayerProcessor__uget_list(t_this), t_l_layerInterface)
+{ (jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(t_this), t_l_layerInterface) == 0):
+    ~ jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(t_this), t_l_layerInterface)
     { (jexc != 0):
         ~ return 0
     }

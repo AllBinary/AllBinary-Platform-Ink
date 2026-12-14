@@ -77,7 +77,7 @@ VAR CombatGameCanvas__sv_basicLayerProcessor = 0
 { (jexc != 0):
     ~ return 0
 }
-~ AllBinaryGameCanvas__m_initApp_1__hO(t_this, t_l_abeClientInformation)
+~ AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation)
 { (jexc != 0):
     ~ return 0
 }
@@ -134,20 +134,20 @@ VAR CombatGameCanvas__sv_basicLayerProcessor = 0
 ~ return false
 === function CombatGameCanvas__m_processPlayingGame_0(t_this) ===
 ~ temp t_l_index = 0
-~ temp t_jfirst_N84425 = false
+~ temp t_jfirst_N84503 = false
 ~ AllBinaryGameCanvas__m_processPlayingGame_0(t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-~ t_jfirst_N84425 = true
-~ jh_CombatGameCanvas__m_processPlayingGame_0_1(t_jfirst_N84425, t_l_index, t_this)
+~ t_jfirst_N84503 = true
+~ jh_CombatGameCanvas__m_processPlayingGame_0_1(t_jfirst_N84503, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_CombatGameCanvas__m_processPlayingGame_0_1(ref t_jfirst_N84425, ref t_l_index, ref t_this) ===
-~ t_jfirst_N84425 = false
+=== function jh_CombatGameCanvas__m_processPlayingGame_0_1(ref t_jfirst_N84503, ref t_l_index, ref t_this) ===
+~ t_jfirst_N84503 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -155,17 +155,17 @@ VAR CombatGameCanvas__sv_basicLayerProcessor = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_CombatGameCanvas__m_processPlayingGame_0_1(t_jfirst_N84425, t_l_index, t_this)
+~ return jh_CombatGameCanvas__m_processPlayingGame_0_1(t_jfirst_N84503, t_l_index, t_this)
 === function CombatGameCanvas__m_cleanupGame_0(t_this) ===
 ~ temp t_l_index = 0
-~ temp t_jfirst_N84620 = false
+~ temp t_jfirst_N84698 = false
 ~ AllBinaryGameCanvas__m_cleanupGame_0(t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-~ t_jfirst_N84620 = true
-~ jh_CombatGameCanvas__m_cleanupGame_0_1(t_jfirst_N84620, t_l_index)
+~ t_jfirst_N84698 = true
+~ jh_CombatGameCanvas__m_cleanupGame_0_1(t_jfirst_N84698, t_l_index)
 { (jexc != 0):
     ~ return 0
 }
@@ -186,8 +186,8 @@ VAR CombatGameCanvas__sv_basicLayerProcessor = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_CombatGameCanvas__m_cleanupGame_0_1(ref t_jfirst_N84620, ref t_l_index) ===
-~ t_jfirst_N84620 = false
+=== function jh_CombatGameCanvas__m_cleanupGame_0_1(ref t_jfirst_N84698, ref t_l_index) ===
+~ t_jfirst_N84698 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -195,7 +195,7 @@ VAR CombatGameCanvas__sv_basicLayerProcessor = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_CombatGameCanvas__m_cleanupGame_0_1(t_jfirst_N84620, t_l_index)
+~ return jh_CombatGameCanvas__m_cleanupGame_0_1(t_jfirst_N84698, t_l_index)
 === function CombatGameCanvas__m_cleanupManager_0(t_this) ===
 ~ jm_cleanup_0(CombatGameCanvas__uget_gameLayerManager(t_this))
 { (jexc != 0):

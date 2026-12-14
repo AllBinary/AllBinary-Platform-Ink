@@ -67,11 +67,11 @@ VAR WaypointCellPositionHistory__sv_SINGLETON = 0
 ~ temp t_l_layerInterface = 0
 ~ t_l_cellPosition = t_p_cellPosition
 ~ t_l_layerInterface = t_p_layerInterface
-~ jm_add_1__hO(WaypointCellPositionHistory__uget_positionList(t_this), t_l_cellPosition)
+~ jm_add_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(t_this), t_l_cellPosition)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(WaypointCellPositionHistory__uget_layerList(t_this), t_l_layerInterface)
+~ jm_add_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(t_this), t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -80,34 +80,34 @@ VAR WaypointCellPositionHistory__sv_SINGLETON = 0
 ~ temp t_l_list = 0
 ~ temp t_l_layerInterface = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N68961 = false
+~ temp t_jfirst_N68976 = false
 ~ t_l_list = t_p_list
 ~ t_l_layerInterface = t_p_layerInterface
 ~ t_l_index = (jm_size_0(t_l_list) - 1)
-~ t_jfirst_N68961 = true
-~ jh_WaypointCellPositionHistory__m_addList_2__pOO_1(t_jfirst_N68961, t_l_index, t_this, t_l_list, t_l_layerInterface)
+~ t_jfirst_N68976 = true
+~ jh_WaypointCellPositionHistory__m_addList_2__pOO_1(t_jfirst_N68976, t_l_index, t_this, t_l_list, t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_WaypointCellPositionHistory__m_addList_2__pOO_1(ref t_jfirst_N68961, ref t_l_index, ref t_this, ref t_l_list, ref t_l_layerInterface) ===
-{ (not t_jfirst_N68961):
+=== function jh_WaypointCellPositionHistory__m_addList_2__pOO_1(ref t_jfirst_N68976, ref t_l_index, ref t_this, ref t_l_list, ref t_l_layerInterface) ===
+{ (not t_jfirst_N68976):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N68961 = false
+~ t_jfirst_N68976 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
-~ jm_add_2__hOO(t_this, jm_get_1__hI(t_l_list, t_l_index), t_l_layerInterface)
+~ jm_add_2__hOO__xCellPosition_AllBinaryLayer(t_this, jm_get_1__hI(t_l_list, t_l_index), t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_WaypointCellPositionHistory__m_addList_2__pOO_1(t_jfirst_N68961, t_l_index, t_this, t_l_list, t_l_layerInterface)
+~ return jh_WaypointCellPositionHistory__m_addList_2__pOO_1(t_jfirst_N68976, t_l_index, t_this, t_l_list, t_l_layerInterface)
 === function WaypointCellPositionHistory__m_remove_1__pO(t_this, t_p_cellPosition) ===
 ~ temp t_l_cellPosition = 0
 ~ temp t_l_index = 0
 ~ t_l_cellPosition = t_p_cellPosition
-~ t_l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(t_this), t_l_cellPosition)
+~ t_l_index = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(t_this), t_l_cellPosition)
 { (jexc != 0):
     ~ return 0
 }
@@ -136,7 +136,7 @@ VAR WaypointCellPositionHistory__sv_SINGLETON = 0
 { not (t_l_index != -1):
     ~ return 0
 }
-~ t_l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_layerList(t_this), t_l_layerInterface)
+~ t_l_index = jm_indexOf_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(t_this), t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -164,18 +164,18 @@ VAR WaypointCellPositionHistory__sv_SINGLETON = 0
 === function WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO(t_this, t_p_cellPosition) ===
 ~ temp t_l_cellPosition = 0
 ~ t_l_cellPosition = t_p_cellPosition
-~ return jm_contains_1__hO(WaypointCellPositionHistory__uget_positionList(t_this), t_l_cellPosition)
+~ return jm_contains_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(t_this), t_l_cellPosition)
 ~ return 0
 === function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(t_this, t_p_list) ===
 ~ temp t_l_list = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N69772 = false
+~ temp t_jfirst_N69787 = false
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ t_l_list = t_p_list
 ~ t_l_index = (jm_size_0(t_l_list) - 1)
-~ t_jfirst_N69772 = true
-~ t_jk = jh_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO_1(t_jfirst_N69772, t_l_index, t_this, t_l_list, t_jrv)
+~ t_jfirst_N69787 = true
+~ t_jk = jh_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO_1(t_jfirst_N69787, t_l_index, t_this, t_l_list, t_jrv)
 { t_jk == 2:
     ~ return t_jrv
 }
@@ -184,24 +184,24 @@ VAR WaypointCellPositionHistory__sv_SINGLETON = 0
 }
 ~ return 0
 ~ return 0
-=== function jh_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO_1(ref t_jfirst_N69772, ref t_l_index, ref t_this, ref t_l_list, ref t_jrv) ===
-{ (not t_jfirst_N69772):
+=== function jh_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO_1(ref t_jfirst_N69787, ref t_l_index, ref t_this, ref t_l_list, ref t_jrv) ===
+{ (not t_jfirst_N69787):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N69772 = false
+~ t_jfirst_N69787 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
-{ (jm_isCellPositionWithDrop_1__hO(t_this, jm_get_1__hI(t_l_list, t_l_index)) != 0):
+{ (jm_isCellPositionWithDrop_1__hO__xCellPosition(t_this, jm_get_1__hI(t_l_list, t_l_index)) != 0):
     ~ t_jrv = 1
     ~ return 2
 }
-~ return jh_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO_1(t_jfirst_N69772, t_l_index, t_this, t_l_list, t_jrv)
+~ return jh_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO_1(t_jfirst_N69787, t_l_index, t_this, t_l_list, t_jrv)
 === function WaypointCellPositionHistory__m_getLayerInterface_1__pO(t_this, t_p_cellPosition) ===
 ~ temp t_l_cellPosition = 0
 ~ temp t_l_index = 0
 ~ t_l_cellPosition = t_p_cellPosition
-~ t_l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(t_this), t_l_cellPosition)
+~ t_l_index = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(t_this), t_l_cellPosition)
 { (jexc != 0):
     ~ return 0
 }

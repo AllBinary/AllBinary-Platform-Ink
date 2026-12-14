@@ -171,16 +171,16 @@ VAR ThreadPool__sv_NORMAL_PRIORITY = 0
         ~ return 0
     }
     { (t_l_lowerPriorityRunnable == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(t_this))):
-        ~ jm_add_1__hO(ThreadPool__uget_taskQueue(t_this), t_l_task)
+        ~ jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(t_this), t_l_task)
         { (jexc != 0):
             ~ return 0
         }
     - else:
-        ~ t_l_index = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(t_this), t_l_lowerPriorityRunnable)
+        ~ t_l_index = jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(t_this), t_l_lowerPriorityRunnable)
         { (jexc != 0):
             ~ return 0
         }
-        ~ jm_addAt_2__hIO(ThreadPool__uget_taskQueue(t_this), t_l_index, t_l_task)
+        ~ jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(t_this), t_l_index, t_l_task)
         { (jexc != 0):
             ~ return 0
         }
@@ -218,7 +218,7 @@ VAR ThreadPool__sv_NORMAL_PRIORITY = 0
     }
 }
 { (t_l_task != 0):
-    ~ jm_add_1__hO(ThreadPool__uget_taskQueue(t_this), t_l_task)
+    ~ jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(t_this), t_l_task)
     { (jexc != 0):
         ~ return 0
     }

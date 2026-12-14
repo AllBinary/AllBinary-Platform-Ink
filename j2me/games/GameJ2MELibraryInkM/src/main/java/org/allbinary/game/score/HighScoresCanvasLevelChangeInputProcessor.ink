@@ -97,7 +97,7 @@ VAR HighScoresCanvasLevelChangeInputProcessor__sinit = 0
 ~ temp t_l_list = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N79925 = false
+~ temp t_jfirst_N80030 = false
 ~ t_l_list = jm_getGameKeyEventList_0(t_this)
 { (jexc != 0):
     ~ return 0
@@ -107,8 +107,8 @@ VAR HighScoresCanvasLevelChangeInputProcessor__sinit = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N79925 = true
-~ jh_HighScoresCanvasLevelChangeInputProcessor__m_update_0_1(t_jfirst_N79925, t_l_index, t_l_size, t_l_list, t_this)
+~ t_jfirst_N80030 = true
+~ jh_HighScoresCanvasLevelChangeInputProcessor__m_update_0_1(t_jfirst_N80030, t_l_index, t_l_size, t_l_list, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -117,13 +117,13 @@ VAR HighScoresCanvasLevelChangeInputProcessor__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_HighScoresCanvasLevelChangeInputProcessor__m_update_0_1(ref t_jfirst_N79925, ref t_l_index, ref t_l_size, ref t_l_list, ref t_this) ===
+=== function jh_HighScoresCanvasLevelChangeInputProcessor__m_update_0_1(ref t_jfirst_N80030, ref t_l_index, ref t_l_size, ref t_l_list, ref t_this) ===
 ~ temp t_l_anyType = 0
 ~ temp t_l_key = 0
-{ (not t_jfirst_N79925):
+{ (not t_jfirst_N80030):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N79925 = false
+~ t_jfirst_N80030 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -131,7 +131,7 @@ VAR HighScoresCanvasLevelChangeInputProcessor__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_key = GameKeyEventUtil__s_getKey_1__hO(t_l_anyType)
+~ t_l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(t_l_anyType)
 { (jexc != 0):
     ~ return 0
 }
@@ -152,13 +152,13 @@ VAR HighScoresCanvasLevelChangeInputProcessor__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_HighScoresCanvasLevelChangeInputProcessor__m_update_0_1(t_jfirst_N79925, t_l_index, t_l_size, t_l_list, t_this)
+~ return jh_HighScoresCanvasLevelChangeInputProcessor__m_update_0_1(t_jfirst_N80030, t_l_index, t_l_size, t_l_list, t_this)
 === function HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ temp t_l_width = 0
 ~ temp t_l_topScoresWidth = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

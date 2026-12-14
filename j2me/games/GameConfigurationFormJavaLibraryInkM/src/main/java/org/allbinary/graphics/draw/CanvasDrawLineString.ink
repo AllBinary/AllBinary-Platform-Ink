@@ -93,11 +93,11 @@ VAR CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = 0
 ~ t_l_graphics = t_p_graphics
 ~ t_l_string = t_p_string
 ~ t_l_line = t_p_line
-~ jm_process_1__hO(CanvasDrawLineString__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(CanvasDrawLineString__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_drawCenterString_6__hOSIIII(CanvasDrawLineString__uget_drawStringUtil(t_this), t_l_graphics, t_l_string, 0, jm_length_0(t_l_string), CanvasDrawLineString__uget_x(t_this), (CanvasDrawLineString__uget_y(t_this) + (t_l_line * CanvasDrawLineString__uget_fontHeight(t_this))))
+~ jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(CanvasDrawLineString__uget_drawStringUtil(t_this), t_l_graphics, t_l_string, 0, jm_length_0(t_l_string), CanvasDrawLineString__uget_x(t_this), (CanvasDrawLineString__uget_y(t_this) + (t_l_line * CanvasDrawLineString__uget_fontHeight(t_this))))
 { (jexc != 0):
     ~ return 0
 }

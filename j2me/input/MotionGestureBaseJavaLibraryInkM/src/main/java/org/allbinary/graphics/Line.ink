@@ -41,11 +41,11 @@ VAR Line__sinit = 0
     ~ return 0
 }
 ~ Line__uset_p2(t_this, Line__uget_p1(t_this))
-~ jm_setP1_1__hO(t_this, t_l_p1)
+~ jm_setP1_1__hO__xGPoint(t_this, t_l_p1)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setP2_1__hO(t_this, t_l_p2)
+~ jm_setP2_1__hO__xGPoint(t_this, t_l_p2)
 { (jexc != 0):
     ~ return 0
 }

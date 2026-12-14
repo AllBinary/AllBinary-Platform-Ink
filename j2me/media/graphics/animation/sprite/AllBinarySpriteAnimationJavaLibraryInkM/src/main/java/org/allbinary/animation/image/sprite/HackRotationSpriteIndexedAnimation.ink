@@ -68,7 +68,7 @@ VAR HackRotationSpriteIndexedAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(t_this, t_l_g, t_l_x, t_l_y)
+~ jm_paintXY_3__hOII__xGraphics_int_int(t_this, t_l_g, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }
@@ -84,7 +84,7 @@ VAR HackRotationSpriteIndexedAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(t_this, t_l_g)
+~ jm_paint_1__hO__xGraphics(t_this, t_l_g)
 { (jexc != 0):
     ~ return 0
 }
@@ -92,7 +92,7 @@ VAR HackRotationSpriteIndexedAnimation__sinit = 0
 === function HackRotationSpriteIndexedAnimation__m_paint_1__pO(t_this, t_p_g) ===
 ~ temp t_l_g = 0
 ~ t_l_g = t_p_g
-~ jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(t_this), t_l_g)
+~ jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(t_this), t_l_g)
 { (jexc != 0):
     ~ return 0
 }

@@ -61,9 +61,9 @@ VAR KeyValueFactory__sv_instance = 0
 === function KeyValueFactory__m_get_1__pS(t_this, t_p_key) ===
 ~ temp t_l_key = 0
 ~ t_l_key = t_p_key
-{ (jm_containsKey_1__hO(KeyValueFactory__uget_MAP(t_this), t_l_key) == 0):
+{ (jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(t_this), t_l_key) == 0):
     ~ return t_l_key
 }
-~ return jm_get_1__hO(KeyValueFactory__uget_MAP(t_this), t_l_key)
+~ return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(t_this), t_l_key)
 ~ return 0
 

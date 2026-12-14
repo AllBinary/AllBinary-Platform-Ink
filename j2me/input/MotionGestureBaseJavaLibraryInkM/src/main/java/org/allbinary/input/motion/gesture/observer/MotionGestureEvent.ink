@@ -73,7 +73,7 @@ VAR MotionGestureEvent__sv_HASHCODE = 0
 }
 ~ MotionGestureEvent__initFields(t_this)
 ~ MotionGestureEvent__uset_id(t_this, t_l_id)
-~ jm_setMotionGesture_1__hO(t_this, t_l_motionGesture)
+~ jm_setMotionGesture_1__hO__xMotionGestureInput(t_this, t_l_motionGesture)
 { (jexc != 0):
     ~ return 0
 }

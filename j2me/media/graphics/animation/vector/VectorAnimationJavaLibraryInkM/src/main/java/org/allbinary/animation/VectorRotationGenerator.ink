@@ -165,7 +165,7 @@ VAR VectorRotationGenerator__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(t_this), t_l_pointsBasicArrayList, jm_size_0(t_l_pointBasicArrayList))
+~ t_l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(t_this), t_l_pointsBasicArrayList, jm_size_0(t_l_pointBasicArrayList))
 { (jexc != 0):
     ~ return 0
 }
@@ -200,7 +200,7 @@ VAR VectorRotationGenerator__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_rotateToAngle_1__hO(t_l_graphicsPipe, t_l_angle)
+~ jm_rotateToAngle_1__hO__xAngle(t_l_graphicsPipe, t_l_angle)
 { (jexc != 0):
     ~ return 0
 }

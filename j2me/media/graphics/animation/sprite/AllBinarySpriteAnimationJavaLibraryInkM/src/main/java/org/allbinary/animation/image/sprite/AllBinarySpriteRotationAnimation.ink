@@ -75,11 +75,11 @@ VAR AllBinarySpriteRotationAnimation__sinit = 0
 ~ temp t_l_direction = 0
 ~ temp t_l_angle = 0
 ~ t_l_direction = t_p_direction
-~ t_l_angle = jm_getFrameAngle_1__hO(AllBinarySpriteRotationAnimation__uget_directionUtil(t_this), t_l_direction)
+~ t_l_angle = jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(t_this), t_l_direction)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_adjustFrameToAngle_1__hO(t_this, t_l_angle)
+~ jm_adjustFrameToAngle_1__hO__xAngle(t_this, t_l_angle)
 { (jexc != 0):
     ~ return 0
 }
@@ -87,7 +87,7 @@ VAR AllBinarySpriteRotationAnimation__sinit = 0
 === function AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO(t_this, t_p_angle) ===
 ~ temp t_l_angle = 0
 ~ t_l_angle = t_p_angle
-~ jm_adjustFrameToAngle_1__hO(t_this, t_l_angle)
+~ jm_adjustFrameToAngle_1__hO__xAngle(t_this, t_l_angle)
 { (jexc != 0):
     ~ return 0
 }

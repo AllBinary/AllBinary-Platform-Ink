@@ -303,12 +303,12 @@ VAR ScrollMapPlayerGameInput__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_ScrollMapPlayerGameInput__m_processInput_1__pO_2(ref t_jfirst_N81940, ref t_l_index, ref t_l_size, ref t_this, ref t_l_key) ===
+=== function jh_ScrollMapPlayerGameInput__m_processInput_1__pO_2(ref t_jfirst_N82018, ref t_l_index, ref t_l_size, ref t_this, ref t_l_key) ===
 ~ temp t_l_gameKeyEvent = 0
-{ (not t_jfirst_N81940):
+{ (not t_jfirst_N82018):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N81940 = false
+~ t_jfirst_N82018 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -324,20 +324,20 @@ VAR ScrollMapPlayerGameInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ScrollMapPlayerGameInput__m_processInput_1__pO_2(t_jfirst_N81940, t_l_index, t_l_size, t_this, t_l_key)
+~ return jh_ScrollMapPlayerGameInput__m_processInput_1__pO_2(t_jfirst_N82018, t_l_index, t_l_size, t_this, t_l_key)
 === function jh_ScrollMapPlayerGameInput__m_processInput_1__pO_1(ref t_this) ===
 ~ temp t_l_size = 0
 ~ temp t_l_key = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N81940 = false
+~ temp t_jfirst_N82018 = false
 ~ t_l_size = jm_size_0(ScrollMapPlayerGameInput__uget_inputList(t_this))
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_key = 0
 ~ t_l_index = 0
-~ t_jfirst_N81940 = true
-~ jh_ScrollMapPlayerGameInput__m_processInput_1__pO_2(t_jfirst_N81940, t_l_index, t_l_size, t_this, t_l_key)
+~ t_jfirst_N82018 = true
+~ jh_ScrollMapPlayerGameInput__m_processInput_1__pO_2(t_jfirst_N82018, t_l_index, t_l_size, t_this, t_l_key)
 { (jexc != 0):
     ~ return 0
 }

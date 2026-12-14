@@ -53,11 +53,11 @@ VAR BufferedIOUtil__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_tmpOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(t_l_backupFileBak)))
+~ t_l_tmpOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(t_l_backupFileBak)))
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_tmpIn = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(t_l_backupFile)))
+~ t_l_tmpIn = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(t_l_backupFile)))
 { (jexc != 0):
     ~ return 0
 }

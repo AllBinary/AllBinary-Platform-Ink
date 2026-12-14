@@ -136,7 +136,7 @@ VAR AllBinaryGameLayer__sinit = 0
 === function AllBinaryGameLayer__m_paintFirst_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paint_1__hO(AllBinaryGameLayer__uget_paintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

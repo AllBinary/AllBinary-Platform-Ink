@@ -53,7 +53,7 @@ VAR DamageWeaponLayer__sinit = 0
     ~ return 0
 }
 ~ DamageWeaponLayer__initFields(t_this)
-~ jm_setCollidableInferface_1__hO(t_this, CollidableDamageWeaponBehavior__new_1(1))
+~ jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior(t_this, CollidableDamageWeaponBehavior__new_1(1))
 { (jexc != 0):
     ~ return 0
 }

@@ -59,7 +59,7 @@ VAR TrackingEventCircularStaticPool__sv_instance = 0
 ~ return TrackingEventCircularStaticPool__sget_instance()
 ~ return 0
 === function TrackingEventCircularStaticPool__m_init_0(t_this) ===
-~ jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(t_this), TrackingEventFactory__new_0())
+~ jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(t_this), TrackingEventFactory__new_0())
 { (jexc != 0):
     ~ return 0
 }
@@ -72,7 +72,7 @@ VAR TrackingEventCircularStaticPool__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setLayerInterfaceForCircularStaticPool_1__hO(t_l_trackingEvent, t_l_layerInterface)
+~ jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(t_l_trackingEvent, t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }

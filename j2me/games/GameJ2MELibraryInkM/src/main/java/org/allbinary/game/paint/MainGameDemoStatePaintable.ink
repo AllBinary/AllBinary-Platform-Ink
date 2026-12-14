@@ -51,11 +51,11 @@ VAR MainGameDemoStatePaintable__sinit = 0
 === function MainGameDemoStatePaintable__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_menuPaintableInterface(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

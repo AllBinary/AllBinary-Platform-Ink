@@ -74,7 +74,7 @@ VAR GameConfigurationSingleton__sv_SINGLETON = 0
 === function GameConfigurationSingleton__m_add_1__pO(t_this, t_p_gameConfiguration) ===
 ~ temp t_l_gameConfiguration = 0
 ~ t_l_gameConfiguration = t_p_gameConfiguration
-~ jm_add_1__hO(GameConfigurationSingleton__uget_list(t_this), t_l_gameConfiguration)
+~ jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(t_this), t_l_gameConfiguration)
 { (jexc != 0):
     ~ return 0
 }

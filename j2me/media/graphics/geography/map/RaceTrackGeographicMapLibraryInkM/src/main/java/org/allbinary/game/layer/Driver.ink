@@ -55,11 +55,11 @@ VAR Driver__sv_NULL_DRIVER = 0
     ~ return 0
 }
 ~ Driver__initFields(t_this)
-~ jm_setTurnSpeed_1__hO(t_this, t_l_turnSpeed)
+~ jm_setTurnSpeed_1__hO__xInteger(t_this, t_l_turnSpeed)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setTrackPathSelectionSkill_1__hO(t_this, t_l_trackPathSelectionSkill)
+~ jm_setTrackPathSelectionSkill_1__hO__xInteger(t_this, t_l_trackPathSelectionSkill)
 { (jexc != 0):
     ~ return 0
 }

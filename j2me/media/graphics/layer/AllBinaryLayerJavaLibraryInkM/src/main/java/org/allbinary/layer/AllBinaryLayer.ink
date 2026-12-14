@@ -156,7 +156,7 @@ VAR AllBinaryLayer__sv_TYPE = 0
 === function AllBinaryLayer__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ Layer__m_paint_1__hO(t_this, t_l_graphics)
+~ Layer__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -333,7 +333,7 @@ VAR AllBinaryLayer__sv_TYPE = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_toStringAppend_1__hO(t_this, t_l_stringBuffer)
+~ jm_toStringAppend_1__hO__xStringMaker(t_this, t_l_stringBuffer)
 { (jexc != 0):
     ~ return 0
 }

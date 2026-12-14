@@ -64,7 +64,7 @@ VAR CommandCurrentSelectionFormFactory__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_init_2__hOO(t_l_scrollSelectionForm, t_l_rectangle, t_l_formType)
+    ~ jm_init_2__hOO__xRectangle_FormType(t_l_scrollSelectionForm, t_l_rectangle, t_l_formType)
     { (jexc != 0):
         ~ return 0
     }

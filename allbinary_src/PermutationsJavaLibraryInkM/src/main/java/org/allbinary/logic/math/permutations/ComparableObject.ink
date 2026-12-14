@@ -43,10 +43,10 @@ VAR ComparableObject__sinit = 0
 === function ComparableObject__m_compareTo_1__pO(t_this, t_p_anyType) ===
 ~ temp t_l_anyType = 0
 ~ t_l_anyType = t_p_anyType
-{ (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_l_anyType)):
+{ (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_this) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), t_l_anyType)):
     ~ return -1
 - else:
-    { (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_l_anyType)):
+    { (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_this) > jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), t_l_anyType)):
         ~ return 1
     }
 }

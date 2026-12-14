@@ -131,7 +131,7 @@ VAR CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION = 0
 === function CollidableDestroyableDamageableLayer__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ CollidableCompositeLayer__m_paint_1__hO(t_this, t_l_graphics)
+~ CollidableCompositeLayer__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -310,7 +310,7 @@ VAR CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION = 0
 ~ temp t_l_groupInterfaceArray = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N81261 = false
+~ temp t_jfirst_N82082 = false
 ~ temp t_l_pickupBehavior = 0
 ~ t_l_stringBuffer = t_p_stringBuffer
 ~ t_l_commonSeps = CommonSeps__s_getInstance_0()
@@ -321,7 +321,7 @@ VAR CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION = 0
 { (jexc != 0):
     ~ return 0
 }
-~ CollidableCompositeLayer__m_toStringAppend_1__hO(t_this, t_l_stringBuffer)
+~ CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(t_this, t_l_stringBuffer)
 { (jexc != 0):
     ~ return 0
 }
@@ -335,8 +335,8 @@ VAR CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION = 0
 }
 ~ t_l_size = jr_alen(t_l_groupInterfaceArray)
 ~ t_l_index = 0
-~ t_jfirst_N81261 = true
-~ jh_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO_1(t_jfirst_N81261, t_l_index, t_l_size, t_l_stringBuffer, t_l_groupInterfaceArray, t_l_commonSeps)
+~ t_jfirst_N82082 = true
+~ jh_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO_1(t_jfirst_N82082, t_l_index, t_l_size, t_l_stringBuffer, t_l_groupInterfaceArray, t_l_commonSeps)
 { (jexc != 0):
     ~ return 0
 }
@@ -403,11 +403,11 @@ VAR CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO_1(ref t_jfirst_N81261, ref t_l_index, ref t_l_size, ref t_l_stringBuffer, ref t_l_groupInterfaceArray, ref t_l_commonSeps) ===
-{ (not t_jfirst_N81261):
+=== function jh_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO_1(ref t_jfirst_N82082, ref t_l_index, ref t_l_size, ref t_l_stringBuffer, ref t_l_groupInterfaceArray, ref t_l_commonSeps) ===
+{ (not t_jfirst_N82082):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N81261 = false
+~ t_jfirst_N82082 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -419,14 +419,14 @@ VAR CollidableDestroyableDamageableLayer__sv_READYFOREXPLOSION = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO_1(t_jfirst_N81261, t_l_index, t_l_size, t_l_stringBuffer, t_l_groupInterfaceArray, t_l_commonSeps)
+~ return jh_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO_1(t_jfirst_N82082, t_l_index, t_l_size, t_l_stringBuffer, t_l_groupInterfaceArray, t_l_commonSeps)
 === function CollidableDestroyableDamageableLayer__m_toString_0(t_this) ===
 ~ temp t_l_stringBuffer = 0
 ~ t_l_stringBuffer = StringMaker__new_0()
 { (jexc != 0):
     ~ return 0
 }
-~ jm_toStringAppend_1__hO(t_this, t_l_stringBuffer)
+~ jm_toStringAppend_1__hO__xStringMaker(t_this, t_l_stringBuffer)
 { (jexc != 0):
     ~ return 0
 }

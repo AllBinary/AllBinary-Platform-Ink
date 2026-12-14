@@ -61,7 +61,7 @@ VAR DropLayerProcessor__sv_LAYER_PROCESSOR = 0
 ~ temp t_l_layerInterface = 0
 ~ temp t_l_dropLayerInterface = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N70131 = false
+~ temp t_jfirst_N70146 = false
 ~ t_l_allBinaryLayerManager = t_p_allBinaryLayerManager
 ~ t_l_list = jm_getList_0(t_this)
 { (jexc != 0):
@@ -74,8 +74,8 @@ VAR DropLayerProcessor__sv_LAYER_PROCESSOR = 0
 ~ t_l_layerInterface = 0
 ~ t_l_dropLayerInterface = 0
 ~ t_l_index = 0
-~ t_jfirst_N70131 = true
-~ jh_DropLayerProcessor__m_process_1__pO_1(t_jfirst_N70131, t_l_index, t_l_size, t_l_list, t_l_layerInterface, t_l_dropLayerInterface, t_l_allBinaryLayerManager)
+~ t_jfirst_N70146 = true
+~ jh_DropLayerProcessor__m_process_1__pO_1(t_jfirst_N70146, t_l_index, t_l_size, t_l_list, t_l_layerInterface, t_l_dropLayerInterface, t_l_allBinaryLayerManager)
 { (jexc != 0):
     ~ return 0
 }
@@ -84,11 +84,11 @@ VAR DropLayerProcessor__sv_LAYER_PROCESSOR = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_DropLayerProcessor__m_process_1__pO_1(ref t_jfirst_N70131, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_layerInterface, ref t_l_dropLayerInterface, ref t_l_allBinaryLayerManager) ===
-{ (not t_jfirst_N70131):
+=== function jh_DropLayerProcessor__m_process_1__pO_1(ref t_jfirst_N70146, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_layerInterface, ref t_l_dropLayerInterface, ref t_l_allBinaryLayerManager) ===
+{ (not t_jfirst_N70146):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N70131 = false
+~ t_jfirst_N70146 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -105,5 +105,5 @@ VAR DropLayerProcessor__sv_LAYER_PROCESSOR = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_DropLayerProcessor__m_process_1__pO_1(t_jfirst_N70131, t_l_index, t_l_size, t_l_list, t_l_layerInterface, t_l_dropLayerInterface, t_l_allBinaryLayerManager)
+~ return jh_DropLayerProcessor__m_process_1__pO_1(t_jfirst_N70146, t_l_index, t_l_size, t_l_list, t_l_layerInterface, t_l_dropLayerInterface, t_l_allBinaryLayerManager)
 

@@ -111,7 +111,7 @@ VAR TestingInputSingleton__sv_instance = 0
 ~ temp t_l_gameKeyEvent = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N79115 = false
+~ temp t_jfirst_N79235 = false
 ~ t_l_allbinaryLayerManager = t_p_allbinaryLayerManager
 ~ t_l_list = t_p_list
 ~ t_l_key = 0
@@ -121,17 +121,17 @@ VAR TestingInputSingleton__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N79115 = true
-~ jh_TestingInputSingleton__m_processInputList_2__pOO_1(t_jfirst_N79115, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_l_key, t_this, t_l_allbinaryLayerManager)
+~ t_jfirst_N79235 = true
+~ jh_TestingInputSingleton__m_processInputList_2__pOO_1(t_jfirst_N79235, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_l_key, t_this, t_l_allbinaryLayerManager)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_TestingInputSingleton__m_processInputList_2__pOO_1(ref t_jfirst_N79115, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_gameKeyEvent, ref t_l_key, ref t_this, ref t_l_allbinaryLayerManager) ===
-{ (not t_jfirst_N79115):
+=== function jh_TestingInputSingleton__m_processInputList_2__pOO_1(ref t_jfirst_N79235, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_gameKeyEvent, ref t_l_key, ref t_this, ref t_l_allbinaryLayerManager) ===
+{ (not t_jfirst_N79235):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N79115 = false
+~ t_jfirst_N79235 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -147,7 +147,7 @@ VAR TestingInputSingleton__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TestingInputSingleton__m_processInputList_2__pOO_1(t_jfirst_N79115, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_l_key, t_this, t_l_allbinaryLayerManager)
+~ return jh_TestingInputSingleton__m_processInputList_2__pOO_1(t_jfirst_N79235, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_l_key, t_this, t_l_allbinaryLayerManager)
 === function TestingInputSingleton__m_processInput_1__pO(t_this, t_p_allbinaryLayerManager) ===
 ~ temp t_l_allbinaryLayerManager = 0
 ~ t_l_allbinaryLayerManager = t_p_allbinaryLayerManager
@@ -163,7 +163,7 @@ VAR TestingInputSingleton__sv_instance = 0
 === function TestingInputSingleton__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

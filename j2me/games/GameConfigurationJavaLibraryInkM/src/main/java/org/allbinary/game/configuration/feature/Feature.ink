@@ -74,7 +74,7 @@ VAR Feature__sv_hashtable = 0
 ~ Feature__clinit()
 ~ t_l_name = t_p_name
 ~ t_l_gameFeature = t_p_gameFeature
-~ jm_put_2__hSO(Feature__sget_hashtable(), t_l_name, t_l_gameFeature)
+~ jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), t_l_name, t_l_gameFeature)
 { (jexc != 0):
     ~ return 0
 }

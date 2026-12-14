@@ -108,7 +108,7 @@ VAR SmallBasicColorCacheFactory__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(t_this, t_l_basicColor)
+~ jm_add_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }

@@ -55,7 +55,7 @@ VAR SimpleGravityVelocityMovement__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ BasicConstantVelocityMovement__m_process_1__hO(t_this, t_l_layer)
+~ BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(t_this, t_l_layer)
 { (jexc != 0):
     ~ return 0
 }

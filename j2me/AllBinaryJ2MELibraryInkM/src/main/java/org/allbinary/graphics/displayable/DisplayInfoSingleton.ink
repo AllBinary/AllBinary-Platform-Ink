@@ -432,7 +432,7 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(t_this), jm_toStringAppend_1__hO(t_this, t_l_stringMaker), t_this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(t_this))
+~ jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(t_this), jm_toStringAppend_1__hO__xStringMaker(t_this, t_l_stringMaker), t_this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(t_this))
 { (jexc != 0):
     ~ return 0
 }
@@ -558,7 +558,7 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
     { (jexc != 0):
         ~ return 0
     }
-    { jh_DisplayInfoSingleton__m_update_2__pOS_2(t_l_features, t_l_openGLFeatureFactory, t_this, t_l_aLastWidth, t_l_aLastHeight):
+    { jh_DisplayInfoSingleton__m_update_2__pOS_1(t_l_features, t_l_openGLFeatureFactory, t_this, t_l_aLastWidth, t_l_aLastHeight):
         ~ jm_delete_2__hII(t_l_stringMaker, 0, jm_length_0(t_l_stringMaker))
         { (jexc != 0):
             ~ return 0
@@ -687,18 +687,13 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
     }
 }
 ~ return 0
-=== function jh_DisplayInfoSingleton__m_update_2__pOS_1(ref t_l_features, ref t_l_openGLFeatureFactory, ref t_this, ref t_l_aLastWidth) ===
+=== function jh_DisplayInfoSingleton__m_update_2__pOS_2(ref t_l_features, ref t_l_openGLFeatureFactory, ref t_this, ref t_l_aLastWidth) ===
 { (jm_isDefault_1__hU(t_l_features, jgetf_OPENGL(t_l_openGLFeatureFactory)) == 0):
     ~ return true
 }
 ~ return (jr_aget(DisplayInfoSingleton__uget_last(t_this), DisplayInfoSingleton__uget_WIDTH(t_this)) != t_l_aLastWidth)
-=== function jh_DisplayInfoSingleton__m_update_2__pOS_3(ref t_l_features, ref t_l_openGLFeatureFactory, ref t_this, ref t_l_aLastWidth) ===
-{ (jm_isDefault_1__hU(t_l_features, jgetf_OPENGL(t_l_openGLFeatureFactory)) == 0):
-    ~ return true
-}
-~ return (jr_aget(DisplayInfoSingleton__uget_last(t_this), DisplayInfoSingleton__uget_WIDTH(t_this)) != t_l_aLastWidth)
-=== function jh_DisplayInfoSingleton__m_update_2__pOS_2(ref t_l_features, ref t_l_openGLFeatureFactory, ref t_this, ref t_l_aLastWidth, ref t_l_aLastHeight) ===
-{ jh_DisplayInfoSingleton__m_update_2__pOS_3(t_l_features, t_l_openGLFeatureFactory, t_this, t_l_aLastWidth):
+=== function jh_DisplayInfoSingleton__m_update_2__pOS_1(ref t_l_features, ref t_l_openGLFeatureFactory, ref t_this, ref t_l_aLastWidth, ref t_l_aLastHeight) ===
+{ jh_DisplayInfoSingleton__m_update_2__pOS_2(t_l_features, t_l_openGLFeatureFactory, t_this, t_l_aLastWidth):
     ~ return true
 }
 ~ return (jr_aget(DisplayInfoSingleton__uget_last(t_this), DisplayInfoSingleton__uget_HEIGHT(t_this)) != t_l_aLastHeight)
@@ -708,7 +703,7 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jm_toStringAppend_1__hO(t_this, t_l_stringBuffer)
+~ return jm_toStringAppend_1__hO__xStringMaker(t_this, t_l_stringBuffer)
 ~ return 0
 === function DisplayInfoSingleton__m_toStringAppend_1__pO(t_this, t_p_stringBuffer) ===
 ~ temp t_l_stringBuffer = 0

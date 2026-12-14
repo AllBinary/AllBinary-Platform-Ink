@@ -63,7 +63,7 @@ VAR PathFindingThreadPool__sv_instance = 0
 === function PathFindingThreadPool__m_runTaskWithPriority_1__pO(t_this, t_p_task) ===
 ~ temp t_l_task = 0
 ~ t_l_task = t_p_task
-~ ThreadPool__m_runTaskWithPriority_1__hO(t_this, t_l_task)
+~ ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(t_this, t_l_task)
 { (jexc != 0):
     ~ return 0
 }
@@ -71,7 +71,7 @@ VAR PathFindingThreadPool__sv_instance = 0
 === function PathFindingThreadPool__m_runTask_1__pO(t_this, t_p_task) ===
 ~ temp t_l_task = 0
 ~ t_l_task = t_p_task
-~ ThreadPool__m_runTask_1__hO(t_this, t_l_task)
+~ ThreadPool__m_runTask_1__hO__xRunnable(t_this, t_l_task)
 { (jexc != 0):
     ~ return 0
 }

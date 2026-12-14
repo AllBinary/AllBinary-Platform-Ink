@@ -52,7 +52,7 @@ VAR HighScoresCanvasInputProcessor__sinit = 0
 === function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(t_this, t_p_gameKeyEvent) ===
 ~ temp t_l_gameKeyEvent = 0
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
-~ PlayerGameInput__m_onPressGameKeyEvent_1__hO(t_this, t_l_gameKeyEvent)
+~ PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(t_this, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
@@ -64,7 +64,7 @@ VAR HighScoresCanvasInputProcessor__sinit = 0
 === function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(t_this, t_p_gameKeyEvent) ===
 ~ temp t_l_gameKeyEvent = 0
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
-~ PlayerGameInput__m_onDownGameKeyEvent_1__hO(t_this, t_l_gameKeyEvent)
+~ PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(t_this, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
@@ -76,7 +76,7 @@ VAR HighScoresCanvasInputProcessor__sinit = 0
 === function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(t_this, t_p_gameKeyEvent) ===
 ~ temp t_l_gameKeyEvent = 0
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
-~ PlayerGameInput__m_onUpGameKeyEvent_1__hO(t_this, t_l_gameKeyEvent)
+~ PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(t_this, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }

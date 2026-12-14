@@ -73,7 +73,7 @@ VAR CustomTextAnimation__sinit = 0
 ~ t_l_graphics = t_p_graphics
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(CustomTextAnimation__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -85,11 +85,11 @@ VAR CustomTextAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ TextAnimation__m_paintXYNoUpdate_3__hOII(t_this, t_l_graphics, t_l_x, t_l_y)
+~ TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(t_this, t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(t_this), t_l_existingFont, t_l_graphics)
+~ jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(t_this), t_l_existingFont, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -116,7 +116,7 @@ VAR CustomTextAnimation__sinit = 0
 ~ temp t_l_textChangeListener = 0
 ~ t_l_text = t_p_text
 ~ t_l_textChangeListener = t_p_textChangeListener
-~ TextAnimation__m_setTextWithOnMeasure_2__hSO(t_this, t_l_text, t_l_textChangeListener)
+~ TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(t_this, t_l_text, t_l_textChangeListener)
 { (jexc != 0):
     ~ return 0
 }

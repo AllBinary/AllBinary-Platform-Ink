@@ -339,7 +339,7 @@ VAR ProgressCanvas__sinit = 0
 === function ProgressCanvas__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paint_1__hO(ProgressCanvas__uget_paintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -347,7 +347,7 @@ VAR ProgressCanvas__sinit = 0
 === function ProgressCanvas__m_paint2_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(ProgressCanvas__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -359,7 +359,7 @@ VAR ProgressCanvas__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(ProgressCanvas__uget_gauge(t_this), t_l_graphics, 0, 0)
+~ jm_paintXY_3__hOII__xGraphics_int_int(ProgressCanvas__uget_gauge(t_this), t_l_graphics, 0, 0)
 { (jexc != 0):
     ~ return 0
 }

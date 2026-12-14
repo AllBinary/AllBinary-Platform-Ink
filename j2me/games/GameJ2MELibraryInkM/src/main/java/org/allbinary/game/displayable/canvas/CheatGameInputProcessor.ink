@@ -77,13 +77,13 @@ VAR CheatGameInputProcessor__sv_inputProcessor = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_CheatGameInputProcessor__m_update_0_2(ref t_jfirst_N83136, ref t_l_index, ref t_l_size, ref t_l_list, ref t_this, ref t_l_gameLayerManager) ===
+=== function jh_CheatGameInputProcessor__m_update_0_2(ref t_jfirst_N83214, ref t_l_index, ref t_l_size, ref t_l_list, ref t_this, ref t_l_gameLayerManager) ===
 ~ temp t_l_anyType = 0
 ~ temp t_l_key = 0
-{ (not t_jfirst_N83136):
+{ (not t_jfirst_N83214):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N83136 = false
+~ t_jfirst_N83214 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -91,7 +91,7 @@ VAR CheatGameInputProcessor__sv_inputProcessor = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_key = GameKeyEventUtil__s_getKey_1__hO(t_l_anyType)
+~ t_l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(t_l_anyType)
 { (jexc != 0):
     ~ return 0
 }
@@ -157,13 +157,13 @@ VAR CheatGameInputProcessor__sv_inputProcessor = 0
         }
     }
 }
-~ return jh_CheatGameInputProcessor__m_update_0_2(t_jfirst_N83136, t_l_index, t_l_size, t_l_list, t_this, t_l_gameLayerManager)
+~ return jh_CheatGameInputProcessor__m_update_0_2(t_jfirst_N83214, t_l_index, t_l_size, t_l_list, t_this, t_l_gameLayerManager)
 === function jh_CheatGameInputProcessor__m_update_0_1(ref t_this) ===
 ~ temp t_l_gameLayerManager = 0
 ~ temp t_l_list = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N83136 = false
+~ temp t_jfirst_N83214 = false
 ~ t_l_gameLayerManager = jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(t_this))
 { (jexc != 0):
     ~ return 0
@@ -177,8 +177,8 @@ VAR CheatGameInputProcessor__sv_inputProcessor = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N83136 = true
-~ jh_CheatGameInputProcessor__m_update_0_2(t_jfirst_N83136, t_l_index, t_l_size, t_l_list, t_this, t_l_gameLayerManager)
+~ t_jfirst_N83214 = true
+~ jh_CheatGameInputProcessor__m_update_0_2(t_jfirst_N83214, t_l_index, t_l_size, t_l_list, t_this, t_l_gameLayerManager)
 { (jexc != 0):
     ~ return 0
 }

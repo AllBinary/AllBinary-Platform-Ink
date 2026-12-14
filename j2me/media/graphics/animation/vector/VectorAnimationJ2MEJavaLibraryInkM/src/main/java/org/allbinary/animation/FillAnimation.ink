@@ -47,7 +47,7 @@ VAR FillAnimation__sinit = 0
 { jh_FillAnimation__m_setBasicColorP_1__pO_1(t_this, t_l_basicColor):
     ~ t_l_changed = 1
 }
-~ IndexedAnimation__m_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -71,7 +71,7 @@ VAR FillAnimation__sinit = 0
 { jh_FillAnimation__m_changeBasicColor_1__pO_1(t_this, t_l_basicColor):
     ~ t_l_changed = 1
 }
-~ IndexedAnimation__m_changeBasicColor_1__hO(t_this, t_l_basicColor)
+~ IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }

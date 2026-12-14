@@ -73,7 +73,7 @@ VAR WeaponLayer__sinit = 0
 }
 ~ WeaponLayer__initFields(t_this)
 ~ WeaponLayer__uset_initAnimationInterface(t_this, t_l_animationInterface)
-~ jm_setAnimationInterface_1__hO(t_this, t_l_animationInterface)
+~ jm_setAnimationInterface_1__hO__xAnimation(t_this, t_l_animationInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -93,7 +93,7 @@ VAR WeaponLayer__sinit = 0
 === function WeaponLayer__m_setCollidableInferface_1__pO(t_this, t_p_collidableInferface) ===
 ~ temp t_l_collidableInferface = 0
 ~ t_l_collidableInferface = t_p_collidableInferface
-~ MultiPlayerGameLayer__m_setCollidableInferface_1__hO(t_this, t_l_collidableInferface)
+~ MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(t_this, t_l_collidableInferface)
 { (jexc != 0):
     ~ return 0
 }
@@ -124,7 +124,7 @@ VAR WeaponLayer__sinit = 0
 ~ t_l_otherAngle = t_p_otherAngle
 ~ t_l_weaponProperties = t_p_weaponProperties
 ~ t_l_scoreable = t_p_scoreable
-~ jm_setWeaponPropertiesP_1__hO(t_this, t_l_weaponProperties)
+~ jm_setWeaponPropertiesP_1__hO__xWeaponProperties(t_this, t_l_weaponProperties)
 { (jexc != 0):
     ~ return 0
 }
@@ -136,11 +136,11 @@ VAR WeaponLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setOwnerLayerInterface_1__hO(t_this, t_l_sourceLayerInterface)
+~ jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(t_this, t_l_sourceLayerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_init_1__hO(WeaponLayer__uget_collidableWeaponBehavior(t_this), t_l_sourceLayerInterface)
+~ jm_init_1__hO__xAllBinaryLayer(WeaponLayer__uget_collidableWeaponBehavior(t_this), t_l_sourceLayerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -350,7 +350,7 @@ VAR WeaponLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(WeaponLayer__uget_animationInterface(t_this), t_l_graphics, (jm_getX_0(t_l_viewPosition) - jm_getHalfWidth_0(t_this)), (jm_getY_0(t_l_viewPosition) - jm_getHalfHeight_0(t_this)))
+~ jm_paintXY_3__hOII__xGraphics_int_int(WeaponLayer__uget_animationInterface(t_this), t_l_graphics, (jm_getX_0(t_l_viewPosition) - jm_getHalfWidth_0(t_this)), (jm_getY_0(t_l_viewPosition) - jm_getHalfHeight_0(t_this)))
 { (jexc != 0):
     ~ return 0
 }
@@ -363,7 +363,7 @@ VAR WeaponLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintThreedXYZ_4__hOIII(WeaponLayer__uget_animationInterface(t_this), t_l_graphics, (jm_getX_0(t_l_viewPosition) - jm_getHalfWidth_0(t_this)), (jm_getY_0(t_l_viewPosition) - jm_getHalfHeight_0(t_this)), (jm_getZ_0(t_l_viewPosition) - jm_getHalfDepth_0(t_this)))
+~ jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(WeaponLayer__uget_animationInterface(t_this), t_l_graphics, (jm_getX_0(t_l_viewPosition) - jm_getHalfWidth_0(t_this)), (jm_getY_0(t_l_viewPosition) - jm_getHalfHeight_0(t_this)), (jm_getZ_0(t_l_viewPosition) - jm_getHalfDepth_0(t_this)))
 { (jexc != 0):
     ~ return 0
 }
@@ -400,7 +400,7 @@ VAR WeaponLayer__sinit = 0
 === function WeaponLayer__m_set_1__pO(t_this, t_p_gl) ===
 ~ temp t_l_gl = 0
 ~ t_l_gl = t_p_gl
-~ jm_set_1__hO(WeaponLayer__uget_initAnimationInterface(t_this), t_l_gl)
+~ jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(t_this), t_l_gl)
 { (jexc != 0):
     ~ return 0
 }

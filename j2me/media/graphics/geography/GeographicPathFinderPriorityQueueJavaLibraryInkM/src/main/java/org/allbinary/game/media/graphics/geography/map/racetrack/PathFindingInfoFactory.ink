@@ -96,7 +96,7 @@ VAR PathFindingInfoFactory__sv_MAX = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_init_1__hO(PathFindingInfoFactory__uget_pathFinder(t_this), t_l_geographicMapInterface)
+~ jm_init_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinder(t_this), t_l_geographicMapInterface)
 { (jexc != 0):
     ~ return 0
 }

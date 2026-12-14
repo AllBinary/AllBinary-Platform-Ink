@@ -72,7 +72,7 @@ VAR TextFieldItemValidator__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ jh_TextFieldItemValidator__m_isValid_0_2(t_l_textLength, t_this):
+{ jh_TextFieldItemValidator__m_isValid_0_1(t_l_textLength, t_this):
     ~ jdisc = 0
 - else:
     { (t_l_textLength < TextFieldItemValidator__uget_min(t_this)):
@@ -85,26 +85,21 @@ VAR TextFieldItemValidator__sinit = 0
 }
 ~ return t_l_result
 ~ return 0
-=== function jh_TextFieldItemValidator__m_isValid_0_1(ref t_l_textLength, ref t_this) ===
+=== function jh_TextFieldItemValidator__m_isValid_0_2(ref t_l_textLength, ref t_this) ===
 { (t_l_textLength == 0):
     ~ return (TextFieldItemValidator__uget_allowOnEmpty(t_this) != 0)
 }
 ~ return false
 === function jh_TextFieldItemValidator__m_isValid_0_3(ref t_l_textLength, ref t_this) ===
-{ (t_l_textLength == 0):
-    ~ return (TextFieldItemValidator__uget_allowOnEmpty(t_this) != 0)
-}
-~ return false
-=== function jh_TextFieldItemValidator__m_isValid_0_4(ref t_l_textLength, ref t_this) ===
 { (t_l_textLength > TextFieldItemValidator__uget_min(t_this)):
     ~ return (t_l_textLength < TextFieldItemValidator__uget_max(t_this))
 }
 ~ return false
-=== function jh_TextFieldItemValidator__m_isValid_0_2(ref t_l_textLength, ref t_this) ===
-{ jh_TextFieldItemValidator__m_isValid_0_3(t_l_textLength, t_this):
+=== function jh_TextFieldItemValidator__m_isValid_0_1(ref t_l_textLength, ref t_this) ===
+{ jh_TextFieldItemValidator__m_isValid_0_2(t_l_textLength, t_this):
     ~ return true
 }
-~ return jh_TextFieldItemValidator__m_isValid_0_4(t_l_textLength, t_this)
+~ return jh_TextFieldItemValidator__m_isValid_0_3(t_l_textLength, t_this)
 === function TextFieldItemValidator__m_toList_0(t_this) ===
 ~ temp t_l_list = 0
 ~ temp t_l_string = 0

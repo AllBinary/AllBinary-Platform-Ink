@@ -35,7 +35,7 @@ VAR PointsLayerCircularStaticPool__sinit = 0
     ~ return 0
 }
 ~ PointsLayerCircularStaticPool__initFields(t_this)
-~ AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(t_this, t_l_allbinaryLayerFactoryInterface, t_l_total)
+~ AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(t_this, t_l_allbinaryLayerFactoryInterface, t_l_total)
 { (jexc != 0):
     ~ return 0
 }
@@ -59,7 +59,7 @@ VAR PointsLayerCircularStaticPool__sinit = 0
     ~ return 0
 }
 ~ t_l_scoreableInterface = t_l_sourceLayerInterface
-~ jm_visit_1__hO(t_l_pointsLayer, t_l_scoreableInterface)
+~ jm_visit_1__hO__xScoreableInterface(t_l_pointsLayer, t_l_scoreableInterface)
 { (jexc != 0):
     ~ return 0
 }

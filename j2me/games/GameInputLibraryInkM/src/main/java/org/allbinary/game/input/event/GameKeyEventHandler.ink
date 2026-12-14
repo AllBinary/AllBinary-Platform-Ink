@@ -97,15 +97,15 @@ VAR GameKeyEventHandler__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_pressGameKeyEventHandler(t_this), t_l_eventListenerInterface)
+~ jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_pressGameKeyEventHandler(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListenerSingleThreaded_1__hO(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_upGameKeyEventHandler(t_this), t_l_playerInputId), t_l_eventListenerInterface)
+~ jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_upGameKeyEventHandler(t_this), t_l_playerInputId), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListenerSingleThreaded_1__hO(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_downGameKeyEventHandler(t_this), t_l_playerInputId), t_l_eventListenerInterface)
+~ jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_downGameKeyEventHandler(t_this), t_l_playerInputId), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -117,15 +117,15 @@ VAR GameKeyEventHandler__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_pressGameKeyEventHandler(t_this), t_l_eventListenerInterface)
+~ jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_pressGameKeyEventHandler(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_upGameKeyEventHandler(t_this), t_l_eventListenerInterface)
+~ jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_upGameKeyEventHandler(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_downGameKeyEventHandler(t_this), t_l_eventListenerInterface)
+~ jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_downGameKeyEventHandler(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -137,15 +137,15 @@ VAR GameKeyEventHandler__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_removeListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_pressGameKeyEventHandler(t_this), t_l_eventListenerInterface)
+~ jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_pressGameKeyEventHandler(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_removeListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_upGameKeyEventHandler(t_this), t_l_eventListenerInterface)
+~ jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_upGameKeyEventHandler(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_removeListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_downGameKeyEventHandler(t_this), t_l_eventListenerInterface)
+~ jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(GameKeyEventHandler__uget_downGameKeyEventHandler(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }

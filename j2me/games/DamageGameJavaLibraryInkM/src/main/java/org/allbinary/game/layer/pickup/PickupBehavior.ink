@@ -115,7 +115,7 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
 ~ temp t_l_commonStrings = 0
 ~ t_l_pickupLayerInterface = t_p_pickupLayerInterface
 ~ jh_PickupBehavior__m_doPickupLayer_1__pO_1(t_l_pickupLayerInterface, t_this)
-{ jh_PickupBehavior__m_doPickupLayer_1__pO_9():
+{ jh_PickupBehavior__m_doPickupLayer_1__pO_5():
     ~ t_l_e = jexc
     ~ jexc = 0
     ~ t_l_commonStrings = CommonStrings__s_getInstance_0()
@@ -131,11 +131,6 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_PickupBehavior__m_doPickupLayer_1__pO_2(ref t_l_pickedUpLayerType, ref t_l_pickedUpLayerTypeFactory) ===
-{ (t_l_pickedUpLayerType == jgetf_BEAM(t_l_pickedUpLayerTypeFactory)):
-    ~ return true
-}
-~ return (t_l_pickedUpLayerType == jgetf_MINE(t_l_pickedUpLayerTypeFactory))
 === function jh_PickupBehavior__m_doPickupLayer_1__pO_4(ref t_l_pickedUpLayerType, ref t_l_pickedUpLayerTypeFactory) ===
 { (t_l_pickedUpLayerType == jgetf_BEAM(t_l_pickedUpLayerTypeFactory)):
     ~ return true
@@ -146,23 +141,8 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
     ~ return true
 }
 ~ return (t_l_pickedUpLayerType == jgetf_PROJECTILE(t_l_pickedUpLayerTypeFactory))
-=== function jh_PickupBehavior__m_doPickupLayer_1__pO_6(ref t_l_pickedUpLayerType, ref t_l_pickedUpLayerTypeFactory) ===
-{ (t_l_pickedUpLayerType == jgetf_BEAM(t_l_pickedUpLayerTypeFactory)):
-    ~ return true
-}
-~ return (t_l_pickedUpLayerType == jgetf_MINE(t_l_pickedUpLayerTypeFactory))
-=== function jh_PickupBehavior__m_doPickupLayer_1__pO_8(ref t_l_pickedUpLayerType, ref t_l_pickedUpLayerTypeFactory) ===
-{ (t_l_pickedUpLayerType == jgetf_BEAM(t_l_pickedUpLayerTypeFactory)):
-    ~ return true
-}
-~ return (t_l_pickedUpLayerType == jgetf_MINE(t_l_pickedUpLayerTypeFactory))
-=== function jh_PickupBehavior__m_doPickupLayer_1__pO_7(ref t_l_pickedUpLayerType, ref t_l_pickedUpLayerTypeFactory) ===
-{ jh_PickupBehavior__m_doPickupLayer_1__pO_8(t_l_pickedUpLayerType, t_l_pickedUpLayerTypeFactory):
-    ~ return true
-}
-~ return (t_l_pickedUpLayerType == jgetf_PROJECTILE(t_l_pickedUpLayerTypeFactory))
-=== function jh_PickupBehavior__m_doPickupLayer_1__pO_5(ref t_l_pickedUpLayerType, ref t_l_pickedUpLayerTypeFactory) ===
-{ jh_PickupBehavior__m_doPickupLayer_1__pO_7(t_l_pickedUpLayerType, t_l_pickedUpLayerTypeFactory):
+=== function jh_PickupBehavior__m_doPickupLayer_1__pO_2(ref t_l_pickedUpLayerType, ref t_l_pickedUpLayerTypeFactory) ===
+{ jh_PickupBehavior__m_doPickupLayer_1__pO_3(t_l_pickedUpLayerType, t_l_pickedUpLayerTypeFactory):
     ~ return true
 }
 ~ return (t_l_pickedUpLayerType == jgetf_ENHANCEMENT(t_l_pickedUpLayerTypeFactory))
@@ -184,15 +164,15 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
 { (jexc != 0):
     ~ return 0
 }
-{ jh_PickupBehavior__m_doPickupLayer_1__pO_5(t_l_pickedUpLayerType, t_l_pickedUpLayerTypeFactory):
-    ~ jm_add_1__hO(t_this, t_l_pickedUpLayerInterfaceFactoryInterface)
+{ jh_PickupBehavior__m_doPickupLayer_1__pO_2(t_l_pickedUpLayerType, t_l_pickedUpLayerTypeFactory):
+    ~ jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(t_this, t_l_pickedUpLayerInterfaceFactoryInterface)
     { (jexc != 0):
         ~ return 0
     }
 - else:
     { (jm_getPickedUpLayerType_0(t_l_pickedUpLayerInterfaceFactoryInterface) == jgetf_PART(t_l_pickedUpLayerTypeFactory)):
         ~ t_l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(t_this)
-        ~ jm_addPart_1__hO(t_l_collidableDestroyableDamageableLayer, t_l_pickedUpLayerInterfaceFactoryInterface)
+        ~ jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(t_l_collidableDestroyableDamageableLayer, t_l_pickedUpLayerInterfaceFactoryInterface)
         { (jexc != 0):
             ~ return 0
         }
@@ -201,7 +181,7 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
             ~ jdisc = 0
         - else:
             ~ t_l_pickupProcessorInterface = t_l_pickedUpLayerInterfaceFactoryInterface
-            ~ jm_doPickup_1__hO(t_this, t_l_pickupProcessorInterface)
+            ~ jm_doPickup_1__hO__xPickupProcessorInterface(t_this, t_l_pickupProcessorInterface)
             { (jexc != 0):
                 ~ return 0
             }
@@ -214,7 +194,7 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
 }
 ~ return 0
 ~ return jh_PickupBehavior__m_doPickupLayer_1__pO_1(t_l_pickupLayerInterface, t_this)
-=== function jh_PickupBehavior__m_doPickupLayer_1__pO_9() ===
+=== function jh_PickupBehavior__m_doPickupLayer_1__pO_5() ===
 { (jexc != 0):
     ~ return jr_catch(jcid_Exception)
 }
@@ -227,7 +207,7 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addAt_2__hOI(t_this, t_l_countedPickedUpLayerInterfaceFactoryInterface, t_l_partIndex)
+~ jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(t_this, t_l_countedPickedUpLayerInterfaceFactoryInterface, t_l_partIndex)
 { (jexc != 0):
     ~ return 0
 }
@@ -257,7 +237,7 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
 ~ temp t_l_nextCountedLayerInterfaceFactory = 0
 ~ temp t_l_countedPickedUpLayerInterfaceFactory = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N74677 = false
+~ temp t_jfirst_N74692 = false
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ t_l_pickedUpLayerTypeArray = t_p_pickedUpLayerTypeArray
@@ -270,8 +250,8 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
 ~ t_l_nextCountedLayerInterfaceFactory = 0
 ~ t_l_countedPickedUpLayerInterfaceFactory = 0
 ~ t_l_index = PickupBehavior__uget_countedIndex(t_this)
-~ t_jfirst_N74677 = true
-~ t_jk = jh_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_1(t_jfirst_N74677, t_l_index, t_l_size, t_l_collidableDestroyableDamageableLayer, t_l_nextCountedLayerInterfaceFactory, t_l_countedPickedUpLayerInterfaceFactory, t_l_pickedUpLayerTypeArray, t_jrv)
+~ t_jfirst_N74692 = true
+~ t_jk = jh_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_1(t_jfirst_N74692, t_l_index, t_l_size, t_l_collidableDestroyableDamageableLayer, t_l_nextCountedLayerInterfaceFactory, t_l_countedPickedUpLayerInterfaceFactory, t_l_pickedUpLayerTypeArray, t_jrv)
 { t_jk == 2:
     ~ return t_jrv
 }
@@ -280,8 +260,8 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
 }
 ~ return CountedLayerInterfaceFactoryPart__sget_NULL_COUNTED_LAYER_INTERFACE_FACTORY()
 ~ return 0
-=== function jh_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_2(ref t_jfirst_N74775, ref t_l_index2, ref t_l_countedPickedUpLayerInterfaceFactory, ref t_l_pickedUpLayerTypeArray, ref t_l_nextCountedLayerInterfaceFactory, ref t_jrv) ===
-~ t_jfirst_N74775 = false
+=== function jh_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_2(ref t_jfirst_N74790, ref t_l_index2, ref t_l_countedPickedUpLayerInterfaceFactory, ref t_l_pickedUpLayerTypeArray, ref t_l_nextCountedLayerInterfaceFactory, ref t_jrv) ===
+~ t_jfirst_N74790 = false
 { (not (jr_predec(t_l_index2) >= 0)):
     ~ return 0
 }
@@ -291,15 +271,15 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
         ~ return 2
     }
 }
-~ return jh_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_2(t_jfirst_N74775, t_l_index2, t_l_countedPickedUpLayerInterfaceFactory, t_l_pickedUpLayerTypeArray, t_l_nextCountedLayerInterfaceFactory, t_jrv)
-=== function jh_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_1(ref t_jfirst_N74677, ref t_l_index, ref t_l_size, ref t_l_collidableDestroyableDamageableLayer, ref t_l_nextCountedLayerInterfaceFactory, ref t_l_countedPickedUpLayerInterfaceFactory, ref t_l_pickedUpLayerTypeArray, ref t_jrv) ===
+~ return jh_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_2(t_jfirst_N74790, t_l_index2, t_l_countedPickedUpLayerInterfaceFactory, t_l_pickedUpLayerTypeArray, t_l_nextCountedLayerInterfaceFactory, t_jrv)
+=== function jh_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_1(ref t_jfirst_N74692, ref t_l_index, ref t_l_size, ref t_l_collidableDestroyableDamageableLayer, ref t_l_nextCountedLayerInterfaceFactory, ref t_l_countedPickedUpLayerInterfaceFactory, ref t_l_pickedUpLayerTypeArray, ref t_jrv) ===
 ~ temp t_l_index2 = 0
-~ temp t_jfirst_N74775 = false
+~ temp t_jfirst_N74790 = false
 ~ temp t_jk = 0
-{ (not t_jfirst_N74677):
+{ (not t_jfirst_N74692):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N74677 = false
+~ t_jfirst_N74692 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -312,15 +292,15 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
     ~ return 0
 }
 ~ t_l_index2 = jr_alen(t_l_pickedUpLayerTypeArray)
-~ t_jfirst_N74775 = true
-~ t_jk = jh_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_2(t_jfirst_N74775, t_l_index2, t_l_countedPickedUpLayerInterfaceFactory, t_l_pickedUpLayerTypeArray, t_l_nextCountedLayerInterfaceFactory, t_jrv)
+~ t_jfirst_N74790 = true
+~ t_jk = jh_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_2(t_jfirst_N74790, t_l_index2, t_l_countedPickedUpLayerInterfaceFactory, t_l_pickedUpLayerTypeArray, t_l_nextCountedLayerInterfaceFactory, t_jrv)
 { t_jk == 2:
     ~ return 2
 }
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_1(t_jfirst_N74677, t_l_index, t_l_size, t_l_collidableDestroyableDamageableLayer, t_l_nextCountedLayerInterfaceFactory, t_l_countedPickedUpLayerInterfaceFactory, t_l_pickedUpLayerTypeArray, t_jrv)
+~ return jh_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_1(t_jfirst_N74692, t_l_index, t_l_size, t_l_collidableDestroyableDamageableLayer, t_l_nextCountedLayerInterfaceFactory, t_l_countedPickedUpLayerInterfaceFactory, t_l_pickedUpLayerTypeArray, t_jrv)
 === function PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(t_this, t_p_slotIndex) ===
 ~ temp t_l_slotIndex = 0
 ~ temp t_l_currentSlot = 0
@@ -329,7 +309,7 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
 ~ temp t_l_size = 0
 ~ temp t_l_nextCountedLayerInterfaceFactory = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N75310 = false
+~ temp t_jfirst_N75325 = false
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ t_l_slotIndex = t_p_slotIndex
@@ -342,8 +322,8 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
 ~ t_l_size = jr_alen(t_l_partInterfaceArray)
 ~ t_l_nextCountedLayerInterfaceFactory = 0
 ~ t_l_index = PickupBehavior__uget_countedIndex(t_this)
-~ t_jfirst_N75310 = true
-~ t_jk = jh_PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI_1(t_jfirst_N75310, t_l_index, t_l_size, t_l_collidableDestroyableDamageableLayer, t_l_nextCountedLayerInterfaceFactory, t_l_currentSlot, t_l_slotIndex, t_jrv)
+~ t_jfirst_N75325 = true
+~ t_jk = jh_PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI_1(t_jfirst_N75325, t_l_index, t_l_size, t_l_collidableDestroyableDamageableLayer, t_l_nextCountedLayerInterfaceFactory, t_l_currentSlot, t_l_slotIndex, t_jrv)
 { t_jk == 2:
     ~ return t_jrv
 }
@@ -352,11 +332,11 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
 }
 ~ return CountedLayerInterfaceFactoryPart__sget_NULL_COUNTED_LAYER_INTERFACE_FACTORY()
 ~ return 0
-=== function jh_PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI_1(ref t_jfirst_N75310, ref t_l_index, ref t_l_size, ref t_l_collidableDestroyableDamageableLayer, ref t_l_nextCountedLayerInterfaceFactory, ref t_l_currentSlot, ref t_l_slotIndex, ref t_jrv) ===
-{ (not t_jfirst_N75310):
+=== function jh_PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI_1(ref t_jfirst_N75325, ref t_l_index, ref t_l_size, ref t_l_collidableDestroyableDamageableLayer, ref t_l_nextCountedLayerInterfaceFactory, ref t_l_currentSlot, ref t_l_slotIndex, ref t_jrv) ===
+{ (not t_jfirst_N75325):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N75310 = false
+~ t_jfirst_N75325 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -372,7 +352,7 @@ VAR PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = 0
         ~ t_l_currentSlot = (t_l_currentSlot + 1)
     }
 }
-~ return jh_PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI_1(t_jfirst_N75310, t_l_index, t_l_size, t_l_collidableDestroyableDamageableLayer, t_l_nextCountedLayerInterfaceFactory, t_l_currentSlot, t_l_slotIndex, t_jrv)
+~ return jh_PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI_1(t_jfirst_N75325, t_l_index, t_l_size, t_l_collidableDestroyableDamageableLayer, t_l_nextCountedLayerInterfaceFactory, t_l_currentSlot, t_l_slotIndex, t_jrv)
 === function PickupBehavior__m_getCountedIndex_0(t_this) ===
 ~ return PickupBehavior__uget_countedIndex(t_this)
 ~ return 0

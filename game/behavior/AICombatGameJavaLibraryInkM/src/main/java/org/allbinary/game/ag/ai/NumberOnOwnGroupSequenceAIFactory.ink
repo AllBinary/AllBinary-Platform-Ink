@@ -53,11 +53,11 @@ VAR NumberOnOwnGroupSequenceAIFactory__sinit = 0
 ~ temp t_l_integerArray = 0
 ~ temp t_l_list = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N71220 = false
+~ temp t_jfirst_N71278 = false
 ~ temp t_l_stringBuffer = 0
 ~ temp t_l_commonStrings = 0
 ~ temp t_l_numberOnSameTeam = 0
-~ temp t_jfirst_N71984 = false
+~ temp t_jfirst_N72042 = false
 ~ t_l_hashtable = t_p_hashtable
 ~ t_l_artificialIntelligenceInterface = t_p_artificialIntelligenceInterface
 ~ t_l_ownerLayerInterface = t_p_ownerLayerInterface
@@ -71,8 +71,8 @@ VAR NumberOnOwnGroupSequenceAIFactory__sinit = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N71220 = true
-~ jh_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO_1(t_jfirst_N71220, t_l_index, t_l_integerArray, t_l_hashtable, t_l_list)
+~ t_jfirst_N71278 = true
+~ jh_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO_1(t_jfirst_N71278, t_l_index, t_l_integerArray, t_l_hashtable, t_l_list)
 { (jexc != 0):
     ~ return 0
 }
@@ -125,39 +125,39 @@ VAR NumberOnOwnGroupSequenceAIFactory__sinit = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N71984 = true
-~ jh_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO_2(t_jfirst_N71984, t_l_index, t_l_numberOnSameTeam, t_l_list)
+~ t_jfirst_N72042 = true
+~ jh_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO_2(t_jfirst_N72042, t_l_index, t_l_numberOnSameTeam, t_l_list)
 { (jexc != 0):
     ~ return 0
 }
 ~ return NumberOnOwnGroupSequenceAI__new_4(t_l_numberOnSameTeam, t_l_artificialIntelligenceInterface, t_l_ownerLayerInterface, t_l_gameInput)
 ~ return 0
-=== function jh_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO_1(ref t_jfirst_N71220, ref t_l_index, ref t_l_integerArray, ref t_l_hashtable, ref t_l_list) ===
+=== function jh_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO_1(ref t_jfirst_N71278, ref t_l_index, ref t_l_integerArray, ref t_l_hashtable, ref t_l_list) ===
 ~ temp t_l_integerCanBeNull = 0
-{ (not t_jfirst_N71220):
+{ (not t_jfirst_N71278):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N71220 = false
+~ t_jfirst_N71278 = false
 { (not (t_l_index < jr_alen(t_l_integerArray))):
     ~ return 0
 }
-~ t_l_integerCanBeNull = jm_get_1__hO(t_l_hashtable, jr_aget(t_l_integerArray, t_l_index))
+~ t_l_integerCanBeNull = jm_get_1__hO__xAny(t_l_hashtable, jr_aget(t_l_integerArray, t_l_index))
 { (jexc != 0):
     ~ return 0
 }
 { (t_l_integerCanBeNull == 0):
     ~ return 0
 }
-~ jm_add_1__hO(t_l_list, t_l_integerCanBeNull)
+~ jm_add_1__hO__xAny(t_l_list, t_l_integerCanBeNull)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO_1(t_jfirst_N71220, t_l_index, t_l_integerArray, t_l_hashtable, t_l_list)
-=== function jh_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO_2(ref t_jfirst_N71984, ref t_l_index, ref t_l_numberOnSameTeam, ref t_l_list) ===
-{ (not t_jfirst_N71984):
+~ return jh_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO_1(t_jfirst_N71278, t_l_index, t_l_integerArray, t_l_hashtable, t_l_list)
+=== function jh_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO_2(ref t_jfirst_N72042, ref t_l_index, ref t_l_numberOnSameTeam, ref t_l_list) ===
+{ (not t_jfirst_N72042):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N71984 = false
+~ t_jfirst_N72042 = false
 { (not (t_l_index < jr_alen(t_l_numberOnSameTeam))):
     ~ return 0
 }
@@ -165,7 +165,7 @@ VAR NumberOnOwnGroupSequenceAIFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO_2(t_jfirst_N71984, t_l_index, t_l_numberOnSameTeam, t_l_list)
+~ return jh_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO_2(t_jfirst_N72042, t_l_index, t_l_numberOnSameTeam, t_l_list)
 // jstr jls_a3810571f57271d6 84,111,116,97,108,32,65,73,32,80,114,111,112,101,114,116,105,101,115,58,32
 // jstr jls_d3bc6e9661d17be1 32,61,61,32,84,111,116,97,108,32,65,73,58,32
 // jstr jls_4a2d0f004ba85217 32,43,32,49

@@ -54,6 +54,6 @@ VAR HorizontalItemIndexDx__sinit = 0
 ~ t_l_item = t_p_item
 ~ t_l_dx = t_p_dx
 ~ t_l_dy = t_p_dy
-~ return jm_getXHorizontalForm_4__hIOII(HorizontalItemIndexDx__uget_scrollCurrentSelectionForm(t_this), t_l_index, t_l_item, t_l_dx, t_l_dy)
+~ return jm_getXHorizontalForm_4__hIOII__xint_ABCustomItem_int_int(HorizontalItemIndexDx__uget_scrollCurrentSelectionForm(t_this), t_l_index, t_l_item, t_l_dx, t_l_dy)
 ~ return 0
 

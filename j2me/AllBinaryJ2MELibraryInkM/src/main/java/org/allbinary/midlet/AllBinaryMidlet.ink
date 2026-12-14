@@ -107,7 +107,7 @@ VAR AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(t_this)), t_l_title), AllBinaryMidlet__uget__DISPLAY_(t_this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_newDisplay))), t_this, AllBinaryMidlet__uget_SET_DISPLAY(t_this))
+    ~ jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(t_this)), t_l_title), AllBinaryMidlet__uget__DISPLAY_(t_this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), t_l_newDisplay))), t_this, AllBinaryMidlet__uget_SET_DISPLAY(t_this))
     { (jexc != 0):
         ~ return 0
     }
@@ -116,7 +116,7 @@ VAR AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCurrent_1__hO(t_l_display, t_l_newDisplay)
+~ jm_setCurrent_1__hO__xDisplayable(t_l_display, t_l_newDisplay)
 { (jexc != 0):
     ~ return 0
 }
@@ -195,7 +195,7 @@ VAR AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = 0
 === function AllBinaryMidlet__m_setStartStateHashtable_1__pO(t_this, t_p_hashtable) ===
 ~ temp t_l_hashtable = 0
 ~ t_l_hashtable = t_p_hashtable
-~ jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_hashtable))), t_this, jr_str(jls_5210728c4eca9a8e()))
+~ jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), t_l_hashtable))), t_this, jr_str(jls_5210728c4eca9a8e()))
 { (jexc != 0):
     ~ return 0
 }

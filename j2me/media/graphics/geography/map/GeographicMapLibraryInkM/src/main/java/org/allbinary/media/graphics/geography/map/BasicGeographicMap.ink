@@ -217,7 +217,7 @@ VAR BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = 0
 { (not (t_l_index < 4)):
     ~ return 0
 }
-{ (t_l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO(t_this, t_l_index, t_l_oldGeographicMapCellPosition)):
+{ (t_l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(t_this, t_l_index, t_l_oldGeographicMapCellPosition)):
     ~ t_jrv = 1
     ~ return 2
 }
@@ -498,7 +498,7 @@ VAR BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jm_getCellTypeAt_1__hO(t_this, t_l_cellPosition)
+~ return jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(t_this, t_l_cellPosition)
 ~ return 0
 === function BasicGeographicMap__m_getGeographicMapCellPositionFactory_0(t_this) ===
 ~ return BasicGeographicMap__uget_geographicMapCellPositionFactory(t_this)
@@ -532,7 +532,7 @@ VAR BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = 0
 === function BasicGeographicMap__m_getCellTypeAt_1__pO(t_this, t_p_cellPosition) ===
 ~ temp t_l_cellPosition = 0
 ~ t_l_cellPosition = t_p_cellPosition
-~ return SimpleGeographicMap__m_getCellTypeAt_1__hO(t_this, t_l_cellPosition)
+~ return SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(t_this, t_l_cellPosition)
 ~ return 0
 === function BasicGeographicMap__m_getForegroundBasicColor_0(t_this) ===
 ~ return SimpleGeographicMap__m_getForegroundBasicColor_0(t_this)

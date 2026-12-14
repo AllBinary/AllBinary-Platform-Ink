@@ -67,7 +67,7 @@ VAR PaintableToImageUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(t_l_paintableInterface, t_l_graphics)
+~ jm_paint_1__hO__xGraphics(t_l_paintableInterface, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

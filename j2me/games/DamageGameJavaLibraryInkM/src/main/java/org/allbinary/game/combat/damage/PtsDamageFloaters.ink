@@ -71,7 +71,7 @@ VAR PtsDamageFloaters__sv_basicColorArrayIndexer = 0
 ~ temp t_l_layerInterface = 0
 ~ temp t_l_CHAR_ARRAY = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N70656 = false
+~ temp t_jfirst_N70671 = false
 ~ t_l_layerInterface = t_p_layerInterface
 ~ DamageFloaters__init_0(t_this)
 { (jexc != 0):
@@ -88,17 +88,17 @@ VAR PtsDamageFloaters__sv_basicColorArrayIndexer = 0
     ~ return 0
 }
 ~ t_l_index = (jr_alen(PtsDamageFloaters__uget_lastDamageString(t_this)) - 1)
-~ t_jfirst_N70656 = true
-~ jh_PtsDamageFloaters__init_1_1(t_jfirst_N70656, t_l_index, t_this, t_l_CHAR_ARRAY)
+~ t_jfirst_N70671 = true
+~ jh_PtsDamageFloaters__init_1_1(t_jfirst_N70671, t_l_index, t_this, t_l_CHAR_ARRAY)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_PtsDamageFloaters__init_1_1(ref t_jfirst_N70656, ref t_l_index, ref t_this, ref t_l_CHAR_ARRAY) ===
-{ (not t_jfirst_N70656):
+=== function jh_PtsDamageFloaters__init_1_1(ref t_jfirst_N70671, ref t_l_index, ref t_this, ref t_l_CHAR_ARRAY) ===
+{ (not t_jfirst_N70671):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N70656 = false
+~ t_jfirst_N70671 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -106,7 +106,7 @@ VAR PtsDamageFloaters__sv_basicColorArrayIndexer = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PtsDamageFloaters__init_1_1(t_jfirst_N70656, t_l_index, t_this, t_l_CHAR_ARRAY)
+~ return jh_PtsDamageFloaters__init_1_1(t_jfirst_N70671, t_l_index, t_this, t_l_CHAR_ARRAY)
 === function PtsDamageFloaters__new_1(t_p_layerInterface) ===
 ~ temp t_this = 0
 ~ PtsDamageFloaters__clinit()
@@ -147,7 +147,7 @@ VAR PtsDamageFloaters__sv_basicColorArrayIndexer = 0
 ~ temp t_l_x = 0
 ~ temp t_l_y = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N71316 = false
+~ temp t_jfirst_N71331 = false
 ~ t_l_graphics = t_p_graphics
 ~ t_l_viewPosition = jm_getViewPosition_0(PtsDamageFloaters__uget_layerInterface(t_this))
 { (jexc != 0):
@@ -162,18 +162,18 @@ VAR PtsDamageFloaters__sv_basicColorArrayIndexer = 0
     ~ return 0
 }
 ~ t_l_index = (jr_alen(PtsDamageFloaters__uget_lastDamage(t_this)) - 1)
-~ t_jfirst_N71316 = true
-~ jh_PtsDamageFloaters__m_paint_1__pO_1(t_jfirst_N71316, t_l_index, t_this, t_l_graphics, t_l_x, t_l_y)
+~ t_jfirst_N71331 = true
+~ jh_PtsDamageFloaters__m_paint_1__pO_1(t_jfirst_N71331, t_l_index, t_this, t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_PtsDamageFloaters__m_paint_1__pO_1(ref t_jfirst_N71316, ref t_l_index, ref t_this, ref t_l_graphics, ref t_l_x, ref t_l_y) ===
+=== function jh_PtsDamageFloaters__m_paint_1__pO_1(ref t_jfirst_N71331, ref t_l_index, ref t_this, ref t_l_graphics, ref t_l_x, ref t_l_y) ===
 ~ temp t_l_delta = 0
-{ (not t_jfirst_N71316):
+{ (not t_jfirst_N71331):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N71316 = false
+~ t_jfirst_N71331 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -196,5 +196,5 @@ VAR PtsDamageFloaters__sv_basicColorArrayIndexer = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PtsDamageFloaters__m_paint_1__pO_1(t_jfirst_N71316, t_l_index, t_this, t_l_graphics, t_l_x, t_l_y)
+~ return jh_PtsDamageFloaters__m_paint_1__pO_1(t_jfirst_N71331, t_l_index, t_this, t_l_graphics, t_l_x, t_l_y)
 

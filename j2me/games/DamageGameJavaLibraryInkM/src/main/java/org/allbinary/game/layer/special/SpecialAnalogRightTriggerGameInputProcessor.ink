@@ -50,7 +50,7 @@ VAR SpecialAnalogRightTriggerGameInputProcessor__sinit = 0
 ~ t_l_allbinaryLayerManager = t_p_allbinaryLayerManager
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
 ~ t_l_yAnalogValue = t_p_yAnalogValue
-~ jm_rightTrigger_3__hOOI(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(t_this), t_l_allbinaryLayerManager, t_l_gameKeyEvent, t_l_yAnalogValue)
+~ jm_rightTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(t_this), t_l_allbinaryLayerManager, t_l_gameKeyEvent, t_l_yAnalogValue)
 { (jexc != 0):
     ~ return 0
 }

@@ -58,9 +58,9 @@ VAR BasicPaintablesCanvas__sinit = 0
 === function BasicPaintablesCanvas__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N78999 = false
+~ temp t_jfirst_N79104 = false
 ~ t_l_graphics = t_p_graphics
-~ jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -69,27 +69,27 @@ VAR BasicPaintablesCanvas__sinit = 0
     ~ return 0
 }
 ~ t_l_index = (jr_alen(BasicPaintablesCanvas__uget_paintableArray(t_this)) - 1)
-~ t_jfirst_N78999 = true
-~ jh_BasicPaintablesCanvas__m_paint_1__pO_1(t_jfirst_N78999, t_l_index, t_this, t_l_graphics)
+~ t_jfirst_N79104 = true
+~ jh_BasicPaintablesCanvas__m_paint_1__pO_1(t_jfirst_N79104, t_l_index, t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ GameCommandCanvas__m_paint_1__hO(t_this, t_l_graphics)
+~ GameCommandCanvas__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_BasicPaintablesCanvas__m_paint_1__pO_1(ref t_jfirst_N78999, ref t_l_index, ref t_this, ref t_l_graphics) ===
-{ (not t_jfirst_N78999):
+=== function jh_BasicPaintablesCanvas__m_paint_1__pO_1(ref t_jfirst_N79104, ref t_l_index, ref t_this, ref t_l_graphics) ===
+{ (not t_jfirst_N79104):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N78999 = false
+~ t_jfirst_N79104 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
-~ jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(t_this), t_l_index), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(t_this), t_l_index), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_BasicPaintablesCanvas__m_paint_1__pO_1(t_jfirst_N78999, t_l_index, t_this, t_l_graphics)
+~ return jh_BasicPaintablesCanvas__m_paint_1__pO_1(t_jfirst_N79104, t_l_index, t_this, t_l_graphics)
 

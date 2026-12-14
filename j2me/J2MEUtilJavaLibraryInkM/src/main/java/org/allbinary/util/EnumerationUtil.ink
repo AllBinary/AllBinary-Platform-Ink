@@ -78,10 +78,10 @@ VAR EnumerationUtil__sv_instance = 0
 ~ return jm_toArray_0(t_l_basicArrayList)
 ~ return 0
 === function jh_EnumerationUtil__m_getAsArray_1__pO_1(ref t_this, ref t_l_enumeration, ref t_l_basicArrayList) ===
-{ not (jm_hasMoreElements_1__hO(t_this, t_l_enumeration) != 0):
+{ not (jm_hasMoreElements_1__hO__xEnumeration(t_this, t_l_enumeration) != 0):
     ~ return 0
 }
-~ jm_add_1__hO(t_l_basicArrayList, jm_nextElement_1__hO(t_this, t_l_enumeration))
+~ jm_add_1__hO(t_l_basicArrayList, jm_nextElement_1__hO__xEnumeration(t_this, t_l_enumeration))
 { (jexc != 0):
     ~ return 0
 }

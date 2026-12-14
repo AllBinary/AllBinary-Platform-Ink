@@ -62,8 +62,8 @@ VAR GeographicMapEventHandler__sv_instance = 0
 === function GeographicMapEventHandler__m_addListener_1__pO(t_this, t_p_gameLayer) ===
 ~ temp t_l_gameLayer = 0
 ~ t_l_gameLayer = t_p_gameLayer
-{ (jm_contains_1__hO(GeographicMapEventHandler__uget_list(t_this), t_l_gameLayer) == 0):
-    ~ jm_add_1__hO(GeographicMapEventHandler__uget_list(t_this), t_l_gameLayer)
+{ (jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(t_this), t_l_gameLayer) == 0):
+    ~ jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(t_this), t_l_gameLayer)
     { (jexc != 0):
         ~ return 0
     }
@@ -82,21 +82,21 @@ VAR GeographicMapEventHandler__sv_instance = 0
 === function GeographicMapEventHandler__m_removeListener_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_remove_1__hO(GeographicMapEventHandler__uget_list(t_this), t_l_eventListenerInterface)
+~ jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_removeListener_1__hO(t_this, t_l_eventListenerInterface)
+~ BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(t_this, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
 === function GeographicMapEventHandler__m_fireEvent_0(t_this) ===
 ~ temp t_l_index = 0
-~ temp t_jfirst_N69961 = false
+~ temp t_jfirst_N69976 = false
 ~ t_l_index = jm_size_0(GeographicMapEventHandler__uget_list(t_this))
-~ t_jfirst_N69961 = true
-~ jh_GeographicMapEventHandler__m_fireEvent_0_1(t_jfirst_N69961, t_l_index, t_this)
+~ t_jfirst_N69976 = true
+~ jh_GeographicMapEventHandler__m_fireEvent_0_1(t_jfirst_N69976, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -118,9 +118,9 @@ VAR GeographicMapEventHandler__sv_instance = 0
     ~ return jr_catch(jcid_Exception)
 }
 ~ return false
-=== function jh_GeographicMapEventHandler__m_fireEvent_0_1(ref t_jfirst_N69961, ref t_l_index, ref t_this) ===
+=== function jh_GeographicMapEventHandler__m_fireEvent_0_1(ref t_jfirst_N69976, ref t_l_index, ref t_this) ===
 ~ temp t_l_e = 0
-~ t_jfirst_N69961 = false
+~ t_jfirst_N69976 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -136,5 +136,5 @@ VAR GeographicMapEventHandler__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_GeographicMapEventHandler__m_fireEvent_0_1(t_jfirst_N69961, t_l_index, t_this)
+~ return jh_GeographicMapEventHandler__m_fireEvent_0_1(t_jfirst_N69976, t_l_index, t_this)
 

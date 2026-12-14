@@ -90,7 +90,7 @@ VAR CommandFormInputProcessor__sinit = 0
 === function CommandFormInputProcessor__m_processInput_1__pI(t_this, t_p_key) ===
 ~ temp t_l_key = 0
 ~ t_l_key = t_p_key
-{ jh_CommandFormInputProcessor__m_processInput_1__pI_4(t_l_key):
+{ jh_CommandFormInputProcessor__m_processInput_1__pI_1(t_l_key):
     ~ jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
     { (jexc != 0):
         ~ return 0
@@ -111,11 +111,6 @@ VAR CommandFormInputProcessor__sinit = 0
 }
 ~ return 0
 ~ return 0
-=== function jh_CommandFormInputProcessor__m_processInput_1__pI_1(ref t_l_key) ===
-{ (t_l_key == Canvas__sget_LEFT()):
-    ~ return true
-}
-~ return (t_l_key == Canvas__sget_RIGHT())
 === function jh_CommandFormInputProcessor__m_processInput_1__pI_3(ref t_l_key) ===
 { (t_l_key == Canvas__sget_LEFT()):
     ~ return true
@@ -126,23 +121,8 @@ VAR CommandFormInputProcessor__sinit = 0
     ~ return true
 }
 ~ return (t_l_key == Canvas__sget_UP())
-=== function jh_CommandFormInputProcessor__m_processInput_1__pI_5(ref t_l_key) ===
-{ (t_l_key == Canvas__sget_LEFT()):
-    ~ return true
-}
-~ return (t_l_key == Canvas__sget_RIGHT())
-=== function jh_CommandFormInputProcessor__m_processInput_1__pI_7(ref t_l_key) ===
-{ (t_l_key == Canvas__sget_LEFT()):
-    ~ return true
-}
-~ return (t_l_key == Canvas__sget_RIGHT())
-=== function jh_CommandFormInputProcessor__m_processInput_1__pI_6(ref t_l_key) ===
-{ jh_CommandFormInputProcessor__m_processInput_1__pI_7(t_l_key):
-    ~ return true
-}
-~ return (t_l_key == Canvas__sget_UP())
-=== function jh_CommandFormInputProcessor__m_processInput_1__pI_4(ref t_l_key) ===
-{ jh_CommandFormInputProcessor__m_processInput_1__pI_6(t_l_key):
+=== function jh_CommandFormInputProcessor__m_processInput_1__pI_1(ref t_l_key) ===
+{ jh_CommandFormInputProcessor__m_processInput_1__pI_2(t_l_key):
     ~ return true
 }
 ~ return (t_l_key == Canvas__sget_DOWN())
@@ -168,13 +148,13 @@ VAR CommandFormInputProcessor__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ jh_CommandFormInputProcessor__m_processCommand_0_2(t_l_features, t_l_openGLFeatureFactory, t_l_command):
+{ jh_CommandFormInputProcessor__m_processCommand_0_1(t_l_features, t_l_openGLFeatureFactory, t_l_command):
     ~ jm_run_0(CommandRunnable__new_2(t_this, t_l_command))
     { (jexc != 0):
         ~ return 0
     }
 - else:
-    ~ jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(t_this, t_l_command))
+    ~ jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(t_this, t_l_command))
     { (jexc != 0):
         ~ return 0
     }
@@ -185,18 +165,13 @@ VAR CommandFormInputProcessor__sinit = 0
     ~ return 1
 }
 ~ return 0
-=== function jh_CommandFormInputProcessor__m_processCommand_0_1(ref t_l_features, ref t_l_openGLFeatureFactory) ===
+=== function jh_CommandFormInputProcessor__m_processCommand_0_2(ref t_l_features, ref t_l_openGLFeatureFactory) ===
 { (SWTUtil__sget_isSWT() != 0):
     ~ return (jm_isFeature_1__hU(t_l_features, jgetf_OPENGL(t_l_openGLFeatureFactory)) != 0)
 }
 ~ return false
-=== function jh_CommandFormInputProcessor__m_processCommand_0_3(ref t_l_features, ref t_l_openGLFeatureFactory) ===
-{ (SWTUtil__sget_isSWT() != 0):
-    ~ return (jm_isFeature_1__hU(t_l_features, jgetf_OPENGL(t_l_openGLFeatureFactory)) != 0)
-}
-~ return false
-=== function jh_CommandFormInputProcessor__m_processCommand_0_2(ref t_l_features, ref t_l_openGLFeatureFactory, ref t_l_command) ===
-{ jh_CommandFormInputProcessor__m_processCommand_0_3(t_l_features, t_l_openGLFeatureFactory):
+=== function jh_CommandFormInputProcessor__m_processCommand_0_1(ref t_l_features, ref t_l_openGLFeatureFactory, ref t_l_command) ===
+{ jh_CommandFormInputProcessor__m_processCommand_0_2(t_l_features, t_l_openGLFeatureFactory):
     ~ return (t_l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()))
 }
 ~ return false
@@ -221,11 +196,11 @@ VAR CommandFormInputProcessor__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_CommandFormInputProcessor__m_processInputList_0_2(ref t_jfirst_N83522, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_gameKeyEvent, ref t_l_key, ref t_this) ===
-{ (not t_jfirst_N83522):
+=== function jh_CommandFormInputProcessor__m_processInputList_0_2(ref t_jfirst_N83635, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_gameKeyEvent, ref t_l_key, ref t_this) ===
+{ (not t_jfirst_N83635):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N83522 = false
+~ t_jfirst_N83635 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -242,7 +217,7 @@ VAR CommandFormInputProcessor__sinit = 0
         ~ return 0
     }
 }
-~ return jh_CommandFormInputProcessor__m_processInputList_0_2(t_jfirst_N83522, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_l_key, t_this)
+~ return jh_CommandFormInputProcessor__m_processInputList_0_2(t_jfirst_N83635, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_l_key, t_this)
 === function jh_CommandFormInputProcessor__m_processInputList_0_1(ref t_this, ref t_jrv) ===
 ~ temp t_l_motionInputsIndex = 0
 ~ temp t_l_list = 0
@@ -250,7 +225,7 @@ VAR CommandFormInputProcessor__sinit = 0
 ~ temp t_l_key = 0
 ~ temp t_l_gameKeyEvent = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N83522 = false
+~ temp t_jfirst_N83635 = false
 ~ t_l_motionInputsIndex = jm_processMotionInputs_0(t_this)
 { (jexc != 0):
     ~ return 0
@@ -266,8 +241,8 @@ VAR CommandFormInputProcessor__sinit = 0
 ~ t_l_key = 0
 ~ t_l_gameKeyEvent = 0
 ~ t_l_index = 0
-~ t_jfirst_N83522 = true
-~ jh_CommandFormInputProcessor__m_processInputList_0_2(t_jfirst_N83522, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_l_key, t_this)
+~ t_jfirst_N83635 = true
+~ jh_CommandFormInputProcessor__m_processInputList_0_2(t_jfirst_N83635, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_l_key, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -301,7 +276,7 @@ VAR CommandFormInputProcessor__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_processMotionInput_1__hO(t_this, t_l_motionGestureEvent)
+    ~ jm_processMotionInput_1__hO__xMotionGestureEvent(t_this, t_l_motionGestureEvent)
     { (jexc != 0):
         ~ return 0
     }
@@ -332,8 +307,8 @@ VAR CommandFormInputProcessor__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    { (jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(t_this), t_l_point) != 0):
-        ~ t_l_index = jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(t_this), t_l_point)
+    { (jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(t_this), t_l_point) != 0):
+        ~ t_l_index = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(t_this), t_l_point)
         { (jexc != 0):
             ~ return 0
         }

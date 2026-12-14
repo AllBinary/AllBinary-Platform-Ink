@@ -96,7 +96,7 @@ VAR HighScoresHelper2__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setSelectedHighScores_1__hO(t_this, t_l_highScores)
+~ jm_setSelectedHighScores_1__hO__xHighScores(t_this, t_l_highScores)
 { (jexc != 0):
     ~ return 0
 }

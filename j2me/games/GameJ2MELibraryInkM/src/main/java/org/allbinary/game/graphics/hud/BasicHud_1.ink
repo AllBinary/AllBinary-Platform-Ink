@@ -92,7 +92,7 @@ VAR BasicHud_1__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -302,7 +302,7 @@ VAR BasicHud_1__sinit = 0
 ~ t_l_string = t_p_string
 ~ t_l_string2 = t_p_string2
 ~ t_l_offset = t_p_offset
-~ jm_process_1__hO(BasicHud_1__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -330,7 +330,7 @@ VAR BasicHud_1__sinit = 0
 ~ t_l_string2 = t_p_string2
 ~ t_l_offset = t_p_offset
 ~ t_l_offset2 = t_p_offset2
-~ jm_process_1__hO(BasicHud_1__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -367,7 +367,7 @@ VAR BasicHud_1__sinit = 0
 ~ t_l_len2 = t_p_len2
 ~ t_l_xOffset = t_p_xOffset
 ~ t_l_xOffset2 = t_p_xOffset2
-~ jm_process_1__hO(BasicHud_1__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -406,7 +406,7 @@ VAR BasicHud_1__sinit = 0
 ~ t_l_offset2 = t_p_offset2
 ~ t_l_len2 = t_p_len2
 ~ t_l_xOffset = t_p_xOffset
-~ jm_process_1__hO(BasicHud_1__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -437,7 +437,7 @@ VAR BasicHud_1__sinit = 0
 ~ t_l_charArray = t_p_charArray
 ~ t_l_offset = t_p_offset
 ~ t_l_len = t_p_len
-~ jm_process_1__hO(BasicHud_1__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -460,7 +460,7 @@ VAR BasicHud_1__sinit = 0
 ~ temp t_l_y = 0
 ~ t_l_graphics = t_p_graphics
 ~ t_l_string = t_p_string
-~ jm_process_1__hO(BasicHud_1__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

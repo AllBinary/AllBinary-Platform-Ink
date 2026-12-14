@@ -54,7 +54,7 @@ VAR WaypointInfoHudPaintable__sinit = 0
 ~ temp t_l_graphics = 0
 ~ temp t_l_font = 0
 ~ t_l_graphics = t_p_graphics
-~ SelectionHudPaintable__m_updateMeasurement_1__hO(t_this, t_l_graphics)
+~ SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -94,11 +94,11 @@ VAR WaypointInfoHudPaintable__sinit = 0
 === function WaypointInfoHudPaintable__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ SelectionHudPaintable__m_paint_1__hO(t_this, t_l_graphics)
+~ SelectionHudPaintable__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(t_this), t_l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(t_this))
+~ jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(t_this), t_l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(t_this))
 { (jexc != 0):
     ~ return 0
 }

@@ -50,7 +50,7 @@ VAR TerrainPatrolAI__sinit = 0
     ~ return 0
 }
 ~ TerrainPatrolAI__initFields(t_this)
-~ jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(t_l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(t_this))
+~ jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(t_l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(t_this))
 { (jexc != 0):
     ~ return 0
 }
@@ -82,7 +82,7 @@ VAR TerrainPatrolAI__sinit = 0
 ~ temp t_l_list = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N71593 = false
+~ temp t_jfirst_N71651 = false
 ~ t_l_list = jm_getList_0(TerrainPatrolAI__uget_terrainEventListener(t_this))
 { (jexc != 0):
     ~ return 0
@@ -92,20 +92,20 @@ VAR TerrainPatrolAI__sinit = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N71593 = true
-~ jh_TerrainPatrolAI__m_changeDirectionIfCliffReached_0_1(t_jfirst_N71593, t_l_index, t_l_size, t_l_list, t_this)
+~ t_jfirst_N71651 = true
+~ jh_TerrainPatrolAI__m_changeDirectionIfCliffReached_0_1(t_jfirst_N71651, t_l_index, t_l_size, t_l_list, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_TerrainPatrolAI__m_changeDirectionIfCliffReached_0_1(ref t_jfirst_N71593, ref t_l_index, ref t_l_size, ref t_l_list, ref t_this) ===
+=== function jh_TerrainPatrolAI__m_changeDirectionIfCliffReached_0_1(ref t_jfirst_N71651, ref t_l_index, ref t_l_size, ref t_l_list, ref t_this) ===
 ~ temp t_l_terrainEvent = 0
 ~ temp t_l_basicTerrainInfo = 0
 ~ temp t_l_angle = 0
-{ (not t_jfirst_N71593):
+{ (not t_jfirst_N71651):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N71593 = false
+~ t_jfirst_N71651 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -134,7 +134,7 @@ VAR TerrainPatrolAI__sinit = 0
         ~ TerrainPatrolAI__uset_isFollowLimitedByTerrain(t_this, 1)
     }
 }
-~ return jh_TerrainPatrolAI__m_changeDirectionIfCliffReached_0_1(t_jfirst_N71593, t_l_index, t_l_size, t_l_list, t_this)
+~ return jh_TerrainPatrolAI__m_changeDirectionIfCliffReached_0_1(t_jfirst_N71651, t_l_index, t_l_size, t_l_list, t_this)
 // jstr jls_ba2201a297508d79 70,111,108,108,111,119,105,110,103,32,76,105,109,105,116,101,100
 // jstr jls_ed39e17c0a9522bc 111,110,84,101,114,114,97,105,110,69,118,101,110,116
 

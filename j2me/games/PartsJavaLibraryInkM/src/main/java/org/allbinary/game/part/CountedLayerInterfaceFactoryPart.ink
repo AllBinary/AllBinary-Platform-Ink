@@ -69,7 +69,7 @@ VAR CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = 
 { (jexc != 0):
     ~ return 0
 }
-~ jm_init_2__hIO(t_this, t_l_total, t_l_countedPickedUpLayerInterfaceFactory)
+~ jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(t_this, t_l_total, t_l_countedPickedUpLayerInterfaceFactory)
 { (jexc != 0):
     ~ return 0
 }
@@ -105,7 +105,7 @@ VAR CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = 
 ~ temp t_l_countedPickedUpLayerInterfaceFactory = 0
 ~ t_l_total = t_p_total
 ~ t_l_countedPickedUpLayerInterfaceFactory = t_p_countedPickedUpLayerInterfaceFactory
-~ jm_setCountedPickedUpLayerInterfaceFactory_1__hO(t_this, t_l_countedPickedUpLayerInterfaceFactory)
+~ jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(t_this, t_l_countedPickedUpLayerInterfaceFactory)
 { (jexc != 0):
     ~ return 0
 }
@@ -125,7 +125,7 @@ VAR CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = 
     { (jexc != 0):
         ~ return 0
     }
-    ~ return jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(t_this), t_l_hashtable, t_l_x, t_l_y, t_l_z)
+    ~ return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(t_this), t_l_hashtable, t_l_x, t_l_y, t_l_z)
 - else:
     ~ jthrow(Exception__new_1(jr_str(jls_96ba45618e0d6cf3())))
     { (jexc != 0):
@@ -149,7 +149,7 @@ VAR CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = 
 === function CountedLayerInterfaceFactoryPart__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

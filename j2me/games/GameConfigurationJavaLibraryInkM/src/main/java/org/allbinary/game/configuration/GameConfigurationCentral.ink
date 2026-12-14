@@ -175,7 +175,7 @@ VAR GameConfigurationCentral__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_loadAll_1__hO(t_l_keyValuePersistance, t_l_abeClientInformation)
+~ jm_loadAll_1__hO__xAbeClientInformationInterface(t_l_keyValuePersistance, t_l_abeClientInformation)
 { (jexc != 0):
     ~ return 0
 }
@@ -192,7 +192,7 @@ VAR GameConfigurationCentral__sv_SINGLETON = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ t_l_value = jm_get_1__hO(t_l_hashtable, t_l_anyType)
+    ~ t_l_value = jm_get_1__hO__xAny(t_l_hashtable, t_l_anyType)
     { (jexc != 0):
         ~ return 0
     }

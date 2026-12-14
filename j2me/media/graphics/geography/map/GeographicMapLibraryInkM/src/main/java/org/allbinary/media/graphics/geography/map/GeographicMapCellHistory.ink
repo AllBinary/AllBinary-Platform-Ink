@@ -160,7 +160,7 @@ VAR GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_track_1__hO(t_this, t_l_geographicMapCellPosition)
+~ jm_track_1__hO__xGeographicMapCellPosition(t_this, t_l_geographicMapCellPosition)
 { (jexc != 0):
     ~ return 0
 }
@@ -168,8 +168,8 @@ VAR GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = 0
 === function GeographicMapCellHistory__m_track_1__pO(t_this, t_p_geographicMapCellPosition) ===
 ~ temp t_l_geographicMapCellPosition = 0
 ~ t_l_geographicMapCellPosition = t_p_geographicMapCellPosition
-{ (jm_contains_1__hO(GeographicMapCellHistory__uget_list(t_this), t_l_geographicMapCellPosition) == 0):
-    ~ jm_add_1__hO(GeographicMapCellHistory__uget_list(t_this), t_l_geographicMapCellPosition)
+{ (jm_contains_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(t_this), t_l_geographicMapCellPosition) == 0):
+    ~ jm_add_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(t_this), t_l_geographicMapCellPosition)
     { (jexc != 0):
         ~ return 0
     }
@@ -191,7 +191,7 @@ VAR GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = 0
 ~ temp t_l_index = 0
 ~ t_l_geographicMapCellPosition = t_p_geographicMapCellPosition
 ~ t_l_localList = GeographicMapCellHistory__uget_list(t_this)
-~ t_l_index = jm_indexOf_1__hO(t_l_localList, t_l_geographicMapCellPosition)
+~ t_l_index = jm_indexOf_1__hO__xGeographicMapCellPosition(t_l_localList, t_l_geographicMapCellPosition)
 { (jexc != 0):
     ~ return 0
 }
@@ -325,8 +325,8 @@ VAR GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_contains_1__hO(t_l_localList, t_l_geographicMapCellPosition) == 0):
-    ~ jm_add_1__hO(t_l_inPathButNotTrackedList, t_l_geographicMapCellPosition)
+{ (jm_contains_1__hO__xGeographicMapCellPosition(t_l_localList, t_l_geographicMapCellPosition) == 0):
+    ~ jm_add_1__hO__xGeographicMapCellPosition(t_l_inPathButNotTrackedList, t_l_geographicMapCellPosition)
     { (jexc != 0):
         ~ return 0
     }
@@ -337,7 +337,7 @@ VAR GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = 0
 ~ temp t_l_index = 0
 ~ temp t_l_value = 0
 ~ t_l_geographicMapCellPosition = t_p_geographicMapCellPosition
-~ t_l_index = jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(t_this), t_l_geographicMapCellPosition)
+~ t_l_index = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(t_this), t_l_geographicMapCellPosition)
 { (jexc != 0):
     ~ return 0
 }
@@ -358,7 +358,7 @@ VAR GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = 0
 ~ temp t_l_value = 0
 ~ temp t_l_TRUE = 0
 ~ t_l_geographicMapCellPosition = t_p_geographicMapCellPosition
-~ t_l_index = jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(t_this), t_l_geographicMapCellPosition)
+~ t_l_index = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(t_this), t_l_geographicMapCellPosition)
 { (jexc != 0):
     ~ return 0
 }
@@ -370,7 +370,7 @@ VAR GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = 0
     }
     ~ t_l_TRUE = jgetf_TRUE(GeographicMapCellHistory__uget_booleanFactory(t_this))
     { (t_l_value != t_l_TRUE):
-        ~ jm_set_2__hIO(GeographicMapCellHistory__uget_visitedList(t_this), t_l_index, t_l_TRUE)
+        ~ jm_set_2__hIO__xint_Boolean(GeographicMapCellHistory__uget_visitedList(t_this), t_l_index, t_l_TRUE)
         { (jexc != 0):
             ~ return 0
         }
@@ -446,7 +446,7 @@ VAR GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = 0
 { (not (t_l_index >= 0)):
     ~ return 0
 }
-~ jm_set_2__hIO(t_l_localVisitedList, t_l_index, t_l_localFalseBoolean)
+~ jm_set_2__hIO__xint_Boolean(t_l_localVisitedList, t_l_index, t_l_localFalseBoolean)
 { (jexc != 0):
     ~ return 0
 }
@@ -476,7 +476,7 @@ VAR GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = 0
     }
 }
 ~ t_l_height = (2 * GeographicMapCellHistory__uget_fontHeight(t_this))
-~ jm_paintXY_3__hOII(GeographicMapCellHistory__uget_animation(t_this), t_l_graphics, (t_l_x + GeographicMapCellHistory__uget_halfWidth(t_this)), (t_l_y + t_l_height))
+~ jm_paintXY_3__hOII__xGraphics_int_int(GeographicMapCellHistory__uget_animation(t_this), t_l_graphics, (t_l_x + GeographicMapCellHistory__uget_halfWidth(t_this)), (t_l_y + t_l_height))
 { (jexc != 0):
     ~ return 0
 }
@@ -532,7 +532,7 @@ VAR GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = 0
 ~ temp t_l_isCellVisitedBoolean = 0
 ~ temp t_l_index = 0
 ~ temp t_jfirst_N78302 = false
-~ jm_process_1__hO(GeographicMapCellHistory__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(GeographicMapCellHistory__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

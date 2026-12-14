@@ -48,7 +48,7 @@ VAR GameInputMapping__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setGameKey_1__hO(t_this, t_l_gameKey)
+~ jm_setGameKey_1__hO__xGameKey(t_this, t_l_gameKey)
 { (jexc != 0):
     ~ return 0
 }

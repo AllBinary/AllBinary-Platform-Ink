@@ -61,7 +61,7 @@ VAR InputMappingEventHandler__sv_gameKeyEventHandler = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_inputMappingEventListenerInterface = t_l_eventListenerInterface
-~ jm_onInputMappingEvent_1__hO(t_l_inputMappingEventListenerInterface, t_l_eventObject)
+~ jm_onInputMappingEvent_1__hO__xInputMappingEvent(t_l_inputMappingEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

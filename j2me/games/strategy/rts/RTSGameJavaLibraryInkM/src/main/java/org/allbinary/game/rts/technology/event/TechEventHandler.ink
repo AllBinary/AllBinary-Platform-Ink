@@ -60,7 +60,7 @@ VAR TechEventHandler__sv_eventHandler = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_techEventListenerInterface = t_l_eventListenerInterface
-~ jm_onTechEvent_1__hO(t_l_techEventListenerInterface, t_l_eventObject)
+~ jm_onTechEvent_1__hO__xAllBinaryEventObject(t_l_techEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

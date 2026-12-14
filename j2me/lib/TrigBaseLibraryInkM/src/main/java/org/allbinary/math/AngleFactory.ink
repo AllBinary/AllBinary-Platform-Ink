@@ -71,10 +71,10 @@ VAR AngleFactory__sv_instance = 0
 ~ temp t_l_commonPhoneStrings = 0
 ~ temp t_l_total = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N68543 = false
-~ temp t_jfirst_N68778 = false
-~ temp t_jfirst_N69013 = false
-~ temp t_jfirst_N69248 = false
+~ temp t_jfirst_N68529 = false
+~ temp t_jfirst_N68764 = false
+~ temp t_jfirst_N68999 = false
+~ temp t_jfirst_N69234 = false
 ~ Object__init_0(t_this)
 { (jexc != 0):
     ~ return 0
@@ -94,8 +94,8 @@ VAR AngleFactory__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = 1
-~ t_jfirst_N68543 = true
-~ jh_AngleFactory__init_0_1(t_jfirst_N68543, t_l_index, t_this)
+~ t_jfirst_N68529 = true
+~ jh_AngleFactory__init_0_1(t_jfirst_N68529, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -108,8 +108,8 @@ VAR AngleFactory__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = 91
-~ t_jfirst_N68778 = true
-~ jh_AngleFactory__init_0_2(t_jfirst_N68778, t_l_index, t_this)
+~ t_jfirst_N68764 = true
+~ jh_AngleFactory__init_0_2(t_jfirst_N68764, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -122,8 +122,8 @@ VAR AngleFactory__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = 181
-~ t_jfirst_N69013 = true
-~ jh_AngleFactory__init_0_3(t_jfirst_N69013, t_l_index, t_this)
+~ t_jfirst_N68999 = true
+~ jh_AngleFactory__init_0_3(t_jfirst_N68999, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -136,17 +136,17 @@ VAR AngleFactory__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = 271
-~ t_jfirst_N69248 = true
-~ jh_AngleFactory__init_0_4(t_jfirst_N69248, t_l_index, t_l_total, t_this)
+~ t_jfirst_N69234 = true
+~ jh_AngleFactory__init_0_4(t_jfirst_N69234, t_l_index, t_l_total, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_AngleFactory__init_0_1(ref t_jfirst_N68543, ref t_l_index, ref t_this) ===
-{ (not t_jfirst_N68543):
+=== function jh_AngleFactory__init_0_1(ref t_jfirst_N68529, ref t_l_index, ref t_this) ===
+{ (not t_jfirst_N68529):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N68543 = false
+~ t_jfirst_N68529 = false
 { (not (t_l_index < 90)):
     ~ return 0
 }
@@ -154,12 +154,12 @@ VAR AngleFactory__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_AngleFactory__init_0_1(t_jfirst_N68543, t_l_index, t_this)
-=== function jh_AngleFactory__init_0_2(ref t_jfirst_N68778, ref t_l_index, ref t_this) ===
-{ (not t_jfirst_N68778):
+~ return jh_AngleFactory__init_0_1(t_jfirst_N68529, t_l_index, t_this)
+=== function jh_AngleFactory__init_0_2(ref t_jfirst_N68764, ref t_l_index, ref t_this) ===
+{ (not t_jfirst_N68764):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N68778 = false
+~ t_jfirst_N68764 = false
 { (not (t_l_index < 180)):
     ~ return 0
 }
@@ -167,12 +167,12 @@ VAR AngleFactory__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_AngleFactory__init_0_2(t_jfirst_N68778, t_l_index, t_this)
-=== function jh_AngleFactory__init_0_3(ref t_jfirst_N69013, ref t_l_index, ref t_this) ===
-{ (not t_jfirst_N69013):
+~ return jh_AngleFactory__init_0_2(t_jfirst_N68764, t_l_index, t_this)
+=== function jh_AngleFactory__init_0_3(ref t_jfirst_N68999, ref t_l_index, ref t_this) ===
+{ (not t_jfirst_N68999):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N69013 = false
+~ t_jfirst_N68999 = false
 { (not (t_l_index < 270)):
     ~ return 0
 }
@@ -180,12 +180,12 @@ VAR AngleFactory__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_AngleFactory__init_0_3(t_jfirst_N69013, t_l_index, t_this)
-=== function jh_AngleFactory__init_0_4(ref t_jfirst_N69248, ref t_l_index, ref t_l_total, ref t_this) ===
-{ (not t_jfirst_N69248):
+~ return jh_AngleFactory__init_0_3(t_jfirst_N68999, t_l_index, t_this)
+=== function jh_AngleFactory__init_0_4(ref t_jfirst_N69234, ref t_l_index, ref t_l_total, ref t_this) ===
+{ (not t_jfirst_N69234):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N69248 = false
+~ t_jfirst_N69234 = false
 { (not (t_l_index < t_l_total)):
     ~ return 0
 }
@@ -193,7 +193,7 @@ VAR AngleFactory__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_AngleFactory__init_0_4(t_jfirst_N69248, t_l_index, t_l_total, t_this)
+~ return jh_AngleFactory__init_0_4(t_jfirst_N69234, t_l_index, t_l_total, t_this)
 === function AngleFactory__new_0() ===
 ~ temp t_this = 0
 ~ AngleFactory__clinit()
@@ -244,7 +244,7 @@ VAR AngleFactory__sv_instance = 0
 ~ temp t_l_stringMaker = 0
 ~ temp t_l_angleFactory = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N70164 = false
+~ temp t_jfirst_N70150 = false
 ~ AngleFactory__clinit()
 ~ t_l_args = t_p_args
 ~ t_l_stringMaker = StringMaker__new_0()
@@ -256,8 +256,8 @@ VAR AngleFactory__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N70164 = true
-~ jh_AngleFactory__s_main_1__pA_1(t_jfirst_N70164, t_l_index, t_l_stringMaker, t_l_angleFactory)
+~ t_jfirst_N70150 = true
+~ jh_AngleFactory__s_main_1__pA_1(t_jfirst_N70150, t_l_index, t_l_stringMaker, t_l_angleFactory)
 { (jexc != 0):
     ~ return 0
 }
@@ -266,11 +266,11 @@ VAR AngleFactory__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_AngleFactory__s_main_1__pA_1(ref t_jfirst_N70164, ref t_l_index, ref t_l_stringMaker, ref t_l_angleFactory) ===
-{ (not t_jfirst_N70164):
+=== function jh_AngleFactory__s_main_1__pA_1(ref t_jfirst_N70150, ref t_l_index, ref t_l_stringMaker, ref t_l_angleFactory) ===
+{ (not t_jfirst_N70150):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N70164 = false
+~ t_jfirst_N70150 = false
 { (not (t_l_index < 360)):
     ~ return 0
 }
@@ -278,6 +278,6 @@ VAR AngleFactory__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_AngleFactory__s_main_1__pA_1(t_jfirst_N70164, t_l_index, t_l_stringMaker, t_l_angleFactory)
+~ return jh_AngleFactory__s_main_1__pA_1(t_jfirst_N70150, t_l_index, t_l_stringMaker, t_l_angleFactory)
 // jstr jls_376e9d2e1e00d687 109,97,105,110
 

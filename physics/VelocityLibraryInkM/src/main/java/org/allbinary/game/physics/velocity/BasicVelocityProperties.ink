@@ -98,15 +98,15 @@ VAR BasicVelocityProperties__sinit = 0
 ~ t_l_magnitudeBasicDecimal = t_p_magnitudeBasicDecimal
 ~ t_l_direction = t_p_direction
 ~ t_l_otherDirection = t_p_otherDirection
-~ t_l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(t_this), t_l_direction)
+~ t_l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(t_this), t_l_direction)
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(t_this), t_l_otherDirection)
+~ t_l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(t_this), t_l_otherDirection)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setVelocityWithBigDecimal_3__hOOO(t_this, t_l_magnitudeBasicDecimal, t_l_angle, t_l_otherAngle)
+~ jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(t_this, t_l_magnitudeBasicDecimal, t_l_angle, t_l_otherAngle)
 { (jexc != 0):
     ~ return 0
 }
@@ -120,15 +120,15 @@ VAR BasicVelocityProperties__sinit = 0
 ~ t_l_magnitude = t_p_magnitude
 ~ t_l_direction = t_p_direction
 ~ t_l_otherDirection = t_p_otherDirection
-~ t_l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(t_this), t_l_direction)
+~ t_l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(t_this), t_l_direction)
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(t_this), t_l_otherDirection)
+~ t_l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(t_this), t_l_otherDirection)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setVelocity_3__hLOO(t_this, t_l_magnitude, t_l_angle, t_l_otherAngle)
+~ jm_setVelocity_3__hLOO__xlong_Angle_Angle(t_this, t_l_magnitude, t_l_angle, t_l_otherAngle)
 { (jexc != 0):
     ~ return 0
 }
@@ -142,15 +142,15 @@ VAR BasicVelocityProperties__sinit = 0
 ~ t_l_magnitudeBasicDecimal = t_p_magnitudeBasicDecimal
 ~ t_l_direction = t_p_direction
 ~ t_l_otherDirection = t_p_otherDirection
-~ t_l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(t_this), t_l_direction)
+~ t_l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(t_this), t_l_direction)
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(t_this), t_l_otherDirection)
+~ t_l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(t_this), t_l_otherDirection)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addVelocityWithBigDecimal_3__hOOO(t_this, t_l_magnitudeBasicDecimal, t_l_angle, t_l_otherAngle)
+~ jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(t_this, t_l_magnitudeBasicDecimal, t_l_angle, t_l_otherAngle)
 { (jexc != 0):
     ~ return 0
 }
@@ -164,15 +164,15 @@ VAR BasicVelocityProperties__sinit = 0
 ~ t_l_magnitude = t_p_magnitude
 ~ t_l_direction = t_p_direction
 ~ t_l_otherDirection = t_p_otherDirection
-~ t_l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(t_this), t_l_direction)
+~ t_l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(t_this), t_l_direction)
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(t_this), t_l_otherDirection)
+~ t_l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(t_this), t_l_otherDirection)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addVelocity_3__hLOO(t_this, t_l_magnitude, t_l_angle, t_l_otherAngle)
+~ jm_addVelocity_3__hLOO__xlong_Angle_Angle(t_this, t_l_magnitude, t_l_angle, t_l_otherAngle)
 { (jexc != 0):
     ~ return 0
 }
@@ -189,7 +189,7 @@ VAR BasicVelocityProperties__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setVelocity_3__hLOO(t_this, t_l_magnitude, t_l_angle, t_l_otherAngle)
+~ jm_setVelocity_3__hLOO__xlong_Angle_Angle(t_this, t_l_magnitude, t_l_angle, t_l_otherAngle)
 { (jexc != 0):
     ~ return 0
 }
@@ -206,7 +206,7 @@ VAR BasicVelocityProperties__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addVelocity_3__hLOO(t_this, t_l_magnitude, t_l_angle, t_l_otherAngle)
+~ jm_addVelocity_3__hLOO__xlong_Angle_Angle(t_this, t_l_magnitude, t_l_angle, t_l_otherAngle)
 { (jexc != 0):
     ~ return 0
 }

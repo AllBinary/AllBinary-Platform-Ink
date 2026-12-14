@@ -61,7 +61,7 @@ VAR BuildingEventHandler__sv_eventHandler = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_buildingEventListenerInterface = t_l_eventListenerInterface
-~ jm_onBuildingEvent_1__hO(t_l_buildingEventListenerInterface, t_l_eventObject)
+~ jm_onBuildingEvent_1__hO__xRTSLayerEvent(t_l_buildingEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

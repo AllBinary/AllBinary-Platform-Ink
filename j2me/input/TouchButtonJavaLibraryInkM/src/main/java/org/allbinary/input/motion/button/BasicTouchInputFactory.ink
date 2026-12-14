@@ -233,7 +233,7 @@ VAR BasicTouchInputFactory__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_update_1__hO(t_l_touchButtonInput, t_l_inputToGameKeyMapping)
+~ jm_update_1__hO__xInputToGameKeyMapping(t_l_touchButtonInput, t_l_inputToGameKeyMapping)
 { (jexc != 0):
     ~ return 0
 }

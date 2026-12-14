@@ -56,6 +56,6 @@ VAR MultipleScrollSelectionFormHorizontalPaintable__sinit = 0
 ~ t_l_item = t_p_item
 ~ t_l_dx = t_p_dx
 ~ t_l_dy = t_p_dy
-~ return jm_paintHorizontal_5__hOIOII(MultipleScrollSelectionFormHorizontalPaintable__uget_multipleScrollSelectionForm(t_this), t_l_graphics, t_l_index, t_l_item, t_l_dx, t_l_dy)
+~ return jm_paintHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(MultipleScrollSelectionFormHorizontalPaintable__uget_multipleScrollSelectionForm(t_this), t_l_graphics, t_l_index, t_l_item, t_l_dx, t_l_dy)
 ~ return 0
 

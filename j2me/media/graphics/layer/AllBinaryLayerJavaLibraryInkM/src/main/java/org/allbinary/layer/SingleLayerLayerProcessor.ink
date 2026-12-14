@@ -49,7 +49,7 @@ VAR SingleLayerLayerProcessor__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_processAt_3__hOOI(t_this, t_l_allBinaryLayerManager, jm_getLayerAt_1__hI(t_l_layerManager, 0), 0)
+~ jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(t_this, t_l_allBinaryLayerManager, jm_getLayerAt_1__hI(t_l_layerManager, 0), 0)
 { (jexc != 0):
     ~ return 0
 }

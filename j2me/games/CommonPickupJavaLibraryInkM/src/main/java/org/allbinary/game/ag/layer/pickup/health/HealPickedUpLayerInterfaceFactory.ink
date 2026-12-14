@@ -72,7 +72,7 @@ VAR HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface
 === function HealPickedUpLayerInterfaceFactory__m_process_1__pO(t_this, t_p_sourceLayerInterface) ===
 ~ temp t_l_sourceLayerInterface = 0
 ~ t_l_sourceLayerInterface = t_p_sourceLayerInterface
-~ jm_visit_1__hO(HealPickedUpLayerInterfaceFactory__uget_pool(t_this), t_l_sourceLayerInterface)
+~ jm_visit_1__hO__xAllBinaryLayer(HealPickedUpLayerInterfaceFactory__uget_pool(t_this), t_l_sourceLayerInterface)
 { (jexc != 0):
     ~ return 0
 }

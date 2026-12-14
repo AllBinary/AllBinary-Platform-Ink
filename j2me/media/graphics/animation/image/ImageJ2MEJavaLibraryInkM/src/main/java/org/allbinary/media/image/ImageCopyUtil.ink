@@ -86,7 +86,7 @@ VAR ImageCopyUtil__sv_instance = 0
 === function ImageCopyUtil__m_createImageForRotation_1__pO(t_this, t_p_originalImage) ===
 ~ temp t_l_originalImage = 0
 ~ t_l_originalImage = t_p_originalImage
-~ return jm_createImage_1__hO(t_this, t_l_originalImage)
+~ return jm_createImage_1__hO__xImage(t_this, t_l_originalImage)
 ~ return 0
 === function ImageCopyUtil__m_createImage_1__pO(t_this, t_p_originalImage) ===
 ~ temp t_l_originalImage = 0
@@ -104,7 +104,7 @@ VAR ImageCopyUtil__sv_instance = 0
     ~ return 0
 }
 { (jm_isMutable_0(t_l_image) != 0):
-    ~ jm_drawImage_4__hOIII(jm_getGraphics_0(t_l_image), t_l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(t_this))
+    ~ jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(t_l_image), t_l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(t_this))
     { (jexc != 0):
         ~ return 0
     }
@@ -169,7 +169,7 @@ VAR ImageCopyUtil__sv_instance = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_drawImage_4__hOIII(t_l_graphics, t_l_originalImage, t_l_halfWidthDelta, t_l_halfHeightDelta, ImageCopyUtil__uget_anchor(t_this))
+    ~ jm_drawImage_4__hOIII__xImage_int_int_int(t_l_graphics, t_l_originalImage, t_l_halfWidthDelta, t_l_halfHeightDelta, ImageCopyUtil__uget_anchor(t_this))
     { (jexc != 0):
         ~ return 0
     }

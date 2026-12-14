@@ -60,7 +60,7 @@ VAR BasicArrayListPool__sinit = 0
 { (t_l_size > 0):
     ~ return jm_removeAt_1__hI(BasicArrayListPool__uget_buffers(t_this), (t_l_size - 1))
 - else:
-    ~ return jm_getInstance_1__hO(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(t_this), t_l_key)
+    ~ return jm_getInstance_1__hO__xAny(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(t_this), t_l_key)
 }
 ~ return 0
 === function BasicArrayListPool__m_addAll_1__pO(t_this, t_p_usedList) ===
@@ -89,7 +89,7 @@ VAR BasicArrayListPool__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(t_this, t_l_anyType)
+~ jm_add_1__hO__xCacheableInterface(t_this, t_l_anyType)
 { (jexc != 0):
     ~ return 0
 }
@@ -121,7 +121,7 @@ VAR BasicArrayListPool__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(t_this, t_l_list)
+    ~ jm_add_1__hO__xBasicArrayListCacheable(t_this, t_l_list)
     { (jexc != 0):
         ~ return 0
     }

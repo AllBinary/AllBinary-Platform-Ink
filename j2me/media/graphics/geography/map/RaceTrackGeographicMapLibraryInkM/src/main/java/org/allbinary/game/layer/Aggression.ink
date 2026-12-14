@@ -50,15 +50,15 @@ VAR Aggression__sinit = 0
     ~ return 0
 }
 ~ Aggression__initFields(t_this)
-~ jm_setRam_1__hO(t_this, t_l_ram)
+~ jm_setRam_1__hO__xInteger(t_this, t_l_ram)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setProjectile_1__hO(t_this, t_l_projectile)
+~ jm_setProjectile_1__hO__xInteger(t_this, t_l_projectile)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setDrops_1__hO(t_this, t_l_drops)
+~ jm_setDrops_1__hO__xInteger(t_this, t_l_drops)
 { (jexc != 0):
     ~ return 0
 }

@@ -60,7 +60,7 @@ VAR CustomTextBoxIndexedAnimation__sinit = 0
 === function CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(t_this, t_p_basicColor) ===
 ~ temp t_l_basicColor = 0
 ~ t_l_basicColor = t_p_basicColor
-~ jm_setForegroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(t_this)), t_l_basicColor)
+~ jm_setForegroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(t_this)), t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -68,7 +68,7 @@ VAR CustomTextBoxIndexedAnimation__sinit = 0
 === function CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(t_this, t_p_basicColor) ===
 ~ temp t_l_basicColor = 0
 ~ t_l_basicColor = t_p_basicColor
-~ jm_setBackgroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(t_this)), t_l_basicColor)
+~ jm_setBackgroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(t_this)), t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -138,7 +138,7 @@ VAR CustomTextBoxIndexedAnimation__sinit = 0
 ~ t_l_graphics = t_p_graphics
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ jm_paintXY_3__hOII(CustomTextBoxIndexedAnimation__uget_customTextBox(t_this), t_l_graphics, t_l_x, t_l_y)
+~ jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBoxIndexedAnimation__uget_customTextBox(t_this), t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }

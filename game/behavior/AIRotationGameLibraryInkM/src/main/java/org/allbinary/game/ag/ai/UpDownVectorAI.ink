@@ -103,7 +103,7 @@ VAR UpDownVectorAI__sinit = 0
         ~ UpDownVectorAI__uset_index(t_this, (UpDownVectorAI__uget_index(t_this) + 1))
     - else:
         ~ UpDownVectorAI__uset_index(t_this, 0)
-        ~ jm_processAI_1__hO(t_this, t_l_allBinaryLayerManager)
+        ~ jm_processAI_1__hO__xAllBinaryLayerManager(t_this, t_l_allBinaryLayerManager)
         { (jexc != 0):
             ~ return 0
         }

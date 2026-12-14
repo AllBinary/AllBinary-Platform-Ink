@@ -172,7 +172,7 @@ VAR HumanRTSPlayerGameInput__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    { (jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(t_this)), t_l_point) != 0):
+    { (jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(t_this)), t_l_point) != 0):
         ~ HumanRTSPlayerGameInput__uset_isDragging(t_this, jm_processSticky_4__hOUOO(t_l_rtsFormInput, jm_getSelectedRtsLayer_0(t_this), jm_getRtsPlayerLayerInterface_0(t_this), t_l_layerManager, t_l_point))
         { (jexc != 0):
             ~ return 0
@@ -184,7 +184,7 @@ VAR HumanRTSPlayerGameInput__sinit = 0
         { (jexc != 0):
             ~ return 0
         }
-        { (jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(t_this)), t_l_point) != 0):
+        { (jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(t_this)), t_l_point) != 0):
             ~ jm_processAtPoint_4__hOUOO(t_l_rtsFormInput, jm_getSelectedRtsLayer_0(t_this), jm_getRtsPlayerLayerInterface_0(t_this), t_l_layerManager, t_l_point)
             { (jexc != 0):
                 ~ return 0
@@ -192,7 +192,7 @@ VAR HumanRTSPlayerGameInput__sinit = 0
         - else:
             { (jm_isStickyItemSelected_0(t_l_rtsFormInput) != 0):
                 ~ t_l_previousRtsFormInput = t_l_rtsFormInput
-                ~ jm_select_1__hO(t_this, t_l_motionGestureEvent)
+                ~ jm_select_1__hO__xMotionGestureEvent(t_this, t_l_motionGestureEvent)
                 { (jexc != 0):
                     ~ return 0
                 }
@@ -209,7 +209,7 @@ VAR HumanRTSPlayerGameInput__sinit = 0
                     ~ return 0
                 }
             - else:
-                ~ jm_select_1__hO(t_this, t_l_motionGestureEvent)
+                ~ jm_select_1__hO__xMotionGestureEvent(t_this, t_l_motionGestureEvent)
                 { (jexc != 0):
                     ~ return 0
                 }
@@ -241,7 +241,7 @@ VAR HumanRTSPlayerGameInput__sinit = 0
 ~ temp t_l_stringBuffer = 0
 ~ temp t_l_rtsLayer = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N100889 = false
+~ temp t_jfirst_N101017 = false
 ~ temp t_l_gameLayer = 0
 ~ temp t_l_lastRTSLayer = 0
 ~ t_l_rtsLayerList = jgetf_rtsLayerList(jm_getPlayerOwnedRTSLayers_0(jm_getRtsPlayerLayerInterface_0(t_this)))
@@ -320,8 +320,8 @@ VAR HumanRTSPlayerGameInput__sinit = 0
 }
 ~ t_l_rtsLayer = 0
 ~ t_l_index = (jm_size_0(t_l_rtsLayerList) - 1)
-~ t_jfirst_N100889 = true
-~ jh_HumanRTSPlayerGameInput__m_makeSelection_0_1(t_jfirst_N100889, t_l_index, t_l_rtsLayerList, t_l_rtsLayer, t_l_stringBuffer, t_this, t_l_rectX1, t_l_rectY1, t_l_rectX2, t_l_rectY2)
+~ t_jfirst_N101017 = true
+~ jh_HumanRTSPlayerGameInput__m_makeSelection_0_1(t_jfirst_N101017, t_l_index, t_l_rtsLayerList, t_l_rtsLayer, t_l_stringBuffer, t_this, t_l_rectX1, t_l_rectY1, t_l_rectX2, t_l_rectY2)
 { (jexc != 0):
     ~ return 0
 }
@@ -336,7 +336,7 @@ VAR HumanRTSPlayerGameInput__sinit = 0
         { (jexc != 0):
             ~ return 0
         }
-        ~ jm_setSelectedRtsLayer_1__hO(t_this, t_l_lastRTSLayer)
+        ~ jm_setSelectedRtsLayer_1__hO__xRTSLayer(t_this, t_l_lastRTSLayer)
         { (jexc != 0):
             ~ return 0
         }
@@ -347,12 +347,12 @@ VAR HumanRTSPlayerGameInput__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_HumanRTSPlayerGameInput__m_makeSelection_0_1(ref t_jfirst_N100889, ref t_l_index, ref t_l_rtsLayerList, ref t_l_rtsLayer, ref t_l_stringBuffer, ref t_this, ref t_l_rectX1, ref t_l_rectY1, ref t_l_rectX2, ref t_l_rectY2) ===
+=== function jh_HumanRTSPlayerGameInput__m_makeSelection_0_1(ref t_jfirst_N101017, ref t_l_index, ref t_l_rtsLayerList, ref t_l_rtsLayer, ref t_l_stringBuffer, ref t_this, ref t_l_rectX1, ref t_l_rectY1, ref t_l_rectX2, ref t_l_rectY2) ===
 ~ temp t_l_viewPosition = 0
-{ (not t_jfirst_N100889):
+{ (not t_jfirst_N101017):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N100889 = false
+~ t_jfirst_N101017 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -409,32 +409,32 @@ VAR HumanRTSPlayerGameInput__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_addSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(t_this), t_l_rtsLayer)
+    ~ jm_addSelectedRTSLayer_1__hO__xRTSLayer(jm_getSelectedBuildingPlayerGameInput_0(t_this), t_l_rtsLayer)
     { (jexc != 0):
         ~ return 0
     }
 }
-~ return jh_HumanRTSPlayerGameInput__m_makeSelection_0_1(t_jfirst_N100889, t_l_index, t_l_rtsLayerList, t_l_rtsLayer, t_l_stringBuffer, t_this, t_l_rectX1, t_l_rectY1, t_l_rectX2, t_l_rectY2)
+~ return jh_HumanRTSPlayerGameInput__m_makeSelection_0_1(t_jfirst_N101017, t_l_index, t_l_rtsLayerList, t_l_rtsLayer, t_l_stringBuffer, t_this, t_l_rectX1, t_l_rectY1, t_l_rectX2, t_l_rectY2)
 === function HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO(t_this, t_p_layerManager) ===
 ~ temp t_l_layerManager = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N102105 = false
+~ temp t_jfirst_N102233 = false
 ~ t_l_layerManager = t_p_layerManager
 ~ t_l_index = (jm_size_0(jm_getMotionGestureInputList_0(t_this)) - 1)
-~ t_jfirst_N102105 = true
-~ jh_HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO_1(t_jfirst_N102105, t_l_index, t_this)
+~ t_jfirst_N102233 = true
+~ jh_HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO_1(t_jfirst_N102233, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO_1(ref t_jfirst_N102105, ref t_l_index, ref t_this) ===
+=== function jh_HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO_1(ref t_jfirst_N102233, ref t_l_index, ref t_this) ===
 ~ temp t_l_motionGestureEvent = 0
 ~ temp t_l_motionGestureInput = 0
 ~ temp t_l_point = 0
-{ (not t_jfirst_N102105):
+{ (not t_jfirst_N102233):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N102105 = false
+~ t_jfirst_N102233 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -472,18 +472,18 @@ VAR HumanRTSPlayerGameInput__sinit = 0
         ~ HumanRTSPlayerGameInput__uset_endPoint(t_this, t_l_point)
     }
 }
-~ return jh_HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO_1(t_jfirst_N102105, t_l_index, t_this)
+~ return jh_HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO_1(t_jfirst_N102233, t_l_index, t_this)
 === function HumanRTSPlayerGameInput__m_processMotionInput_1__pO(t_this, t_p_layerManager) ===
 ~ temp t_l_layerManager = 0
 ~ temp t_l_endDrag = 0
 ~ t_l_layerManager = t_p_layerManager
 { (jm_size_0(jm_getMotionGestureInputList_0(t_this)) > 0):
-    ~ t_l_endDrag = jm_processDraggingMotionInput_1__hO(t_this, t_l_layerManager)
+    ~ t_l_endDrag = jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager(t_this, t_l_layerManager)
     { (jexc != 0):
         ~ return 0
     }
     { (HumanRTSPlayerGameInput__uget_isDragging(t_this) == 0):
-        ~ jm_processSelectionBoxMotionInput_1__hO(t_this, t_l_layerManager)
+        ~ jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager(t_this, t_l_layerManager)
         { (jexc != 0):
             ~ return 0
         }
@@ -505,11 +505,11 @@ VAR HumanRTSPlayerGameInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_putF_3__hSOS(HumanRTSPlayerGameInput__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_selectedRtsFormInput))), t_this, jr_str(jls_15b5e2263541e346()))
+~ jm_putF_3__hSOS(HumanRTSPlayerGameInput__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xRTSFormInput(StringUtil__s_getInstance_0(), t_l_selectedRtsFormInput))), t_this, jr_str(jls_15b5e2263541e346()))
 { (jexc != 0):
     ~ return 0
 }
-~ RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO(t_this, t_l_selectedRtsFormInput)
+~ RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput(t_this, t_l_selectedRtsFormInput)
 { (jexc != 0):
     ~ return 0
 }
@@ -535,7 +535,7 @@ VAR HumanRTSPlayerGameInput__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_setSelectedRtsLayer_1__hO(t_this, t_l_rtsLayer)
+    ~ jm_setSelectedRtsLayer_1__hO__xRTSLayer(t_this, t_l_rtsLayer)
     { (jexc != 0):
         ~ return 0
     }
@@ -564,11 +564,11 @@ VAR HumanRTSPlayerGameInput__sinit = 0
 ~ temp t_l_rtfFormInput = 0
 ~ t_l_scrollSelectionForm = t_p_scrollSelectionForm
 ~ t_l_rtfFormInput = t_p_rtfFormInput
-~ jm_setCurrentScrollSelectionForm_1__hO(jm_getRtsPlayerLayerInterface_0(t_this), t_l_scrollSelectionForm)
+~ jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm(jm_getRtsPlayerLayerInterface_0(t_this), t_l_scrollSelectionForm)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setSelectedRtsFormInput_1__hO(t_this, t_l_rtfFormInput)
+~ jm_setSelectedRtsFormInput_1__hO__xRTSFormInput(t_this, t_l_rtfFormInput)
 { (jexc != 0):
     ~ return 0
 }
@@ -607,18 +607,18 @@ VAR HumanRTSPlayerGameInput__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_updateFormForLayer_1__hO(t_this, t_l_rtsLayer)
+    ~ jm_updateFormForLayer_1__hO__xRTSLayer(t_this, t_l_rtsLayer)
     { (jexc != 0):
         ~ return 0
     }
     { (jm_getGameState_0(t_l_gameCanvas) == jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(t_this))):
         { (jm_isSelfUpgradeable_0(t_l_rtsLayer) != 0):
-            ~ jm_updateCurrentTouchInputFactory_1__hO(t_l_gameCanvas, RTSTouchButtonsBuilder__new_0())
+            ~ jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder(t_l_gameCanvas, RTSTouchButtonsBuilder__new_0())
             { (jexc != 0):
                 ~ return 0
             }
         - else:
-            ~ jm_updateCurrentTouchInputFactory_1__hO(t_l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0())
+            ~ jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(t_l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0())
             { (jexc != 0):
                 ~ return 0
             }
@@ -634,7 +634,7 @@ VAR HumanRTSPlayerGameInput__sinit = 0
                 ~ return 0
             }
         }
-        ~ jm_updateCurrentTouchInputFactory_1__hO(t_l_gameCanvas, t_l_endLevelTouchButtonsBuilder)
+        ~ jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder(t_l_gameCanvas, t_l_endLevelTouchButtonsBuilder)
         { (jexc != 0):
             ~ return 0
         }
@@ -657,7 +657,7 @@ VAR HumanRTSPlayerGameInput__sinit = 0
         ~ return 0
     }
     { (jm_getGameState_0(t_l_gameCanvas) == jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(t_this))):
-        ~ jm_updateCurrentTouchInputFactory_1__hO(t_l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0())
+        ~ jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(t_l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0())
         { (jexc != 0):
             ~ return 0
         }
@@ -672,17 +672,17 @@ VAR HumanRTSPlayerGameInput__sinit = 0
                 ~ return 0
             }
         }
-        ~ jm_updateCurrentTouchInputFactory_1__hO(t_l_gameCanvas, t_l_endLevelNoBuildingSelectedTouchButtonsBuilder)
+        ~ jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder(t_l_gameCanvas, t_l_endLevelNoBuildingSelectedTouchButtonsBuilder)
         { (jexc != 0):
             ~ return 0
         }
     }
 }
-~ jm_setSelectedGeographicCellPosition_1__hO(jm_getSelectedRtsFormInput_0(t_this), t_l_geographicMapCellPosition)
+~ jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition(jm_getSelectedRtsFormInput_0(t_this), t_l_geographicMapCellPosition)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(t_this), t_l_rtSLayer)
+~ jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(t_this), t_l_rtSLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -718,7 +718,7 @@ VAR HumanRTSPlayerGameInput__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_update_1__hO(HumanRTSPlayerGameInput__uget_multiSelectPaintable(t_this), t_l_list)
+    ~ jm_update_1__hO__xBasicArrayList(HumanRTSPlayerGameInput__uget_multiSelectPaintable(t_this), t_l_list)
     { (jexc != 0):
         ~ return 0
     }
@@ -751,7 +751,7 @@ VAR HumanRTSPlayerGameInput__sinit = 0
 ~ temp t_l_rectX2 = 0
 ~ temp t_l_rectY2 = 0
 ~ t_l_graphics = t_p_graphics
-~ RTSPlayerGameInput__m_paint_1__hO(t_this, t_l_graphics)
+~ RTSPlayerGameInput__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -804,7 +804,7 @@ VAR HumanRTSPlayerGameInput__sinit = 0
 === function HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO(t_this, t_p_motionGestureEvent) ===
 ~ temp t_l_motionGestureEvent = 0
 ~ t_l_motionGestureEvent = t_p_motionGestureEvent
-~ jm_add_1__hO(jm_getMotionGestureInputList_0(t_this), t_l_motionGestureEvent)
+~ jm_add_1__hO__xMotionGestureEvent(jm_getMotionGestureInputList_0(t_this), t_l_motionGestureEvent)
 { (jexc != 0):
     ~ return 0
 }

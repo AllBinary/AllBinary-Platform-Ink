@@ -67,7 +67,7 @@ VAR BasicGeographicMapExtractedPathsCacheFactory__sv_instance = 0
 { (not (t_l_index >= BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths(t_this))):
     ~ return 0
 }
-~ jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(t_this), BasicArrayListS__new_1(t_l_maxPaths))
+~ jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathsCacheFactory__uget_list(t_this), BasicArrayListS__new_1(t_l_maxPaths))
 { (jexc != 0):
     ~ return 0
 }
@@ -94,7 +94,7 @@ VAR BasicGeographicMapExtractedPathsCacheFactory__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(t_this), t_l_list)
+~ jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathsCacheFactory__uget_list(t_this), t_l_list)
 { (jexc != 0):
     ~ return 0
 }
@@ -107,7 +107,7 @@ VAR BasicGeographicMapExtractedPathsCacheFactory__sv_instance = 0
 { (not (t_l_index >= 0)):
     ~ return 0
 }
-~ jm_release_1__hO(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(t_l_list, t_l_index))
+~ jm_release_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(t_l_list, t_l_index))
 { (jexc != 0):
     ~ return 0
 }

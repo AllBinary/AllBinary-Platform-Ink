@@ -62,7 +62,7 @@ VAR ImageToRotationImageArrayUtil__sv_instance = 0
 ~ temp t_l_totalFrames = 0
 ~ temp t_l_imageArray = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N70815 = false
+~ temp t_jfirst_N70842 = false
 ~ t_l_image = t_p_image
 ~ t_l_angleIncrement = t_p_angleIncrement
 ~ t_l_totalAngle = t_p_totalAngle
@@ -80,24 +80,24 @@ VAR ImageToRotationImageArrayUtil__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = 1
-~ t_jfirst_N70815 = true
-~ jh_ImageToRotationImageArrayUtil__m_generate_3__pOII_1(t_jfirst_N70815, t_l_index, t_l_totalFrames, t_l_imageArray, t_l_imageRotationUtil, t_l_image, t_l_angleIncrement)
+~ t_jfirst_N70842 = true
+~ jh_ImageToRotationImageArrayUtil__m_generate_3__pOII_1(t_jfirst_N70842, t_l_index, t_l_totalFrames, t_l_imageArray, t_l_imageRotationUtil, t_l_image, t_l_angleIncrement)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_l_imageArray
 ~ return 0
-=== function jh_ImageToRotationImageArrayUtil__m_generate_3__pOII_1(ref t_jfirst_N70815, ref t_l_index, ref t_l_totalFrames, ref t_l_imageArray, ref t_l_imageRotationUtil, ref t_l_image, ref t_l_angleIncrement) ===
-{ (not t_jfirst_N70815):
+=== function jh_ImageToRotationImageArrayUtil__m_generate_3__pOII_1(ref t_jfirst_N70842, ref t_l_index, ref t_l_totalFrames, ref t_l_imageArray, ref t_l_imageRotationUtil, ref t_l_image, ref t_l_angleIncrement) ===
+{ (not t_jfirst_N70842):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N70815 = false
+~ t_jfirst_N70842 = false
 { (not (t_l_index < t_l_totalFrames)):
     ~ return 0
 }
-~ jr_aset(t_l_imageArray, t_l_index, jm_createRotatedImage_2__hOI(t_l_imageRotationUtil, t_l_image, (t_l_index * t_l_angleIncrement)))
+~ jr_aset(t_l_imageArray, t_l_index, jm_createRotatedImage_2__hOI__xImage_int(t_l_imageRotationUtil, t_l_image, (t_l_index * t_l_angleIncrement)))
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageToRotationImageArrayUtil__m_generate_3__pOII_1(t_jfirst_N70815, t_l_index, t_l_totalFrames, t_l_imageArray, t_l_imageRotationUtil, t_l_image, t_l_angleIncrement)
+~ return jh_ImageToRotationImageArrayUtil__m_generate_3__pOII_1(t_jfirst_N70842, t_l_index, t_l_totalFrames, t_l_imageArray, t_l_imageRotationUtil, t_l_image, t_l_angleIncrement)
 

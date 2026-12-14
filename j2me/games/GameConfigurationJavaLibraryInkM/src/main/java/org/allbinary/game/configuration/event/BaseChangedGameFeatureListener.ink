@@ -84,7 +84,7 @@ VAR BaseChangedGameFeatureListener__sinit = 0
 === function BaseChangedGameFeatureListener__m_add_1__pO(t_this, t_p_gameFeature) ===
 ~ temp t_l_gameFeature = 0
 ~ t_l_gameFeature = t_p_gameFeature
-~ jm_add_1__hO(BaseChangedGameFeatureListener__uget_list(t_this), t_l_gameFeature)
+~ jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(t_this), t_l_gameFeature)
 { (jexc != 0):
     ~ return 0
 }
@@ -92,7 +92,7 @@ VAR BaseChangedGameFeatureListener__sinit = 0
 === function BaseChangedGameFeatureListener__m_remove_1__pO(t_this, t_p_gameFeature) ===
 ~ temp t_l_gameFeature = 0
 ~ t_l_gameFeature = t_p_gameFeature
-~ jm_remove_1__hO(BaseChangedGameFeatureListener__uget_list(t_this), t_l_gameFeature)
+~ jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(t_this), t_l_gameFeature)
 { (jexc != 0):
     ~ return 0
 }
@@ -113,7 +113,7 @@ VAR BaseChangedGameFeatureListener__sinit = 0
 ~ temp t_l_isChanged = 0
 ~ temp t_l_stringBuffer = 0
 ~ t_l_gameFeature = t_p_gameFeature
-~ t_l_isChanged = jm_contains_1__hO(BaseChangedGameFeatureListener__uget_list(t_this), t_l_gameFeature)
+~ t_l_isChanged = jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(t_this), t_l_gameFeature)
 { (jexc != 0):
     ~ return 0
 }
@@ -125,7 +125,7 @@ VAR BaseChangedGameFeatureListener__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_gameFeature))
+~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xFeature(StringUtil__s_getInstance_0(), t_l_gameFeature))
 { (jexc != 0):
     ~ return 0
 }
@@ -133,7 +133,7 @@ VAR BaseChangedGameFeatureListener__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_appendboolean_1__hZ(t_l_stringBuffer, jm_isFeature_1__hO(Features__s_getInstance_0(), t_l_gameFeature))
+~ jm_appendboolean_1__hZ(t_l_stringBuffer, jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), t_l_gameFeature))
 { (jexc != 0):
     ~ return 0
 }

@@ -116,7 +116,7 @@ VAR CompoundAnimationInterfaceFactory__sinit = 0
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
-~ jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(t_this), t_l_index), t_l_scaleProperties)
+~ jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(t_this), t_l_index), t_l_scaleProperties)
 { (jexc != 0):
     ~ return 0
 }

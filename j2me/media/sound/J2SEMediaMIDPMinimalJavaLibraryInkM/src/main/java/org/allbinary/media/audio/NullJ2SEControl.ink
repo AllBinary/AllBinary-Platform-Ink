@@ -14,21 +14,21 @@
 // 
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.audio
-// jclass NullJ2SEControl extends Control
+// jclass NullJ2SEControl extends SoundControl
 VAR NullJ2SEControl__sinit = 0
 === function NullJ2SEControl__clinit() ===
 { (NullJ2SEControl__sinit != 0):
     ~ return 0
 }
 ~ NullJ2SEControl__sinit = 1
-~ Control__clinit()
+~ SoundControl__clinit()
 ~ return 0
 === function NullJ2SEControl__initFields(t_this) ===
 ~ return 0
 === function NullJ2SEControl__init_1(t_this, t_p_type) ===
 ~ temp t_l_type = 0
 ~ t_l_type = t_p_type
-~ Control__init_1(t_this, t_l_type)
+~ SoundControl__init_1(t_this, t_l_type)
 { (jexc != 0):
     ~ return 0
 }

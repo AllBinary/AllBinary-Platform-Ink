@@ -127,7 +127,7 @@ VAR SimpleFileUtil__sv_instance = 0
 { jh_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI_2():
     ~ t_l_e = jexc
     ~ jexc = 0
-    ~ jm_close_1__hO(SimpleFileUtil__uget_streamUtil(t_this), t_l_inputStream)
+    ~ jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(t_this), t_l_inputStream)
     { (jexc != 0):
         ~ return 0
     }
@@ -162,7 +162,7 @@ VAR SimpleFileUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_close_1__hO(SimpleFileUtil__uget_streamUtil(t_this), t_l_inputStream)
+~ jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(t_this), t_l_inputStream)
 { (jexc != 0):
     ~ return 0
 }
@@ -221,7 +221,7 @@ VAR SimpleFileUtil__sv_instance = 0
 ~ temp t_l_stringMaker = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N71858 = false
+~ temp t_jfirst_N73413 = false
 ~ t_l_stringArray = t_p_stringArray
 ~ t_l_stringMaker = StringMaker__new_0()
 { (jexc != 0):
@@ -229,18 +229,18 @@ VAR SimpleFileUtil__sv_instance = 0
 }
 ~ t_l_size = jr_alen(t_l_stringArray)
 ~ t_l_index = 0
-~ t_jfirst_N71858 = true
-~ jh_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA_1(t_jfirst_N71858, t_l_index, t_l_size, t_l_stringMaker, t_l_stringArray)
+~ t_jfirst_N73413 = true
+~ jh_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA_1(t_jfirst_N73413, t_l_index, t_l_size, t_l_stringMaker, t_l_stringArray)
 { (jexc != 0):
     ~ return 0
 }
 ~ return jm_toString_0(t_l_stringMaker)
 ~ return 0
-=== function jh_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA_1(ref t_jfirst_N71858, ref t_l_index, ref t_l_size, ref t_l_stringMaker, ref t_l_stringArray) ===
-{ (not t_jfirst_N71858):
+=== function jh_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA_1(ref t_jfirst_N73413, ref t_l_index, ref t_l_size, ref t_l_stringMaker, ref t_l_stringArray) ===
+{ (not t_jfirst_N73413):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N71858 = false
+~ t_jfirst_N73413 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -248,5 +248,5 @@ VAR SimpleFileUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA_1(t_jfirst_N71858, t_l_index, t_l_size, t_l_stringMaker, t_l_stringArray)
+~ return jh_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA_1(t_jfirst_N73413, t_l_index, t_l_size, t_l_stringMaker, t_l_stringArray)
 

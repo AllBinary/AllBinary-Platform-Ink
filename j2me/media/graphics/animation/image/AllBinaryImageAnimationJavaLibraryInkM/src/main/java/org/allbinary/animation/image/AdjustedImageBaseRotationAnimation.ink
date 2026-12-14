@@ -73,7 +73,7 @@ VAR AdjustedImageBaseRotationAnimation__sinit = 0
 ~ t_l_graphics = t_p_graphics
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ ImageBaseRotationAnimation__m_paintXY_3__hOII(t_this, t_l_graphics, (t_l_x + AdjustedImageBaseRotationAnimation__uget_dx(t_this)), (t_l_y + AdjustedImageBaseRotationAnimation__uget_dy(t_this)))
+~ ImageBaseRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(t_this, t_l_graphics, (t_l_x + AdjustedImageBaseRotationAnimation__uget_dx(t_this)), (t_l_y + AdjustedImageBaseRotationAnimation__uget_dy(t_this)))
 { (jexc != 0):
     ~ return 0
 }

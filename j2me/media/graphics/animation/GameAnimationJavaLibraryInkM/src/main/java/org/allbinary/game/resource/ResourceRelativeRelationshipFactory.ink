@@ -86,11 +86,11 @@ VAR ResourceRelativeRelationshipFactory__sinit = 0
         ~ return 0
     }
 }
-~ jm_add_1__hO(t_l_list, t_l_hardPoint)
+~ jm_add_1__hO__xRelativeRelationship(t_l_list, t_l_hardPoint)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_put_2__hSO(ResourceRelativeRelationshipFactory__uget_hashtable(t_this), t_l_resource, t_l_list)
+~ jm_put_2__hSO__xString_BasicArrayList(ResourceRelativeRelationshipFactory__uget_hashtable(t_this), t_l_resource, t_l_list)
 { (jexc != 0):
     ~ return 0
 }

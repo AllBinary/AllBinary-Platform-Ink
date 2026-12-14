@@ -114,7 +114,7 @@ VAR VectorAnimationUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(t_this, t_l_nextBasicArrayList)
+~ t_l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(t_this, t_l_nextBasicArrayList)
 { (jexc != 0):
     ~ return 0
 }
@@ -183,7 +183,7 @@ VAR VectorAnimationUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(t_this, t_l_nextBasicArrayList)
+~ t_l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(t_this, t_l_nextBasicArrayList)
 { (jexc != 0):
     ~ return 0
 }

@@ -82,7 +82,7 @@ VAR GeographicMapTopViewGameLayerBehavior2__sinit = 0
         ~ return 0
     }
     { (t_l_hasSolidBlock == 0):
-        ~ jm_process_2__hOI(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(t_this), t_l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(t_this)))
+        ~ jm_process_2__hOI__xVelocityProperties_int(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(t_this), t_l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(t_this)))
         { (jexc != 0):
             ~ return 0
         }
@@ -301,7 +301,7 @@ VAR GeographicMapTopViewGameLayerBehavior2__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    { jh_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO_4(t_l_possibleStepGeographicMapCellPosition, t_l_tiledLayer):
+    { jh_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO_1(t_l_possibleStepGeographicMapCellPosition, t_l_tiledLayer):
         ~ jm_getCellTypeAt_3__hAAO(GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior(t_this), t_l_geographicMapInterfaceArray, t_l_geographicMapCellTypeArray, t_l_possibleStepGeographicMapCellPosition)
         { (jexc != 0):
             ~ return 0
@@ -326,11 +326,6 @@ VAR GeographicMapTopViewGameLayerBehavior2__sinit = 0
 ~ GeographicMapTopViewGameLayerBehavior2__uset_previousGeographicMapCellPosition(t_this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
 ~ return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
 ~ return 0
-=== function jh_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO_1(ref t_l_possibleStepGeographicMapCellPosition) ===
-{ (jm_getColumn_0(t_l_possibleStepGeographicMapCellPosition) > 0):
-    ~ return (jm_getRow_0(t_l_possibleStepGeographicMapCellPosition) > 0)
-}
-~ return false
 === function jh_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO_3(ref t_l_possibleStepGeographicMapCellPosition) ===
 { (jm_getColumn_0(t_l_possibleStepGeographicMapCellPosition) > 0):
     ~ return (jm_getRow_0(t_l_possibleStepGeographicMapCellPosition) > 0)
@@ -341,23 +336,8 @@ VAR GeographicMapTopViewGameLayerBehavior2__sinit = 0
     ~ return (jm_getColumn_0(t_l_possibleStepGeographicMapCellPosition) < jm_getColumns_0(t_l_tiledLayer))
 }
 ~ return false
-=== function jh_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO_5(ref t_l_possibleStepGeographicMapCellPosition) ===
-{ (jm_getColumn_0(t_l_possibleStepGeographicMapCellPosition) > 0):
-    ~ return (jm_getRow_0(t_l_possibleStepGeographicMapCellPosition) > 0)
-}
-~ return false
-=== function jh_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO_7(ref t_l_possibleStepGeographicMapCellPosition) ===
-{ (jm_getColumn_0(t_l_possibleStepGeographicMapCellPosition) > 0):
-    ~ return (jm_getRow_0(t_l_possibleStepGeographicMapCellPosition) > 0)
-}
-~ return false
-=== function jh_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO_6(ref t_l_possibleStepGeographicMapCellPosition, ref t_l_tiledLayer) ===
-{ jh_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO_7(t_l_possibleStepGeographicMapCellPosition):
-    ~ return (jm_getColumn_0(t_l_possibleStepGeographicMapCellPosition) < jm_getColumns_0(t_l_tiledLayer))
-}
-~ return false
-=== function jh_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO_4(ref t_l_possibleStepGeographicMapCellPosition, ref t_l_tiledLayer) ===
-{ jh_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO_6(t_l_possibleStepGeographicMapCellPosition, t_l_tiledLayer):
+=== function jh_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO_1(ref t_l_possibleStepGeographicMapCellPosition, ref t_l_tiledLayer) ===
+{ jh_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO_2(t_l_possibleStepGeographicMapCellPosition, t_l_tiledLayer):
     ~ return (jm_getRow_0(t_l_possibleStepGeographicMapCellPosition) < jm_getRows_0(t_l_tiledLayer))
 }
 ~ return false

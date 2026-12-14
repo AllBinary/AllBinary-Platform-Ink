@@ -55,7 +55,7 @@ VAR CustomGravityConstantVelocityMovement__sinit = 0
 ~ temp t_l_layer = 0
 ~ temp t_l_velocityProperties = 0
 ~ t_l_layer = t_p_layer
-~ BasicConstantVelocityMovement__m_process_1__hO(t_this, t_l_layer)
+~ BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(t_this, t_l_layer)
 { (jexc != 0):
     ~ return 0
 }

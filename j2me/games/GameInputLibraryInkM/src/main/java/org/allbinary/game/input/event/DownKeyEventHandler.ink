@@ -125,7 +125,7 @@ VAR DownKeyEventHandler__sv_instanceArray = 0
 ~ temp t_l_index = 0
 ~ temp t_jfirst_N67652 = false
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(t_this, t_l_eventListenerInterface)
+~ DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(t_this, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -144,7 +144,7 @@ VAR DownKeyEventHandler__sv_instanceArray = 0
 { (not (t_l_index >= 0)):
     ~ return 0
 }
-~ jm_removeListenerSingleThreaded_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), t_l_index), t_l_eventListenerInterface)
+~ jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), t_l_index), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -154,7 +154,7 @@ VAR DownKeyEventHandler__sv_instanceArray = 0
 ~ temp t_l_index = 0
 ~ temp t_jfirst_N67884 = false
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ DownKeyEventHandlerBase__m_removeListener_1__hO(t_this, t_l_eventListenerInterface)
+~ DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(t_this, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -173,7 +173,7 @@ VAR DownKeyEventHandler__sv_instanceArray = 0
 { (not (t_l_index >= 0)):
     ~ return 0
 }
-~ jm_removeListener_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), t_l_index), t_l_eventListenerInterface)
+~ jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), t_l_index), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }

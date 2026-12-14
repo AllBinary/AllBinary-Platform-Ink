@@ -72,7 +72,7 @@ VAR LivesHudWidget__sinit = 0
 ~ temp t_l_index = 0
 ~ temp t_jfirst_N69809 = false
 ~ t_l_graphics = t_p_graphics
-~ BasicHud__m_updateMeasurement_1__hO(t_this, t_l_graphics)
+~ BasicHud__m_updateMeasurement_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -103,7 +103,7 @@ VAR LivesHudWidget__sinit = 0
 === function LivesHudWidget__m_onDisplayChangeEvent_1__pO(t_this, t_p_displayChangeEvent) ===
 ~ temp t_l_displayChangeEvent = 0
 ~ t_l_displayChangeEvent = t_p_displayChangeEvent
-~ BasicHud__m_onDisplayChangeEvent_1__hO(t_this, t_l_displayChangeEvent)
+~ BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(t_this, t_l_displayChangeEvent)
 { (jexc != 0):
     ~ return 0
 }
@@ -123,7 +123,7 @@ VAR LivesHudWidget__sinit = 0
 ~ temp t_l_index = 0
 ~ temp t_jfirst_N70275 = false
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -139,7 +139,7 @@ VAR LivesHudWidget__sinit = 0
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(t_this), t_l_graphics, jr_aget(LivesHudWidget__uget_xArray(t_this), t_l_index), jm_getY_0(t_this))
+~ jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(t_this), t_l_graphics, jr_aget(LivesHudWidget__uget_xArray(t_this), t_l_index), jm_getY_0(t_this))
 { (jexc != 0):
     ~ return 0
 }

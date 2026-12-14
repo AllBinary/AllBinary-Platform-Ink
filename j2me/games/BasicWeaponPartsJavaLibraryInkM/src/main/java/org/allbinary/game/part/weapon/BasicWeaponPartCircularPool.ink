@@ -71,7 +71,7 @@ VAR BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = 0
 ~ t_l_weaponProperties = t_p_weaponProperties
 ~ t_l_scoreableInterface = t_p_scoreableInterface
 ~ t_l_relativeRelationship = t_p_relativeRelationship
-~ jm_init_4__hOOOO(BasicWeaponPartCircularPool__uget_basicWeaponPart(t_this), t_l_sourceLayerInterface, t_l_weaponProperties, t_l_scoreableInterface, t_l_relativeRelationship)
+~ jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(BasicWeaponPartCircularPool__uget_basicWeaponPart(t_this), t_l_sourceLayerInterface, t_l_weaponProperties, t_l_scoreableInterface, t_l_relativeRelationship)
 { (jexc != 0):
     ~ return 0
 }

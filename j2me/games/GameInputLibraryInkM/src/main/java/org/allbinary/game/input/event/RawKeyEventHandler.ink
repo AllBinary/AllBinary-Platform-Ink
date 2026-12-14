@@ -118,7 +118,7 @@ VAR RawKeyEventHandler__sv_LISTENER_LABEL = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListener_1__hO(t_this, t_l_eventListenerInterface)
+~ jm_addListener_1__hO__xRawKeyEventListener(t_this, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -126,8 +126,8 @@ VAR RawKeyEventHandler__sv_LISTENER_LABEL = 0
 === function RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-{ (jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface) == 0):
-    ~ jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
+{ (jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface) == 0):
+    ~ jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -136,8 +136,8 @@ VAR RawKeyEventHandler__sv_LISTENER_LABEL = 0
 === function RawKeyEventHandler__m_addListener_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-{ (jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface) == 0):
-    ~ jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
+{ (jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface) == 0):
+    ~ jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -146,7 +146,7 @@ VAR RawKeyEventHandler__sv_LISTENER_LABEL = 0
 === function RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
+~ jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -154,7 +154,7 @@ VAR RawKeyEventHandler__sv_LISTENER_LABEL = 0
 === function RawKeyEventHandler__m_removeListener_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
+~ jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -180,7 +180,7 @@ VAR RawKeyEventHandler__sv_LISTENER_LABEL = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_process_4__hIIZO(t_this, t_l_keyCode, t_l_deviceId, t_l_repeated, t_l_eventListenerInterface)
+~ jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(t_this, t_l_keyCode, t_l_deviceId, t_l_repeated, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }

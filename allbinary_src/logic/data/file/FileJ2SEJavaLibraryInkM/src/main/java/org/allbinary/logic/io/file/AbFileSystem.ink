@@ -134,7 +134,7 @@ VAR AbFileSystem__sv_instance = 0
 }
 ~ t_jsave_N70261 = jexc
 ~ jexc = 0
-~ jm_close_1__hO(t_this, t_l_closeable)
+~ jm_close_1__hO__xAny(t_this, t_l_closeable)
 { (jexc != 0):
     ~ return 0
 }

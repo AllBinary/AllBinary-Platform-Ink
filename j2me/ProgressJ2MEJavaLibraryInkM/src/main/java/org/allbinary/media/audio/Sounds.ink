@@ -66,7 +66,7 @@ VAR Sounds__sinit = 0
 ~ temp t_l_indexString = 0
 ~ temp t_l_stringBuffer = 0
 ~ temp t_l_i = 0
-~ temp t_jfirst_N82500 = false
+~ temp t_jfirst_N82586 = false
 ~ jm_putF_3__hSOS(Sounds__uget_logUtil(t_this), jgetf_START(Sounds__uget_commonStrings(t_this)), t_this, jgetf_INIT(Sounds__uget_commonStrings(t_this)))
 { (jexc != 0):
     ~ return 0
@@ -98,8 +98,8 @@ VAR Sounds__sinit = 0
     ~ return 0
 }
 ~ t_l_i = 0
-~ t_jfirst_N82500 = true
-~ jh_Sounds__m_init_0_1(t_jfirst_N82500, t_l_i, t_l_soundInterfaceArray, t_l_smallIntegerSingletonFactory, t_l_indexInteger, t_l_indexString, t_l_stringBuffer, t_l_commonLabels, t_this, t_l_progressCanvas)
+~ t_jfirst_N82586 = true
+~ jh_Sounds__m_init_0_1(t_jfirst_N82586, t_l_i, t_l_soundInterfaceArray, t_l_smallIntegerSingletonFactory, t_l_indexInteger, t_l_indexString, t_l_stringBuffer, t_l_commonLabels, t_this, t_l_progressCanvas)
 { (jexc != 0):
     ~ return 0
 }
@@ -112,12 +112,12 @@ VAR Sounds__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_Sounds__m_init_0_1(ref t_jfirst_N82500, ref t_l_i, ref t_l_soundInterfaceArray, ref t_l_smallIntegerSingletonFactory, ref t_l_indexInteger, ref t_l_indexString, ref t_l_stringBuffer, ref t_l_commonLabels, ref t_this, ref t_l_progressCanvas) ===
+=== function jh_Sounds__m_init_0_1(ref t_jfirst_N82586, ref t_l_i, ref t_l_soundInterfaceArray, ref t_l_smallIntegerSingletonFactory, ref t_l_indexInteger, ref t_l_indexString, ref t_l_stringBuffer, ref t_l_commonLabels, ref t_this, ref t_l_progressCanvas) ===
 ~ temp t_l_soundInterface = 0
-{ (not t_jfirst_N82500):
+{ (not t_jfirst_N82586):
     ~ t_l_i = (t_l_i + 1)
 }
-~ t_jfirst_N82500 = false
+~ t_jfirst_N82586 = false
 { (not (t_l_i < jr_alen(t_l_soundInterfaceArray))):
     ~ return 0
 }
@@ -167,13 +167,13 @@ VAR Sounds__sinit = 0
         ~ return 0
     }
 }
-~ return jh_Sounds__m_init_0_1(t_jfirst_N82500, t_l_i, t_l_soundInterfaceArray, t_l_smallIntegerSingletonFactory, t_l_indexInteger, t_l_indexString, t_l_stringBuffer, t_l_commonLabels, t_this, t_l_progressCanvas)
+~ return jh_Sounds__m_init_0_1(t_jfirst_N82586, t_l_i, t_l_soundInterfaceArray, t_l_smallIntegerSingletonFactory, t_l_indexInteger, t_l_indexString, t_l_stringBuffer, t_l_commonLabels, t_this, t_l_progressCanvas)
 === function Sounds__m_stopAll_0(t_this) ===
 ~ temp t_l_soundInterfaceArray = 0
 ~ temp t_l_progressCanvas = 0
 ~ temp t_l_player = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N83457 = false
+~ temp t_jfirst_N83543 = false
 ~ jm_putF_3__hSOS(Sounds__uget_logUtil(t_this), jgetf_START(Sounds__uget_commonStrings(t_this)), t_this, jgetf_STOP_ALL(Sounds__uget_soundStrings(t_this)))
 { (jexc != 0):
     ~ return 0
@@ -188,17 +188,17 @@ VAR Sounds__sinit = 0
 }
 ~ t_l_player = 0
 ~ t_l_index = 0
-~ t_jfirst_N83457 = true
-~ jh_Sounds__m_stopAll_0_1(t_jfirst_N83457, t_l_index, t_l_soundInterfaceArray, t_l_player, t_l_progressCanvas, t_this)
+~ t_jfirst_N83543 = true
+~ jh_Sounds__m_stopAll_0_1(t_jfirst_N83543, t_l_index, t_l_soundInterfaceArray, t_l_player, t_l_progressCanvas, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_Sounds__m_stopAll_0_1(ref t_jfirst_N83457, ref t_l_index, ref t_l_soundInterfaceArray, ref t_l_player, ref t_l_progressCanvas, ref t_this) ===
-{ (not t_jfirst_N83457):
+=== function jh_Sounds__m_stopAll_0_1(ref t_jfirst_N83543, ref t_l_index, ref t_l_soundInterfaceArray, ref t_l_player, ref t_l_progressCanvas, ref t_this) ===
+{ (not t_jfirst_N83543):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N83457 = false
+~ t_jfirst_N83543 = false
 { (not (t_l_index < jr_alen(t_l_soundInterfaceArray))):
     ~ return 0
 }
@@ -218,13 +218,13 @@ VAR Sounds__sinit = 0
         }
     }
 }
-~ return jh_Sounds__m_stopAll_0_1(t_jfirst_N83457, t_l_index, t_l_soundInterfaceArray, t_l_player, t_l_progressCanvas, t_this)
+~ return jh_Sounds__m_stopAll_0_1(t_jfirst_N83543, t_l_index, t_l_soundInterfaceArray, t_l_player, t_l_progressCanvas, t_this)
 === function Sounds__m_closeAll_0(t_this) ===
 ~ temp t_l_soundInterfaceArray = 0
 ~ temp t_l_progressCanvas = 0
 ~ temp t_l_player = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N83962 = false
+~ temp t_jfirst_N84048 = false
 ~ jm_putF_3__hSOS(Sounds__uget_logUtil(t_this), jgetf_START(Sounds__uget_commonStrings(t_this)), t_this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(t_this)))
 { (jexc != 0):
     ~ return 0
@@ -239,17 +239,17 @@ VAR Sounds__sinit = 0
 }
 ~ t_l_player = 0
 ~ t_l_index = 0
-~ t_jfirst_N83962 = true
-~ jh_Sounds__m_closeAll_0_1(t_jfirst_N83962, t_l_index, t_l_soundInterfaceArray, t_l_player, t_l_progressCanvas, t_this)
+~ t_jfirst_N84048 = true
+~ jh_Sounds__m_closeAll_0_1(t_jfirst_N84048, t_l_index, t_l_soundInterfaceArray, t_l_player, t_l_progressCanvas, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_Sounds__m_closeAll_0_1(ref t_jfirst_N83962, ref t_l_index, ref t_l_soundInterfaceArray, ref t_l_player, ref t_l_progressCanvas, ref t_this) ===
-{ (not t_jfirst_N83962):
+=== function jh_Sounds__m_closeAll_0_1(ref t_jfirst_N84048, ref t_l_index, ref t_l_soundInterfaceArray, ref t_l_player, ref t_l_progressCanvas, ref t_this) ===
+{ (not t_jfirst_N84048):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N83962 = false
+~ t_jfirst_N84048 = false
 { (not (t_l_index < jr_alen(t_l_soundInterfaceArray))):
     ~ return 0
 }
@@ -269,5 +269,5 @@ VAR Sounds__sinit = 0
         }
     }
 }
-~ return jh_Sounds__m_closeAll_0_1(t_jfirst_N83962, t_l_index, t_l_soundInterfaceArray, t_l_player, t_l_progressCanvas, t_this)
+~ return jh_Sounds__m_closeAll_0_1(t_jfirst_N84048, t_l_index, t_l_soundInterfaceArray, t_l_player, t_l_progressCanvas, t_this)
 

@@ -57,6 +57,6 @@ VAR RTSGameLayerPositionFinder__sv_instance = 0
 === function RTSGameLayerPositionFinder__m_getLayerInterface_1__pO(t_this, t_p_geographicMapCellPosition) ===
 ~ temp t_l_geographicMapCellPosition = 0
 ~ t_l_geographicMapCellPosition = t_p_geographicMapCellPosition
-~ return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), t_l_geographicMapCellPosition)
+~ return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), t_l_geographicMapCellPosition)
 ~ return 0
 

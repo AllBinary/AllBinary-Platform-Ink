@@ -72,7 +72,7 @@ VAR CompleteMotionGestureInputEvent__sinit = 0
 }
 ~ return 0
 === function jh_CompleteMotionGestureInputEvent__init_2_1(ref t_this, ref t_l_motionGestureInput) ===
-~ jm_setMotionGestureInput_1__hO(t_this, t_l_motionGestureInput)
+~ jm_setMotionGestureInput_1__hO__xMotionGestureInput(t_this, t_l_motionGestureInput)
 { (jexc != 0):
     ~ return 0
 }

@@ -127,7 +127,7 @@ VAR GameInputMappingInstructionsCanvas__sv_NAME = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCommandListener_1__hO(t_this, t_l_cmdListener)
+~ jm_setCommandListener_1__hO__xCommandListener(t_this, t_l_cmdListener)
 { (jexc != 0):
     ~ return 0
 }
@@ -137,11 +137,11 @@ VAR GameInputMappingInstructionsCanvas__sv_NAME = 0
 ~ temp t_l_halfWidth = 0
 ~ temp t_l_beginWidth = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(GameInputMappingInstructionsCanvas__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -165,7 +165,7 @@ VAR GameInputMappingInstructionsCanvas__sv_NAME = 0
 { (jexc != 0):
     ~ return 0
 }
-~ GameCommandCanvas__m_paint_1__hO(t_this, t_l_graphics)
+~ GameCommandCanvas__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

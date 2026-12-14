@@ -60,7 +60,7 @@ VAR AboutCommandProcessor__sv_instance = 0
 ~ t_l_midletCommandListener = t_p_midletCommandListener
 ~ t_l_command = t_p_command
 ~ t_l_canvas = t_p_canvas
-~ jm_commandAction_2__hOO(t_l_midletCommandListener, t_l_command, t_l_canvas)
+~ jm_commandAction_2__hOO__xCommand_Canvas(t_l_midletCommandListener, t_l_command, t_l_canvas)
 { (jexc != 0):
     ~ return 0
 }

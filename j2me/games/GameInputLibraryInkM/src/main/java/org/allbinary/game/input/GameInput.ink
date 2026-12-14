@@ -67,7 +67,7 @@ VAR GameInput__sinit = 0
     ~ return 0
 }
 { (t_l_gameKeyEvent != 0):
-    ~ jm_add_1__hO(GameInput__uget_gameKeyEventList(t_this), t_l_gameKeyEvent)
+    ~ jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(t_this), t_l_gameKeyEvent)
     { (jexc != 0):
         ~ return 0
     }
@@ -80,13 +80,13 @@ VAR GameInput__sinit = 0
 ~ return 0
 === function jh_GameInput__m_add_1__pO_1(ref t_this, ref t_l_gameKeyEvent) ===
 { (GameInput__uget_isRemoveDuplicateKeyPresses(t_this) != 0):
-    ~ return (jm_contains_1__hO(GameInput__uget_gameKeyEventList(t_this), t_l_gameKeyEvent) != 0)
+    ~ return (jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(t_this), t_l_gameKeyEvent) != 0)
 }
 ~ return false
 === function GameInput__m_addForRemoval_1__pO(t_this, t_p_gameKeyEvent) ===
 ~ temp t_l_gameKeyEvent = 0
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
-~ jm_add_1__hO(GameInput__uget_removalGameKeyEventList(t_this), t_l_gameKeyEvent)
+~ jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(t_this), t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
@@ -94,7 +94,7 @@ VAR GameInput__sinit = 0
 === function GameInput__m_isForRemoval_1__pO(t_this, t_p_gameKeyEvent) ===
 ~ temp t_l_gameKeyEvent = 0
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
-~ return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(t_this), t_l_gameKeyEvent)
+~ return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(t_this), t_l_gameKeyEvent)
 ~ return 0
 === function GameInput__m_clear_0(t_this) ===
 ~ jm_clear_0(GameInput__uget_gameKeyEventList(t_this))

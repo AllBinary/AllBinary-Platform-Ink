@@ -159,7 +159,7 @@ VAR ClientInformation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_hardwareInterface = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), t_l_genericOperatingSystem)
+~ t_l_hardwareInterface = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), t_l_genericOperatingSystem)
 { (jexc != 0):
     ~ return 0
 }
@@ -187,7 +187,7 @@ VAR ClientInformation__sinit = 0
 ~ temp t_l_size = 0
 ~ temp t_l_currentSize = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N89900 = false
+~ temp t_jfirst_N89949 = false
 ~ temp t_jk = 0
 ~ temp t_jrv = 0
 ~ t_l_list = t_p_list
@@ -203,8 +203,8 @@ VAR ClientInformation__sinit = 0
     ~ return 1
 }
 ~ t_l_index = t_l_size
-~ t_jfirst_N89900 = true
-~ t_jk = jh_ClientInformation__m_isLargerOrDifferentServerList_1__pO_1(t_jfirst_N89900, t_l_index, t_l_list, t_l_currentSize, t_this, t_jrv)
+~ t_jfirst_N89949 = true
+~ t_jk = jh_ClientInformation__m_isLargerOrDifferentServerList_1__pO_1(t_jfirst_N89949, t_l_index, t_l_list, t_l_currentSize, t_this, t_jrv)
 { t_jk == 2:
     ~ return t_jrv
 }
@@ -213,12 +213,12 @@ VAR ClientInformation__sinit = 0
 }
 ~ return 0
 ~ return 0
-=== function jh_ClientInformation__m_isLargerOrDifferentServerList_1__pO_2(ref t_jfirst_N89982, ref t_l_index2, ref t_this, ref t_l_index, ref t_l_newServerName, ref t_jrv) ===
+=== function jh_ClientInformation__m_isLargerOrDifferentServerList_1__pO_2(ref t_jfirst_N90031, ref t_l_index2, ref t_this, ref t_l_index, ref t_l_newServerName, ref t_jrv) ===
 ~ temp t_l_nextOldServerName = 0
-{ (not t_jfirst_N89982):
+{ (not t_jfirst_N90031):
     ~ t_l_index2 = (t_l_index2 - 1)
 }
-~ t_jfirst_N89982 = false
+~ t_jfirst_N90031 = false
 { (not (t_l_index2 >= 0)):
     ~ return 0
 }
@@ -230,16 +230,16 @@ VAR ClientInformation__sinit = 0
     ~ t_jrv = 1
     ~ return 2
 }
-~ return jh_ClientInformation__m_isLargerOrDifferentServerList_1__pO_2(t_jfirst_N89982, t_l_index2, t_this, t_l_index, t_l_newServerName, t_jrv)
-=== function jh_ClientInformation__m_isLargerOrDifferentServerList_1__pO_1(ref t_jfirst_N89900, ref t_l_index, ref t_l_list, ref t_l_currentSize, ref t_this, ref t_jrv) ===
+~ return jh_ClientInformation__m_isLargerOrDifferentServerList_1__pO_2(t_jfirst_N90031, t_l_index2, t_this, t_l_index, t_l_newServerName, t_jrv)
+=== function jh_ClientInformation__m_isLargerOrDifferentServerList_1__pO_1(ref t_jfirst_N89949, ref t_l_index, ref t_l_list, ref t_l_currentSize, ref t_this, ref t_jrv) ===
 ~ temp t_l_newServerName = 0
 ~ temp t_l_index2 = 0
-~ temp t_jfirst_N89982 = false
+~ temp t_jfirst_N90031 = false
 ~ temp t_jk = 0
-{ (not t_jfirst_N89900):
+{ (not t_jfirst_N89949):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N89900 = false
+~ t_jfirst_N89949 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -248,15 +248,15 @@ VAR ClientInformation__sinit = 0
     ~ return 0
 }
 ~ t_l_index2 = t_l_currentSize
-~ t_jfirst_N89982 = true
-~ t_jk = jh_ClientInformation__m_isLargerOrDifferentServerList_1__pO_2(t_jfirst_N89982, t_l_index2, t_this, t_l_index, t_l_newServerName, t_jrv)
+~ t_jfirst_N90031 = true
+~ t_jk = jh_ClientInformation__m_isLargerOrDifferentServerList_1__pO_2(t_jfirst_N90031, t_l_index2, t_this, t_l_index, t_l_newServerName, t_jrv)
 { t_jk == 2:
     ~ return 2
 }
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ClientInformation__m_isLargerOrDifferentServerList_1__pO_1(t_jfirst_N89900, t_l_index, t_l_list, t_l_currentSize, t_this, t_jrv)
+~ return jh_ClientInformation__m_isLargerOrDifferentServerList_1__pO_1(t_jfirst_N89949, t_l_index, t_l_list, t_l_currentSize, t_this, t_jrv)
 === function ClientInformation__m_setHardSale_1__pZ(t_this, t_p_hardSale) ===
 ~ temp t_l_hardSale = 0
 ~ t_l_hardSale = t_p_hardSale

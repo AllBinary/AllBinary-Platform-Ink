@@ -106,11 +106,11 @@ VAR PopupMenuInputProcessor__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_PopupMenuInputProcessor__m_processInputList_0_2(ref t_jfirst_N82819, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_gameKeyEvent, ref t_l_key, ref t_this) ===
-{ (not t_jfirst_N82819):
+=== function jh_PopupMenuInputProcessor__m_processInputList_0_2(ref t_jfirst_N82909, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_gameKeyEvent, ref t_l_key, ref t_this) ===
+{ (not t_jfirst_N82909):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N82819 = false
+~ t_jfirst_N82909 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -127,7 +127,7 @@ VAR PopupMenuInputProcessor__sinit = 0
         ~ return 0
     }
 }
-~ return jh_PopupMenuInputProcessor__m_processInputList_0_2(t_jfirst_N82819, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_l_key, t_this)
+~ return jh_PopupMenuInputProcessor__m_processInputList_0_2(t_jfirst_N82909, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_l_key, t_this)
 === function jh_PopupMenuInputProcessor__m_processInputList_0_1(ref t_this, ref t_jrv) ===
 ~ temp t_l_motionInputsIndex = 0
 ~ temp t_l_list = 0
@@ -135,7 +135,7 @@ VAR PopupMenuInputProcessor__sinit = 0
 ~ temp t_l_key = 0
 ~ temp t_l_gameKeyEvent = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N82819 = false
+~ temp t_jfirst_N82909 = false
 ~ t_l_motionInputsIndex = jm_processMotionInputs_0(t_this)
 { (jexc != 0):
     ~ return 0
@@ -151,8 +151,8 @@ VAR PopupMenuInputProcessor__sinit = 0
 ~ t_l_key = 0
 ~ t_l_gameKeyEvent = 0
 ~ t_l_index = 0
-~ t_jfirst_N82819 = true
-~ jh_PopupMenuInputProcessor__m_processInputList_0_2(t_jfirst_N82819, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_l_key, t_this)
+~ t_jfirst_N82909 = true
+~ jh_PopupMenuInputProcessor__m_processInputList_0_2(t_jfirst_N82909, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_l_key, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -186,7 +186,7 @@ VAR PopupMenuInputProcessor__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_processMotionInput_1__hO(t_this, t_l_motionGestureEvent)
+    ~ jm_processMotionInput_1__hO__xMotionGestureEvent(t_this, t_l_motionGestureEvent)
     { (jexc != 0):
         ~ return 0
     }

@@ -147,7 +147,7 @@ VAR GroupFactory__sv_instance = 0
         ~ return 0
     }
 }
-~ jm_add_1__hO(GroupFactory__uget_list(t_this), Group__new_2(t_l_name, jr_i16((t_l_size + 3))))
+~ jm_add_1__hO__xGroup(GroupFactory__uget_list(t_this), Group__new_2(t_l_name, jr_i16((t_l_size + 3))))
 { (jexc != 0):
     ~ return 0
 }

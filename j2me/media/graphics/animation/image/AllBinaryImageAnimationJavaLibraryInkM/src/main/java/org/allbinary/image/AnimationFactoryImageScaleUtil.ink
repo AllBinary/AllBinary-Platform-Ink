@@ -83,7 +83,7 @@ VAR AnimationFactoryImageScaleUtil__sv_instance = 0
     - else:
         ~ t_l_scaledWidth = jr_d2i((t_l_scaleX * FLOAT(t_l_width)))
         ~ t_l_scaledHeight = jr_d2i((t_l_scaleY * FLOAT(t_l_height)))
-        ~ t_l_scaledImage = jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(t_this), t_l_image, t_l_scaledWidth, t_l_scaledHeight)
+        ~ t_l_scaledImage = jm_scale_3__hOII__xImage_int_int(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(t_this), t_l_image, t_l_scaledWidth, t_l_scaledHeight)
         { (jexc != 0):
             ~ return 0
         }

@@ -88,11 +88,11 @@ VAR LayerInterfaceFactory__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(t_this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_hashtable))), t_this, jgetf_GET_INSTANCE(t_l_commonStrings))
+~ jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(t_this)), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), t_l_hashtable))), t_this, jgetf_GET_INSTANCE(t_l_commonStrings))
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_typeInteger = jm_get_1__hO(t_l_hashtable, Layer__sget_ID())
+~ t_l_typeInteger = jm_get_1__hO__xAny(t_l_hashtable, Layer__sget_ID())
 { (jexc != 0):
     ~ return 0
 }
@@ -100,12 +100,12 @@ VAR LayerInterfaceFactory__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jm_getNextInstance_4__hOIII(t_l_layerInterfaceFactoryInterface, t_l_hashtable, t_l_x, t_l_y, t_l_z)
+~ return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(t_l_layerInterfaceFactoryInterface, t_l_hashtable, t_l_x, t_l_y, t_l_z)
 ~ return 0
 === function LayerInterfaceFactory__m_add_1__pO(t_this, t_p_layerInterfaceFactoryInterface) ===
 ~ temp t_l_layerInterfaceFactoryInterface = 0
 ~ t_l_layerInterfaceFactoryInterface = t_p_layerInterfaceFactoryInterface
-~ jm_add_1__hO(LayerInterfaceFactory__uget_list(t_this), t_l_layerInterfaceFactoryInterface)
+~ jm_add_1__hO__xLayerInterfaceFactoryInterface(LayerInterfaceFactory__uget_list(t_this), t_l_layerInterfaceFactoryInterface)
 { (jexc != 0):
     ~ return 0
 }

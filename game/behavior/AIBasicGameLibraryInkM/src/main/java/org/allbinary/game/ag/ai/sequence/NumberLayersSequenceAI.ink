@@ -62,7 +62,7 @@ VAR NumberLayersSequenceAI__sinit = 0
         }
     }
 }
-~ SequenceAI__m_processAI_1__hO(t_this, t_l_allBinaryLayerManager)
+~ SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(t_this, t_l_allBinaryLayerManager)
 { (jexc != 0):
     ~ return 0
 }

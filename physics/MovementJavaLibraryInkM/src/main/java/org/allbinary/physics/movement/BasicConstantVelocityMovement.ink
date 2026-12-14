@@ -44,7 +44,7 @@ VAR BasicConstantVelocityMovement__sinit = 0
     ~ return 0
 }
 ~ BasicConstantVelocityMovement__initFields(t_this)
-~ jm_setSpeedBasicDecimal_1__hO(t_this, t_l_basicDecimal)
+~ jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(t_this, t_l_basicDecimal)
 { (jexc != 0):
     ~ return 0
 }

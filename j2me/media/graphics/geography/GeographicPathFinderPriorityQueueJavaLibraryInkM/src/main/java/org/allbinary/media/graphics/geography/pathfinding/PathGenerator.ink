@@ -68,7 +68,7 @@ VAR PathGenerator__sv_SINGLETON = 0
 ~ t_l_geographicMapInterface = t_p_geographicMapInterface
 ~ t_l_pathFindingInfo = t_p_pathFindingInfo
 ~ t_l_totalPaths = t_p_totalPaths
-~ t_l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI(t_this, t_l_geographicMapInterface, t_l_pathFindingInfo, t_l_totalPaths)
+~ t_l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(t_this, t_l_geographicMapInterface, t_l_pathFindingInfo, t_l_totalPaths)
 { (jexc != 0):
     ~ return 0
 }
@@ -111,7 +111,7 @@ VAR PathGenerator__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI(t_l_geographicPathFinderInterface, t_l_startPathFindingNodeList, t_l_endPathFindingNodeList, t_l_totalPaths)
+~ t_l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(t_l_geographicPathFinderInterface, t_l_startPathFindingNodeList, t_l_endPathFindingNodeList, t_l_totalPaths)
 { (jexc != 0):
     ~ return 0
 }
@@ -142,7 +142,7 @@ VAR PathGenerator__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO(t_l_geographicPathFinderInterface, t_l_startPathFindingNodeList, t_l_endPathFindingNodeList, t_l_totalPaths, t_l_multipassState)
+~ t_l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(t_l_geographicPathFinderInterface, t_l_startPathFindingNodeList, t_l_endPathFindingNodeList, t_l_totalPaths, t_l_multipassState)
 { (jexc != 0):
     ~ return 0
 }

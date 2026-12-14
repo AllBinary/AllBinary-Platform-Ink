@@ -97,7 +97,7 @@ VAR CompositeGroup__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(CompositeGroup__uget_list(t_this), t_l_groupInterface)
+~ jm_add_1__hO__xGroup(CompositeGroup__uget_list(t_this), t_l_groupInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -105,7 +105,7 @@ VAR CompositeGroup__sinit = 0
 === function CompositeGroup__m_isInGroup_1__pO(t_this, t_p_groupInterface) ===
 ~ temp t_l_groupInterface = 0
 ~ t_l_groupInterface = t_p_groupInterface
-{ (jm_contains_1__hO(CompositeGroup__uget_list(t_this), t_l_groupInterface) != 0):
+{ (jm_contains_1__hO__xGroup(CompositeGroup__uget_list(t_this), t_l_groupInterface) != 0):
     ~ return 1
 - else:
     ~ return 0

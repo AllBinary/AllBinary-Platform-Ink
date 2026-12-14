@@ -48,7 +48,7 @@ VAR Special5GameInputProcessor__sinit = 0
 ~ temp t_l_gameKeyEvent = 0
 ~ t_l_allbinaryLayerManager = t_p_allbinaryLayerManager
 ~ t_l_gameKeyEvent = t_p_gameKeyEvent
-~ jm_special5_2__hOO(Special5GameInputProcessor__uget_collidableDestroyableDamageableLayer(t_this), t_l_allbinaryLayerManager, t_l_gameKeyEvent)
+~ jm_special5_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special5GameInputProcessor__uget_collidableDestroyableDamageableLayer(t_this), t_l_allbinaryLayerManager, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }

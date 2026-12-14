@@ -54,7 +54,7 @@ VAR PrimitiveLongUtil__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_put_4__hSOSO(t_l_logUtil, jgetf_EXCEPTION(t_l_commonStrings), t_l_primitiveLongUtil, jgetf_CONSTRUCTOR(t_l_commonStrings), Exception__new_1(jr_str(jls_c3ba84737386550b())))
+    ~ jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception(t_l_logUtil, jgetf_EXCEPTION(t_l_commonStrings), t_l_primitiveLongUtil, jgetf_CONSTRUCTOR(t_l_commonStrings), Exception__new_1(jr_str(jls_c3ba84737386550b())))
     { (jexc != 0):
         ~ return 0
     }

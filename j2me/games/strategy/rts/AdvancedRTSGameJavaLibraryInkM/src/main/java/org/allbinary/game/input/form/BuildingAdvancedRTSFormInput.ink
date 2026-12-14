@@ -63,7 +63,7 @@ VAR BuildingAdvancedRTSFormInput__sinit = 0
 ~ temp t_l_geographicMapCompositeInterface = 0
 ~ temp t_l_geographicMapInterface = 0
 ~ t_l_allBinaryGameLayerManager = t_p_allBinaryGameLayerManager
-~ BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(t_this, t_l_allBinaryGameLayerManager)
+~ BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(t_this, t_l_allBinaryGameLayerManager)
 { (jexc != 0):
     ~ return 0
 }
@@ -119,7 +119,7 @@ VAR BuildingAdvancedRTSFormInput__sinit = 0
     }
     ~ return 0
 }
-~ return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(t_this, t_l_rtsPlayerLayerInterface, t_l_layerInterface)
+~ return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(t_this, t_l_rtsPlayerLayerInterface, t_l_layerInterface)
 ~ return 0
 === function jh_BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO_1(ref t_l_totalHouses, ref t_l_layerInterface) ===
 { (t_l_totalHouses < 1):
@@ -133,7 +133,7 @@ VAR BuildingAdvancedRTSFormInput__sinit = 0
 ~ t_l_rtsPlayerLayerInterface = t_p_rtsPlayerLayerInterface
 ~ t_l_layerManager = t_p_layerManager
 ~ t_l_layerInterface = t_p_layerInterface
-~ jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(t_this), t_l_layerInterface)
+~ jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(t_this), t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -147,7 +147,7 @@ VAR BuildingAdvancedRTSFormInput__sinit = 0
         ~ return 0
     }
 }
-~ BuildingRTSFormInput__m_add_3__hOOO(t_this, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_layerInterface)
+~ BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(t_this, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }

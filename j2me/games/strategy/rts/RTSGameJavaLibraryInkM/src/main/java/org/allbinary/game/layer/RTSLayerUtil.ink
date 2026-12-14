@@ -98,7 +98,7 @@ VAR RTSLayerUtil__sv_instance = 0
 ~ temp t_l_size = 0
 ~ temp t_l_partInterface = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N80758 = false
+~ temp t_jfirst_N80816 = false
 ~ t_l_rtsLayer = t_p_rtsLayer
 ~ jm_setLevel_1__hI(t_l_rtsLayer, (jm_getLevel_0(t_l_rtsLayer) - 1))
 { (jexc != 0):
@@ -111,8 +111,8 @@ VAR RTSLayerUtil__sv_instance = 0
 ~ t_l_size = jr_alen(t_l_partInterfaceArray)
 ~ t_l_partInterface = 0
 ~ t_l_index = t_l_size
-~ t_jfirst_N80758 = true
-~ jh_RTSLayerUtil__m_downgrade_1__pO_1(t_jfirst_N80758, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_this, t_l_rtsLayer)
+~ t_jfirst_N80816 = true
+~ jh_RTSLayerUtil__m_downgrade_1__pO_1(t_jfirst_N80816, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_this, t_l_rtsLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -121,8 +121,8 @@ VAR RTSLayerUtil__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_RTSLayerUtil__m_downgrade_1__pO_1(ref t_jfirst_N80758, ref t_l_index, ref t_l_partInterfaceArray, ref t_l_partInterface, ref t_this, ref t_l_rtsLayer) ===
-~ t_jfirst_N80758 = false
+=== function jh_RTSLayerUtil__m_downgrade_1__pO_1(ref t_jfirst_N80816, ref t_l_index, ref t_l_partInterfaceArray, ref t_l_partInterface, ref t_this, ref t_l_rtsLayer) ===
+~ t_jfirst_N80816 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -134,14 +134,14 @@ VAR RTSLayerUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_RTSLayerUtil__m_downgrade_1__pO_1(t_jfirst_N80758, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_this, t_l_rtsLayer)
+~ return jh_RTSLayerUtil__m_downgrade_1__pO_1(t_jfirst_N80816, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_this, t_l_rtsLayer)
 === function RTSLayerUtil__m_upgrade_1__pO(t_this, t_p_rtsLayer) ===
 ~ temp t_l_rtsLayer = 0
 ~ temp t_l_partInterfaceArray = 0
 ~ temp t_l_size = 0
 ~ temp t_l_partInterface = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N81212 = false
+~ temp t_jfirst_N81270 = false
 ~ t_l_rtsLayer = t_p_rtsLayer
 ~ jm_setLevel_1__hI(t_l_rtsLayer, (jm_getLevel_0(t_l_rtsLayer) + 1))
 { (jexc != 0):
@@ -154,8 +154,8 @@ VAR RTSLayerUtil__sv_instance = 0
 ~ t_l_size = jr_alen(t_l_partInterfaceArray)
 ~ t_l_partInterface = 0
 ~ t_l_index = t_l_size
-~ t_jfirst_N81212 = true
-~ jh_RTSLayerUtil__m_upgrade_1__pO_1(t_jfirst_N81212, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_this, t_l_rtsLayer)
+~ t_jfirst_N81270 = true
+~ jh_RTSLayerUtil__m_upgrade_1__pO_1(t_jfirst_N81270, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_this, t_l_rtsLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -164,8 +164,8 @@ VAR RTSLayerUtil__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_RTSLayerUtil__m_upgrade_1__pO_1(ref t_jfirst_N81212, ref t_l_index, ref t_l_partInterfaceArray, ref t_l_partInterface, ref t_this, ref t_l_rtsLayer) ===
-~ t_jfirst_N81212 = false
+=== function jh_RTSLayerUtil__m_upgrade_1__pO_1(ref t_jfirst_N81270, ref t_l_index, ref t_l_partInterfaceArray, ref t_l_partInterface, ref t_this, ref t_l_rtsLayer) ===
+~ t_jfirst_N81270 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -177,7 +177,7 @@ VAR RTSLayerUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_RTSLayerUtil__m_upgrade_1__pO_1(t_jfirst_N81212, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_this, t_l_rtsLayer)
+~ return jh_RTSLayerUtil__m_upgrade_1__pO_1(t_jfirst_N81270, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_this, t_l_rtsLayer)
 === function RTSLayerUtil__m_getCostExponential_1__pL(t_this, t_p_cost) ===
 ~ temp t_l_cost = 0
 ~ t_l_cost = t_p_cost
@@ -205,7 +205,7 @@ VAR RTSLayerUtil__sv_instance = 0
 ~ temp t_l_partInterface = 0
 ~ temp t_l_weaponProperties = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N82102 = false
+~ temp t_jfirst_N82160 = false
 ~ t_l_rtsLayer = t_p_rtsLayer
 ~ t_l_total = 0
 ~ t_l_partInterfaceArray = jm_getPartInterfaceArray_0(t_l_rtsLayer)
@@ -216,18 +216,18 @@ VAR RTSLayerUtil__sv_instance = 0
 ~ t_l_partInterface = 0
 ~ t_l_weaponProperties = 0
 ~ t_l_index = (t_l_size - 1)
-~ t_jfirst_N82102 = true
-~ jh_RTSLayerUtil__m_getCost_1__pO_1(t_jfirst_N82102, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_l_weaponProperties, t_l_total, t_this)
+~ t_jfirst_N82160 = true
+~ jh_RTSLayerUtil__m_getCost_1__pO_1(t_jfirst_N82160, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_l_weaponProperties, t_l_total, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_l_total
 ~ return 0
-=== function jh_RTSLayerUtil__m_getCost_1__pO_1(ref t_jfirst_N82102, ref t_l_index, ref t_l_partInterfaceArray, ref t_l_partInterface, ref t_l_weaponProperties, ref t_l_total, ref t_this) ===
-{ (not t_jfirst_N82102):
+=== function jh_RTSLayerUtil__m_getCost_1__pO_1(ref t_jfirst_N82160, ref t_l_index, ref t_l_partInterfaceArray, ref t_l_partInterface, ref t_l_weaponProperties, ref t_l_total, ref t_this) ===
+{ (not t_jfirst_N82160):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N82102 = false
+~ t_jfirst_N82160 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -239,11 +239,11 @@ VAR RTSLayerUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_total = (t_l_total + jm_getWeaponPropertiesCost_1__hO(t_this, t_l_weaponProperties))
+~ t_l_total = (t_l_total + jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(t_this, t_l_weaponProperties))
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_RTSLayerUtil__m_getCost_1__pO_1(t_jfirst_N82102, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_l_weaponProperties, t_l_total, t_this)
+~ return jh_RTSLayerUtil__m_getCost_1__pO_1(t_jfirst_N82160, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_l_weaponProperties, t_l_total, t_this)
 === function RTSLayerUtil__m_getDowngradeCost_1__pO(t_this, t_p_rtsLayer) ===
 ~ temp t_l_rtsLayer = 0
 ~ temp t_l_partInterfaceArray = 0
@@ -254,7 +254,7 @@ VAR RTSLayerUtil__sv_instance = 0
 ~ temp t_l_downgradeWeaponCost = 0
 ~ temp t_l_currentWeaponCost = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N82592 = false
+~ temp t_jfirst_N82650 = false
 ~ t_l_rtsLayer = t_p_rtsLayer
 ~ t_l_partInterfaceArray = jm_getPartInterfaceArray_0(t_l_rtsLayer)
 { (jexc != 0):
@@ -267,8 +267,8 @@ VAR RTSLayerUtil__sv_instance = 0
 ~ t_l_downgradeWeaponCost = 0
 ~ t_l_currentWeaponCost = 0
 ~ t_l_index = (t_l_size - 1)
-~ t_jfirst_N82592 = true
-~ jh_RTSLayerUtil__m_getDowngradeCost_1__pO_1(t_jfirst_N82592, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_l_weaponProperties, t_this, t_l_rtsLayer, t_l_downgradeWeaponCost, t_l_currentWeaponCost, t_l_downgradeCost)
+~ t_jfirst_N82650 = true
+~ jh_RTSLayerUtil__m_getDowngradeCost_1__pO_1(t_jfirst_N82650, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_l_weaponProperties, t_this, t_l_rtsLayer, t_l_downgradeWeaponCost, t_l_currentWeaponCost, t_l_downgradeCost)
 { (jexc != 0):
     ~ return 0
 }
@@ -279,11 +279,11 @@ VAR RTSLayerUtil__sv_instance = 0
 }
 ~ return t_l_downgradeCost
 ~ return 0
-=== function jh_RTSLayerUtil__m_getDowngradeCost_1__pO_1(ref t_jfirst_N82592, ref t_l_index, ref t_l_partInterfaceArray, ref t_l_partInterface, ref t_l_weaponProperties, ref t_this, ref t_l_rtsLayer, ref t_l_downgradeWeaponCost, ref t_l_currentWeaponCost, ref t_l_downgradeCost) ===
-{ (not t_jfirst_N82592):
+=== function jh_RTSLayerUtil__m_getDowngradeCost_1__pO_1(ref t_jfirst_N82650, ref t_l_index, ref t_l_partInterfaceArray, ref t_l_partInterface, ref t_l_weaponProperties, ref t_this, ref t_l_rtsLayer, ref t_l_downgradeWeaponCost, ref t_l_currentWeaponCost, ref t_l_downgradeCost) ===
+{ (not t_jfirst_N82650):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N82592 = false
+~ t_jfirst_N82650 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -295,16 +295,16 @@ VAR RTSLayerUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(t_this, jm_createWeaponProperties_3__hOII(t_this, t_l_weaponProperties, (jm_getLevel_0(t_l_rtsLayer) - 1), jm_getLevel_0(t_l_rtsLayer)))
+~ t_l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(t_this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(t_this, t_l_weaponProperties, (jm_getLevel_0(t_l_rtsLayer) - 1), jm_getLevel_0(t_l_rtsLayer)))
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(t_this, t_l_weaponProperties)
+~ t_l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(t_this, t_l_weaponProperties)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_downgradeCost = (t_l_downgradeCost + (t_l_currentWeaponCost - t_l_downgradeWeaponCost))
-~ return jh_RTSLayerUtil__m_getDowngradeCost_1__pO_1(t_jfirst_N82592, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_l_weaponProperties, t_this, t_l_rtsLayer, t_l_downgradeWeaponCost, t_l_currentWeaponCost, t_l_downgradeCost)
+~ return jh_RTSLayerUtil__m_getDowngradeCost_1__pO_1(t_jfirst_N82650, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_l_weaponProperties, t_this, t_l_rtsLayer, t_l_downgradeWeaponCost, t_l_currentWeaponCost, t_l_downgradeCost)
 === function RTSLayerUtil__m_getUpgradeCost_1__pO(t_this, t_p_rtsLayer) ===
 ~ temp t_l_rtsLayer = 0
 ~ temp t_l_upgradeCost = 0
@@ -315,7 +315,7 @@ VAR RTSLayerUtil__sv_instance = 0
 ~ temp t_l_upgradedWeaponCost = 0
 ~ temp t_l_currentWeaponCost = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N83355 = false
+~ temp t_jfirst_N83413 = false
 ~ t_l_rtsLayer = t_p_rtsLayer
 ~ t_l_upgradeCost = 0
 ~ t_l_partInterfaceArray = jm_getPartInterfaceArray_0(t_l_rtsLayer)
@@ -328,8 +328,8 @@ VAR RTSLayerUtil__sv_instance = 0
 ~ t_l_upgradedWeaponCost = 0
 ~ t_l_currentWeaponCost = 0
 ~ t_l_index = (t_l_size - 1)
-~ t_jfirst_N83355 = true
-~ jh_RTSLayerUtil__m_getUpgradeCost_1__pO_1(t_jfirst_N83355, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_l_weaponProperties, t_this, t_l_rtsLayer, t_l_upgradedWeaponCost, t_l_currentWeaponCost, t_l_upgradeCost)
+~ t_jfirst_N83413 = true
+~ jh_RTSLayerUtil__m_getUpgradeCost_1__pO_1(t_jfirst_N83413, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_l_weaponProperties, t_this, t_l_rtsLayer, t_l_upgradedWeaponCost, t_l_currentWeaponCost, t_l_upgradeCost)
 { (jexc != 0):
     ~ return 0
 }
@@ -339,11 +339,11 @@ VAR RTSLayerUtil__sv_instance = 0
 }
 ~ return t_l_upgradeCost
 ~ return 0
-=== function jh_RTSLayerUtil__m_getUpgradeCost_1__pO_1(ref t_jfirst_N83355, ref t_l_index, ref t_l_partInterfaceArray, ref t_l_partInterface, ref t_l_weaponProperties, ref t_this, ref t_l_rtsLayer, ref t_l_upgradedWeaponCost, ref t_l_currentWeaponCost, ref t_l_upgradeCost) ===
-{ (not t_jfirst_N83355):
+=== function jh_RTSLayerUtil__m_getUpgradeCost_1__pO_1(ref t_jfirst_N83413, ref t_l_index, ref t_l_partInterfaceArray, ref t_l_partInterface, ref t_l_weaponProperties, ref t_this, ref t_l_rtsLayer, ref t_l_upgradedWeaponCost, ref t_l_currentWeaponCost, ref t_l_upgradeCost) ===
+{ (not t_jfirst_N83413):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N83355 = false
+~ t_jfirst_N83413 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -355,26 +355,26 @@ VAR RTSLayerUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(t_this, jm_createWeaponProperties_3__hOII(t_this, t_l_weaponProperties, (jm_getLevel_0(t_l_rtsLayer) + 1), jm_getLevel_0(t_l_rtsLayer)))
+~ t_l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(t_this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(t_this, t_l_weaponProperties, (jm_getLevel_0(t_l_rtsLayer) + 1), jm_getLevel_0(t_l_rtsLayer)))
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(t_this, t_l_weaponProperties)
+~ t_l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(t_this, t_l_weaponProperties)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_upgradeCost = (t_l_upgradeCost + (t_l_upgradedWeaponCost - t_l_currentWeaponCost))
-~ return jh_RTSLayerUtil__m_getUpgradeCost_1__pO_1(t_jfirst_N83355, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_l_weaponProperties, t_this, t_l_rtsLayer, t_l_upgradedWeaponCost, t_l_currentWeaponCost, t_l_upgradeCost)
+~ return jh_RTSLayerUtil__m_getUpgradeCost_1__pO_1(t_jfirst_N83413, t_l_index, t_l_partInterfaceArray, t_l_partInterface, t_l_weaponProperties, t_this, t_l_rtsLayer, t_l_upgradedWeaponCost, t_l_currentWeaponCost, t_l_upgradeCost)
 === function RTSLayerUtil__m_destroyAndClear_1__pO(t_this, t_p_list) ===
 ~ temp t_l_list = 0
 ~ temp t_l_rtsLayer = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N83874 = false
+~ temp t_jfirst_N83932 = false
 ~ t_l_list = t_p_list
 ~ t_l_rtsLayer = 0
 ~ t_l_index = (jm_size_0(t_l_list) - 1)
-~ t_jfirst_N83874 = true
-~ jh_RTSLayerUtil__m_destroyAndClear_1__pO_1(t_jfirst_N83874, t_l_index, t_l_list, t_l_rtsLayer)
+~ t_jfirst_N83932 = true
+~ jh_RTSLayerUtil__m_destroyAndClear_1__pO_1(t_jfirst_N83932, t_l_index, t_l_list, t_l_rtsLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -383,11 +383,11 @@ VAR RTSLayerUtil__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_RTSLayerUtil__m_destroyAndClear_1__pO_1(ref t_jfirst_N83874, ref t_l_index, ref t_l_list, ref t_l_rtsLayer) ===
-{ (not t_jfirst_N83874):
+=== function jh_RTSLayerUtil__m_destroyAndClear_1__pO_1(ref t_jfirst_N83932, ref t_l_index, ref t_l_list, ref t_l_rtsLayer) ===
+{ (not t_jfirst_N83932):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N83874 = false
+~ t_jfirst_N83932 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -399,7 +399,7 @@ VAR RTSLayerUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_RTSLayerUtil__m_destroyAndClear_1__pO_1(t_jfirst_N83874, t_l_index, t_l_list, t_l_rtsLayer)
+~ return jh_RTSLayerUtil__m_destroyAndClear_1__pO_1(t_jfirst_N83932, t_l_index, t_l_list, t_l_rtsLayer)
 === function RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(t_this, t_p_baseRaceTrackGeographicMap) ===
 ~ temp t_l_baseRaceTrackGeographicMap = 0
 ~ temp t_l_hashtable = 0
@@ -413,7 +413,7 @@ VAR RTSLayerUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setGeographicMapInterface_1__hA(t_l_layerManager, jh_RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO_1(t_l_baseRaceTrackGeographicMap))
+~ jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA(t_l_layerManager, jh_RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO_1(t_l_baseRaceTrackGeographicMap))
 { (jexc != 0):
     ~ return 0
 }

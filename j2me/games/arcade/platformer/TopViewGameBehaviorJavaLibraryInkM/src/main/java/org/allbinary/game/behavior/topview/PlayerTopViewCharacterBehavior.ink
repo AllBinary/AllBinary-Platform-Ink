@@ -58,7 +58,7 @@ VAR PlayerTopViewCharacterBehavior__sinit = 0
 ~ t_l_y = t_p_y
 ~ t_l_geographicMapInterfaceArray = t_p_geographicMapInterfaceArray
 ~ t_l_geographicMapCellPosition = t_p_geographicMapCellPosition
-~ jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(TrackingEventCircularStaticPool__s_getInstance_0(), t_l_layer))
+~ jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO__xAllBinaryLayer(TrackingEventCircularStaticPool__s_getInstance_0(), t_l_layer))
 { (jexc != 0):
     ~ return 0
 }

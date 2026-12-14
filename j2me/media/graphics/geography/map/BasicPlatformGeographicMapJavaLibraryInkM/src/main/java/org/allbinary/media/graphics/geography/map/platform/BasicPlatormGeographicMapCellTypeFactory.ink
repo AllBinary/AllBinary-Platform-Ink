@@ -97,10 +97,10 @@ VAR BasicPlatormGeographicMapCellTypeFactory__sinit = 0
 }
 ~ return 0
 === function jh_BasicPlatormGeographicMapCellTypeFactory__init_2_1(ref t_this, ref t_l_enumeration, ref t_l_key, ref t_l_commonStrings, ref t_l_tileTypeToTileIdsMap, ref t_l_idsWithTypeList, ref t_l_basicPlatormGeographicMapCellType, ref t_l_PLATFORM, ref t_l_BLOCK_CELL_TYPE, ref t_l_JUMP_TRHU, ref t_l_JUMP_THRU_CELL_TYPE, ref t_l_LADDER, ref t_l_LADDER_CELL_TYPE) ===
-{ not (jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
+{ not (jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
     ~ return 0
 }
-~ t_l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(t_this), t_l_enumeration)
+~ t_l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(t_this), t_l_enumeration)
 { (jexc != 0):
     ~ return 0
 }

@@ -137,27 +137,27 @@ VAR BasicTouchInputFactory__sv_instance = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(BasicTouchInputFactory__uget_list(t_this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(t_this))
+    ~ jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(t_this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(t_this))
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(BasicTouchInputFactory__uget_list(t_this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(t_this))
+    ~ jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(t_this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(t_this))
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(BasicTouchInputFactory__uget_list(t_this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(t_this))
+    ~ jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(t_this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(t_this))
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(BasicTouchInputFactory__uget_list(t_this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(t_this))
+    ~ jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(t_this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(t_this))
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(BasicTouchInputFactory__uget_list(t_this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(t_this))
+    ~ jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(t_this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(t_this))
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(BasicTouchInputFactory__uget_list(t_this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(t_this))
+    ~ jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(t_this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(t_this))
     { (jexc != 0):
         ~ return 0
     }
@@ -206,7 +206,7 @@ VAR BasicTouchInputFactory__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_update_1__hO(t_l_touchButtonInput, t_l_inputToGameKeyMapping)
+~ jm_update_1__hO__xInputToGameKeyMapping(t_l_touchButtonInput, t_l_inputToGameKeyMapping)
 { (jexc != 0):
     ~ return 0
 }

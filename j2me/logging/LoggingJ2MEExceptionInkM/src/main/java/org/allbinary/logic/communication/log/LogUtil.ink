@@ -92,7 +92,7 @@ VAR LogUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_put_4__hSOSO(t_this, t_l_specialMessage, t_l_anyType, t_l_functionName, t_l_exception)
+~ jm_put_4__hSOSO__xString_Any_String_Any(t_this, t_l_specialMessage, t_l_anyType, t_l_functionName, t_l_exception)
 { (jexc != 0):
     ~ return 0
 }
@@ -134,7 +134,7 @@ VAR LogUtil__sv_instance = 0
         ~ return 0
     }
 }
-~ t_l_message = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(t_this), t_l_className, t_l_functionName, t_l_specialMessage, t_l_exception)
+~ t_l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(t_this), t_l_className, t_l_functionName, t_l_specialMessage, t_l_exception)
 { (jexc != 0):
     ~ return 0
 }

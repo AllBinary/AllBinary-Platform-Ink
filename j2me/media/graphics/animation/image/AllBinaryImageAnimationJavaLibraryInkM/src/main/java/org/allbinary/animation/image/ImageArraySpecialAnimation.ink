@@ -115,7 +115,7 @@ VAR ImageArraySpecialAnimation__sinit = 0
     ~ return 0
 }
 ~ t_l_y = 5
-~ ImageArrayAnimation__m_paintXY_3__hOII(t_this, t_l_graphics, t_l_x, t_l_y)
+~ ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(t_this, t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }

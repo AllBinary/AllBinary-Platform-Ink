@@ -47,7 +47,7 @@ VAR VectorRotationAnimationInterfaceFactory__sinit = 0
 }
 ~ VectorRotationAnimationInterfaceFactory__initFields(t_this)
 ~ VectorRotationAnimationInterfaceFactory__uset_currentPoints(t_this, t_l_currentPoints)
-~ jm_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }

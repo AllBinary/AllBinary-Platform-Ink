@@ -74,11 +74,11 @@ VAR GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(GameNotification__uget_timeList(t_this), t_l_seconds)
+    ~ jm_add_1__hO__xInteger(GameNotification__uget_timeList(t_this), t_l_seconds)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(GameNotification__uget_colorList(t_this), t_l_basicColor)
+    ~ jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(t_this), t_l_basicColor)
     { (jexc != 0):
         ~ return 0
     }

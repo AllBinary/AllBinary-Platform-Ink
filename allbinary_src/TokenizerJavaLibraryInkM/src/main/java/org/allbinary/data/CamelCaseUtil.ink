@@ -67,7 +67,7 @@ VAR CamelCaseUtil__sv_instance = 0
 ~ temp t_l_size = 0
 ~ temp t_l_word = 0
 ~ temp t_l_i = 0
-~ temp t_jfirst_N68086 = false
+~ temp t_jfirst_N69269 = false
 ~ t_l_string = t_p_string
 ~ t_l_stringBuilder = t_p_stringBuilder
 ~ t_l_stringValidationUtil = StringValidationUtil__s_getInstance_0()
@@ -86,7 +86,7 @@ VAR CamelCaseUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_getTokensFromString_2__hSO(t_l_tokenizer, t_l_string, t_l_list)
+~ jm_getTokensFromString_2__hSO__xString_BasicArrayList(t_l_tokenizer, t_l_string, t_l_list)
 { (jexc != 0):
     ~ return 0
 }
@@ -96,8 +96,8 @@ VAR CamelCaseUtil__sv_instance = 0
 }
 ~ t_l_word = 0
 ~ t_l_i = 0
-~ t_jfirst_N68086 = true
-~ jh_CamelCaseUtil__m_getAsCamelCase_2__pSO_1(t_jfirst_N68086, t_l_i, t_l_size, t_l_list, t_l_word, t_l_stringValidationUtil, t_l_stringBuilder)
+~ t_jfirst_N69269 = true
+~ jh_CamelCaseUtil__m_getAsCamelCase_2__pSO_1(t_jfirst_N69269, t_l_i, t_l_size, t_l_list, t_l_word, t_l_stringValidationUtil, t_l_stringBuilder)
 { (jexc != 0):
     ~ return 0
 }
@@ -108,11 +108,11 @@ VAR CamelCaseUtil__sv_instance = 0
     ~ return t_l_word
 }
 ~ return jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(t_l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(t_l_word, 1))))
-=== function jh_CamelCaseUtil__m_getAsCamelCase_2__pSO_1(ref t_jfirst_N68086, ref t_l_i, ref t_l_size, ref t_l_list, ref t_l_word, ref t_l_stringValidationUtil, ref t_l_stringBuilder) ===
-{ (not t_jfirst_N68086):
+=== function jh_CamelCaseUtil__m_getAsCamelCase_2__pSO_1(ref t_jfirst_N69269, ref t_l_i, ref t_l_size, ref t_l_list, ref t_l_word, ref t_l_stringValidationUtil, ref t_l_stringBuilder) ===
+{ (not t_jfirst_N69269):
     ~ t_l_i = (t_l_i + 1)
 }
-~ t_jfirst_N68086 = false
+~ t_jfirst_N69269 = false
 { (not (t_l_i < t_l_size)):
     ~ return 0
 }
@@ -128,5 +128,5 @@ VAR CamelCaseUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_CamelCaseUtil__m_getAsCamelCase_2__pSO_1(t_jfirst_N68086, t_l_i, t_l_size, t_l_list, t_l_word, t_l_stringValidationUtil, t_l_stringBuilder)
+~ return jh_CamelCaseUtil__m_getAsCamelCase_2__pSO_1(t_jfirst_N69269, t_l_i, t_l_size, t_l_list, t_l_word, t_l_stringValidationUtil, t_l_stringBuilder)
 

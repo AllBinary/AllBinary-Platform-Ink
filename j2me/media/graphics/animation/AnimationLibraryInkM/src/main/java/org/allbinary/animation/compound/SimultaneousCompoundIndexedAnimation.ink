@@ -170,7 +170,7 @@ VAR SimultaneousCompoundIndexedAnimation__sinit = 0
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y)
+~ jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }
@@ -203,7 +203,7 @@ VAR SimultaneousCompoundIndexedAnimation__sinit = 0
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
-~ jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y, t_l_z)
+~ jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y, t_l_z)
 { (jexc != 0):
     ~ return 0
 }

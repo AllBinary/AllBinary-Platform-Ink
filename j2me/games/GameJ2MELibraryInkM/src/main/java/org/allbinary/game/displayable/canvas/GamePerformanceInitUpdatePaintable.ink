@@ -81,7 +81,7 @@ VAR GamePerformanceInitUpdatePaintable__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(t_this, MyFontProcessor__s_defaultStringWidth_2__hOI(t_l_font, 2))
+~ GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(t_this, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(t_l_font, 2))
 { (jexc != 0):
     ~ return 0
 }
@@ -108,7 +108,7 @@ VAR GamePerformanceInitUpdatePaintable__sinit = 0
 ~ temp t_l_index = 0
 ~ temp t_jfirst_N71240 = false
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

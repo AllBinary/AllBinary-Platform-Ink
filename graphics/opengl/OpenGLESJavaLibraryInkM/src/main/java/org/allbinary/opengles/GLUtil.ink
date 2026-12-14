@@ -95,7 +95,7 @@ VAR GLUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_position_2__hOI(t_this, t_l_buffer, 0)
+~ jm_position_2__hOI__xFloatBuffer_int(t_this, t_l_buffer, 0)
 { (jexc != 0):
     ~ return 0
 }
@@ -140,7 +140,7 @@ VAR GLUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_position_2__hOI(t_this, t_l_buffer, 0)
+~ jm_position_2__hOI__xFloatBuffer_int(t_this, t_l_buffer, 0)
 { (jexc != 0):
     ~ return 0
 }
@@ -171,7 +171,7 @@ VAR GLUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_position_2__hOI(t_this, t_l_buffer, 0)
+~ jm_position_2__hOI__xFloatBuffer_int(t_this, t_l_buffer, 0)
 { (jexc != 0):
     ~ return 0
 }

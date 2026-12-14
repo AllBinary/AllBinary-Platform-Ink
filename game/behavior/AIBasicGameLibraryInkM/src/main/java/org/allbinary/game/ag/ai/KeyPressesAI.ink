@@ -37,7 +37,7 @@ VAR KeyPressesAI__sinit = 0
 ~ temp t_l_objectArray = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N71134 = false
+~ temp t_jfirst_N71192 = false
 ~ t_l_hashtable = t_p_hashtable
 ~ t_l_ownerLayerInterface = t_p_ownerLayerInterface
 ~ t_l_gameInput = t_p_gameInput
@@ -50,31 +50,31 @@ VAR KeyPressesAI__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), t_l_hashtable)
+~ t_l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), t_l_hashtable)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_size = jr_alen(t_l_objectArray)
 ~ t_l_index = 0
-~ t_jfirst_N71134 = true
-~ jh_KeyPressesAI__init_3_1(t_jfirst_N71134, t_l_index, t_l_size, t_this, t_l_hashtable, t_l_objectArray)
+~ t_jfirst_N71192 = true
+~ jh_KeyPressesAI__init_3_1(t_jfirst_N71192, t_l_index, t_l_size, t_this, t_l_hashtable, t_l_objectArray)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_KeyPressesAI__init_3_1(ref t_jfirst_N71134, ref t_l_index, ref t_l_size, ref t_this, ref t_l_hashtable, ref t_l_objectArray) ===
-{ (not t_jfirst_N71134):
+=== function jh_KeyPressesAI__init_3_1(ref t_jfirst_N71192, ref t_l_index, ref t_l_size, ref t_this, ref t_l_hashtable, ref t_l_objectArray) ===
+{ (not t_jfirst_N71192):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N71134 = false
+~ t_jfirst_N71192 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
-~ jr_aset(KeyPressesAI__uget_keys(t_this), t_l_index, jm_get_1__hO(t_l_hashtable, jr_aget(t_l_objectArray, t_l_index)))
+~ jr_aset(KeyPressesAI__uget_keys(t_this), t_l_index, jm_get_1__hO__xAny(t_l_hashtable, jr_aget(t_l_objectArray, t_l_index)))
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_KeyPressesAI__init_3_1(t_jfirst_N71134, t_l_index, t_l_size, t_this, t_l_hashtable, t_l_objectArray)
+~ return jh_KeyPressesAI__init_3_1(t_jfirst_N71192, t_l_index, t_l_size, t_this, t_l_hashtable, t_l_objectArray)
 === function KeyPressesAI__new_3(t_p_hashtable, t_p_ownerLayerInterface, t_p_gameInput) ===
 ~ temp t_this = 0
 ~ KeyPressesAI__clinit()
@@ -87,22 +87,22 @@ VAR KeyPressesAI__sinit = 0
 === function KeyPressesAI__m_processAI_1__pO(t_this, t_p_allBinaryLayerManager) ===
 ~ temp t_l_allBinaryLayerManager = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N71417 = false
+~ temp t_jfirst_N71475 = false
 ~ t_l_allBinaryLayerManager = t_p_allBinaryLayerManager
 { (KeyPressesAI__uget_on(t_this) != 0):
     ~ t_l_index = 0
-    ~ t_jfirst_N71417 = true
-    ~ jh_KeyPressesAI__m_processAI_1__pO_1(t_jfirst_N71417, t_l_index, t_this)
+    ~ t_jfirst_N71475 = true
+    ~ jh_KeyPressesAI__m_processAI_1__pO_1(t_jfirst_N71475, t_l_index, t_this)
     { (jexc != 0):
         ~ return 0
     }
 }
 ~ return 0
-=== function jh_KeyPressesAI__m_processAI_1__pO_1(ref t_jfirst_N71417, ref t_l_index, ref t_this) ===
-{ (not t_jfirst_N71417):
+=== function jh_KeyPressesAI__m_processAI_1__pO_1(ref t_jfirst_N71475, ref t_l_index, ref t_this) ===
+{ (not t_jfirst_N71475):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N71417 = false
+~ t_jfirst_N71475 = false
 { (not (t_l_index < jr_alen(KeyPressesAI__uget_keys(t_this)))):
     ~ return 0
 }
@@ -110,7 +110,7 @@ VAR KeyPressesAI__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_KeyPressesAI__m_processAI_1__pO_1(t_jfirst_N71417, t_l_index, t_this)
+~ return jh_KeyPressesAI__m_processAI_1__pO_1(t_jfirst_N71475, t_l_index, t_this)
 === function KeyPressesAI__m_toggle_0(t_this) ===
 { (jm_isOn_0(t_this) != 0):
     ~ jm_setOn_1__hZ(t_this, 0)

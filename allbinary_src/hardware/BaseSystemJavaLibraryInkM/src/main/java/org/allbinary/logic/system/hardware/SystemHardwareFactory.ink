@@ -87,7 +87,7 @@ VAR SystemHardwareFactory__sv_instance = 0
 ~ return 0
 === function jh_SystemHardwareFactory__m_getInstance_1__pO_1(ref t_this, ref t_l_operatingSystemInterface) ===
 { (SystemHardwareFactory__uget_hardwareInterface(t_this) == NoHardware__s_getInstance_0()):
-    ~ SystemHardwareFactory__uset_hardwareInterface(t_this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), t_l_operatingSystemInterface))
+    ~ SystemHardwareFactory__uset_hardwareInterface(t_this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), t_l_operatingSystemInterface))
     { (jexc != 0):
         ~ return 0
     }

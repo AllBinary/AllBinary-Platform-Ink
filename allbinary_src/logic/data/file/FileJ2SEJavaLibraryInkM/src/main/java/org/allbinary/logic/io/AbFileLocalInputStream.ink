@@ -28,7 +28,7 @@ VAR AbFileLocalInputStream__sinit = 0
 === function AbFileLocalInputStream__init_1(t_this, t_p_file) ===
 ~ temp t_l_file = 0
 ~ t_l_file = t_p_file
-~ AbFileInputStream__init_1(t_this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(t_l_file)))
+~ AbFileInputStream__init_1(t_this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(t_l_file)))
 { (jexc != 0):
     ~ return 0
 }

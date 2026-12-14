@@ -56,8 +56,8 @@ VAR Advertisements__sinit = 0
 === function Advertisements__m_addPage_1__pO(t_this, t_p_advertisementProcessorInterface) ===
 ~ temp t_l_advertisementProcessorInterface = 0
 ~ t_l_advertisementProcessorInterface = t_p_advertisementProcessorInterface
-{ (jm_contains_1__hO(Advertisements__uget_pageList(t_this), t_l_advertisementProcessorInterface) == 0):
-    ~ jm_add_1__hO(Advertisements__uget_pageList(t_this), t_l_advertisementProcessorInterface)
+{ (jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(t_this), t_l_advertisementProcessorInterface) == 0):
+    ~ jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(t_this), t_l_advertisementProcessorInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -139,8 +139,8 @@ VAR Advertisements__sinit = 0
 === function Advertisements__m_addBanner_1__pO(t_this, t_p_advertisementProcessorInterface) ===
 ~ temp t_l_advertisementProcessorInterface = 0
 ~ t_l_advertisementProcessorInterface = t_p_advertisementProcessorInterface
-{ (jm_contains_1__hO(Advertisements__uget_bannerList(t_this), t_l_advertisementProcessorInterface) == 0):
-    ~ jm_add_1__hO(Advertisements__uget_bannerList(t_this), t_l_advertisementProcessorInterface)
+{ (jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(t_this), t_l_advertisementProcessorInterface) == 0):
+    ~ jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(t_this), t_l_advertisementProcessorInterface)
     { (jexc != 0):
         ~ return 0
     }

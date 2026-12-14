@@ -77,7 +77,7 @@ VAR RaceTrackDropCellPositionGenerator__sinit = 0
 ~ temp t_l_raceTrackGeographicMapCellType = 0
 ~ temp t_l_raceTrackGeographicMapCellTypeFactory = 0
 ~ t_l_geographicMapCellPosition = t_p_geographicMapCellPosition
-~ t_l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(t_this), t_l_geographicMapCellPosition)
+~ t_l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(t_this), t_l_geographicMapCellPosition)
 { (jexc != 0):
     ~ return 0
 }
@@ -151,12 +151,12 @@ VAR RaceTrackDropCellPositionGenerator__sinit = 0
 }
 ~ return 0
 === function jh_RaceTrackDropCellPositionGenerator__m_update_2__pOO_2(ref t_this, ref t_l_trackedList, ref t_l_ahead, ref t_l_total, ref t_l_geographicMapCellPosition, ref t_l_lastIndex) ===
-{ not (jm_isDropAllowedAt_1__hO(t_this, jm_get_1__hI(t_l_trackedList, t_l_ahead)) != 0):
+{ not (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(t_this, jm_get_1__hI(t_l_trackedList, t_l_ahead)) != 0):
     ~ return 0
 }
 ~ t_l_total = (t_l_total + 1)
 { (t_l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(t_this)):
-    ~ jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(t_this), t_l_geographicMapCellPosition)
+    ~ jm_add_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_list(t_this), t_l_geographicMapCellPosition)
     { (jexc != 0):
         ~ return 0
     }
@@ -194,7 +194,7 @@ VAR RaceTrackDropCellPositionGenerator__sinit = 0
 { (not (t_l_index >= 0)):
     ~ return 0
 }
-~ jm_drop_2__hOI(t_this, t_l_allBinaryGameLayerManager, t_l_index)
+~ jm_drop_2__hOI__xAllBinaryGameLayerManager_int(t_this, t_l_allBinaryGameLayerManager, t_l_index)
 { (jexc != 0):
     ~ return 0
 }
@@ -208,7 +208,7 @@ VAR RaceTrackDropCellPositionGenerator__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_drop_2__hOI(t_this, t_l_allBinaryLayerManager, t_l_index)
+    ~ jm_drop_2__hOI__xAllBinaryLayerManager_int(t_this, t_l_allBinaryLayerManager, t_l_index)
     { (jexc != 0):
         ~ return 0
     }

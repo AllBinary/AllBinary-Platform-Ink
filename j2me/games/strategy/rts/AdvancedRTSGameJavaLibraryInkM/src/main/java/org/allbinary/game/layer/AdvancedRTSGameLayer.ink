@@ -94,14 +94,14 @@ VAR AdvancedRTSGameLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setWaypointBehavior_1__hO(t_this, WaypointBehaviorBase__new_0())
+~ jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(t_this, WaypointBehaviorBase__new_0())
 { (jexc != 0):
     ~ return 0
 }
 ~ AdvancedRTSGameLayer__uset_shakeListener(t_this, jgetf_shakeListener(t_l_advancedRTSProperties))
 ~ AdvancedRTSGameLayer__uset_vibration(t_this, jgetf_vibration(t_l_advancedRTSProperties))
 ~ AdvancedRTSGameLayer__uset_duration(t_this, jgetf_duration(t_l_advancedRTSProperties))
-~ jm_setParentLayer_1__hO(t_this, t_l_parentLayer)
+~ jm_setParentLayer_1__hO__xPathFindingLayerInterface(t_this, t_l_parentLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -118,7 +118,7 @@ VAR AdvancedRTSGameLayer__sinit = 0
 === function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(t_this, t_p_geographicMapInterface) ===
 ~ temp t_l_geographicMapInterface = 0
 ~ t_l_geographicMapInterface = t_p_geographicMapInterface
-~ RTSLayer__m_updateWaypointBehavior_1__hO(t_this, t_l_geographicMapInterface)
+~ RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(t_this, t_l_geographicMapInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -152,11 +152,11 @@ VAR AdvancedRTSGameLayer__sinit = 0
 === function AdvancedRTSGameLayer__m_construct_1__pO(t_this, t_p_rtsPlayerLayerInterface) ===
 ~ temp t_l_rtsPlayerLayerInterface = 0
 ~ t_l_rtsPlayerLayerInterface = t_p_rtsPlayerLayerInterface
-~ RTSLayer__m_construct_1__hO(t_this, t_l_rtsPlayerLayerInterface)
+~ RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(t_this, t_l_rtsPlayerLayerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_initVisibility_1__hO(t_this, t_l_rtsPlayerLayerInterface)
+~ jm_initVisibility_1__hO__xRTSPlayerLayerInterface(t_this, t_l_rtsPlayerLayerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -246,7 +246,7 @@ VAR AdvancedRTSGameLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_buildingDirection = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(GeographicMapDirectionUtil__s_getInstance_0(), t_l_geographicMapCellPosition, t_l_cellPosition)
+~ t_l_buildingDirection = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(GeographicMapDirectionUtil__s_getInstance_0(), t_l_geographicMapCellPosition, t_l_cellPosition)
 { (jexc != 0):
     ~ return 0
 }
@@ -401,7 +401,7 @@ VAR AdvancedRTSGameLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_update_1__hO(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(t_this), t_l_geographicMapInterface)
+~ jm_update_1__hO__xBasicGeographicMap(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(t_this), t_l_geographicMapInterface)
 { (jexc != 0):
     ~ return 0
 }

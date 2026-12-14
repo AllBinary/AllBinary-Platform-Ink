@@ -143,7 +143,7 @@ VAR OpenGLESGL11VBOImage__sinit = 0
 ~ temp t_l_gl10 = 0
 ~ t_l_gl = t_p_gl
 ~ t_l_gl10 = t_l_gl
-{ (OpenGLESImage__m_initTexture_1__hO(t_this, t_l_gl10) != 0):
+{ (OpenGLESImage__m_initTexture_1__hO__xGL10(t_this, t_l_gl10) != 0):
     ~ jm_load_6__hOIIOIZ(OpenGLESGL11VBOImage__uget_textureFactory(t_this), t_l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, t_this, 0, 1)
     { (jexc != 0):
         ~ return 0

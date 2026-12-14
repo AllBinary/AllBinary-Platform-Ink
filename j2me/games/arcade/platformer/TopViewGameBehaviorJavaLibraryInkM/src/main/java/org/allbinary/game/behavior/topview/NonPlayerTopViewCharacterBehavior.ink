@@ -105,7 +105,7 @@ VAR NonPlayerTopViewCharacterBehavior__sinit = 0
         { (jexc != 0):
             ~ return 0
         }
-        ~ jm_fireEvent_1__hO(TerrainEventHandler__s_getInstance_1__hO(t_l_layer), t_l_terrainEvent)
+        ~ jm_fireEvent_1__hO__xTerrainEvent(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(t_l_layer), t_l_terrainEvent)
         { (jexc != 0):
             ~ return 0
         }

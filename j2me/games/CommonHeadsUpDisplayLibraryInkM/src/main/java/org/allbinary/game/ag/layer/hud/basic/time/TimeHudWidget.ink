@@ -107,11 +107,11 @@ VAR TimeHudWidget__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ TimeHudWidget__uset_offset(t_this, (jm_stringWidth_1__hS(t_l_font, TimeHudWidget__uget_TIME_STRING(t_this)) + MyFontProcessor__s_defaultStringWidth_2__hOI(t_l_font, 3)))
+~ TimeHudWidget__uset_offset(t_this, (jm_stringWidth_1__hS(t_l_font, TimeHudWidget__uget_TIME_STRING(t_this)) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(t_l_font, 3)))
 { (jexc != 0):
     ~ return 0
 }
-~ BasicHud__m_updateMeasurement_1__hO(t_this, t_l_graphics)
+~ BasicHud__m_updateMeasurement_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

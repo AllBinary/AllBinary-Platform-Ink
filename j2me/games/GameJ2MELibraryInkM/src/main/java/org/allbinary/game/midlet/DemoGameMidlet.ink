@@ -99,7 +99,7 @@ VAR DemoGameMidlet__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(t_this))
+~ jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(t_this))
 { (jexc != 0):
     ~ return 0
 }
@@ -129,7 +129,7 @@ VAR DemoGameMidlet__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(t_this, t_l_hashtable))
+~ jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(t_this, t_l_hashtable))
 { (jexc != 0):
     ~ return 0
 }

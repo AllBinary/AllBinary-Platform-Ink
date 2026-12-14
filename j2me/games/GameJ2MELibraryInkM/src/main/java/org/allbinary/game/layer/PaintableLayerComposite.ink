@@ -62,7 +62,7 @@ VAR PaintableLayerComposite__sinit = 0
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
-~ jm_paint_1__hO(jr_aget(PaintableLayerComposite__uget_paintableArray(t_this), t_l_index), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(jr_aget(PaintableLayerComposite__uget_paintableArray(t_this), t_l_index), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -90,7 +90,7 @@ VAR PaintableLayerComposite__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintThreed_1__hO(t_l_paintableInterface, t_l_graphics)
+~ jm_paintThreed_1__hO__xGraphics(t_l_paintableInterface, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

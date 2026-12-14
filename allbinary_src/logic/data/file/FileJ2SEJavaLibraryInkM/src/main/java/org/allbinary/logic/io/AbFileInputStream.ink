@@ -47,7 +47,7 @@ VAR AbFileInputStream__sinit = 0
 ~ temp t_l_file = 0
 ~ AbFileInputStream__clinit()
 ~ t_l_file = t_p_file
-~ return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(t_l_file)))
+~ return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(t_l_file)))
 ~ return 0
 === function AbFileInputStream__s_createFromFile_1__pO(t_p_file) ===
 ~ temp t_l_file = 0

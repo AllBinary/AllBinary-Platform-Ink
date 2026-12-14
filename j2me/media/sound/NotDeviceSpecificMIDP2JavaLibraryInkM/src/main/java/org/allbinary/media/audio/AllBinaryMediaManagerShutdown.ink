@@ -63,11 +63,11 @@ VAR AllBinaryMediaManagerShutdown__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_putF_3__hSOS(t_l_logUtil, jgetf_START(t_l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jls_89426ee71cdcc937()))
+~ jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String(t_l_logUtil, jgetf_START(t_l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jls_89426ee71cdcc937()))
 { (jexc != 0):
     ~ return 0
 }
-~ AllBinaryMediaManager__s_shutdown_1__hO(t_l_soundsFactoryInterface)
+~ AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(t_l_soundsFactoryInterface)
 { (jexc != 0):
     ~ return 0
 }

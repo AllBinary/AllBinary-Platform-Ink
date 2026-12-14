@@ -92,7 +92,7 @@ VAR VectorAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -114,7 +114,7 @@ VAR VectorAnimation__sinit = 0
 { jh_VectorAnimation__m_setBasicColorP_1__pO_1(t_this, t_l_basicColor):
     ~ t_l_changed = 1
 }
-~ IndexedAnimation__m_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -138,7 +138,7 @@ VAR VectorAnimation__sinit = 0
 { jh_VectorAnimation__m_changeBasicColor_1__pO_1(t_this, t_l_basicColor):
     ~ t_l_changed = 1
 }
-~ IndexedAnimation__m_changeBasicColor_1__hO(t_this, t_l_basicColor)
+~ IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -302,7 +302,7 @@ VAR VectorAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintVectors_3__hOII(t_this, t_l_graphics, t_l_x, t_l_y)
+~ jm_paintVectors_3__hOII__xGraphics_int_int(t_this, t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }

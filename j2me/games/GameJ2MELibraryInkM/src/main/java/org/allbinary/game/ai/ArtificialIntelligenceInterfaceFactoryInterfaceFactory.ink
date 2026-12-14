@@ -70,7 +70,7 @@ VAR ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = 0
 ~ temp t_l_type = 0
 ~ temp t_l_artificialIntelligenceInterfaceFactoryInterface = 0
 ~ t_l_hashtable = t_p_hashtable
-~ t_l_typeInteger = jm_get_1__hO(t_l_hashtable, BasicAI__sget_ID())
+~ t_l_typeInteger = jm_get_1__hO__xAny(t_l_hashtable, BasicAI__sget_ID())
 { (jexc != 0):
     ~ return 0
 }
@@ -87,7 +87,7 @@ VAR ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = 0
 === function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(t_this, t_p_artificialIntelligenceInterfaceFactoryInterface) ===
 ~ temp t_l_artificialIntelligenceInterfaceFactoryInterface = 0
 ~ t_l_artificialIntelligenceInterfaceFactoryInterface = t_p_artificialIntelligenceInterfaceFactoryInterface
-~ jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(t_this), t_l_artificialIntelligenceInterfaceFactoryInterface)
+~ jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(t_this), t_l_artificialIntelligenceInterfaceFactoryInterface)
 { (jexc != 0):
     ~ return 0
 }

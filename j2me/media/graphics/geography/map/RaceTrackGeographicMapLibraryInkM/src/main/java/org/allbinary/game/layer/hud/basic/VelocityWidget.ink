@@ -103,15 +103,15 @@ VAR VelocityWidget__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ BasicHud__m_updateMeasurement_1__hO(t_this, t_l_graphics)
+~ BasicHud__m_updateMeasurement_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ VelocityWidget__uset_offset(t_this, (MyFontProcessor__s_defaultStringWidth_2__hOI(t_l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(t_this))) + MyFontProcessor__s_defaultStringWidth_2__hOI(t_l_font, 2)))
+~ VelocityWidget__uset_offset(t_this, (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(t_l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(t_this))) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(t_l_font, 2)))
 { (jexc != 0):
     ~ return 0
 }
-~ VelocityWidget__uset_offset2(t_this, ((VelocityWidget__uget_offset(t_this) - MyFontProcessor__s_defaultStringWidth_2__hOI(t_l_font, VelocityWidget__uget_totalDigits(t_this))) - MyFontProcessor__s_defaultStringWidth_2__hOI(t_l_font, 2)))
+~ VelocityWidget__uset_offset2(t_this, ((VelocityWidget__uget_offset(t_this) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(t_l_font, VelocityWidget__uget_totalDigits(t_this))) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(t_l_font, 2)))
 { (jexc != 0):
     ~ return 0
 }

@@ -72,7 +72,7 @@ VAR Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInte
 === function Points20kPickedUpLayerInterfaceFactory__m_process_1__pO(t_this, t_p_sourceLayerInterface) ===
 ~ temp t_l_sourceLayerInterface = 0
 ~ t_l_sourceLayerInterface = t_p_sourceLayerInterface
-~ jm_visit_1__hO(Points20kPickedUpLayerInterfaceFactory__uget_pool(t_this), t_l_sourceLayerInterface)
+~ jm_visit_1__hO__xAllBinaryLayer(Points20kPickedUpLayerInterfaceFactory__uget_pool(t_this), t_l_sourceLayerInterface)
 { (jexc != 0):
     ~ return 0
 }

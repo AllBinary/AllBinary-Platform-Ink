@@ -103,7 +103,7 @@ VAR GameConfigurationTextInput__sv_SIMULATOR_PORT = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_gameConfigurationTextInput = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), t_l_anyType)
+~ t_l_gameConfigurationTextInput = jm_get_1__hO__xAny(GameConfigurationTextInput__sget_hashtable(), t_l_anyType)
 { (jexc != 0):
     ~ return 0
 }

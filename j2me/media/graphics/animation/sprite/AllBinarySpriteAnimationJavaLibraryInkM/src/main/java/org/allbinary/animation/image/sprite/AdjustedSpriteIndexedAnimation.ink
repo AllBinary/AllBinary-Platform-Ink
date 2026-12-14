@@ -73,7 +73,7 @@ VAR AdjustedSpriteIndexedAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ SpriteIndexedAnimation__m_paint_1__hO(t_this, t_l_graphics)
+~ SpriteIndexedAnimation__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -89,7 +89,7 @@ VAR AdjustedSpriteIndexedAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ SpriteIndexedAnimation__m_paint_1__hO(t_this, t_l_g)
+~ SpriteIndexedAnimation__m_paint_1__hO__xGraphics(t_this, t_l_g)
 { (jexc != 0):
     ~ return 0
 }
@@ -101,7 +101,7 @@ VAR AdjustedSpriteIndexedAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ SpriteIndexedAnimation__m_paint_1__hO(t_this, t_l_g)
+~ SpriteIndexedAnimation__m_paint_1__hO__xGraphics(t_this, t_l_g)
 { (jexc != 0):
     ~ return 0
 }

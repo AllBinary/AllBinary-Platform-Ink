@@ -63,7 +63,7 @@ VAR AllBinaryRendererBase3__sinit = 0
     ~ return 0
 }
 { (t_l_openGLESImage != 0):
-    ~ jm_set_1__hO(t_l_openGLESImage, t_l_gl)
+    ~ jm_set_1__hO__xGL10(t_l_openGLESImage, t_l_gl)
     { (jexc != 0):
         ~ return 0
     }
@@ -72,7 +72,7 @@ VAR AllBinaryRendererBase3__sinit = 0
 === function AllBinaryRendererBase3__m_add_1__pO(t_this, t_p_image) ===
 ~ temp t_l_image = 0
 ~ t_l_image = t_p_image
-~ jm_add_1__hO(AllBinaryRendererBase3__uget_list(t_this), t_l_image)
+~ jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(t_this), t_l_image)
 { (jexc != 0):
     ~ return 0
 }

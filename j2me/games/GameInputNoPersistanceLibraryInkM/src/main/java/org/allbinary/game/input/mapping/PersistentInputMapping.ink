@@ -111,7 +111,7 @@ VAR PersistentInputMapping__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_save_1__hO(t_this, t_l_abeClientInformation)
+~ jm_save_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation)
 { (jexc != 0):
     ~ return 0
 }
@@ -119,11 +119,11 @@ VAR PersistentInputMapping__sv_instance = 0
 === function PersistentInputMapping__m_update_1__pO(t_this, t_p_abeClientInformation) ===
 ~ temp t_l_abeClientInformation = 0
 ~ t_l_abeClientInformation = t_p_abeClientInformation
-~ jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(t_this), t_l_abeClientInformation)
+~ jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(t_this), t_l_abeClientInformation)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_save_1__hO(t_this, t_l_abeClientInformation)
+~ jm_save_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation)
 { (jexc != 0):
     ~ return 0
 }
@@ -157,7 +157,7 @@ VAR PersistentInputMapping__sv_instance = 0
 ~ temp t_l_mappedToInput = 0
 ~ temp t_l_gameActionInput = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N72047 = false
+~ temp t_jfirst_N72090 = false
 ~ temp t_l_stringBuffer = 0
 ~ t_l_abeClientInformation = t_p_abeClientInformation
 ~ jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(t_this), jgetf_START(PersistentInputMapping__uget_commonStrings(t_this)), t_this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(t_this)))
@@ -172,15 +172,15 @@ VAR PersistentInputMapping__sv_instance = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(t_this), t_l_abeClientInformation)
+    ~ jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(t_this), t_l_abeClientInformation)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_setDefault_1__hO(t_this, t_l_abeClientInformation)
+    ~ jm_setDefault_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(t_this), t_l_abeClientInformation)
+    ~ jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(t_this), t_l_abeClientInformation)
     { (jexc != 0):
         ~ return 0
     }
@@ -202,8 +202,8 @@ VAR PersistentInputMapping__sv_instance = 0
 ~ t_l_mappedToInput = 0
 ~ t_l_gameActionInput = 0
 ~ t_l_index = 0
-~ t_jfirst_N72047 = true
-~ jh_PersistentInputMapping__m_init_1__pO_3(t_jfirst_N72047, t_l_index, t_l_size, t_l_list, t_l_hashtable, t_l_enumeration, t_this, t_l_mappedToInput, t_l_gameActionInput, t_l_totalMappedTo)
+~ t_jfirst_N72090 = true
+~ jh_PersistentInputMapping__m_init_1__pO_3(t_jfirst_N72090, t_l_index, t_l_size, t_l_list, t_l_hashtable, t_l_enumeration, t_this, t_l_mappedToInput, t_l_gameActionInput, t_l_totalMappedTo)
 { (jexc != 0):
     ~ return 0
 }
@@ -233,7 +233,7 @@ VAR PersistentInputMapping__sv_instance = 0
 }
 ~ return 0
 === function jh_PersistentInputMapping__m_init_1__pO_1(ref t_this, ref t_l_abeClientInformation) ===
-~ jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(t_this), t_l_abeClientInformation)
+~ jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(t_this), t_l_abeClientInformation)
 { (jexc != 0):
     ~ return 0
 }
@@ -245,28 +245,28 @@ VAR PersistentInputMapping__sv_instance = 0
 }
 ~ return false
 === function jh_PersistentInputMapping__m_init_1__pO_4(ref t_this, ref t_l_enumeration, ref t_l_mappedToInput, ref t_l_hashtable, ref t_l_gameActionInput, ref t_l_totalMappedTo) ===
-{ not (jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
+{ not (jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
     ~ return 0
 }
-~ t_l_mappedToInput = jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(t_this), t_l_enumeration)
+~ t_l_mappedToInput = jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(t_this), t_l_enumeration)
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_gameActionInput = jm_get_1__hO(t_l_hashtable, t_l_mappedToInput)
+~ t_l_gameActionInput = jm_get_1__hO__xInput(t_l_hashtable, t_l_mappedToInput)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_totalMappedTo = (t_l_totalMappedTo + 1)
-~ jm_add_2__hOO(jm_getInputMapping_0(t_this), t_l_gameActionInput, t_l_mappedToInput)
+~ jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(t_this), t_l_gameActionInput, t_l_mappedToInput)
 { (jexc != 0):
     ~ return 0
 }
 ~ return jh_PersistentInputMapping__m_init_1__pO_4(t_this, t_l_enumeration, t_l_mappedToInput, t_l_hashtable, t_l_gameActionInput, t_l_totalMappedTo)
-=== function jh_PersistentInputMapping__m_init_1__pO_3(ref t_jfirst_N72047, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_hashtable, ref t_l_enumeration, ref t_this, ref t_l_mappedToInput, ref t_l_gameActionInput, ref t_l_totalMappedTo) ===
-{ (not t_jfirst_N72047):
+=== function jh_PersistentInputMapping__m_init_1__pO_3(ref t_jfirst_N72090, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_hashtable, ref t_l_enumeration, ref t_this, ref t_l_mappedToInput, ref t_l_gameActionInput, ref t_l_totalMappedTo) ===
+{ (not t_jfirst_N72090):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N72047 = false
+~ t_jfirst_N72090 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -282,7 +282,7 @@ VAR PersistentInputMapping__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PersistentInputMapping__m_init_1__pO_3(t_jfirst_N72047, t_l_index, t_l_size, t_l_list, t_l_hashtable, t_l_enumeration, t_this, t_l_mappedToInput, t_l_gameActionInput, t_l_totalMappedTo)
+~ return jh_PersistentInputMapping__m_init_1__pO_3(t_jfirst_N72090, t_l_index, t_l_size, t_l_list, t_l_hashtable, t_l_enumeration, t_this, t_l_mappedToInput, t_l_gameActionInput, t_l_totalMappedTo)
 === function PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO(t_this, t_p_inputMappingEventListenerInterface) ===
 ~ temp t_l_inputMappingEventListenerInterface = 0
 ~ t_l_inputMappingEventListenerInterface = t_p_inputMappingEventListenerInterface

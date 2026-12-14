@@ -46,7 +46,7 @@ VAR TerrainEventListener__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(TerrainEventListener__uget_list(t_this), t_l_terrainEvent)
+~ jm_add_1__hO__xTerrainEvent(TerrainEventListener__uget_list(t_this), t_l_terrainEvent)
 { (jexc != 0):
     ~ return 0
 }

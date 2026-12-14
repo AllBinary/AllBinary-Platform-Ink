@@ -38,7 +38,7 @@ VAR ColorFillBasePaintable__sinit = 0
     ~ return 0
 }
 ~ ColorFillBasePaintable__initFields(t_this)
-~ jm_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }

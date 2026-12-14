@@ -66,7 +66,7 @@ VAR MultiSelectPaintable__sinit = 0
 ~ temp t_l_graphics = 0
 ~ temp t_l_font = 0
 ~ t_l_graphics = t_p_graphics
-~ SelectionHudPaintable__m_updateMeasurement_1__hO(t_this, t_l_graphics)
+~ SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -87,10 +87,10 @@ VAR MultiSelectPaintable__sinit = 0
 ~ temp t_l_list = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N77804 = false
+~ temp t_jfirst_N77819 = false
 ~ temp t_l_COMMA_SEP = 0
 ~ temp t_l_stringBuffer = 0
-~ temp t_jfirst_N78161 = false
+~ temp t_jfirst_N78176 = false
 ~ t_l_list = t_p_list
 ~ jm_clear_0(t_this)
 { (jexc != 0):
@@ -105,8 +105,8 @@ VAR MultiSelectPaintable__sinit = 0
     ~ return 0
 }
 ~ t_l_index = (jm_size_0(t_l_list) - 1)
-~ t_jfirst_N77804 = true
-~ jh_MultiSelectPaintable__m_update_1__pO_1(t_jfirst_N77804, t_l_index, t_l_list, t_this)
+~ t_jfirst_N77819 = true
+~ jh_MultiSelectPaintable__m_update_1__pO_1(t_jfirst_N77819, t_l_index, t_l_list, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -119,8 +119,8 @@ VAR MultiSelectPaintable__sinit = 0
     ~ return 0
 }
 ~ t_l_index = (jm_size_0(MultiSelectPaintable__uget_rootNameList(t_this)) - 1)
-~ t_jfirst_N78161 = true
-~ jh_MultiSelectPaintable__m_update_1__pO_2(t_jfirst_N78161, t_l_index, t_this, t_l_stringBuffer, t_l_COMMA_SEP)
+~ t_jfirst_N78176 = true
+~ jh_MultiSelectPaintable__m_update_1__pO_2(t_jfirst_N78176, t_l_index, t_this, t_l_stringBuffer, t_l_COMMA_SEP)
 { (jexc != 0):
     ~ return 0
 }
@@ -129,12 +129,12 @@ VAR MultiSelectPaintable__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_MultiSelectPaintable__m_update_1__pO_1(ref t_jfirst_N77804, ref t_l_index, ref t_l_list, ref t_this) ===
+=== function jh_MultiSelectPaintable__m_update_1__pO_1(ref t_jfirst_N77819, ref t_l_index, ref t_l_list, ref t_this) ===
 ~ temp t_l_rtsLayer = 0
-{ (not t_jfirst_N77804):
+{ (not t_jfirst_N77819):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N77804 = false
+~ t_jfirst_N77819 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -148,13 +148,13 @@ VAR MultiSelectPaintable__sinit = 0
         ~ return 0
     }
 }
-~ return jh_MultiSelectPaintable__m_update_1__pO_1(t_jfirst_N77804, t_l_index, t_l_list, t_this)
-=== function jh_MultiSelectPaintable__m_update_1__pO_2(ref t_jfirst_N78161, ref t_l_index, ref t_this, ref t_l_stringBuffer, ref t_l_COMMA_SEP) ===
+~ return jh_MultiSelectPaintable__m_update_1__pO_1(t_jfirst_N77819, t_l_index, t_l_list, t_this)
+=== function jh_MultiSelectPaintable__m_update_1__pO_2(ref t_jfirst_N78176, ref t_l_index, ref t_this, ref t_l_stringBuffer, ref t_l_COMMA_SEP) ===
 ~ temp t_l_rootName = 0
-{ (not t_jfirst_N78161):
+{ (not t_jfirst_N78176):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N78161 = false
+~ t_jfirst_N78176 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -172,7 +172,7 @@ VAR MultiSelectPaintable__sinit = 0
         ~ return 0
     }
 }
-~ return jh_MultiSelectPaintable__m_update_1__pO_2(t_jfirst_N78161, t_l_index, t_this, t_l_stringBuffer, t_l_COMMA_SEP)
+~ return jh_MultiSelectPaintable__m_update_1__pO_2(t_jfirst_N78176, t_l_index, t_this, t_l_stringBuffer, t_l_COMMA_SEP)
 === function MultiSelectPaintable__m_clear_0(t_this) ===
 ~ jm_clear_0(MultiSelectPaintable__uget_rootNameList(t_this))
 { (jexc != 0):

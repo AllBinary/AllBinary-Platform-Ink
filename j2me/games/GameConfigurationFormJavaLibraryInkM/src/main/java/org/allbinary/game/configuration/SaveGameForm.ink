@@ -86,7 +86,7 @@ VAR SaveGameForm__sv_FORM = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_initCommands_1__hO(t_this, t_l_commandListener)
+~ jm_initCommands_1__hO__xCommandListener(t_this, t_l_commandListener)
 { (jexc != 0):
     ~ return 0
 }
@@ -120,7 +120,7 @@ VAR SaveGameForm__sv_FORM = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCommandListener_1__hO(t_this, t_l_cmdListener)
+~ jm_setCommandListener_1__hO__xCommandListener(t_this, t_l_cmdListener)
 { (jexc != 0):
     ~ return 0
 }

@@ -50,7 +50,7 @@ VAR CollidableInterfaceLayerProcessor__sinit = 0
 ~ t_l_layerInterface = t_p_layerInterface
 ~ t_l_index = t_p_index
 ~ t_l_collidableInterfaceCompositeInterface = t_l_layerInterface
-{ (jm_isCollidable_1__hO(jm_getCollidableInferface_0(t_l_collidableInterfaceCompositeInterface), t_l_collidableInterfaceCompositeInterface) != 0):
+{ (jm_isCollidable_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(t_l_collidableInterfaceCompositeInterface), t_l_collidableInterfaceCompositeInterface) != 0):
     ~ jm_process_3__hUOI(AllBinaryCollisionManager__s_getInstance_0(), jm_getLayerManager_0(t_this), t_l_collidableInterfaceCompositeInterface, t_l_index)
     { (jexc != 0):
         ~ return 0

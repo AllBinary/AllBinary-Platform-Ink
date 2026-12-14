@@ -65,7 +65,7 @@ VAR GameKeyCompleteMotionGestureInputEventFactory__sv_SINGLETON = 0
 === function GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(t_this, t_p_gameKeyCompleteMotionGestureInputEvent) ===
 ~ temp t_l_gameKeyCompleteMotionGestureInputEvent = 0
 ~ t_l_gameKeyCompleteMotionGestureInputEvent = t_p_gameKeyCompleteMotionGestureInputEvent
-~ jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(t_this), t_l_gameKeyCompleteMotionGestureInputEvent)
+~ jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(t_this), t_l_gameKeyCompleteMotionGestureInputEvent)
 { (jexc != 0):
     ~ return 0
 }

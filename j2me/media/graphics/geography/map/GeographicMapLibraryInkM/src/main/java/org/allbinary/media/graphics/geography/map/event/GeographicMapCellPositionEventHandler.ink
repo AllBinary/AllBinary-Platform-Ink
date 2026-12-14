@@ -62,8 +62,8 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
 === function GeographicMapCellPositionEventHandler__m_addListener_1__pO(t_this, t_p_miniMapLayer) ===
 ~ temp t_l_miniMapLayer = 0
 ~ t_l_miniMapLayer = t_p_miniMapLayer
-{ (jm_contains_1__hO(GeographicMapCellPositionEventHandler__uget_list(t_this), t_l_miniMapLayer) == 0):
-    ~ jm_add_1__hO(GeographicMapCellPositionEventHandler__uget_list(t_this), t_l_miniMapLayer)
+{ (jm_contains_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(t_this), t_l_miniMapLayer) == 0):
+    ~ jm_add_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(t_this), t_l_miniMapLayer)
     { (jexc != 0):
         ~ return 0
     }
@@ -82,11 +82,11 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
 === function GeographicMapCellPositionEventHandler__m_removeListener_1__pO(t_this, t_p_eventListenerInterface) ===
 ~ temp t_l_eventListenerInterface = 0
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
-~ jm_remove_1__hO(GeographicMapCellPositionEventHandler__uget_list(t_this), t_l_eventListenerInterface)
+~ jm_remove_1__hO__xEventListenerInterface(GeographicMapCellPositionEventHandler__uget_list(t_this), t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_removeListener_1__hO(t_this, t_l_eventListenerInterface)
+~ BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(t_this, t_l_eventListenerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -94,15 +94,15 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
 === function GeographicMapCellPositionEventHandler__m_fireEvent_1__pO(t_this, t_p_eventObject) ===
 ~ temp t_l_eventObject = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N70512 = false
+~ temp t_jfirst_N70527 = false
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_index = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(t_this))
-~ t_jfirst_N70512 = true
-~ jh_GeographicMapCellPositionEventHandler__m_fireEvent_1__pO_1(t_jfirst_N70512, t_l_index, t_this, t_l_eventObject)
+~ t_jfirst_N70527 = true
+~ jh_GeographicMapCellPositionEventHandler__m_fireEvent_1__pO_1(t_jfirst_N70527, t_l_index, t_this, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
-~ BasicEventHandler__m_fireEvent_1__hO(t_this, t_l_eventObject)
+~ BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(t_this, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -113,7 +113,7 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_onGeographicMapCellPositionEvent_1__hO(t_l_miniMapLayer, t_l_eventObject)
+~ jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(t_l_miniMapLayer, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -124,9 +124,9 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
     ~ return jr_catch(jcid_Exception)
 }
 ~ return false
-=== function jh_GeographicMapCellPositionEventHandler__m_fireEvent_1__pO_1(ref t_jfirst_N70512, ref t_l_index, ref t_this, ref t_l_eventObject) ===
+=== function jh_GeographicMapCellPositionEventHandler__m_fireEvent_1__pO_1(ref t_jfirst_N70527, ref t_l_index, ref t_this, ref t_l_eventObject) ===
 ~ temp t_l_e = 0
-~ t_jfirst_N70512 = false
+~ t_jfirst_N70527 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -142,21 +142,21 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_GeographicMapCellPositionEventHandler__m_fireEvent_1__pO_1(t_jfirst_N70512, t_l_index, t_this, t_l_eventObject)
+~ return jh_GeographicMapCellPositionEventHandler__m_fireEvent_1__pO_1(t_jfirst_N70527, t_l_index, t_this, t_l_eventObject)
 === function GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(t_this, t_p_eventObject) ===
 ~ temp t_l_eventObject = 0
 ~ temp t_l_list = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N70951 = false
+~ temp t_jfirst_N70966 = false
 ~ temp t_l_eventListenerInterface = 0
 ~ temp t_l_geographicMapCellPositionEventListenerInterface = 0
 ~ temp t_l_size = 0
-~ temp t_jfirst_N71359 = false
+~ temp t_jfirst_N71374 = false
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_list = GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList(t_this)
 ~ t_l_index = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(t_this))
-~ t_jfirst_N70951 = true
-~ jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_1(t_jfirst_N70951, t_l_index, t_this, t_l_eventObject)
+~ t_jfirst_N70966 = true
+~ jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_1(t_jfirst_N70966, t_l_index, t_this, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -167,8 +167,8 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N71359 = true
-~ jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_4(t_jfirst_N71359, t_l_index, t_l_size, t_l_list, t_l_eventListenerInterface, t_l_geographicMapCellPositionEventListenerInterface, t_l_eventObject, t_this)
+~ t_jfirst_N71374 = true
+~ jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_4(t_jfirst_N71374, t_l_index, t_l_size, t_l_list, t_l_eventListenerInterface, t_l_geographicMapCellPositionEventListenerInterface, t_l_eventObject, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -179,7 +179,7 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_onRemoveGeographicMapCellPositionEvent_1__hO(t_l_miniMapLayer, t_l_eventObject)
+~ jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(t_l_miniMapLayer, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -190,9 +190,9 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
     ~ return jr_catch(jcid_Exception)
 }
 ~ return false
-=== function jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_1(ref t_jfirst_N70951, ref t_l_index, ref t_this, ref t_l_eventObject) ===
+=== function jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_1(ref t_jfirst_N70966, ref t_l_index, ref t_this, ref t_l_eventObject) ===
 ~ temp t_l_e = 0
-~ t_jfirst_N70951 = false
+~ t_jfirst_N70966 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -208,14 +208,14 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_1(t_jfirst_N70951, t_l_index, t_this, t_l_eventObject)
+~ return jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_1(t_jfirst_N70966, t_l_index, t_this, t_l_eventObject)
 === function jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_5(ref t_l_list, ref t_l_index, ref t_l_eventListenerInterface, ref t_l_geographicMapCellPositionEventListenerInterface, ref t_l_eventObject) ===
 ~ t_l_eventListenerInterface = jm_get_1__hI(t_l_list, t_l_index)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_geographicMapCellPositionEventListenerInterface = t_l_eventListenerInterface
-~ jm_onRemoveGeographicMapCellPositionEvent_1__hO(t_l_geographicMapCellPositionEventListenerInterface, t_l_eventObject)
+~ jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(t_l_geographicMapCellPositionEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }
@@ -226,12 +226,12 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
     ~ return jr_catch(jcid_Exception)
 }
 ~ return false
-=== function jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_4(ref t_jfirst_N71359, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_eventListenerInterface, ref t_l_geographicMapCellPositionEventListenerInterface, ref t_l_eventObject, ref t_this) ===
+=== function jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_4(ref t_jfirst_N71374, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_eventListenerInterface, ref t_l_geographicMapCellPositionEventListenerInterface, ref t_l_eventObject, ref t_this) ===
 ~ temp t_l_e = 0
-{ (not t_jfirst_N71359):
+{ (not t_jfirst_N71374):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N71359 = false
+~ t_jfirst_N71374 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -247,7 +247,7 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_4(t_jfirst_N71359, t_l_index, t_l_size, t_l_list, t_l_eventListenerInterface, t_l_geographicMapCellPositionEventListenerInterface, t_l_eventObject, t_this)
+~ return jh_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO_4(t_jfirst_N71374, t_l_index, t_l_size, t_l_list, t_l_eventListenerInterface, t_l_geographicMapCellPositionEventListenerInterface, t_l_eventObject, t_this)
 === function GeographicMapCellPositionEventHandler__m_process_2__pOO(t_this, t_p_eventObject, t_p_eventListenerInterface) ===
 ~ temp t_l_eventObject = 0
 ~ temp t_l_eventListenerInterface = 0
@@ -255,7 +255,7 @@ VAR GeographicMapCellPositionEventHandler__sv_instance = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_geographicMapCellPositionEventListenerInterface = t_l_eventListenerInterface
-~ jm_onGeographicMapCellPositionEvent_1__hO(t_l_geographicMapCellPositionEventListenerInterface, t_l_eventObject)
+~ jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(t_l_geographicMapCellPositionEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

@@ -65,11 +65,11 @@ VAR PCClipWavPlayer__sinit = 0
 ~ PCClipWavPlayer__uset_clip(t_this, t_l_clip)
 ~ return 0
 === function jh_PCClipWavPlayer__init_1_1(ref t_l_inputStream, ref t_l_audioInputStream, ref t_this, ref t_l_clip) ===
-~ t_l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO(t_l_inputStream)
+~ t_l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO__xInputStream(t_l_inputStream)
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_clip = jm_create_1__hO(t_this, t_l_audioInputStream)
+~ t_l_clip = jm_create_1__hO__xAudioInputStream(t_this, t_l_audioInputStream)
 { (jexc != 0):
     ~ return 0
 }
@@ -100,7 +100,7 @@ VAR PCClipWavPlayer__sinit = 0
 }
 ~ return t_this
 === function PCClipWavPlayer__m_close_0(t_this) ===
-~ jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(t_this))
+~ jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(t_this))
 { (jexc != 0):
     ~ return 0
 }
@@ -123,7 +123,7 @@ VAR PCClipWavPlayer__sinit = 0
 ~ return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
 ~ return 0
 === function PCClipWavPlayer__m_start_0(t_this) ===
-~ jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(t_this))
+~ jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(t_this))
 { (jexc != 0):
     ~ return 0
 }
@@ -158,14 +158,14 @@ VAR PCClipWavPlayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_open_1__hO(t_l_clip, t_l_audioInputStream)
+~ jm_open_1__hO__xAudioInputStream(t_l_clip, t_l_audioInputStream)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_l_clip
 ~ return 0
 === function PCClipWavPlayer__m_stop_0(t_this) ===
-~ jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(t_this))
+~ jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(t_this))
 { (jexc != 0):
     ~ return 0
 }
@@ -232,7 +232,7 @@ VAR PCClipWavPlayer__sinit = 0
 ~ temp t_l_event = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N85687 = false
+~ temp t_jfirst_N85747 = false
 ~ t_l_event = t_p_event
 { (jm_equals_1__hU(jm_getType_0(t_l_event), jgetf_STOP(LineEvent__sget_Type())) != 0):
     ~ t_l_size = jm_size_0(PCClipWavPlayer__uget_listenersList(t_this))
@@ -240,19 +240,19 @@ VAR PCClipWavPlayer__sinit = 0
         ~ return 0
     }
     ~ t_l_index = 0
-    ~ t_jfirst_N85687 = true
-    ~ jh_PCClipWavPlayer__m_update_1__pO_1(t_jfirst_N85687, t_l_index, t_l_size, t_this)
+    ~ t_jfirst_N85747 = true
+    ~ jh_PCClipWavPlayer__m_update_1__pO_1(t_jfirst_N85747, t_l_index, t_l_size, t_this)
     { (jexc != 0):
         ~ return 0
     }
 }
 ~ return 0
-=== function jh_PCClipWavPlayer__m_update_1__pO_1(ref t_jfirst_N85687, ref t_l_index, ref t_l_size, ref t_this) ===
+=== function jh_PCClipWavPlayer__m_update_1__pO_1(ref t_jfirst_N85747, ref t_l_index, ref t_l_size, ref t_this) ===
 ~ temp t_l_listener = 0
-{ (not t_jfirst_N85687):
+{ (not t_jfirst_N85747):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N85687 = false
+~ t_jfirst_N85747 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -264,7 +264,7 @@ VAR PCClipWavPlayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PCClipWavPlayer__m_update_1__pO_1(t_jfirst_N85687, t_l_index, t_l_size, t_this)
+~ return jh_PCClipWavPlayer__m_update_1__pO_1(t_jfirst_N85747, t_l_index, t_l_size, t_this)
 // jclass PCClipWavPlayer_1 extends ARunnable
 // jfield PCClipWavPlayer_1 jouter
 // jouter PCClipWavPlayer_1 PCClipWavPlayer

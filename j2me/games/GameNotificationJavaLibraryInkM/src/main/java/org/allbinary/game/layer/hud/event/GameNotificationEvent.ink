@@ -55,7 +55,7 @@ VAR GameNotificationEvent__sinit = 0
     ~ return 0
 }
 ~ GameNotificationEvent__uset_seconds(t_this, t_l_seconds)
-~ jm_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }

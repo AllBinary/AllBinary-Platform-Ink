@@ -47,7 +47,7 @@ VAR IndexedAnimationToImageArrayUtil__sinit = 0
 ~ temp t_l_size = 0
 ~ temp t_l_imageArray = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N71234 = false
+~ temp t_jfirst_N71261 = false
 ~ IndexedAnimationToImageArrayUtil__clinit()
 ~ t_l_width = t_p_width
 ~ t_l_height = t_p_height
@@ -61,18 +61,18 @@ VAR IndexedAnimationToImageArrayUtil__sinit = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N71234 = true
-~ jh_IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO_1(t_jfirst_N71234, t_l_index, t_l_size, t_l_sequentialAnimationInterface, t_l_imageArray, t_l_width, t_l_height)
+~ t_jfirst_N71261 = true
+~ jh_IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO_1(t_jfirst_N71261, t_l_index, t_l_size, t_l_sequentialAnimationInterface, t_l_imageArray, t_l_width, t_l_height)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_l_imageArray
 ~ return 0
-=== function jh_IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO_1(ref t_jfirst_N71234, ref t_l_index, ref t_l_size, ref t_l_sequentialAnimationInterface, ref t_l_imageArray, ref t_l_width, ref t_l_height) ===
-{ (not t_jfirst_N71234):
+=== function jh_IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO_1(ref t_jfirst_N71261, ref t_l_index, ref t_l_size, ref t_l_sequentialAnimationInterface, ref t_l_imageArray, ref t_l_width, ref t_l_height) ===
+{ (not t_jfirst_N71261):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N71234 = false
+~ t_jfirst_N71261 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -80,9 +80,9 @@ VAR IndexedAnimationToImageArrayUtil__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jr_aset(t_l_imageArray, t_l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), t_l_width, t_l_height, t_l_sequentialAnimationInterface))
+~ jr_aset(t_l_imageArray, t_l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), t_l_width, t_l_height, t_l_sequentialAnimationInterface))
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO_1(t_jfirst_N71234, t_l_index, t_l_size, t_l_sequentialAnimationInterface, t_l_imageArray, t_l_width, t_l_height)
+~ return jh_IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO_1(t_jfirst_N71261, t_l_index, t_l_size, t_l_sequentialAnimationInterface, t_l_imageArray, t_l_width, t_l_height)
 

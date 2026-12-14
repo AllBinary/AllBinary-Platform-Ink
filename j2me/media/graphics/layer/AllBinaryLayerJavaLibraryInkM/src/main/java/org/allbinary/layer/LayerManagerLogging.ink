@@ -137,7 +137,7 @@ VAR LayerManagerLogging__sv_removeFailed = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(t_this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_this)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(t_this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_layerInterface))), t_this, LayerManagerLogging__uget_REMOVE(t_this))
+    ~ jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(t_this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_this)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(t_this)), jm_toString_1__hO__xAllBinaryLayer(StringUtil__s_getInstance_0(), t_l_layerInterface))), t_this, LayerManagerLogging__uget_REMOVE(t_this))
     { (jexc != 0):
         ~ return 0
     }
@@ -164,7 +164,7 @@ VAR LayerManagerLogging__sv_removeFailed = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(t_this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_this)), LayerManagerLogging__uget_REMOVE_(t_this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_layerInterface))), t_this, LayerManagerLogging__uget_REMOVE(t_this))
+    ~ jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(t_this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_this)), LayerManagerLogging__uget_REMOVE_(t_this)), jm_toString_1__hO__xAllBinaryLayer(StringUtil__s_getInstance_0(), t_l_layerInterface))), t_this, LayerManagerLogging__uget_REMOVE(t_this))
     { (jexc != 0):
         ~ return 0
     }
@@ -199,7 +199,7 @@ VAR LayerManagerLogging__sv_removeFailed = 0
 ~ temp t_l_commonSeps = 0
 ~ temp t_l_allBinaryLayer = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N72931 = false
+~ temp t_jfirst_N72946 = false
 ~ t_l_layerManager = t_p_layerManager
 ~ jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(t_this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(t_this)))
 { (jexc != 0):
@@ -213,7 +213,7 @@ VAR LayerManagerLogging__sv_removeFailed = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(t_this), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_l_layerManager))), jgetf_COLON_SEP(t_l_commonSeps))
+~ jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(t_this), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xLayerManager(TsUtil__s_getInstance_0(), t_l_layerManager))), jgetf_COLON_SEP(t_l_commonSeps))
 { (jexc != 0):
     ~ return 0
 }
@@ -223,8 +223,8 @@ VAR LayerManagerLogging__sv_removeFailed = 0
 }
 ~ t_l_allBinaryLayer = 0
 ~ t_l_index = 0
-~ t_jfirst_N72931 = true
-~ jh_LayerManagerLogging__m_log_1__pO_1(t_jfirst_N72931, t_l_index, t_l_size, t_l_layerManager, t_l_allBinaryLayer, t_this, t_l_commonSeps)
+~ t_jfirst_N72946 = true
+~ jh_LayerManagerLogging__m_log_1__pO_1(t_jfirst_N72946, t_l_index, t_l_size, t_l_layerManager, t_l_allBinaryLayer, t_this, t_l_commonSeps)
 { (jexc != 0):
     ~ return 0
 }
@@ -233,11 +233,11 @@ VAR LayerManagerLogging__sv_removeFailed = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_LayerManagerLogging__m_log_1__pO_1(ref t_jfirst_N72931, ref t_l_index, ref t_l_size, ref t_l_layerManager, ref t_l_allBinaryLayer, ref t_this, ref t_l_commonSeps) ===
-{ (not t_jfirst_N72931):
+=== function jh_LayerManagerLogging__m_log_1__pO_1(ref t_jfirst_N72946, ref t_l_index, ref t_l_size, ref t_l_layerManager, ref t_l_allBinaryLayer, ref t_this, ref t_l_commonSeps) ===
+{ (not t_jfirst_N72946):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N72931 = false
+~ t_jfirst_N72946 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -249,7 +249,7 @@ VAR LayerManagerLogging__sv_removeFailed = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_LayerManagerLogging__m_log_1__pO_1(t_jfirst_N72931, t_l_index, t_l_size, t_l_layerManager, t_l_allBinaryLayer, t_this, t_l_commonSeps)
+~ return jh_LayerManagerLogging__m_log_1__pO_1(t_jfirst_N72946, t_l_index, t_l_size, t_l_layerManager, t_l_allBinaryLayer, t_this, t_l_commonSeps)
 === function LayerManagerLogging__m_clear_0(t_this) ===
 ~ jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(t_this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(t_this)))
 { (jexc != 0):

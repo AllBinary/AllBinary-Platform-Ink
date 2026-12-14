@@ -122,17 +122,17 @@ VAR MyCanvas__sinit = 0
 === function MyCanvas__m_isCommand_1__pO(t_this, t_p_command) ===
 ~ temp t_l_command = 0
 ~ t_l_command = t_p_command
-~ return jm_contains_1__hO(MyCanvas__uget_commandStack(t_this), t_l_command)
+~ return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(t_this), t_l_command)
 ~ return 0
 === function MyCanvas__m_addCommand_1__pO(t_this, t_p_command) ===
 ~ temp t_l_command = 0
 ~ t_l_command = t_p_command
-{ (jm_contains_1__hO(MyCanvas__uget_commandStack(t_this), t_l_command) == 0):
-    ~ jm_push_1__hO(MyCanvas__uget_commandStack(t_this), t_l_command)
+{ (jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(t_this), t_l_command) == 0):
+    ~ jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(t_this), t_l_command)
     { (jexc != 0):
         ~ return 0
     }
-    ~ Canvas__m_addCommand_1__hO(t_this, t_l_command)
+    ~ Canvas__m_addCommand_1__hO__xCommand(t_this, t_l_command)
     { (jexc != 0):
         ~ return 0
     }
@@ -141,11 +141,11 @@ VAR MyCanvas__sinit = 0
 === function MyCanvas__m_removeCommand_1__pO(t_this, t_p_command) ===
 ~ temp t_l_command = 0
 ~ t_l_command = t_p_command
-~ jm_removeElement_1__hO(MyCanvas__uget_commandStack(t_this), t_l_command)
+~ jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(t_this), t_l_command)
 { (jexc != 0):
     ~ return 0
 }
-~ Canvas__m_removeCommand_1__hO(t_this, t_l_command)
+~ Canvas__m_removeCommand_1__hO__xCommand(t_this, t_l_command)
 { (jexc != 0):
     ~ return 0
 }
@@ -153,35 +153,35 @@ VAR MyCanvas__sinit = 0
 === function MyCanvas__m_removeAllCommands_0(t_this) ===
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N80596 = false
+~ temp t_jfirst_N80708 = false
 ~ t_l_size = jm_size_0(MyCanvas__uget_commandStack(t_this))
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N80596 = true
-~ jh_MyCanvas__m_removeAllCommands_0_1(t_jfirst_N80596, t_l_index, t_l_size, t_this)
+~ t_jfirst_N80708 = true
+~ jh_MyCanvas__m_removeAllCommands_0_1(t_jfirst_N80708, t_l_index, t_l_size, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_MyCanvas__m_removeAllCommands_0_1(ref t_jfirst_N80596, ref t_l_index, ref t_l_size, ref t_this) ===
-{ (not t_jfirst_N80596):
+=== function jh_MyCanvas__m_removeAllCommands_0_1(ref t_jfirst_N80708, ref t_l_index, ref t_l_size, ref t_this) ===
+{ (not t_jfirst_N80708):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N80596 = false
+~ t_jfirst_N80708 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
-~ Canvas__m_removeCommand_1__hO(t_this, jm_pop_0(MyCanvas__uget_commandStack(t_this)))
+~ Canvas__m_removeCommand_1__hO__xCommand(t_this, jm_pop_0(MyCanvas__uget_commandStack(t_this)))
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_MyCanvas__m_removeAllCommands_0_1(t_jfirst_N80596, t_l_index, t_l_size, t_this)
+~ return jh_MyCanvas__m_removeAllCommands_0_1(t_jfirst_N80708, t_l_index, t_l_size, t_this)
 === function MyCanvas__m_setCommandListener_1__pO(t_this, t_p_l) ===
 ~ temp t_l_l = 0
 ~ t_l_l = t_p_l
-~ Canvas__m_setCommandListener_1__hO(t_this, t_l_l)
+~ Canvas__m_setCommandListener_1__hO__xCommandListener(t_this, t_l_l)
 { (jexc != 0):
     ~ return 0
 }

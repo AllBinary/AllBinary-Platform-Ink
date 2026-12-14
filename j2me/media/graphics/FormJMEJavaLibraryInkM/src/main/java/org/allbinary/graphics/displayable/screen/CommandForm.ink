@@ -138,11 +138,11 @@ VAR CommandForm__sv_NULL_COMMAND_FORM = 0
 === function CommandForm__m_addCommand_1__pO(t_this, t_p_command) ===
 ~ temp t_l_command = 0
 ~ t_l_command = t_p_command
-~ jm_push_1__hO(CommandForm__uget_commandStack(t_this), t_l_command)
+~ jm_push_1__hO__xCommand(CommandForm__uget_commandStack(t_this), t_l_command)
 { (jexc != 0):
     ~ return 0
 }
-~ Form__m_addCommand_1__hO(t_this, t_l_command)
+~ Form__m_addCommand_1__hO__xCommand(t_this, t_l_command)
 { (jexc != 0):
     ~ return 0
 }
@@ -150,30 +150,30 @@ VAR CommandForm__sv_NULL_COMMAND_FORM = 0
 === function CommandForm__m_removeAllCommands_0(t_this) ===
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N77903 = false
+~ temp t_jfirst_N78666 = false
 ~ t_l_size = jm_size_0(CommandForm__uget_commandStack(t_this))
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N77903 = true
-~ jh_CommandForm__m_removeAllCommands_0_1(t_jfirst_N77903, t_l_index, t_l_size, t_this)
+~ t_jfirst_N78666 = true
+~ jh_CommandForm__m_removeAllCommands_0_1(t_jfirst_N78666, t_l_index, t_l_size, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_CommandForm__m_removeAllCommands_0_1(ref t_jfirst_N77903, ref t_l_index, ref t_l_size, ref t_this) ===
-{ (not t_jfirst_N77903):
+=== function jh_CommandForm__m_removeAllCommands_0_1(ref t_jfirst_N78666, ref t_l_index, ref t_l_size, ref t_this) ===
+{ (not t_jfirst_N78666):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N77903 = false
+~ t_jfirst_N78666 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
-~ Form__m_removeCommand_1__hO(t_this, jm_pop_0(CommandForm__uget_commandStack(t_this)))
+~ Form__m_removeCommand_1__hO__xCommand(t_this, jm_pop_0(CommandForm__uget_commandStack(t_this)))
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_CommandForm__m_removeAllCommands_0_1(t_jfirst_N77903, t_l_index, t_l_size, t_this)
+~ return jh_CommandForm__m_removeAllCommands_0_1(t_jfirst_N78666, t_l_index, t_l_size, t_this)
 // jstr jls_ef3b5c81a14b14b9 111,112,101,110
 

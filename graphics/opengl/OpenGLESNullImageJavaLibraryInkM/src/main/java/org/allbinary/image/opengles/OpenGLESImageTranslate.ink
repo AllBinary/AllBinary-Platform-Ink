@@ -62,7 +62,7 @@ VAR OpenGLESImageTranslate__sv_instance = 0
 ~ t_l_openGLESImage = t_p_openGLESImage
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ jm_translate_3__hODD(jgetf_imageProcessor(t_l_openGLESImage), t_l_gl, t_l_x, t_l_y)
+~ jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(t_l_openGLESImage), t_l_gl, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }

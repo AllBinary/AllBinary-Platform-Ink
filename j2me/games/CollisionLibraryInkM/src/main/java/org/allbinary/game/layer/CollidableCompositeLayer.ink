@@ -105,7 +105,7 @@ VAR CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER = 0
 { (jexc != 0):
     ~ return 0
 }
-~ AllBinaryGameLayer__m_toStringAppend_1__hO(t_this, t_l_stringBuffer)
+~ AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(t_this, t_l_stringBuffer)
 { (jexc != 0):
     ~ return 0
 }
@@ -124,7 +124,7 @@ VAR CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_toStringAppend_1__hO(t_this, t_l_stringBuffer)
+~ jm_toStringAppend_1__hO__xStringMaker(t_this, t_l_stringBuffer)
 { (jexc != 0):
     ~ return 0
 }

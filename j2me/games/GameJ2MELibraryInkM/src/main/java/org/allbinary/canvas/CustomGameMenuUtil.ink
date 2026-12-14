@@ -49,7 +49,7 @@ VAR CustomGameMenuUtil__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (AppletUtil__s_isAppletLoader_1__hO(t_l_canvas) != 0):
+{ (AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(t_l_canvas) != 0):
     ~ jdisc = 0
 - else:
     { (J2MEUtil__s_isHTML_0() != 0):

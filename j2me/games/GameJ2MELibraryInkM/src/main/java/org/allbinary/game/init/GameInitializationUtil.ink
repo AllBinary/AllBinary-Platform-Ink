@@ -79,7 +79,7 @@ VAR GameInitializationUtil__sv_instance = 0
         ~ return 0
     }
     { (jm_isFeature_1__hU(t_l_features, jgetf_LOAD_ALL(t_l_mainFeatureFactory)) != 0):
-        ~ jm_initGame_3__hOOO(t_this, t_l_abeClientInformation, t_l_canvas, t_l_gameInitializationInterfaceFactoryInterface)
+        ~ jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(t_this, t_l_abeClientInformation, t_l_canvas, t_l_gameInitializationInterfaceFactoryInterface)
         { (jexc != 0):
             ~ return 0
         }

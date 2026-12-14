@@ -53,7 +53,7 @@ VAR DefaultGameInitializationListener__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListenerInterface_1__hO(t_l_gameInitializedEventHandler, t_this)
+~ jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(t_l_gameInitializedEventHandler, t_this)
 { (jexc != 0):
     ~ return 0
 }

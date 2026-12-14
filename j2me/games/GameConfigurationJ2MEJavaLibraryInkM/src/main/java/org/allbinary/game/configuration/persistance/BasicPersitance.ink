@@ -72,7 +72,7 @@ VAR BasicPersitance__sinit = 0
 === function BasicPersitance__m_deleteRecoreStore_1__pO(t_this, t_p_abeClientInformation) ===
 ~ temp t_l_abeClientInformation = 0
 ~ t_l_abeClientInformation = t_p_abeClientInformation
-~ RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(t_this, t_l_abeClientInformation))
+~ RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation))
 { (jexc != 0):
     ~ return 0
 }
@@ -111,7 +111,7 @@ VAR BasicPersitance__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_delete_2__hOI(t_this, t_l_abeClientInformation, jm_intValue_0(t_l_integer))
+~ jm_delete_2__hOI__xAbeClientInformationInterface_int(t_this, t_l_abeClientInformation, jm_intValue_0(t_l_integer))
 { (jexc != 0):
     ~ return 0
 }
@@ -158,7 +158,7 @@ VAR BasicPersitance__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(t_this, t_l_abeClientInformation), 1)
+~ t_l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(t_this, t_l_abeClientInformation), 1)
 { (jexc != 0):
     ~ return 0
 }
@@ -176,7 +176,7 @@ VAR BasicPersitance__sinit = 0
 === function BasicPersitance__m_getRecordId_1__pO(t_this, t_p_abeClientInformation) ===
 ~ temp t_l_abeClientInformation = 0
 ~ t_l_abeClientInformation = t_p_abeClientInformation
-~ return jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(t_this), t_l_abeClientInformation, BasicPersitance__uget_recordId(t_this))
+~ return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(t_this), t_l_abeClientInformation, BasicPersitance__uget_recordId(t_this))
 ~ return 0
 === function BasicPersitance__m_getList_0(t_this) ===
 ~ return BasicPersitance__uget_valueList(t_this)

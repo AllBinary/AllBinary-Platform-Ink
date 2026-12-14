@@ -66,7 +66,7 @@ VAR NumberOnOwnGroupSequenceAI__sinit = 0
     ~ return 0
 }
 { (jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(t_this)) > t_l_index):
-    ~ t_l_size = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), t_l_layerInterface)
+    ~ t_l_size = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), t_l_layerInterface)
     { (jexc != 0):
         ~ return 0
     }
@@ -77,7 +77,7 @@ VAR NumberOnOwnGroupSequenceAI__sinit = 0
         }
     }
 }
-~ SequenceAI__m_processAI_1__hO(t_this, t_l_allBinaryLayerManager)
+~ SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(t_this, t_l_allBinaryLayerManager)
 { (jexc != 0):
     ~ return 0
 }

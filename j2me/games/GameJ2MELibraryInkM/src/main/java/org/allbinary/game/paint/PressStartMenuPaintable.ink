@@ -95,7 +95,7 @@ VAR PressStartMenuPaintable__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ PressStartMenuPaintable__uset_line(t_this, ((4 * MyFontProcessor__s_defaultCharWidth_1__hO(t_l_font)) + jishr(jm_getHeight_0(t_l_font), 1)))
+~ PressStartMenuPaintable__uset_line(t_this, ((4 * MyFontProcessor__s_defaultCharWidth_1__hO__xFont(t_l_font)) + jishr(jm_getHeight_0(t_l_font), 1)))
 { (jexc != 0):
     ~ return 0
 }
@@ -121,7 +121,7 @@ VAR PressStartMenuPaintable__sinit = 0
     }
 }
 { (jm_isFlash_0(t_this) != 0):
-    ~ jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(t_this), t_l_graphics)
+    ~ jm_process_1__hO__xGraphics(PressStartMenuPaintable__uget_myFontProcessor(t_this), t_l_graphics)
     { (jexc != 0):
         ~ return 0
     }

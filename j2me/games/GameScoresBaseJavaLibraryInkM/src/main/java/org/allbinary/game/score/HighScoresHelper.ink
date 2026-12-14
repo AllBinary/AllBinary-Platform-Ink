@@ -79,23 +79,18 @@ VAR HighScoresHelper__sinit = 0
 }
 ~ return t_l_highScores
 ~ return 0
-=== function jh_HighScoresHelper__m_getNextHighScores_0_2(ref t_l_highScores, ref t_this) ===
+=== function jh_HighScoresHelper__m_getNextHighScores_0_3(ref t_l_highScores, ref t_this) ===
 { (jm_getTotal_0(t_l_highScores) < 1):
     ~ return true
 }
 ~ return (HighScoresHelper__uget_lastIndex(t_this) == jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(t_this)))
-=== function jh_HighScoresHelper__m_getNextHighScores_0_4(ref t_l_highScores, ref t_this) ===
-{ (jm_getTotal_0(t_l_highScores) < 1):
-    ~ return true
-}
-~ return (HighScoresHelper__uget_lastIndex(t_this) == jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(t_this)))
-=== function jh_HighScoresHelper__m_getNextHighScores_0_3(ref t_l_highScores, ref t_this, ref t_l_index) ===
-{ jh_HighScoresHelper__m_getNextHighScores_0_4(t_l_highScores, t_this):
+=== function jh_HighScoresHelper__m_getNextHighScores_0_2(ref t_l_highScores, ref t_this, ref t_l_index) ===
+{ jh_HighScoresHelper__m_getNextHighScores_0_3(t_l_highScores, t_this):
     ~ return (t_l_index < jr_alen(HighScoresHelper__uget_highScoresArrayP(t_this)))
 }
 ~ return false
 === function jh_HighScoresHelper__m_getNextHighScores_0_1(ref t_l_highScores, ref t_this, ref t_l_index) ===
-{ not (jh_HighScoresHelper__m_getNextHighScores_0_3(t_l_highScores, t_this, t_l_index)):
+{ not (jh_HighScoresHelper__m_getNextHighScores_0_2(t_l_highScores, t_this, t_l_index)):
     ~ return 0
 }
 ~ jm_next_0(HighScoresHelper__uget_circularIndexUtil(t_this))

@@ -61,7 +61,7 @@ VAR ScrolledMotionGesturesHandler__sv_SINGLETON = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_baseMotionGestureEventListener = t_l_eventListenerInterface
-~ jm_onScrolledMotionGestureEvent_1__hO(t_l_baseMotionGestureEventListener, t_l_eventObject)
+~ jm_onScrolledMotionGestureEvent_1__hO__xMotionGestureEvent(t_l_baseMotionGestureEventListener, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

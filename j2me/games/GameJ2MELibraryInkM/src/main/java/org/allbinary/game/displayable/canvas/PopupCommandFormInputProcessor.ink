@@ -59,7 +59,7 @@ VAR PopupCommandFormInputProcessor__sinit = 0
 === function PopupCommandFormInputProcessor__m_processMotionInput_1__pO(t_this, t_p_motionGestureEvent) ===
 ~ temp t_l_motionGestureEvent = 0
 ~ t_l_motionGestureEvent = t_p_motionGestureEvent
-~ CommandFormInputProcessor__m_processMotionInput_1__hO(t_this, t_l_motionGestureEvent)
+~ CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(t_this, t_l_motionGestureEvent)
 { (jexc != 0):
     ~ return 0
 }

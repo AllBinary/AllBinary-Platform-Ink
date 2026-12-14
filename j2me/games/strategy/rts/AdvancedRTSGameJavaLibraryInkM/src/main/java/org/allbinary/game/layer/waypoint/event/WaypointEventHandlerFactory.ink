@@ -76,20 +76,20 @@ VAR WaypointEventHandlerFactory__sv_eventHandlerArray = 0
 ~ return 0
 === function WaypointEventHandlerFactory__s_removeAll_0() ===
 ~ temp t_l_index = 0
-~ temp t_jfirst_N67895 = false
+~ temp t_jfirst_N69105 = false
 ~ WaypointEventHandlerFactory__clinit()
 ~ t_l_index = (jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1)
-~ t_jfirst_N67895 = true
-~ jh_WaypointEventHandlerFactory__s_removeAll_0_1(t_jfirst_N67895, t_l_index)
+~ t_jfirst_N69105 = true
+~ jh_WaypointEventHandlerFactory__s_removeAll_0_1(t_jfirst_N69105, t_l_index)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_WaypointEventHandlerFactory__s_removeAll_0_1(ref t_jfirst_N67895, ref t_l_index) ===
-{ (not t_jfirst_N67895):
+=== function jh_WaypointEventHandlerFactory__s_removeAll_0_1(ref t_jfirst_N69105, ref t_l_index) ===
+{ (not t_jfirst_N69105):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N67895 = false
+~ t_jfirst_N69105 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -97,5 +97,5 @@ VAR WaypointEventHandlerFactory__sv_eventHandlerArray = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_WaypointEventHandlerFactory__s_removeAll_0_1(t_jfirst_N67895, t_l_index)
+~ return jh_WaypointEventHandlerFactory__s_removeAll_0_1(t_jfirst_N69105, t_l_index)
 

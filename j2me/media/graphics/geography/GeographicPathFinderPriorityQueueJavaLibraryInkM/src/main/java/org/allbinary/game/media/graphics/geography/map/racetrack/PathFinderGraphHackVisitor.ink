@@ -56,15 +56,15 @@ VAR PathFinderGraphHackVisitor__sinit = 0
 ~ t_l_graph = t_p_graph
 ~ t_l_startPathFindingNodeList = t_p_startPathFindingNodeList
 ~ t_l_endPathFindingNodeList = t_p_endPathFindingNodeList
-~ jm_fixStart_2__hOO(t_this, t_l_graph, t_l_startPathFindingNodeList)
+~ jm_fixStart_2__hOO__xAny_BasicArrayList(t_this, t_l_graph, t_l_startPathFindingNodeList)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_fixEnd_2__hOO(t_this, t_l_graph, t_l_endPathFindingNodeList)
+~ jm_fixEnd_2__hOO__xAny_BasicArrayList(t_this, t_l_graph, t_l_endPathFindingNodeList)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_fixOverPassEdges_1__hO(t_this, t_l_graph)
+~ jm_fixOverPassEdges_1__hO__xAny(t_this, t_l_graph)
 { (jexc != 0):
     ~ return 0
 }

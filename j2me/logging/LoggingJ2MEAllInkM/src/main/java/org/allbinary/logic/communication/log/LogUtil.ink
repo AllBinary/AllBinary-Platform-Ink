@@ -86,7 +86,7 @@ VAR LogUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_put_4__hSOSO(t_this, t_l_specialMessage, t_l_anyType, t_l_functionName, t_l_exception)
+~ jm_put_4__hSOSO__xString_Any_String_Any(t_this, t_l_specialMessage, t_l_anyType, t_l_functionName, t_l_exception)
 { (jexc != 0):
     ~ return 0
 }
@@ -105,7 +105,7 @@ VAR LogUtil__sv_instance = 0
     ~ return 0
 }
 { (jr_classNameOf(t_l_anyType) != 0):
-    ~ t_l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(t_l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_l_anyType)))))
+    ~ t_l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(t_l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), t_l_anyType)))))
     { (jexc != 0):
         ~ return 0
     }
@@ -162,7 +162,7 @@ VAR LogUtil__sv_instance = 0
     ~ return 0
 }
 { (jr_classNameOf(t_l_anyType) != 0):
-    ~ t_l_hashCodeValue = jm_hashCode_1__hO(TsUtil__s_getInstance_0(), t_l_anyType)
+    ~ t_l_hashCodeValue = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), t_l_anyType)
     { (jexc != 0):
         ~ return 0
     }
@@ -175,7 +175,7 @@ VAR LogUtil__sv_instance = 0
         ~ return 0
     }
 }
-~ t_l_message = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(t_this), t_l_className, t_l_functionName, t_l_specialMessage, t_l_exception)
+~ t_l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(t_this), t_l_className, t_l_functionName, t_l_specialMessage, t_l_exception)
 { (jexc != 0):
     ~ return 0
 }

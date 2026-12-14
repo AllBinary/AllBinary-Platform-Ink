@@ -66,7 +66,7 @@ VAR BasicHighScoresFactory__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_fetchHighScoresPreload_3__hOOZ(t_this, t_l_gameInfo, t_l_highScoresResultsListener, 1)
+~ jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(t_this, t_l_gameInfo, t_l_highScoresResultsListener, 1)
 { (jexc != 0):
     ~ return 0
 }

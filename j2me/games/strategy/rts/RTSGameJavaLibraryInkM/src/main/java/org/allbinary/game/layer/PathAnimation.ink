@@ -96,11 +96,11 @@ VAR PathAnimation__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_PathAnimation__m_paintXY_3__pOII_2(ref t_jfirst_N76923, ref t_l_index, ref t_l_size, ref t_l_start, ref t_this, ref t_l_graphics, ref t_l_geographicMapCellHistory, ref t_l_geographicMapCellPosition, ref t_l_list, ref t_l_point, ref t_l_nextPoint, ref t_l_tiledLayer) ===
-{ (not t_jfirst_N76923):
+=== function jh_PathAnimation__m_paintXY_3__pOII_2(ref t_jfirst_N76938, ref t_l_index, ref t_l_size, ref t_l_start, ref t_this, ref t_l_graphics, ref t_l_geographicMapCellHistory, ref t_l_geographicMapCellPosition, ref t_l_list, ref t_l_point, ref t_l_nextPoint, ref t_l_tiledLayer) ===
+{ (not t_jfirst_N76938):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N76923 = false
+~ t_jfirst_N76938 = false
 { (not (t_l_index < (t_l_size - 1))):
     ~ return 0
 }
@@ -114,7 +114,7 @@ VAR PathAnimation__sinit = 0
         ~ return 0
     }
 - else:
-    { (jm_isVisited_1__hO(t_l_geographicMapCellHistory, t_l_geographicMapCellPosition) != 0):
+    { (jm_isVisited_1__hO__xGeographicMapCellPosition(t_l_geographicMapCellHistory, t_l_geographicMapCellPosition) != 0):
         ~ jm_setBasicColorP_1__hO(t_this, PathAnimation__uget_endColor(t_this))
         { (jexc != 0):
             ~ return 0
@@ -150,11 +150,11 @@ VAR PathAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(t_this), t_l_graphics, t_l_point, t_l_nextPoint, t_l_tiledLayer)
+~ jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(t_this), t_l_graphics, t_l_point, t_l_nextPoint, t_l_tiledLayer)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_PathAnimation__m_paintXY_3__pOII_2(t_jfirst_N76923, t_l_index, t_l_size, t_l_start, t_this, t_l_graphics, t_l_geographicMapCellHistory, t_l_geographicMapCellPosition, t_l_list, t_l_point, t_l_nextPoint, t_l_tiledLayer)
+~ return jh_PathAnimation__m_paintXY_3__pOII_2(t_jfirst_N76938, t_l_index, t_l_size, t_l_start, t_this, t_l_graphics, t_l_geographicMapCellHistory, t_l_geographicMapCellPosition, t_l_list, t_l_point, t_l_nextPoint, t_l_tiledLayer)
 === function jh_PathAnimation__m_paintXY_3__pOII_1(ref t_this, ref t_l_graphics) ===
 ~ temp t_l_waypointBehaviorBase = 0
 ~ temp t_l_geographicMapCellHistory = 0
@@ -168,7 +168,7 @@ VAR PathAnimation__sinit = 0
 ~ temp t_l_point = 0
 ~ temp t_l_start = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N76923 = false
+~ temp t_jfirst_N76938 = false
 ~ t_l_waypointBehaviorBase = jm_getWaypointBehavior_0(PathAnimation__uget_pathFindingLayer(t_this))
 { (jexc != 0):
     ~ return 0
@@ -201,8 +201,8 @@ VAR PathAnimation__sinit = 0
         ~ t_l_point = 0
         ~ t_l_start = (t_l_size - 2)
         ~ t_l_index = 0
-        ~ t_jfirst_N76923 = true
-        ~ jh_PathAnimation__m_paintXY_3__pOII_2(t_jfirst_N76923, t_l_index, t_l_size, t_l_start, t_this, t_l_graphics, t_l_geographicMapCellHistory, t_l_geographicMapCellPosition, t_l_list, t_l_point, t_l_nextPoint, t_l_tiledLayer)
+        ~ t_jfirst_N76938 = true
+        ~ jh_PathAnimation__m_paintXY_3__pOII_2(t_jfirst_N76938, t_l_index, t_l_size, t_l_start, t_this, t_l_graphics, t_l_geographicMapCellHistory, t_l_geographicMapCellPosition, t_l_list, t_l_point, t_l_nextPoint, t_l_tiledLayer)
         { (jexc != 0):
             ~ return 0
         }

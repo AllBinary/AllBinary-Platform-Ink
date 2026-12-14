@@ -61,7 +61,7 @@ VAR ScrollMapEventHandler__sv_SINGLETON = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_scrollMapEventListenerInterface = t_l_eventListenerInterface
-~ jm_onMoveEvent_1__hO(t_l_scrollMapEventListenerInterface, t_l_eventObject)
+~ jm_onMoveEvent_1__hO__xScrollMapEvent(t_l_scrollMapEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

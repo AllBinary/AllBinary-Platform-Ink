@@ -127,7 +127,7 @@ VAR RunnableCanvas__sinit = 0
     ~ return 0
 }
 { (t_l_commandListener != 0):
-    ~ jm_initCommands_1__hO(t_this, t_l_commandListener)
+    ~ jm_initCommands_1__hO__xCommandListener(t_this, t_l_commandListener)
     { (jexc != 0):
         ~ return 0
     }
@@ -375,23 +375,18 @@ VAR RunnableCanvas__sinit = 0
     ~ return (jm_isSingleThread_0(t_this) == 0)
 }
 ~ return false
-=== function jh_RunnableCanvas__m_processLoopSleep_0_3(ref t_this) ===
-{ (jm_isPaused_0(t_this) != 0):
-    ~ return (jm_isRunning_0(t_this) != 0)
-}
-~ return false
-=== function jh_RunnableCanvas__m_processLoopSleep_0_5(ref t_this) ===
-{ (jm_isPaused_0(t_this) != 0):
-    ~ return (jm_isRunning_0(t_this) != 0)
-}
-~ return false
 === function jh_RunnableCanvas__m_processLoopSleep_0_4(ref t_this) ===
-{ jh_RunnableCanvas__m_processLoopSleep_0_5(t_this):
+{ (jm_isPaused_0(t_this) != 0):
+    ~ return (jm_isRunning_0(t_this) != 0)
+}
+~ return false
+=== function jh_RunnableCanvas__m_processLoopSleep_0_3(ref t_this) ===
+{ jh_RunnableCanvas__m_processLoopSleep_0_4(t_this):
     ~ return (jm_isSingleThread_0(t_this) == 0)
 }
 ~ return false
 === function jh_RunnableCanvas__m_processLoopSleep_0_2(ref t_this, ref t_l_stringMaker, ref t_l_currentTimeMillis, ref t_jrv) ===
-{ not (jh_RunnableCanvas__m_processLoopSleep_0_4(t_this)):
+{ not (jh_RunnableCanvas__m_processLoopSleep_0_3(t_this)):
     ~ return 0
 }
 ~ jm_processSleep_0(t_this)

@@ -114,7 +114,7 @@ VAR BasicInputMappingHelpPaintable__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(t_l_gameKeyMapping), t_l_gameKey)
+~ t_l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(t_l_gameKeyMapping), t_l_gameKey)
 { (jexc != 0):
     ~ return 0
 }
@@ -122,7 +122,7 @@ VAR BasicInputMappingHelpPaintable__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jr_aset(t_l_keyInfo, t_l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(t_l_stringMaker, jm_getName_0(t_l_gameInputMapping)), t_l_EQUAL), jr_strOf(jm_get_1__hO(t_this, t_l_list)))))
+~ jr_aset(t_l_keyInfo, t_l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(t_l_stringMaker, jm_getName_0(t_l_gameInputMapping)), t_l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(t_this, t_l_list)))))
 { (jexc != 0):
     ~ return 0
 }

@@ -186,7 +186,7 @@ VAR SimultaneousCompoundRotationAnimation__sinit = 0
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y)
+~ jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }
@@ -214,7 +214,7 @@ VAR SimultaneousCompoundRotationAnimation__sinit = 0
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
-~ jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y, t_l_z)
+~ jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y, t_l_z)
 { (jexc != 0):
     ~ return 0
 }
@@ -236,7 +236,7 @@ VAR SimultaneousCompoundRotationAnimation__sinit = 0
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
-~ jm_setFrameByDirection_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_direction)
+~ jm_setFrameByDirection_1__hO__xDirection(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_direction)
 { (jexc != 0):
     ~ return 0
 }
@@ -258,7 +258,7 @@ VAR SimultaneousCompoundRotationAnimation__sinit = 0
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
-~ jm_setFrameToAngle_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_angle)
+~ jm_setFrameToAngle_1__hO__xAngle(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_angle)
 { (jexc != 0):
     ~ return 0
 }
@@ -321,7 +321,7 @@ VAR SimultaneousCompoundRotationAnimation__sinit = 0
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
-~ jm_set_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_gl)
+~ jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_gl)
 { (jexc != 0):
     ~ return 0
 }

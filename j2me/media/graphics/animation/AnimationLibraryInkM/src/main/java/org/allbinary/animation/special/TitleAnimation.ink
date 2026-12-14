@@ -129,24 +129,19 @@ VAR TitleAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ jh_TitleAnimation__m_isComplete_0_2(t_l_indexedAnimationBehavior, t_this):
+{ jh_TitleAnimation__m_isComplete_0_1(t_l_indexedAnimationBehavior, t_this):
     ~ return 0
 - else:
     ~ return 1
 }
 ~ return 0
-=== function jh_TitleAnimation__m_isComplete_0_1(ref t_l_indexedAnimationBehavior) ===
+=== function jh_TitleAnimation__m_isComplete_0_2(ref t_l_indexedAnimationBehavior) ===
 { (jgetf_loopTotal(t_l_indexedAnimationBehavior) == -1):
     ~ return true
 }
 ~ return (jgetf_loopIndex(t_l_indexedAnimationBehavior) < jgetf_loopTotal(t_l_indexedAnimationBehavior))
-=== function jh_TitleAnimation__m_isComplete_0_3(ref t_l_indexedAnimationBehavior) ===
-{ (jgetf_loopTotal(t_l_indexedAnimationBehavior) == -1):
-    ~ return true
-}
-~ return (jgetf_loopIndex(t_l_indexedAnimationBehavior) < jgetf_loopTotal(t_l_indexedAnimationBehavior))
-=== function jh_TitleAnimation__m_isComplete_0_2(ref t_l_indexedAnimationBehavior, ref t_this) ===
-{ jh_TitleAnimation__m_isComplete_0_3(t_l_indexedAnimationBehavior):
+=== function jh_TitleAnimation__m_isComplete_0_1(ref t_l_indexedAnimationBehavior, ref t_this) ===
+{ jh_TitleAnimation__m_isComplete_0_2(t_l_indexedAnimationBehavior):
     ~ return true
 }
 ~ return (jm_getFrame_0(t_this) != 0)
@@ -245,7 +240,7 @@ VAR TitleAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(t_this, t_l_graphics, t_l_x, t_l_y)
+~ jm_paintXY_3__hOII__xGraphics_int_int(t_this, t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }
@@ -300,7 +295,7 @@ VAR TitleAnimation__sinit = 0
         ~ return 0
     }
 }
-~ jm_paintXY_3__hOII(jr_aget(TitleAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_graphics, t_l_deltaX, t_l_deltaY)
+~ jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(t_this), t_l_index), t_l_graphics, t_l_deltaX, t_l_deltaY)
 { (jexc != 0):
     ~ return 0
 }

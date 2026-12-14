@@ -56,7 +56,7 @@ VAR BasicArrayListResetablePool__sinit = 0
 { (t_l_size > 0):
     ~ return jm_removeAt_1__hI(BasicArrayListResetablePool__uget_buffers(t_this), (t_l_size - 1))
 - else:
-    ~ return jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(t_this), t_l_key)
+    ~ return jm_getInstance_1__hO__xAny(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(t_this), t_l_key)
 }
 ~ return 0
 

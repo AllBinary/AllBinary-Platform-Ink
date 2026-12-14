@@ -73,7 +73,7 @@ VAR ImmediateCommandFormInputProcessor__sinit = 0
 }
 ~ return 0
 === function jh_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO_1(ref t_this, ref t_l_gameKeyEvent) ===
-~ CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(t_this, t_l_gameKeyEvent)
+~ CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(t_this, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
@@ -112,7 +112,7 @@ VAR ImmediateCommandFormInputProcessor__sinit = 0
 }
 ~ return 0
 === function jh_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO_1(ref t_this, ref t_l_gameKeyEvent) ===
-~ CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(t_this, t_l_gameKeyEvent)
+~ CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(t_this, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
@@ -151,7 +151,7 @@ VAR ImmediateCommandFormInputProcessor__sinit = 0
 }
 ~ return 0
 === function jh_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO_1(ref t_this, ref t_l_gameKeyEvent) ===
-~ CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(t_this, t_l_gameKeyEvent)
+~ CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(t_this, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
@@ -190,7 +190,7 @@ VAR ImmediateCommandFormInputProcessor__sinit = 0
 }
 ~ return 0
 === function jh_ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO_1(ref t_this, ref t_l_motionGestureEvent) ===
-~ CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(t_this, t_l_motionGestureEvent)
+~ CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(t_this, t_l_motionGestureEvent)
 { (jexc != 0):
     ~ return 0
 }

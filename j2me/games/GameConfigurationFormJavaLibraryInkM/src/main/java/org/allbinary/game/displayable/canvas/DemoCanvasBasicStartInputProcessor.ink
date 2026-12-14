@@ -50,7 +50,7 @@ VAR DemoCanvasBasicStartInputProcessor__sinit = 0
 ~ temp t_l_size = 0
 ~ temp t_l_gameKeyEvent = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N76742 = false
+~ temp t_jfirst_N76820 = false
 ~ t_l_list = jm_getGameKeyEventList_0(t_this)
 { (jexc != 0):
     ~ return 0
@@ -61,8 +61,8 @@ VAR DemoCanvasBasicStartInputProcessor__sinit = 0
 }
 ~ t_l_gameKeyEvent = 0
 ~ t_l_index = 0
-~ t_jfirst_N76742 = true
-~ jh_DemoCanvasBasicStartInputProcessor__m_processInputList_0_1(t_jfirst_N76742, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_this)
+~ t_jfirst_N76820 = true
+~ jh_DemoCanvasBasicStartInputProcessor__m_processInputList_0_1(t_jfirst_N76820, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -72,11 +72,11 @@ VAR DemoCanvasBasicStartInputProcessor__sinit = 0
 }
 ~ return t_l_size
 ~ return 0
-=== function jh_DemoCanvasBasicStartInputProcessor__m_processInputList_0_1(ref t_jfirst_N76742, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_gameKeyEvent, ref t_this) ===
-{ (not t_jfirst_N76742):
+=== function jh_DemoCanvasBasicStartInputProcessor__m_processInputList_0_1(ref t_jfirst_N76820, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_gameKeyEvent, ref t_this) ===
+{ (not t_jfirst_N76820):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N76742 = false
+~ t_jfirst_N76820 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -84,10 +84,10 @@ VAR DemoCanvasBasicStartInputProcessor__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_0ff900885a6f49c8())), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_gameKeyEvent))), t_this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()))
+~ jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_0ff900885a6f49c8())), jm_toString_1__hO__xGameKeyEvent(StringUtil__s_getInstance_0(), t_l_gameKeyEvent))), t_this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()))
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_DemoCanvasBasicStartInputProcessor__m_processInputList_0_1(t_jfirst_N76742, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_this)
+~ return jh_DemoCanvasBasicStartInputProcessor__m_processInputList_0_1(t_jfirst_N76820, t_l_index, t_l_size, t_l_list, t_l_gameKeyEvent, t_this)
 // jstr jls_0ff900885a6f49c8 83,116,97,114,116,32,71,97,109,101,75,101,121,58,32
 

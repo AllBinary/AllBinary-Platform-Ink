@@ -91,7 +91,7 @@ VAR WaypointPathRunnable__sinit = 0
         ~ return 0
     }
 }
-~ jm_setWaypointPathsList_1__hU(t_l_waypointBehavior, jm_getPathsListRunnable_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(t_this))), t_l_geographicMapCellPosition))
+~ jm_setWaypointPathsList_1__hU(t_l_waypointBehavior, jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(t_this))), t_l_geographicMapCellPosition))
 { (jexc != 0):
     ~ return 0
 }

@@ -60,7 +60,7 @@ VAR WorkWaypoint__sv_ID = 0
 ~ temp t_l_geologicalGeographicMapCellPosition = 0
 ~ temp t_l_geologicalResource = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N79331 = false
+~ temp t_jfirst_N79346 = false
 ~ temp t_l_waypointInfoHudPaintable = 0
 ~ temp t_l_unitWaypointBehavior = 0
 ~ temp t_l_rtsLayer = 0
@@ -81,8 +81,8 @@ VAR WorkWaypoint__sv_ID = 0
     ~ t_l_geologicalGeographicMapCellPosition = 0
     ~ t_l_geologicalResource = 0
     ~ t_l_index = jm_size_0(t_l_occupyList)
-    ~ t_jfirst_N79331 = true
-    ~ jh_WorkWaypoint__m_visit_1__pO_1(t_jfirst_N79331, t_l_index, t_l_occupyList, t_l_geologicalGeographicMapCellPosition, t_l_geologicalResource, t_l_outOfResources, t_l_unitLayer)
+    ~ t_jfirst_N79346 = true
+    ~ jh_WorkWaypoint__m_visit_1__pO_1(t_jfirst_N79346, t_l_index, t_l_occupyList, t_l_geologicalGeographicMapCellPosition, t_l_geologicalResource, t_l_outOfResources, t_l_unitLayer)
     { (jexc != 0):
         ~ return 0
     }
@@ -109,9 +109,9 @@ VAR WorkWaypoint__sv_ID = 0
     }
 }
 ~ return 0
-=== function jh_WorkWaypoint__m_visit_1__pO_1(ref t_jfirst_N79331, ref t_l_index, ref t_l_occupyList, ref t_l_geologicalGeographicMapCellPosition, ref t_l_geologicalResource, ref t_l_outOfResources, ref t_l_unitLayer) ===
+=== function jh_WorkWaypoint__m_visit_1__pO_1(ref t_jfirst_N79346, ref t_l_index, ref t_l_occupyList, ref t_l_geologicalGeographicMapCellPosition, ref t_l_geologicalResource, ref t_l_outOfResources, ref t_l_unitLayer) ===
 ~ temp t_l_maxResourceLoad = 0
-~ t_jfirst_N79331 = false
+~ t_jfirst_N79346 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -138,7 +138,7 @@ VAR WorkWaypoint__sv_ID = 0
         ~ return 0
     }
 }
-~ return jh_WorkWaypoint__m_visit_1__pO_1(t_jfirst_N79331, t_l_index, t_l_occupyList, t_l_geologicalGeographicMapCellPosition, t_l_geologicalResource, t_l_outOfResources, t_l_unitLayer)
+~ return jh_WorkWaypoint__m_visit_1__pO_1(t_jfirst_N79346, t_l_index, t_l_occupyList, t_l_geologicalGeographicMapCellPosition, t_l_geologicalResource, t_l_outOfResources, t_l_unitLayer)
 === function jh_WorkWaypoint__m_visit_1__pO_2(ref t_this, ref t_l_rtsLayer, ref t_l_unitWaypointBehavior) ===
 { not (jm_size_0(jm_getConnectedWaypointList_0(t_this)) > 0):
     ~ return 0
@@ -148,12 +148,12 @@ VAR WorkWaypoint__sv_ID = 0
     ~ return 0
 }
 { (jm_isDestroyed_0(t_l_rtsLayer) != 0):
-    ~ jm_remove_1__hO(jm_getConnectedWaypointList_0(t_this), t_l_rtsLayer)
+    ~ jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(t_this), t_l_rtsLayer)
     { (jexc != 0):
         ~ return 0
     }
 - else:
-    ~ jm_insertWaypoint_2__hIO(t_l_unitWaypointBehavior, 0, t_l_rtsLayer)
+    ~ jm_insertWaypoint_2__hIO__xint_RTSLayer(t_l_unitWaypointBehavior, 0, t_l_rtsLayer)
     { (jexc != 0):
         ~ return 0
     }

@@ -86,7 +86,7 @@ VAR WaypointPathRunnableBase__sinit = 0
 ~ t_l_pathFindingLayer = WaypointPathRunnableBase__uget_pathFindingLayer(t_this)
 ~ t_l_targetLayer = WaypointPathRunnableBase__uget_targetPathFindingLayer(t_this)
 { (t_l_targetLayer != 0):
-    ~ t_l_distance = jm_getDistance_2__hOO(WaypointPathRunnableBase__uget_layerDistanceUtil(t_this), t_l_targetLayer, t_l_pathFindingLayer)
+    ~ t_l_distance = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(WaypointPathRunnableBase__uget_layerDistanceUtil(t_this), t_l_targetLayer, t_l_pathFindingLayer)
     { (jexc != 0):
         ~ return 0
     }

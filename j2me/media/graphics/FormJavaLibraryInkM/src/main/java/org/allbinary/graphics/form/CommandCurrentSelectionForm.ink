@@ -77,7 +77,7 @@ VAR CommandCurrentSelectionForm__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(t_this, t_l_graphics)
+~ ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -85,27 +85,27 @@ VAR CommandCurrentSelectionForm__sinit = 0
 === function CommandCurrentSelectionForm__m_initAnimations_0(t_this) ===
 ~ temp t_l_nullAnimation = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N75324 = false
-~ temp t_jfirst_N75438 = false
+~ temp t_jfirst_N75437 = false
+~ temp t_jfirst_N75551 = false
 ~ t_l_nullAnimation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(t_this))
-~ t_jfirst_N75324 = true
-~ jh_CommandCurrentSelectionForm__m_initAnimations_0_1(t_jfirst_N75324, t_l_index, t_this, t_l_nullAnimation)
+~ t_jfirst_N75437 = true
+~ jh_CommandCurrentSelectionForm__m_initAnimations_0_1(t_jfirst_N75437, t_l_index, t_this, t_l_nullAnimation)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(t_this))
-~ t_jfirst_N75438 = true
-~ jh_CommandCurrentSelectionForm__m_initAnimations_0_2(t_jfirst_N75438, t_l_index, t_this, t_l_nullAnimation)
+~ t_jfirst_N75551 = true
+~ jh_CommandCurrentSelectionForm__m_initAnimations_0_2(t_jfirst_N75551, t_l_index, t_this, t_l_nullAnimation)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_CommandCurrentSelectionForm__m_initAnimations_0_1(ref t_jfirst_N75324, ref t_l_index, ref t_this, ref t_l_nullAnimation) ===
-~ t_jfirst_N75324 = false
+=== function jh_CommandCurrentSelectionForm__m_initAnimations_0_1(ref t_jfirst_N75437, ref t_l_index, ref t_this, ref t_l_nullAnimation) ===
+~ t_jfirst_N75437 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -113,9 +113,9 @@ VAR CommandCurrentSelectionForm__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_CommandCurrentSelectionForm__m_initAnimations_0_1(t_jfirst_N75324, t_l_index, t_this, t_l_nullAnimation)
-=== function jh_CommandCurrentSelectionForm__m_initAnimations_0_2(ref t_jfirst_N75438, ref t_l_index, ref t_this, ref t_l_nullAnimation) ===
-~ t_jfirst_N75438 = false
+~ return jh_CommandCurrentSelectionForm__m_initAnimations_0_1(t_jfirst_N75437, t_l_index, t_this, t_l_nullAnimation)
+=== function jh_CommandCurrentSelectionForm__m_initAnimations_0_2(ref t_jfirst_N75551, ref t_l_index, ref t_this, ref t_l_nullAnimation) ===
+~ t_jfirst_N75551 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -123,21 +123,21 @@ VAR CommandCurrentSelectionForm__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_CommandCurrentSelectionForm__m_initAnimations_0_2(t_jfirst_N75438, t_l_index, t_this, t_l_nullAnimation)
+~ return jh_CommandCurrentSelectionForm__m_initAnimations_0_2(t_jfirst_N75551, t_l_index, t_this, t_l_nullAnimation)
 === function CommandCurrentSelectionForm__m_addAll_1__pA(t_this, t_p_items) ===
 ~ temp t_l_items = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N75577 = false
+~ temp t_jfirst_N75690 = false
 ~ t_l_items = t_p_items
 ~ t_l_index = jr_alen(t_l_items)
-~ t_jfirst_N75577 = true
-~ jh_CommandCurrentSelectionForm__m_addAll_1__pA_1(t_jfirst_N75577, t_l_index, t_this, t_l_items)
+~ t_jfirst_N75690 = true
+~ jh_CommandCurrentSelectionForm__m_addAll_1__pA_1(t_jfirst_N75690, t_l_index, t_this, t_l_items)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_CommandCurrentSelectionForm__m_addAll_1__pA_1(ref t_jfirst_N75577, ref t_l_index, ref t_this, ref t_l_items) ===
-~ t_jfirst_N75577 = false
+=== function jh_CommandCurrentSelectionForm__m_addAll_1__pA_1(ref t_jfirst_N75690, ref t_l_index, ref t_this, ref t_l_items) ===
+~ t_jfirst_N75690 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -145,7 +145,7 @@ VAR CommandCurrentSelectionForm__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_CommandCurrentSelectionForm__m_addAll_1__pA_1(t_jfirst_N75577, t_l_index, t_this, t_l_items)
+~ return jh_CommandCurrentSelectionForm__m_addAll_1__pA_1(t_jfirst_N75690, t_l_index, t_this, t_l_items)
 === function CommandCurrentSelectionForm__m_addAt_2__pIO(t_this, t_p_index, t_p_item) ===
 ~ temp t_l_index = 0
 ~ temp t_l_item = 0
@@ -216,22 +216,22 @@ VAR CommandCurrentSelectionForm__sinit = 0
 ~ temp t_l_graphics = 0
 ~ temp t_l_items = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N76762 = false
+~ temp t_jfirst_N76875 = false
 ~ t_l_graphics = t_p_graphics
 ~ t_l_items = t_p_items
 ~ t_l_index = jr_alen(t_l_items)
-~ t_jfirst_N76762 = true
-~ jh_CommandCurrentSelectionForm__m_updateAll_2__pOA_1(t_jfirst_N76762, t_l_index, t_l_items, t_l_graphics, t_this)
+~ t_jfirst_N76875 = true
+~ jh_CommandCurrentSelectionForm__m_updateAll_2__pOA_1(t_jfirst_N76875, t_l_index, t_l_items, t_l_graphics, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_CommandCurrentSelectionForm__m_updateAll_2__pOA_1(ref t_jfirst_N76762, ref t_l_index, ref t_l_items, ref t_l_graphics, ref t_this) ===
-~ t_jfirst_N76762 = false
+=== function jh_CommandCurrentSelectionForm__m_updateAll_2__pOA_1(ref t_jfirst_N76875, ref t_l_index, ref t_l_items, ref t_l_graphics, ref t_this) ===
+~ t_jfirst_N76875 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
-~ jm_preMeasurement_1__hO(jr_aget(t_l_items, t_l_index), t_l_graphics)
+~ jm_preMeasurement_1__hO__xGraphics(jr_aget(t_l_items, t_l_index), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -239,7 +239,7 @@ VAR CommandCurrentSelectionForm__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_CommandCurrentSelectionForm__m_updateAll_2__pOA_1(t_jfirst_N76762, t_l_index, t_l_items, t_l_graphics, t_this)
+~ return jh_CommandCurrentSelectionForm__m_updateAll_2__pOA_1(t_jfirst_N76875, t_l_index, t_l_items, t_l_graphics, t_this)
 === function CommandCurrentSelectionForm__m_updateAt_2__pIO(t_this, t_p_index, t_p_item) ===
 ~ temp t_l_index = 0
 ~ temp t_l_item = 0
@@ -294,7 +294,7 @@ VAR CommandCurrentSelectionForm__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_setBasicColorP_1__hO(t_l_rectangleAdjustedAnimation, t_l_selectedButtonColor)
+    ~ jm_setBasicColorP_1__hO__xBasicColor(t_l_rectangleAdjustedAnimation, t_l_selectedButtonColor)
     { (jexc != 0):
         ~ return 0
     }
@@ -319,7 +319,7 @@ VAR CommandCurrentSelectionForm__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_setBasicColorP_1__hO(t_l_rectangleAdjustedAnimation, t_l_selectedButtonColor)
+    ~ jm_setBasicColorP_1__hO__xBasicColor(t_l_rectangleAdjustedAnimation, t_l_selectedButtonColor)
     { (jexc != 0):
         ~ return 0
     }
@@ -346,7 +346,7 @@ VAR CommandCurrentSelectionForm__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_setBasicColorP_1__hO(t_l_rectangleAdjustedAnimation, t_l_buttonColor)
+    ~ jm_setBasicColorP_1__hO__xBasicColor(t_l_rectangleAdjustedAnimation, t_l_buttonColor)
     { (jexc != 0):
         ~ return 0
     }
@@ -371,7 +371,7 @@ VAR CommandCurrentSelectionForm__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_setBasicColorP_1__hO(t_l_rectangleAdjustedAnimation, t_l_buttonColor)
+    ~ jm_setBasicColorP_1__hO__xBasicColor(t_l_rectangleAdjustedAnimation, t_l_buttonColor)
     { (jexc != 0):
         ~ return 0
     }
@@ -404,11 +404,11 @@ VAR CommandCurrentSelectionForm__sinit = 0
 ~ temp t_l_item = 0
 ~ temp t_l_result = 0
 ~ t_l_item = t_p_item
-~ t_l_result = ScrollCurrentSelectionForm__m_append_1__hO(t_this, t_l_item)
+~ t_l_result = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(t_this, t_l_item)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addAt_2__hIO(t_this, t_l_result, t_l_item)
+~ jm_addAt_2__hIO__xint_ABCustomItem(t_this, t_l_result, t_l_item)
 { (jexc != 0):
     ~ return 0
 }
@@ -437,7 +437,7 @@ VAR CommandCurrentSelectionForm__sinit = 0
 ~ temp t_l_item = 0
 ~ t_l_itemNum = t_p_itemNum
 ~ t_l_item = t_p_item
-~ ScrollCurrentSelectionForm__m_insert_2__hIO(t_this, t_l_itemNum, t_l_item)
+~ ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(t_this, t_l_itemNum, t_l_item)
 { (jexc != 0):
     ~ return 0
 }
@@ -447,7 +447,7 @@ VAR CommandCurrentSelectionForm__sinit = 0
 ~ temp t_l_item = 0
 ~ t_l_itemNum = t_p_itemNum
 ~ t_l_item = t_p_item
-~ ScrollCurrentSelectionForm__m_set_2__hIO(t_this, t_l_itemNum, t_l_item)
+~ ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(t_this, t_l_itemNum, t_l_item)
 { (jexc != 0):
     ~ return 0
 }
@@ -455,11 +455,11 @@ VAR CommandCurrentSelectionForm__sinit = 0
 === function CommandCurrentSelectionForm__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ ScrollCurrentSelectionForm__m_paint_1__hO(t_this, t_l_graphics)
+~ ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -475,11 +475,11 @@ VAR CommandCurrentSelectionForm__sinit = 0
 ~ t_l_item = t_p_item
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y)
+~ jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }
-~ return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(t_this, t_l_graphics, t_l_index, t_l_item, t_l_x, t_l_y)
+~ return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(t_this, t_l_graphics, t_l_index, t_l_item, t_l_x, t_l_y)
 ~ return 0
 === function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(t_this, t_p_graphics, t_p_index, t_p_item, t_p_x, t_p_y) ===
 ~ temp t_l_graphics = 0
@@ -492,10 +492,10 @@ VAR CommandCurrentSelectionForm__sinit = 0
 ~ t_l_item = t_p_item
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y)
+~ jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(t_this), t_l_index), t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }
-~ return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(t_this, t_l_graphics, t_l_index, t_l_item, t_l_x, t_l_y)
+~ return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(t_this, t_l_graphics, t_l_index, t_l_item, t_l_x, t_l_y)
 ~ return 0
 

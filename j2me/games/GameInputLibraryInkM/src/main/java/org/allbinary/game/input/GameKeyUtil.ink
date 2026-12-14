@@ -52,17 +52,12 @@ VAR GameKeyUtil__sv_instance = 0
 === function GameKeyUtil__m_isDirectionKey_1__pI(t_this, t_p_key) ===
 ~ temp t_l_key = 0
 ~ t_l_key = t_p_key
-{ jh_GameKeyUtil__m_isDirectionKey_1__pI_4(t_l_key):
+{ jh_GameKeyUtil__m_isDirectionKey_1__pI_1(t_l_key):
     ~ return 1
 - else:
     ~ return 0
 }
 ~ return 0
-=== function jh_GameKeyUtil__m_isDirectionKey_1__pI_1(ref t_l_key) ===
-{ (t_l_key == Canvas__sget_UP()):
-    ~ return true
-}
-~ return (t_l_key == Canvas__sget_DOWN())
 === function jh_GameKeyUtil__m_isDirectionKey_1__pI_3(ref t_l_key) ===
 { (t_l_key == Canvas__sget_UP()):
     ~ return true
@@ -73,23 +68,8 @@ VAR GameKeyUtil__sv_instance = 0
     ~ return true
 }
 ~ return (t_l_key == Canvas__sget_LEFT())
-=== function jh_GameKeyUtil__m_isDirectionKey_1__pI_5(ref t_l_key) ===
-{ (t_l_key == Canvas__sget_UP()):
-    ~ return true
-}
-~ return (t_l_key == Canvas__sget_DOWN())
-=== function jh_GameKeyUtil__m_isDirectionKey_1__pI_7(ref t_l_key) ===
-{ (t_l_key == Canvas__sget_UP()):
-    ~ return true
-}
-~ return (t_l_key == Canvas__sget_DOWN())
-=== function jh_GameKeyUtil__m_isDirectionKey_1__pI_6(ref t_l_key) ===
-{ jh_GameKeyUtil__m_isDirectionKey_1__pI_7(t_l_key):
-    ~ return true
-}
-~ return (t_l_key == Canvas__sget_LEFT())
-=== function jh_GameKeyUtil__m_isDirectionKey_1__pI_4(ref t_l_key) ===
-{ jh_GameKeyUtil__m_isDirectionKey_1__pI_6(t_l_key):
+=== function jh_GameKeyUtil__m_isDirectionKey_1__pI_1(ref t_l_key) ===
+{ jh_GameKeyUtil__m_isDirectionKey_1__pI_2(t_l_key):
     ~ return true
 }
 ~ return (t_l_key == Canvas__sget_RIGHT())

@@ -63,11 +63,11 @@ VAR RaceTrackPickupLayer__sv_NAME = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setTiledLayer_1__hO(t_l_viewPosition, t_l_tiledLayer)
+~ jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(t_l_viewPosition, t_l_tiledLayer)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addListener_1__hO(RaceTrackPickupLayer__uget_viewPositionEventHandler(t_this), t_this)
+~ jm_addListener_1__hO__xAllBinaryLayer(RaceTrackPickupLayer__uget_viewPositionEventHandler(t_this), t_this)
 { (jexc != 0):
     ~ return 0
 }

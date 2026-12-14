@@ -63,7 +63,7 @@ VAR PropertyInitUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_putF_3__hSOS(t_l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6cbafc0118d5bbd3())), t_l_value)), t_l_logUtil, jgetf_CONSTRUCTOR(t_l_commonStrings))
+~ jm_putF_3__hSOS__xString_LogUtil_String(t_l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6cbafc0118d5bbd3())), t_l_value)), t_l_logUtil, jgetf_CONSTRUCTOR(t_l_commonStrings))
 { (jexc != 0):
     ~ return 0
 }

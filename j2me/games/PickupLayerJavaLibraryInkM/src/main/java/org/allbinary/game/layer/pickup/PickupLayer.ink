@@ -66,7 +66,7 @@ VAR PickupLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_init_2__hOO(t_this, t_l_pickedUpLayerInterfaceFactoryInterface, t_l_animationInterface)
+~ jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(t_this, t_l_pickedUpLayerInterfaceFactoryInterface, t_l_animationInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -122,7 +122,7 @@ VAR PickupLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(t_this), t_l_graphics, t_l_viewX, t_l_viewY)
+~ jm_paintXY_3__hOII__xGraphics_int_int(PickupLayer__uget_animationInterface(t_this), t_l_graphics, t_l_viewX, t_l_viewY)
 { (jexc != 0):
     ~ return 0
 }
@@ -145,7 +145,7 @@ VAR PickupLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(t_this), t_l_graphics, t_l_viewX, t_l_viewY, 3)
+~ jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(PickupLayer__uget_animationInterface(t_this), t_l_graphics, t_l_viewX, t_l_viewY, 3)
 { (jexc != 0):
     ~ return 0
 }
@@ -189,7 +189,7 @@ VAR PickupLayer__sinit = 0
 ~ temp t_l_openGLSurfaceChangedInterface = 0
 ~ t_l_gl = t_p_gl
 ~ t_l_openGLSurfaceChangedInterface = PickupLayer__uget_animationInterface(t_this)
-~ jm_set_1__hO(t_l_openGLSurfaceChangedInterface, t_l_gl)
+~ jm_set_1__hO__xGL(t_l_openGLSurfaceChangedInterface, t_l_gl)
 { (jexc != 0):
     ~ return 0
 }

@@ -360,7 +360,7 @@ VAR TrueTypeFontUtil__sv_instance = 0
         { (jexc != 0):
             ~ return 0
         }
-        ~ TrueTypeFontUtil__uset_fontImage(t_this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(t_this), t_l_image))
+        ~ TrueTypeFontUtil__uset_fontImage(t_this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(t_this), t_l_image))
         { (jexc != 0):
             ~ return 0
         }
@@ -375,7 +375,7 @@ VAR TrueTypeFontUtil__sv_instance = 0
             { (jexc != 0):
                 ~ return 0
             }
-            ~ TrueTypeFontUtil__uset_fontImage(t_this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(t_this), t_l_image))
+            ~ TrueTypeFontUtil__uset_fontImage(t_this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(t_this), t_l_image))
             { (jexc != 0):
                 ~ return 0
             }
@@ -389,7 +389,7 @@ VAR TrueTypeFontUtil__sv_instance = 0
             { (jexc != 0):
                 ~ return 0
             }
-            ~ TrueTypeFontUtil__uset_fontImage(t_this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(t_this), t_l_image))
+            ~ TrueTypeFontUtil__uset_fontImage(t_this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(t_this), t_l_image))
             { (jexc != 0):
                 ~ return 0
             }
@@ -416,9 +416,9 @@ VAR TrueTypeFontUtil__sv_instance = 0
 ~ temp t_l_pixels = 0
 ~ temp t_l_imageData = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N81788 = false
+~ temp t_jfirst_N81920 = false
 ~ temp t_l_row = 0
-~ temp t_jfirst_N81903 = false
+~ temp t_jfirst_N82035 = false
 ~ t_l_image = jm_getFontBitmap_3__hNUU(t_this, 0, TrueTypeFontUtil__uget_cellSize(t_this), jgetf_WHITE(BasicColorFactory__s_getInstance_0()))
 { (jexc != 0):
     ~ return 0
@@ -448,14 +448,14 @@ VAR TrueTypeFontUtil__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N81788 = true
-~ jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_1(t_jfirst_N81788, t_l_index, t_l_pixels)
+~ t_jfirst_N81920 = true
+~ jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_1(t_jfirst_N81920, t_l_index, t_l_pixels)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_row = 0
-~ t_jfirst_N81903 = true
-~ jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_2(t_jfirst_N81903, t_l_row, t_l_height, t_l_imageData, t_l_width, t_l_pixels)
+~ t_jfirst_N82035 = true
+~ jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_2(t_jfirst_N82035, t_l_row, t_l_height, t_l_imageData, t_l_width, t_l_pixels)
 { (jexc != 0):
     ~ return 0
 }
@@ -472,11 +472,11 @@ VAR TrueTypeFontUtil__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_1(ref t_jfirst_N81788, ref t_l_index, ref t_l_pixels) ===
-{ (not t_jfirst_N81788):
+=== function jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_1(ref t_jfirst_N81920, ref t_l_index, ref t_l_pixels) ===
+{ (not t_jfirst_N81920):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N81788 = false
+~ t_jfirst_N81920 = false
 { (not (t_l_index < jr_alen(t_l_pixels))):
     ~ return 0
 }
@@ -484,12 +484,12 @@ VAR TrueTypeFontUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_1(t_jfirst_N81788, t_l_index, t_l_pixels)
-=== function jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_2(ref t_jfirst_N81903, ref t_l_row, ref t_l_height, ref t_l_imageData, ref t_l_width, ref t_l_pixels) ===
-{ (not t_jfirst_N81903):
+~ return jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_1(t_jfirst_N81920, t_l_index, t_l_pixels)
+=== function jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_2(ref t_jfirst_N82035, ref t_l_row, ref t_l_height, ref t_l_imageData, ref t_l_width, ref t_l_pixels) ===
+{ (not t_jfirst_N82035):
     ~ t_l_row = (t_l_row + 1)
 }
-~ t_jfirst_N81903 = false
+~ t_jfirst_N82035 = false
 { (not (t_l_row < t_l_height)):
     ~ return 0
 }
@@ -497,7 +497,7 @@ VAR TrueTypeFontUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_2(t_jfirst_N81903, t_l_row, t_l_height, t_l_imageData, t_l_width, t_l_pixels)
+~ return jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_2(t_jfirst_N82035, t_l_row, t_l_height, t_l_imageData, t_l_width, t_l_pixels)
 === function jh_TrueTypeFontUtil__m_saveFontAtlasAsFile_0_3(ref t_l_imageData) ===
 ~ temp t_jarr = 0
 ~ t_jarr = jr_newArray(1)
@@ -520,7 +520,7 @@ VAR TrueTypeFontUtil__sv_instance = 0
 ~ temp t_l_x = 0
 ~ temp t_l_y = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N82923 = false
+~ temp t_jfirst_N83055 = false
 ~ t_l_filename = t_p_filename
 ~ t_l_cellSize = t_p_cellSize
 ~ t_l_basicColor = t_p_basicColor
@@ -550,18 +550,18 @@ VAR TrueTypeFontUtil__sv_instance = 0
 ~ t_l_x = 0
 ~ t_l_y = 0
 ~ t_l_index = 0
-~ t_jfirst_N82923 = true
-~ jh_TrueTypeFontUtil__m_getFontBitmap_3__pSIO_1(t_jfirst_N82923, t_l_index, t_this, t_l_bounds, t_l_biggestHeight, t_l_cellSize, t_l_x, t_l_y, t_l_cellsPerRow2, t_l_cellsPerRow3, t_l_cellsPerRow4, t_l_cellsPerRow5, t_l_cellsPerRow6, t_l_cellsPerRow7, t_l_graphics)
+~ t_jfirst_N83055 = true
+~ jh_TrueTypeFontUtil__m_getFontBitmap_3__pSIO_1(t_jfirst_N83055, t_l_index, t_this, t_l_bounds, t_l_biggestHeight, t_l_cellSize, t_l_x, t_l_y, t_l_cellsPerRow2, t_l_cellsPerRow3, t_l_cellsPerRow4, t_l_cellsPerRow5, t_l_cellsPerRow6, t_l_cellsPerRow7, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_l_image
 ~ return 0
-=== function jh_TrueTypeFontUtil__m_getFontBitmap_3__pSIO_1(ref t_jfirst_N82923, ref t_l_index, ref t_this, ref t_l_bounds, ref t_l_biggestHeight, ref t_l_cellSize, ref t_l_x, ref t_l_y, ref t_l_cellsPerRow2, ref t_l_cellsPerRow3, ref t_l_cellsPerRow4, ref t_l_cellsPerRow5, ref t_l_cellsPerRow6, ref t_l_cellsPerRow7, ref t_l_graphics) ===
-{ (not t_jfirst_N82923):
+=== function jh_TrueTypeFontUtil__m_getFontBitmap_3__pSIO_1(ref t_jfirst_N83055, ref t_l_index, ref t_this, ref t_l_bounds, ref t_l_biggestHeight, ref t_l_cellSize, ref t_l_x, ref t_l_y, ref t_l_cellsPerRow2, ref t_l_cellsPerRow3, ref t_l_cellsPerRow4, ref t_l_cellsPerRow5, ref t_l_cellsPerRow6, ref t_l_cellsPerRow7, ref t_l_graphics) ===
+{ (not t_jfirst_N83055):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N82923 = false
+~ t_jfirst_N83055 = false
 { (not (t_l_index < TrueTypeFontUtil__uget_size(t_this))):
     ~ return 0
 }
@@ -613,13 +613,13 @@ VAR TrueTypeFontUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TrueTypeFontUtil__m_getFontBitmap_3__pSIO_1(t_jfirst_N82923, t_l_index, t_this, t_l_bounds, t_l_biggestHeight, t_l_cellSize, t_l_x, t_l_y, t_l_cellsPerRow2, t_l_cellsPerRow3, t_l_cellsPerRow4, t_l_cellsPerRow5, t_l_cellsPerRow6, t_l_cellsPerRow7, t_l_graphics)
+~ return jh_TrueTypeFontUtil__m_getFontBitmap_3__pSIO_1(t_jfirst_N83055, t_l_index, t_this, t_l_bounds, t_l_biggestHeight, t_l_cellSize, t_l_x, t_l_y, t_l_cellsPerRow2, t_l_cellsPerRow3, t_l_cellsPerRow4, t_l_cellsPerRow5, t_l_cellsPerRow6, t_l_cellsPerRow7, t_l_graphics)
 === function TrueTypeFontUtil__m_getFontWidths_2__pSI(t_this, t_p_filename, t_p_fontSize) ===
 ~ temp t_l_filename = 0
 ~ temp t_l_fontSize = 0
 ~ temp t_l_commonStrings = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N84071 = false
+~ temp t_jfirst_N84203 = false
 ~ t_l_filename = t_p_filename
 ~ t_l_fontSize = t_p_fontSize
 ~ t_l_commonStrings = CommonStrings__s_getInstance_0()
@@ -627,8 +627,8 @@ VAR TrueTypeFontUtil__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N84071 = true
-~ jh_TrueTypeFontUtil__m_getFontWidths_2__pSI_1(t_jfirst_N84071, t_l_index, t_this, t_l_fontSize)
+~ t_jfirst_N84203 = true
+~ jh_TrueTypeFontUtil__m_getFontWidths_2__pSI_1(t_jfirst_N84203, t_l_index, t_this, t_l_fontSize)
 { (jexc != 0):
     ~ return 0
 }
@@ -659,13 +659,13 @@ VAR TrueTypeFontUtil__sv_instance = 0
     ~ return (jr_aget(TrueTypeFontUtil__uget_characterArray(t_this), 0) <= 90)
 }
 ~ return false
-=== function jh_TrueTypeFontUtil__m_getFontWidths_2__pSI_1(ref t_jfirst_N84071, ref t_l_index, ref t_this, ref t_l_fontSize) ===
+=== function jh_TrueTypeFontUtil__m_getFontWidths_2__pSI_1(ref t_jfirst_N84203, ref t_l_index, ref t_this, ref t_l_fontSize) ===
 ~ temp t_l_shortPatternIndex = 0
 ~ temp t_l_w = 0
-{ (not t_jfirst_N84071):
+{ (not t_jfirst_N84203):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N84071 = false
+~ t_jfirst_N84203 = false
 { (not (t_l_index < TrueTypeFontUtil__uget_size(t_this))):
     ~ return 0
 }
@@ -732,7 +732,7 @@ VAR TrueTypeFontUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TrueTypeFontUtil__m_getFontWidths_2__pSI_1(t_jfirst_N84071, t_l_index, t_this, t_l_fontSize)
+~ return jh_TrueTypeFontUtil__m_getFontWidths_2__pSI_1(t_jfirst_N84203, t_l_index, t_this, t_l_fontSize)
 // jstr jls_9abc83a016839f17 47,102,111,110,116,95,49,48,50,52,46,112,110,103
 // jstr jls_11889b307841b3bc 47,102,111,110,116,95,53,49,50,46,112,110,103
 

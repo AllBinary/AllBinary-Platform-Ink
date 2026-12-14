@@ -51,7 +51,7 @@ VAR UpgradableWideRTSLayerPaintable__sinit = 0
 === function UpgradableWideRTSLayerPaintable__m_update_1__pO(t_this, t_p_rtsLayer) ===
 ~ temp t_l_rtsLayer = 0
 ~ t_l_rtsLayer = t_p_rtsLayer
-~ RTSLayerCompositePaintable__m_update_1__hO(t_this, t_l_rtsLayer)
+~ RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(t_this, t_l_rtsLayer)
 { (jexc != 0):
     ~ return 0
 }

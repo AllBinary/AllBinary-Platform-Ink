@@ -117,12 +117,12 @@ VAR RTSPlayerGameInput__sinit = 0
 === function RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(t_this, t_p_allBinaryGameLayerManager) ===
 ~ temp t_l_allBinaryGameLayerManager = 0
 ~ t_l_allBinaryGameLayerManager = t_p_allBinaryGameLayerManager
-~ jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(t_this), t_l_allBinaryGameLayerManager)
+~ jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(t_this), t_l_allBinaryGameLayerManager)
 { (jexc != 0):
     ~ return 0
 }
 { (RTSPlayerGameInput__uget_selectedRtsFormInput(t_this) != NullRTSFormInputFactory__s_getInstance_0()):
-    ~ jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRtsFormInput(t_this), t_l_allBinaryGameLayerManager)
+    ~ jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(RTSPlayerGameInput__uget_selectedRtsFormInput(t_this), t_l_allBinaryGameLayerManager)
     { (jexc != 0):
         ~ return 0
     }
@@ -244,12 +244,12 @@ VAR RTSPlayerGameInput__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_RTSPlayerGameInput__m_processInput_1__pO_2(ref t_jfirst_N97708, ref t_l_index, ref t_l_size, ref t_this, ref t_l_key, ref t_l_layerManager) ===
+=== function jh_RTSPlayerGameInput__m_processInput_1__pO_2(ref t_jfirst_N97809, ref t_l_index, ref t_l_size, ref t_this, ref t_l_key, ref t_l_layerManager) ===
 ~ temp t_l_gameKeyEvent = 0
-{ (not t_jfirst_N97708):
+{ (not t_jfirst_N97809):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N97708 = false
+~ t_jfirst_N97809 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -269,21 +269,21 @@ VAR RTSPlayerGameInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_processEvent_2__hOO(jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(t_this), t_l_key), t_l_layerManager, t_l_gameKeyEvent)
+~ jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(t_this), t_l_key), t_l_layerManager, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_processEvent_2__hOO(jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(t_this), t_l_key), t_l_layerManager, t_l_gameKeyEvent)
+~ jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(t_this), t_l_key), t_l_layerManager, t_l_gameKeyEvent)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_RTSPlayerGameInput__m_processInput_1__pO_2(t_jfirst_N97708, t_l_index, t_l_size, t_this, t_l_key, t_l_layerManager)
+~ return jh_RTSPlayerGameInput__m_processInput_1__pO_2(t_jfirst_N97809, t_l_index, t_l_size, t_this, t_l_key, t_l_layerManager)
 === function jh_RTSPlayerGameInput__m_processInput_1__pO_1(ref t_this, ref t_l_layerManager) ===
 ~ temp t_l_size = 0
 ~ temp t_l_key = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N97708 = false
-~ jm_processMotionInput_1__hO(t_this, t_l_layerManager)
+~ temp t_jfirst_N97809 = false
+~ jm_processMotionInput_1__hO__xAllBinaryLayerManager(t_this, t_l_layerManager)
 { (jexc != 0):
     ~ return 0
 }
@@ -293,8 +293,8 @@ VAR RTSPlayerGameInput__sinit = 0
 }
 ~ t_l_key = 0
 ~ t_l_index = 0
-~ t_jfirst_N97708 = true
-~ jh_RTSPlayerGameInput__m_processInput_1__pO_2(t_jfirst_N97708, t_l_index, t_l_size, t_this, t_l_key, t_l_layerManager)
+~ t_jfirst_N97809 = true
+~ jh_RTSPlayerGameInput__m_processInput_1__pO_2(t_jfirst_N97809, t_l_index, t_l_size, t_this, t_l_key, t_l_layerManager)
 { (jexc != 0):
     ~ return 0
 }
@@ -366,7 +366,7 @@ VAR RTSPlayerGameInput__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ t_l_layer = jm_getLayerInterface_1__hO(RTSPlayerGameInput__uget_layerPositionFinderInterface(t_this), t_l_geographicMapCellPosition)
+    ~ t_l_layer = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(RTSPlayerGameInput__uget_layerPositionFinderInterface(t_this), t_l_geographicMapCellPosition)
     { (jexc != 0):
         ~ return 0
     }
@@ -382,7 +382,7 @@ VAR RTSPlayerGameInput__sinit = 0
         }
     }
     ~ t_l_foundRTSLayer = t_l_layer
-    ~ jm_setSelectedRTSLayer_2__hOO(t_this, t_l_foundRTSLayer, t_l_geographicMapCellPosition)
+    ~ jm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition(t_this, t_l_foundRTSLayer, t_l_geographicMapCellPosition)
     { (jexc != 0):
         ~ return 0
     }
@@ -402,7 +402,7 @@ VAR RTSPlayerGameInput__sinit = 0
 ~ temp t_l_geographicMapCellPosition = 0
 ~ t_l_rtsLayer = t_p_rtsLayer
 ~ t_l_geographicMapCellPosition = t_p_geographicMapCellPosition
-~ jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(t_this), t_l_rtsLayer)
+~ jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(t_this), t_l_rtsLayer)
 { (jexc != 0):
     ~ return 0
 }
@@ -417,7 +417,7 @@ VAR RTSPlayerGameInput__sinit = 0
 ~ temp t_l_width = 0
 ~ temp t_l_height = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N100237 = false
+~ temp t_jfirst_N100338 = false
 ~ temp t_l_point = 0
 ~ t_l_graphics = t_p_graphics
 ~ t_l_geographicMapCellPosition = jm_getSelectedGeographicCellPosition_0(jm_getSelectedRtsFormInput_0(t_this))
@@ -448,8 +448,8 @@ VAR RTSPlayerGameInput__sinit = 0
 ~ t_l_height = 0
 { (jm_size_0(t_l_list) > 0):
     ~ t_l_index = (jm_size_0(t_l_list) - 1)
-    ~ t_jfirst_N100237 = true
-    ~ jh_RTSPlayerGameInput__m_paint_1__pO_1(t_jfirst_N100237, t_l_index, t_l_list, t_l_width, t_l_height, t_l_graphics, t_l_allBinaryTiledLayer)
+    ~ t_jfirst_N100338 = true
+    ~ jh_RTSPlayerGameInput__m_paint_1__pO_1(t_jfirst_N100338, t_l_index, t_l_list, t_l_width, t_l_height, t_l_graphics, t_l_allBinaryTiledLayer)
     { (jexc != 0):
         ~ return 0
     }
@@ -474,12 +474,12 @@ VAR RTSPlayerGameInput__sinit = 0
     }
 }
 ~ return 0
-=== function jh_RTSPlayerGameInput__m_paint_1__pO_1(ref t_jfirst_N100237, ref t_l_index, ref t_l_list, ref t_l_width, ref t_l_height, ref t_l_graphics, ref t_l_allBinaryTiledLayer) ===
+=== function jh_RTSPlayerGameInput__m_paint_1__pO_1(ref t_jfirst_N100338, ref t_l_index, ref t_l_list, ref t_l_width, ref t_l_height, ref t_l_graphics, ref t_l_allBinaryTiledLayer) ===
 ~ temp t_l_rtsLayer = 0
-{ (not t_jfirst_N100237):
+{ (not t_jfirst_N100338):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N100237 = false
+~ t_jfirst_N100338 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -499,7 +499,7 @@ VAR RTSPlayerGameInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_RTSPlayerGameInput__m_paint_1__pO_1(t_jfirst_N100237, t_l_index, t_l_list, t_l_width, t_l_height, t_l_graphics, t_l_allBinaryTiledLayer)
+~ return jh_RTSPlayerGameInput__m_paint_1__pO_1(t_jfirst_N100338, t_l_index, t_l_list, t_l_width, t_l_height, t_l_graphics, t_l_allBinaryTiledLayer)
 === function RTSPlayerGameInput__m_updatePaintable_0(t_this) ===
 ~ return 0
 === function RTSPlayerGameInput__m_getSelectedBuildingPlayerGameInput_0(t_this) ===
@@ -511,7 +511,7 @@ VAR RTSPlayerGameInput__sinit = 0
 === function RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO(t_this, t_p_selectedRtsFormInput) ===
 ~ temp t_l_selectedRtsFormInput = 0
 ~ t_l_selectedRtsFormInput = t_p_selectedRtsFormInput
-~ jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_2a588eb9327eb0ef())), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_selectedRtsFormInput))), t_this, jr_str(jls_15b5e2263541e346()))
+~ jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_2a588eb9327eb0ef())), jm_toString_1__hO__xRTSFormInput(StringUtil__s_getInstance_0(), t_l_selectedRtsFormInput))), t_this, jr_str(jls_15b5e2263541e346()))
 { (jexc != 0):
     ~ return 0
 }

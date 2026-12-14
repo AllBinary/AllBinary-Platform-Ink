@@ -70,7 +70,7 @@ VAR TimeStampUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(t_this), t_l_date)
+~ return jm_format_1__hO__xDate(TimeStampUtil__uget_simpleDataFormat(t_this), t_l_date)
 ~ return 0
 // jstr jls_394bf26bfdd8cf6f 121,121,121,121,45,77,77,45,100,100,32,72,72,58,109,109,58,115,115,46,83,83,83
 

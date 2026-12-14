@@ -113,7 +113,7 @@ VAR TsUtil__sv_instance = 0
 ~ temp t_l_object2 = 0
 ~ t_l_anyType = t_p_anyType
 ~ t_l_object2 = t_p_object2
-~ return jm_equals_1__hO(t_l_anyType, t_l_object2)
+~ return jm_equals_1__hO__xAny(t_l_anyType, t_l_object2)
 ~ return 0
 === function TsUtil__m_toNumberFromChar_1__pC(t_this, t_p_value) ===
 ~ temp t_l_value = 0

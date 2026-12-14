@@ -63,7 +63,7 @@ VAR MidletExitProcessorFactory__sv_instance = 0
 }
 ~ return 0
 === function jh_MidletExitProcessorFactory__m_getExitInstance_1__pO_1(ref t_l_midlet) ===
-{ (AppletUtil__s_isAppletLoader_1__hO(t_l_midlet) != 0):
+{ (AppletUtil__s_isAppletLoader_1__hO__xMIDlet(t_l_midlet) != 0):
     ~ return true
 }
 ~ return (J2MEUtil__s_isJ2ME_0() != 0)

@@ -81,7 +81,7 @@ VAR OpenGLESImage__sv_TYPE = 0
     ~ return 0
 }
 ~ OpenGLESImage__initFields(t_this)
-~ OpenGLESImage__uset_openGLBitmap(t_this, jm_createBitmap_1__hO(t_l_bitmapFactory, t_l_image))
+~ OpenGLESImage__uset_openGLBitmap(t_this, jm_createBitmap_1__hO__xImage(t_l_bitmapFactory, t_l_image))
 { (jexc != 0):
     ~ return 0
 }

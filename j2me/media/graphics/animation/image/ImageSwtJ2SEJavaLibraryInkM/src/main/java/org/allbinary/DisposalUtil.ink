@@ -67,7 +67,7 @@ VAR DisposalUtil__sv_instance = 0
 }
 { (jm_isMutable_0(t_l_image) != 0):
     ~ t_l_mutableImage = t_l_image
-    ~ jm_disposeResource_1__hO(t_this, jm_getImage_0(t_l_mutableImage))
+    ~ jm_disposeResource_1__hO__xResource(t_this, jm_getImage_0(t_l_mutableImage))
     { (jexc != 0):
         ~ return 0
     }

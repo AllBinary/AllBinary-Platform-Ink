@@ -100,7 +100,7 @@ VAR RTSLayerSelectedLogHelper__sv_instanceC = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_pathsList))
+~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), t_l_pathsList))
 { (jexc != 0):
     ~ return 0
 }
@@ -133,7 +133,7 @@ VAR RTSLayerSelectedLogHelper__sv_instanceC = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_nextUnvisitedPathGeographicMapCellPosition))
+~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(StringUtil__s_getInstance_0(), t_l_nextUnvisitedPathGeographicMapCellPosition))
 { (jexc != 0):
     ~ return 0
 }
@@ -384,7 +384,7 @@ VAR RTSLayerSelectedLogHelper__sv_instanceC = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(t_l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getTotalVisited_0(t_l_geographicMapCellHistory)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_1__hO(t_l_stringUtil, t_l_currentGeographicMapCellPosition)), jr_str(jls_1e592b5a908eead9())), jm_toString_1__hO(t_l_stringUtil, t_l_pathList))), t_this, jr_str(jls_1aeed25cc2c33a31()))
+~ jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(t_l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getTotalVisited_0(t_l_geographicMapCellHistory)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xGeographicMapCellPosition(t_l_stringUtil, t_l_currentGeographicMapCellPosition)), jr_str(jls_1e592b5a908eead9())), jm_toString_1__hO__xBasicArrayList(t_l_stringUtil, t_l_pathList))), t_this, jr_str(jls_1aeed25cc2c33a31()))
 { (jexc != 0):
     ~ return 0
 }

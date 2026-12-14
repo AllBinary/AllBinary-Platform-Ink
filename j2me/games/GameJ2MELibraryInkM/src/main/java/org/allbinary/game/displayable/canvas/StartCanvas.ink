@@ -199,7 +199,7 @@ VAR StartCanvas__sv_BOT_GAME_STATS = 0
 }
 ~ StartCanvas__uset_overlayPaintable(t_this, t_l_overlayPaintable)
 ~ StartCanvas__uset_highScoresFactoryInterface(t_this, t_l_highScoresFactoryInterface)
-~ jm_setDefaultPaintableInterface_1__hO(t_this, t_l_paintable)
+~ jm_setDefaultPaintableInterface_1__hO__xPaintable(t_this, t_l_paintable)
 { (jexc != 0):
     ~ return 0
 }
@@ -275,7 +275,7 @@ VAR StartCanvas__sv_BOT_GAME_STATS = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_init_2__hOO(t_l_scrollSelectionForm, t_l_rectangle, t_l_formType)
+    ~ jm_init_2__hOO__xRectangle_FormType(t_l_scrollSelectionForm, t_l_rectangle, t_l_formType)
     { (jexc != 0):
         ~ return 0
     }
@@ -366,7 +366,7 @@ VAR StartCanvas__sv_BOT_GAME_STATS = 0
 ~ return t_jarr
 === function jh_StartCanvas__m_getCustomCommands_0_2(ref t_l_list, ref t_l_inApplicationPurchaseFactory) ===
 { (jm_size_0(t_l_list) > 0):
-    ~ return (jm_isPurchased_1__hO(t_l_inApplicationPurchaseFactory, jm_get_1__hI(t_l_list, 0)) == 0)
+    ~ return (jm_isPurchased_1__hO__xLockableFeature(t_l_inApplicationPurchaseFactory, jm_get_1__hI(t_l_list, 0)) == 0)
 }
 ~ return false
 === function jh_StartCanvas__m_getCustomCommands_0_3(ref t_l_commandList, ref t_l_gameCommandsFactory) ===
@@ -408,7 +408,7 @@ VAR StartCanvas__sv_BOT_GAME_STATS = 0
 ~ temp t_l_commandArray = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N100178 = false
+~ temp t_jfirst_N100746 = false
 ~ t_l_cmdListener = t_p_cmdListener
 ~ jm_removeAllCommands_0(t_this)
 { (jexc != 0):
@@ -420,8 +420,8 @@ VAR StartCanvas__sv_BOT_GAME_STATS = 0
 }
 ~ t_l_size = jr_alen(t_l_commandArray)
 ~ t_l_index = 0
-~ t_jfirst_N100178 = true
-~ jh_StartCanvas__m_initCommands_1__pO_1(t_jfirst_N100178, t_l_index, t_l_size, t_this, t_l_commandArray)
+~ t_jfirst_N100746 = true
+~ jh_StartCanvas__m_initCommands_1__pO_1(t_jfirst_N100746, t_l_index, t_l_size, t_this, t_l_commandArray)
 { (jexc != 0):
     ~ return 0
 }
@@ -429,24 +429,24 @@ VAR StartCanvas__sv_BOT_GAME_STATS = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCommandListener_1__hO(t_this, t_l_cmdListener)
+~ jm_setCommandListener_1__hO__xCommandListener(t_this, t_l_cmdListener)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_StartCanvas__m_initCommands_1__pO_1(ref t_jfirst_N100178, ref t_l_index, ref t_l_size, ref t_this, ref t_l_commandArray) ===
-{ (not t_jfirst_N100178):
+=== function jh_StartCanvas__m_initCommands_1__pO_1(ref t_jfirst_N100746, ref t_l_index, ref t_l_size, ref t_this, ref t_l_commandArray) ===
+{ (not t_jfirst_N100746):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N100178 = false
+~ t_jfirst_N100746 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
-~ jm_addCommand_1__hO(t_this, jr_aget(t_l_commandArray, t_l_index))
+~ jm_addCommand_1__hO__xCommand(t_this, jr_aget(t_l_commandArray, t_l_index))
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_StartCanvas__m_initCommands_1__pO_1(t_jfirst_N100178, t_l_index, t_l_size, t_this, t_l_commandArray)
+~ return jh_StartCanvas__m_initCommands_1__pO_1(t_jfirst_N100746, t_l_index, t_l_size, t_this, t_l_commandArray)
 === function StartCanvas__m_initPostPaint_0(t_this) ===
 ~ return 0
 === function StartCanvas__m_mediaInit_0(t_this) ===
@@ -583,7 +583,7 @@ VAR StartCanvas__sv_BOT_GAME_STATS = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), t_l_gameKeyEvent)
+    ~ jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), t_l_gameKeyEvent)
     { (jexc != 0):
         ~ return 0
     }
@@ -631,7 +631,7 @@ VAR StartCanvas__sv_BOT_GAME_STATS = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), t_l_gameKeyEvent)
+    ~ jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), t_l_gameKeyEvent)
     { (jexc != 0):
         ~ return 0
     }
@@ -711,27 +711,27 @@ VAR StartCanvas__sv_BOT_GAME_STATS = 0
 === function StartCanvas__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paint_1__hO(StartCanvas__uget_paintableInterface(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(StartCanvas__uget_paintableInterface(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintXY_3__hOII(StartCanvas__uget_paintedSpecialAnimationInterface(t_this), t_l_graphics, 0, 0)
+~ jm_paintXY_3__hOII__xGraphics_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(t_this), t_l_graphics, 0, 0)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(StartCanvas__uget_highScoresPaintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(StartCanvas__uget_highScoresPaintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(StartCanvas__uget_overlayPaintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(StartCanvas__uget_overlayPaintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(StartCanvas__uget_progressPaintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(StartCanvas__uget_progressPaintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -739,11 +739,11 @@ VAR StartCanvas__sv_BOT_GAME_STATS = 0
 === function StartCanvas__m_paintThreed_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paintThreed_1__hO(StartCanvas__uget_paintableInterface(t_this), t_l_graphics)
+~ jm_paintThreed_1__hO__xGraphics(StartCanvas__uget_paintableInterface(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paintThreedXYZ_4__hOIII(StartCanvas__uget_paintedSpecialAnimationInterface(t_this), t_l_graphics, 0, 0, 0)
+~ jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(t_this), t_l_graphics, 0, 0, 0)
 { (jexc != 0):
     ~ return 0
 }
@@ -772,7 +772,7 @@ VAR StartCanvas__sv_BOT_GAME_STATS = 0
             { (t_l_highScores == NullHighScoresSingletonFactory__s_getInstance_0()):
                 ~ t_l_newState = 0
             - else:
-                ~ jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(t_this), t_l_highScores)
+                ~ jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(t_this), t_l_highScores)
                 { (jexc != 0):
                     ~ return 0
                 }

@@ -101,7 +101,7 @@ VAR GameKeyFromMotionGestureEventListener__sinit = 0
     }
     ~ GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent(t_this, t_l_gameKeyEvent)
     { jh_GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO_2(t_l_gameKeyEvent):
-        ~ jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), t_l_gameKeyEvent)
+        ~ jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), t_l_gameKeyEvent)
         { (jexc != 0):
             ~ return 0
         }

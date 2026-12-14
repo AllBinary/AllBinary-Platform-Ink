@@ -61,7 +61,7 @@ VAR PreGameLockablePaintable__sinit = 0
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
 { jh_PreGameLockablePaintable__m_paint_4__pOIII_1(t_this):
-    ~ jm_paintXY_3__hOII(jm_getAnimation_0(t_this), t_l_graphics, (jm_getDx_0(jm_getPaintableForm_0(t_this)) - PreGameLockablePaintable__uget_halfWidth(t_this)), (jm_getDy_0(jm_getPaintableForm_0(t_this)) + 34))
+    ~ jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(t_this), t_l_graphics, (jm_getDx_0(jm_getPaintableForm_0(t_this)) - PreGameLockablePaintable__uget_halfWidth(t_this)), (jm_getDy_0(jm_getPaintableForm_0(t_this)) + 34))
     { (jexc != 0):
         ~ return 0
     }

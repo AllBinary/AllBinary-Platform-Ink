@@ -78,7 +78,7 @@ VAR RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = 0
 === function RaceTrackAdjacentDropLayerFactory__m_add_1__pO(t_this, t_p_layerInterfaceFactoryInterface) ===
 ~ temp t_l_layerInterfaceFactoryInterface = 0
 ~ t_l_layerInterfaceFactoryInterface = t_p_layerInterfaceFactoryInterface
-~ jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(t_this), t_l_layerInterfaceFactoryInterface)
+~ jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(t_this), t_l_layerInterfaceFactoryInterface)
 { (jexc != 0):
     ~ return 0
 }

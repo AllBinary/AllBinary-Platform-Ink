@@ -156,7 +156,7 @@ VAR CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC = 0
 === function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(t_this, t_p_touchButtonInput) ===
 ~ temp t_l_touchButtonInput = 0
 ~ t_l_touchButtonInput = t_p_touchButtonInput
-~ jm_appendTouchButtonInput_2__hSO(t_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(t_this), t_l_touchButtonInput)
+~ jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(t_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(t_this), t_l_touchButtonInput)
 { (jexc != 0):
     ~ return 0
 }
@@ -164,7 +164,7 @@ VAR CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC = 0
 === function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(t_this, t_p_touchButtonInput) ===
 ~ temp t_l_touchButtonInput = 0
 ~ t_l_touchButtonInput = t_p_touchButtonInput
-~ jm_appendTouchButtonInput_2__hSO(t_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(t_this), t_l_touchButtonInput)
+~ jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(t_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(t_this), t_l_touchButtonInput)
 { (jexc != 0):
     ~ return 0
 }
@@ -172,7 +172,7 @@ VAR CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC = 0
 === function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(t_this, t_p_touchButtonInput) ===
 ~ temp t_l_touchButtonInput = 0
 ~ t_l_touchButtonInput = t_p_touchButtonInput
-~ jm_appendTouchButtonInput_2__hSO(t_this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(t_this), t_l_touchButtonInput)
+~ jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(t_this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(t_this), t_l_touchButtonInput)
 { (jexc != 0):
     ~ return 0
 }
@@ -180,7 +180,7 @@ VAR CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC = 0
 === function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(t_this, t_p_touchButtonInput) ===
 ~ temp t_l_touchButtonInput = 0
 ~ t_l_touchButtonInput = t_p_touchButtonInput
-~ jm_appendTouchButtonInput_2__hSO(t_this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(t_this), t_l_touchButtonInput)
+~ jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(t_this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(t_this), t_l_touchButtonInput)
 { (jexc != 0):
     ~ return 0
 }
@@ -188,7 +188,7 @@ VAR CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC = 0
 === function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(t_this, t_p_touchButtonInput) ===
 ~ temp t_l_touchButtonInput = 0
 ~ t_l_touchButtonInput = t_p_touchButtonInput
-~ jm_appendTouchButtonInput_2__hSO(t_this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(t_this), t_l_touchButtonInput)
+~ jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(t_this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(t_this), t_l_touchButtonInput)
 { (jexc != 0):
     ~ return 0
 }
@@ -215,7 +215,7 @@ VAR CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC = 0
 ~ temp t_l_touchButtonInput = 0
 ~ temp t_l_isRemoved = 0
 ~ t_l_touchButtonInput = t_p_touchButtonInput
-~ t_l_isRemoved = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(t_this, t_l_touchButtonInput)
+~ t_l_isRemoved = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(t_this, t_l_touchButtonInput)
 { (jexc != 0):
     ~ return 0
 }
@@ -232,7 +232,7 @@ VAR CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC = 0
 === function CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(t_this, t_p_touchButtonInput) ===
 ~ temp t_l_touchButtonInput = 0
 ~ t_l_touchButtonInput = t_p_touchButtonInput
-~ CurrentlyPressedTouchButtonSingleton__m_add_1__hO(t_this, t_l_touchButtonInput)
+~ CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(t_this, t_l_touchButtonInput)
 { (jexc != 0):
     ~ return 0
 }

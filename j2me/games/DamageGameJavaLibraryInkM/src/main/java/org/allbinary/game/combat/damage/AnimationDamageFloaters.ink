@@ -36,7 +36,7 @@ VAR AnimationDamageFloaters__sinit = 0
 ~ temp t_l_dx = 0
 ~ temp t_l_dy = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N71420 = false
+~ temp t_jfirst_N71435 = false
 ~ t_l_layerInterface = t_p_layerInterface
 ~ t_l_animationInterfaceArray = t_p_animationInterfaceArray
 ~ t_l_dx = t_p_dx
@@ -48,8 +48,8 @@ VAR AnimationDamageFloaters__sinit = 0
 ~ AnimationDamageFloaters__initFields(t_this)
 ~ AnimationDamageFloaters__uset_animationInterfaceArray(t_this, t_l_animationInterfaceArray)
 ~ t_l_index = (jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(t_this)) - 1)
-~ t_jfirst_N71420 = true
-~ jh_AnimationDamageFloaters__init_4_1(t_jfirst_N71420, t_l_index, t_this)
+~ t_jfirst_N71435 = true
+~ jh_AnimationDamageFloaters__init_4_1(t_jfirst_N71435, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -61,11 +61,11 @@ VAR AnimationDamageFloaters__sinit = 0
 ~ AnimationDamageFloaters__uset_dx(t_this, t_l_dx)
 ~ AnimationDamageFloaters__uset_dy(t_this, t_l_dy)
 ~ return 0
-=== function jh_AnimationDamageFloaters__init_4_1(ref t_jfirst_N71420, ref t_l_index, ref t_this) ===
-{ (not t_jfirst_N71420):
+=== function jh_AnimationDamageFloaters__init_4_1(ref t_jfirst_N71435, ref t_l_index, ref t_this) ===
+{ (not t_jfirst_N71435):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N71420 = false
+~ t_jfirst_N71435 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -73,7 +73,7 @@ VAR AnimationDamageFloaters__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_AnimationDamageFloaters__init_4_1(t_jfirst_N71420, t_l_index, t_this)
+~ return jh_AnimationDamageFloaters__init_4_1(t_jfirst_N71435, t_l_index, t_this)
 === function AnimationDamageFloaters__new_4(t_p_layerInterface, t_p_animationInterfaceArray, t_p_dx, t_p_dy) ===
 ~ temp t_this = 0
 ~ AnimationDamageFloaters__clinit()
@@ -127,13 +127,13 @@ VAR AnimationDamageFloaters__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_AnimationDamageFloaters__m_paint_1__pO_2(ref t_jfirst_N72148, ref t_l_index, ref t_this, ref t_l_graphics, ref t_l_x, ref t_l_y) ===
+=== function jh_AnimationDamageFloaters__m_paint_1__pO_2(ref t_jfirst_N72163, ref t_l_index, ref t_this, ref t_l_graphics, ref t_l_x, ref t_l_y) ===
 ~ temp t_l_animationInterface = 0
 ~ temp t_l_delta = 0
-{ (not t_jfirst_N72148):
+{ (not t_jfirst_N72163):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N72148 = false
+~ t_jfirst_N72163 = false
 { (not (t_l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(t_this)))):
     ~ return 0
 }
@@ -146,7 +146,7 @@ VAR AnimationDamageFloaters__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_paintXY_3__hOII(t_l_animationInterface, t_l_graphics, (t_l_x + AnimationDamageFloaters__uget_dx(t_this)), ((t_l_y - t_l_delta) + AnimationDamageFloaters__uget_dy(t_this)))
+    ~ jm_paintXY_3__hOII__xGraphics_int_int(t_l_animationInterface, t_l_graphics, (t_l_x + AnimationDamageFloaters__uget_dx(t_this)), ((t_l_y - t_l_delta) + AnimationDamageFloaters__uget_dy(t_this)))
     { (jexc != 0):
         ~ return 0
     }
@@ -155,13 +155,13 @@ VAR AnimationDamageFloaters__sinit = 0
         ~ return 0
     }
 }
-~ return jh_AnimationDamageFloaters__m_paint_1__pO_2(t_jfirst_N72148, t_l_index, t_this, t_l_graphics, t_l_x, t_l_y)
+~ return jh_AnimationDamageFloaters__m_paint_1__pO_2(t_jfirst_N72163, t_l_index, t_this, t_l_graphics, t_l_x, t_l_y)
 === function jh_AnimationDamageFloaters__m_paint_1__pO_1(ref t_this, ref t_l_graphics) ===
 ~ temp t_l_viewPosition = 0
 ~ temp t_l_x = 0
 ~ temp t_l_y = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N72148 = false
+~ temp t_jfirst_N72163 = false
 ~ t_l_viewPosition = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(t_this))
 { (jexc != 0):
     ~ return 0
@@ -175,8 +175,8 @@ VAR AnimationDamageFloaters__sinit = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N72148 = true
-~ jh_AnimationDamageFloaters__m_paint_1__pO_2(t_jfirst_N72148, t_l_index, t_this, t_l_graphics, t_l_x, t_l_y)
+~ t_jfirst_N72163 = true
+~ jh_AnimationDamageFloaters__m_paint_1__pO_2(t_jfirst_N72163, t_l_index, t_this, t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }

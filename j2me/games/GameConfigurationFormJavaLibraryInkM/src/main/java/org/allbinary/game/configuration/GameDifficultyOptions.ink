@@ -56,7 +56,7 @@ VAR GameDifficultyOptions__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_initCommands_1__hO(t_this, t_l_commandListener)
+~ jm_initCommands_1__hO__xCommandListener(t_this, t_l_commandListener)
 { (jexc != 0):
     ~ return 0
 }
@@ -121,7 +121,7 @@ VAR GameDifficultyOptions__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCommandListener_1__hO(t_this, t_l_cmdListener)
+~ jm_setCommandListener_1__hO__xCommandListener(t_this, t_l_cmdListener)
 { (jexc != 0):
     ~ return 0
 }
@@ -148,7 +148,7 @@ VAR GameDifficultyOptions__sinit = 0
 ~ t_l_list = t_p_list
 ~ t_l_name = t_p_name
 ~ t_l_option = t_p_option
-~ t_l_choiceGroup = jm_getChoiceGroup_3__hOSI(t_this, t_l_list, t_l_name, t_l_option)
+~ t_l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(t_this, t_l_list, t_l_name, t_l_option)
 { (jexc != 0):
     ~ return 0
 }
@@ -173,7 +173,7 @@ VAR GameDifficultyOptions__sinit = 0
 ~ temp t_l_size = 0
 ~ temp t_l_anyType = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N80069 = false
+~ temp t_jfirst_N80178 = false
 ~ t_l_list = t_p_list
 ~ t_l_name = t_p_name
 ~ t_l_option = t_p_option
@@ -189,18 +189,18 @@ VAR GameDifficultyOptions__sinit = 0
 }
 ~ t_l_anyType = 0
 ~ t_l_index = 0
-~ t_jfirst_N80069 = true
-~ jh_GameDifficultyOptions__m_getChoiceGroup_3__pOSI_1(t_jfirst_N80069, t_l_index, t_l_size, t_l_list, t_l_anyType, t_this, t_l_NAME, t_l_METHOD_NAME, t_l_choiceGroup)
+~ t_jfirst_N80178 = true
+~ jh_GameDifficultyOptions__m_getChoiceGroup_3__pOSI_1(t_jfirst_N80178, t_l_index, t_l_size, t_l_list, t_l_anyType, t_this, t_l_NAME, t_l_METHOD_NAME, t_l_choiceGroup)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_l_choiceGroup
 ~ return 0
-=== function jh_GameDifficultyOptions__m_getChoiceGroup_3__pOSI_1(ref t_jfirst_N80069, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_anyType, ref t_this, ref t_l_NAME, ref t_l_METHOD_NAME, ref t_l_choiceGroup) ===
-{ (not t_jfirst_N80069):
+=== function jh_GameDifficultyOptions__m_getChoiceGroup_3__pOSI_1(ref t_jfirst_N80178, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_anyType, ref t_this, ref t_l_NAME, ref t_l_METHOD_NAME, ref t_l_choiceGroup) ===
+{ (not t_jfirst_N80178):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N80069 = false
+~ t_jfirst_N80178 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -216,7 +216,7 @@ VAR GameDifficultyOptions__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_GameDifficultyOptions__m_getChoiceGroup_3__pOSI_1(t_jfirst_N80069, t_l_index, t_l_size, t_l_list, t_l_anyType, t_this, t_l_NAME, t_l_METHOD_NAME, t_l_choiceGroup)
+~ return jh_GameDifficultyOptions__m_getChoiceGroup_3__pOSI_1(t_jfirst_N80178, t_l_index, t_l_size, t_l_list, t_l_anyType, t_this, t_l_NAME, t_l_METHOD_NAME, t_l_choiceGroup)
 === function GameDifficultyOptions__m_setSelectedId_1__pI(t_this, t_p_id) ===
 ~ temp t_l_id = 0
 ~ temp t_l_choiceGroup = 0

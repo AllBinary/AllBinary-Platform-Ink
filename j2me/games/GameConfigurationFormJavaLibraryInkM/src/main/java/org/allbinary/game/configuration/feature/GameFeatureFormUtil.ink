@@ -74,7 +74,7 @@ VAR GameFeatureFormUtil__sv_instance = 0
 ~ temp t_l_GET_CHOICE_GROUP = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N80676 = false
+~ temp t_jfirst_N81198 = false
 ~ t_l_hashtable = t_p_hashtable
 ~ t_l_name = t_p_name
 ~ t_l_option = t_p_option
@@ -86,7 +86,7 @@ VAR GameFeatureFormUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_list = jm_get_1__hO(t_l_hashtable, t_l_name)
+~ t_l_list = jm_get_1__hO__xAny(t_l_hashtable, t_l_name)
 { (jexc != 0):
     ~ return 0
 }
@@ -101,19 +101,19 @@ VAR GameFeatureFormUtil__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N80676 = true
-~ jh_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI_1(t_jfirst_N80676, t_l_index, t_l_size, t_l_list, t_l_stringMaker, t_this, t_l_name, t_l_ADD_CHOICE, t_l_GET_CHOICE_GROUP, t_l_choiceGroup, t_l_features)
+~ t_jfirst_N81198 = true
+~ jh_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI_1(t_jfirst_N81198, t_l_index, t_l_size, t_l_list, t_l_stringMaker, t_this, t_l_name, t_l_ADD_CHOICE, t_l_GET_CHOICE_GROUP, t_l_choiceGroup, t_l_features)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_l_choiceGroup
 ~ return 0
-=== function jh_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI_1(ref t_jfirst_N80676, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_stringMaker, ref t_this, ref t_l_name, ref t_l_ADD_CHOICE, ref t_l_GET_CHOICE_GROUP, ref t_l_choiceGroup, ref t_l_features) ===
+=== function jh_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI_1(ref t_jfirst_N81198, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_stringMaker, ref t_this, ref t_l_name, ref t_l_ADD_CHOICE, ref t_l_GET_CHOICE_GROUP, ref t_l_choiceGroup, ref t_l_features) ===
 ~ temp t_l_gameFeature = 0
-{ (not t_jfirst_N80676):
+{ (not t_jfirst_N81198):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N80676 = false
+~ t_jfirst_N81198 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -133,13 +133,13 @@ VAR GameFeatureFormUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_isFeature_1__hO(t_l_features, t_l_gameFeature) != 0):
+{ (jm_isFeature_1__hO__xFeature(t_l_features, t_l_gameFeature) != 0):
     ~ jm_setSelectedIndex_2__hIZ(t_l_choiceGroup, t_l_index, 1)
     { (jexc != 0):
         ~ return 0
     }
 }
-~ return jh_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI_1(t_jfirst_N80676, t_l_index, t_l_size, t_l_list, t_l_stringMaker, t_this, t_l_name, t_l_ADD_CHOICE, t_l_GET_CHOICE_GROUP, t_l_choiceGroup, t_l_features)
+~ return jh_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI_1(t_jfirst_N81198, t_l_index, t_l_size, t_l_list, t_l_stringMaker, t_this, t_l_name, t_l_ADD_CHOICE, t_l_GET_CHOICE_GROUP, t_l_choiceGroup, t_l_features)
 === function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(t_this, t_p_form, t_p_hashtable, t_p_option) ===
 ~ temp t_l_form = 0
 ~ temp t_l_hashtable = 0
@@ -151,7 +151,7 @@ VAR GameFeatureFormUtil__sv_instance = 0
 ~ temp t_l_objectArray = 0
 ~ temp t_l_name = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N81493 = false
+~ temp t_jfirst_N82015 = false
 ~ t_l_form = t_p_form
 ~ t_l_hashtable = t_p_hashtable
 ~ t_l_option = t_p_option
@@ -165,23 +165,23 @@ VAR GameFeatureFormUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), t_l_hashtable)
+~ t_l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), t_l_hashtable)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_name = 0
 ~ t_l_index = 0
-~ t_jfirst_N81493 = true
-~ jh_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI_1(t_jfirst_N81493, t_l_index, t_l_size, t_l_objectArray, t_l_name, t_l_stringMaker, t_this, t_l_ADDING_CHOICE_GROUP, t_l_ADD_CHOICE_GROUP, t_l_form, t_l_hashtable, t_l_option)
+~ t_jfirst_N82015 = true
+~ jh_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI_1(t_jfirst_N82015, t_l_index, t_l_size, t_l_objectArray, t_l_name, t_l_stringMaker, t_this, t_l_ADDING_CHOICE_GROUP, t_l_ADD_CHOICE_GROUP, t_l_form, t_l_hashtable, t_l_option)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI_1(ref t_jfirst_N81493, ref t_l_index, ref t_l_size, ref t_l_objectArray, ref t_l_name, ref t_l_stringMaker, ref t_this, ref t_l_ADDING_CHOICE_GROUP, ref t_l_ADD_CHOICE_GROUP, ref t_l_form, ref t_l_hashtable, ref t_l_option) ===
-{ (not t_jfirst_N81493):
+=== function jh_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI_1(ref t_jfirst_N82015, ref t_l_index, ref t_l_size, ref t_l_objectArray, ref t_l_name, ref t_l_stringMaker, ref t_this, ref t_l_ADDING_CHOICE_GROUP, ref t_l_ADD_CHOICE_GROUP, ref t_l_form, ref t_l_hashtable, ref t_l_option) ===
+{ (not t_jfirst_N82015):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N81493 = false
+~ t_jfirst_N82015 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -197,34 +197,34 @@ VAR GameFeatureFormUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(t_this), t_l_form, jm_getChoiceGroup_3__hOSI(t_this, t_l_hashtable, t_l_name, t_l_option))
+~ jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(t_this), t_l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(t_this, t_l_hashtable, t_l_name, t_l_option))
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI_1(t_jfirst_N81493, t_l_index, t_l_size, t_l_objectArray, t_l_name, t_l_stringMaker, t_this, t_l_ADDING_CHOICE_GROUP, t_l_ADD_CHOICE_GROUP, t_l_form, t_l_hashtable, t_l_option)
+~ return jh_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI_1(t_jfirst_N82015, t_l_index, t_l_size, t_l_objectArray, t_l_name, t_l_stringMaker, t_this, t_l_ADDING_CHOICE_GROUP, t_l_ADD_CHOICE_GROUP, t_l_form, t_l_hashtable, t_l_option)
 === function GameFeatureFormUtil__m_setDefault_1__pO(t_this, t_p_form) ===
 ~ temp t_l_form = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N81983 = false
+~ temp t_jfirst_N82505 = false
 ~ t_l_form = t_p_form
 ~ t_l_size = jm_size_0(t_l_form)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_index = 0
-~ t_jfirst_N81983 = true
-~ jh_GameFeatureFormUtil__m_setDefault_1__pO_1(t_jfirst_N81983, t_l_index, t_l_size, t_l_form)
+~ t_jfirst_N82505 = true
+~ jh_GameFeatureFormUtil__m_setDefault_1__pO_1(t_jfirst_N82505, t_l_index, t_l_size, t_l_form)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_GameFeatureFormUtil__m_setDefault_1__pO_1(ref t_jfirst_N81983, ref t_l_index, ref t_l_size, ref t_l_form) ===
+=== function jh_GameFeatureFormUtil__m_setDefault_1__pO_1(ref t_jfirst_N82505, ref t_l_index, ref t_l_size, ref t_l_form) ===
 ~ temp t_l_item = 0
-{ (not t_jfirst_N81983):
+{ (not t_jfirst_N82505):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N81983 = false
+~ t_jfirst_N82505 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -233,19 +233,19 @@ VAR GameFeatureFormUtil__sv_instance = 0
     ~ return 0
 }
 { jisa(jclass(t_l_item), jcid_GameConfigurationGauge):
-    ~ jm_setDefault_1__hO(GameConfigurationUtil__s_getInstance_0(), t_l_item)
+    ~ jm_setDefault_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), t_l_item)
     { (jexc != 0):
         ~ return 0
     }
 - else:
     { jisa(jclass(t_l_item), jcid_ChoiceGroup):
-        ~ jm_setDefault_1__hO(GameFeatureUtil__s_getInstance_0(), t_l_item)
+        ~ jm_setDefault_1__hO__xChoiceGroup(GameFeatureUtil__s_getInstance_0(), t_l_item)
         { (jexc != 0):
             ~ return 0
         }
     }
 }
-~ return jh_GameFeatureFormUtil__m_setDefault_1__pO_1(t_jfirst_N81983, t_l_index, t_l_size, t_l_form)
+~ return jh_GameFeatureFormUtil__m_setDefault_1__pO_1(t_jfirst_N82505, t_l_index, t_l_size, t_l_form)
 // jstr jls_e6cb0d0e3000bcc0 58,32,65,100,100,105,110,103,32,67,104,111,105,99,101,58,32
 // jstr jls_5236826926b74c24 103,101,116,67,104,111,105,99,101,71,114,111,117,112
 // jstr jls_bfa24492e2562caf 65,100,100,105,110,103,32,67,104,111,105,99,101,32,71,114,111,117,112,58,32

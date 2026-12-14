@@ -82,7 +82,7 @@ VAR CustomMapGenerator__sinit = 0
 ~ temp t_l_mapArray = 0
 ~ temp t_l_startIndex2 = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N77438 = false
+~ temp t_jfirst_N77453 = false
 ~ t_l_mapArray = jm_getMapArray_0(jm_getRaceTrackData_0(CustomMapGenerator__uget_raceTrackGeographicMap(t_this)))
 { (jexc != 0):
     ~ return 0
@@ -92,17 +92,17 @@ VAR CustomMapGenerator__sinit = 0
     ~ return 0
 }
 ~ t_l_index = (jr_alen(t_l_mapArray) - 1)
-~ t_jfirst_N77438 = true
-~ jh_CustomMapGenerator__m_copyMapIntoCustomMap_0_1(t_jfirst_N77438, t_l_index, t_l_startIndex2, t_this, t_l_mapArray)
+~ t_jfirst_N77453 = true
+~ jh_CustomMapGenerator__m_copyMapIntoCustomMap_0_1(t_jfirst_N77453, t_l_index, t_l_startIndex2, t_this, t_l_mapArray)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_CustomMapGenerator__m_copyMapIntoCustomMap_0_2(ref t_jfirst_N77446, ref t_l_index2, ref t_this, ref t_l_index, ref t_l_mapArray) ===
-{ (not t_jfirst_N77446):
+=== function jh_CustomMapGenerator__m_copyMapIntoCustomMap_0_2(ref t_jfirst_N77461, ref t_l_index2, ref t_this, ref t_l_index, ref t_l_mapArray) ===
+{ (not t_jfirst_N77461):
     ~ t_l_index2 = (t_l_index2 - 1)
 }
-~ t_jfirst_N77446 = false
+~ t_jfirst_N77461 = false
 { (not (t_l_index2 >= 0)):
     ~ return 0
 }
@@ -110,24 +110,24 @@ VAR CustomMapGenerator__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_CustomMapGenerator__m_copyMapIntoCustomMap_0_2(t_jfirst_N77446, t_l_index2, t_this, t_l_index, t_l_mapArray)
-=== function jh_CustomMapGenerator__m_copyMapIntoCustomMap_0_1(ref t_jfirst_N77438, ref t_l_index, ref t_l_startIndex2, ref t_this, ref t_l_mapArray) ===
+~ return jh_CustomMapGenerator__m_copyMapIntoCustomMap_0_2(t_jfirst_N77461, t_l_index2, t_this, t_l_index, t_l_mapArray)
+=== function jh_CustomMapGenerator__m_copyMapIntoCustomMap_0_1(ref t_jfirst_N77453, ref t_l_index, ref t_l_startIndex2, ref t_this, ref t_l_mapArray) ===
 ~ temp t_l_index2 = 0
-~ temp t_jfirst_N77446 = false
-{ (not t_jfirst_N77438):
+~ temp t_jfirst_N77461 = false
+{ (not t_jfirst_N77453):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N77438 = false
+~ t_jfirst_N77453 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
 ~ t_l_index2 = t_l_startIndex2
-~ t_jfirst_N77446 = true
-~ jh_CustomMapGenerator__m_copyMapIntoCustomMap_0_2(t_jfirst_N77446, t_l_index2, t_this, t_l_index, t_l_mapArray)
+~ t_jfirst_N77461 = true
+~ jh_CustomMapGenerator__m_copyMapIntoCustomMap_0_2(t_jfirst_N77461, t_l_index2, t_this, t_l_index, t_l_mapArray)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_CustomMapGenerator__m_copyMapIntoCustomMap_0_1(t_jfirst_N77438, t_l_index, t_l_startIndex2, t_this, t_l_mapArray)
+~ return jh_CustomMapGenerator__m_copyMapIntoCustomMap_0_1(t_jfirst_N77453, t_l_index, t_l_startIndex2, t_this, t_l_mapArray)
 === function CustomMapGenerator__m_getCustomType_3__pIII(t_this, t_p_column, t_p_row, t_p_currentType) ===
 ~ temp t_l_column = 0
 ~ temp t_l_row = 0
@@ -152,8 +152,8 @@ VAR CustomMapGenerator__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_isCellPositionWithDrop_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(t_this), t_l_cellPosition) != 0):
-    ~ t_l_layer = jm_getLayerInterface_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(t_this), t_l_cellPosition)
+{ (jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(t_this), t_l_cellPosition) != 0):
+    ~ t_l_layer = jm_getLayerInterface_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(t_this), t_l_cellPosition)
     { (jexc != 0):
         ~ return 0
     }

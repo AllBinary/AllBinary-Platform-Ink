@@ -111,7 +111,7 @@ VAR HighScoreTextBox__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setCommandListener_1__hO(t_this, t_l_cmdListener)
+~ jm_setCommandListener_1__hO__xCommandListener(t_this, t_l_cmdListener)
 { (jexc != 0):
     ~ return 0
 }
@@ -185,11 +185,11 @@ VAR HighScoreTextBox__sinit = 0
 === function HighScoreTextBox__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ CustomTextBox__m_paint_1__hO(t_this, t_l_graphics)
+~ CustomTextBox__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(HighScoreTextBox__uget_paintable(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(HighScoreTextBox__uget_paintable(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

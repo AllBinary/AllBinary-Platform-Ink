@@ -84,7 +84,7 @@ VAR TouchButtonsListBuilder__sinit = 0
 === function TouchButtonsListBuilder__m_add_1__pO(t_this, t_p_baseTouchInput) ===
 ~ temp t_l_baseTouchInput = 0
 ~ t_l_baseTouchInput = t_p_baseTouchInput
-~ jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(t_this), t_l_baseTouchInput)
+~ jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(t_this), t_l_baseTouchInput)
 { (jexc != 0):
     ~ return 0
 }

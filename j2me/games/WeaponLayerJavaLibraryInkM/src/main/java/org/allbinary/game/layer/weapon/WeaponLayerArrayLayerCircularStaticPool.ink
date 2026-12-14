@@ -76,10 +76,10 @@ VAR WeaponLayerArrayLayerCircularStaticPool__sv_instance = 0
 ~ return 0
 === function WeaponLayerArrayLayerCircularStaticPool__m_init_0(t_this) ===
 ~ temp t_l_index = 0
-~ temp t_jfirst_N72117 = false
+~ temp t_jfirst_N72132 = false
 ~ t_l_index = 0
-~ t_jfirst_N72117 = true
-~ jh_WeaponLayerArrayLayerCircularStaticPool__m_init_0_1(t_jfirst_N72117, t_l_index, t_this)
+~ t_jfirst_N72132 = true
+~ jh_WeaponLayerArrayLayerCircularStaticPool__m_init_0_1(t_jfirst_N72132, t_l_index, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -87,11 +87,11 @@ VAR WeaponLayerArrayLayerCircularStaticPool__sv_instance = 0
 ~ WeaponLayerArrayLayerCircularStaticPool__uset_TWO_WEAPONLAYER_ARRAY(t_this, WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(t_this))
 ~ WeaponLayerArrayLayerCircularStaticPool__uset_THREE_WEAPONLAYER_ARRAY(t_this, WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(t_this))
 ~ return 0
-=== function jh_WeaponLayerArrayLayerCircularStaticPool__m_init_0_1(ref t_jfirst_N72117, ref t_l_index, ref t_this) ===
-{ (not t_jfirst_N72117):
+=== function jh_WeaponLayerArrayLayerCircularStaticPool__m_init_0_1(ref t_jfirst_N72132, ref t_l_index, ref t_this) ===
+{ (not t_jfirst_N72132):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N72117 = false
+~ t_jfirst_N72132 = false
 { (not (t_l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(t_this))):
     ~ return 0
 }
@@ -107,7 +107,7 @@ VAR WeaponLayerArrayLayerCircularStaticPool__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_WeaponLayerArrayLayerCircularStaticPool__m_init_0_1(t_jfirst_N72117, t_l_index, t_this)
+~ return jh_WeaponLayerArrayLayerCircularStaticPool__m_init_0_1(t_jfirst_N72132, t_l_index, t_this)
 === function WeaponLayerArrayLayerCircularStaticPool__m_getWeaponLayerArrays_1__pI(t_this, t_p_size) ===
 ~ temp t_l_size = 0
 ~ t_l_size = t_p_size

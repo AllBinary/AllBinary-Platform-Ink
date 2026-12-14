@@ -167,7 +167,7 @@ VAR MakeCountedPartsSingletonArrayFactory__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(t_this), CountedLayerInterfaceFactoryPart__new_2(0, t_l_layerInterfaceFactoryInterface))
+~ jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(t_this), CountedLayerInterfaceFactoryPart__new_2(0, t_l_layerInterfaceFactoryInterface))
 { (jexc != 0):
     ~ return 0
 }

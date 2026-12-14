@@ -97,7 +97,7 @@ VAR InputMapping__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(t_l_stringUtil, t_l_input))
+~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xInput(t_l_stringUtil, t_l_input))
 { (jexc != 0):
     ~ return 0
 }
@@ -105,7 +105,7 @@ VAR InputMapping__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(t_l_stringUtil, t_l_mappedToInput))
+~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xInput(t_l_stringUtil, t_l_mappedToInput))
 { (jexc != 0):
     ~ return 0
 }
@@ -113,16 +113,16 @@ VAR InputMapping__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_list = jm_getMappedInput_1__hO(t_this, t_l_input)
+~ t_l_list = jm_getMappedInput_1__hO__xInput(t_this, t_l_input)
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_contains_1__hO(t_l_list, t_l_mappedToInput) != 0):
-    ~ jm_remove_1__hO(t_l_list, t_l_mappedToInput)
+{ (jm_contains_1__hO__xInput(t_l_list, t_l_mappedToInput) != 0):
+    ~ jm_remove_1__hO__xInput(t_l_list, t_l_mappedToInput)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_remove_1__hO(InputMapping__uget_mappedList(t_this), t_l_mappedToInput)
+    ~ jm_remove_1__hO__xInput(InputMapping__uget_mappedList(t_this), t_l_mappedToInput)
     { (jexc != 0):
         ~ return 0
     }
@@ -134,7 +134,7 @@ VAR InputMapping__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(t_l_stringUtil, t_l_input))
+    ~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xInput(t_l_stringUtil, t_l_input))
     { (jexc != 0):
         ~ return 0
     }
@@ -142,7 +142,7 @@ VAR InputMapping__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(t_l_stringUtil, t_l_mappedToInput))
+    ~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xInput(t_l_stringUtil, t_l_mappedToInput))
     { (jexc != 0):
         ~ return 0
     }
@@ -159,7 +159,7 @@ VAR InputMapping__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(t_l_stringUtil, t_l_input))
+    ~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xInput(t_l_stringUtil, t_l_input))
     { (jexc != 0):
         ~ return 0
     }
@@ -167,7 +167,7 @@ VAR InputMapping__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO(t_l_stringUtil, t_l_mappedToInput))
+    ~ jm_append_1__hS(t_l_stringBuffer, jm_toString_1__hO__xInput(t_l_stringUtil, t_l_mappedToInput))
     { (jexc != 0):
         ~ return 0
     }
@@ -191,16 +191,16 @@ VAR InputMapping__sinit = 0
 ~ temp t_l_list = 0
 ~ t_l_input = t_p_input
 ~ t_l_mappedToInput = t_p_mappedToInput
-~ t_l_list = jm_getMappedInput_1__hO(t_this, t_l_input)
+~ t_l_list = jm_getMappedInput_1__hO__xInput(t_this, t_l_input)
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_contains_1__hO(t_l_list, t_l_mappedToInput) == 0):
-    ~ jm_add_1__hO(t_l_list, t_l_mappedToInput)
+{ (jm_contains_1__hO__xInput(t_l_list, t_l_mappedToInput) == 0):
+    ~ jm_add_1__hO__xInput(t_l_list, t_l_mappedToInput)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(InputMapping__uget_mappedList(t_this), t_l_mappedToInput)
+    ~ jm_add_1__hO__xInput(InputMapping__uget_mappedList(t_this), t_l_mappedToInput)
     { (jexc != 0):
         ~ return 0
     }
@@ -209,14 +209,14 @@ VAR InputMapping__sinit = 0
 === function InputMapping__m_isMapped_1__pO(t_this, t_p_input) ===
 ~ temp t_l_input = 0
 ~ t_l_input = t_p_input
-~ return jm_contains_1__hO(InputMapping__uget_mappedList(t_this), t_l_input)
+~ return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(t_this), t_l_input)
 ~ return 0
 === function InputMapping__m_getMappedInput_1__pO(t_this, t_p_id) ===
 ~ temp t_l_id = 0
 ~ temp t_l_mappingInputCanBeNullList = 0
 ~ temp t_l_list = 0
 ~ t_l_id = t_p_id
-~ t_l_mappingInputCanBeNullList = jm_get_1__hO(InputMapping__uget_hashtable(t_this), t_l_id)
+~ t_l_mappingInputCanBeNullList = jm_get_1__hO__xInput(InputMapping__uget_hashtable(t_this), t_l_id)
 { (jexc != 0):
     ~ return 0
 }
@@ -225,7 +225,7 @@ VAR InputMapping__sinit = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_put_2__hOO(InputMapping__uget_hashtable(t_this), t_l_id, t_l_list)
+    ~ jm_put_2__hOO__xInput_BasicArrayList(InputMapping__uget_hashtable(t_this), t_l_id, t_l_list)
     { (jexc != 0):
         ~ return 0
     }

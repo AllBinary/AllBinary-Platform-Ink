@@ -48,7 +48,7 @@ VAR VectorBaseRotationAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -201,7 +201,7 @@ VAR VectorBaseRotationAnimation__sinit = 0
 === function VectorBaseRotationAnimation__m_setBasicColorP_1__pO(t_this, t_p_basicColor) ===
 ~ temp t_l_basicColor = 0
 ~ t_l_basicColor = t_p_basicColor
-~ RotationAnimation__m_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }

@@ -79,8 +79,8 @@ VAR BasicPlayer__sv_CONTROL_TYPE = 0
 === function BasicPlayer__m_addPlayerListener_1__pO(t_this, t_p_playerListener) ===
 ~ temp t_l_playerListener = 0
 ~ t_l_playerListener = t_p_playerListener
-{ (jm_contains_1__hO(BasicPlayer__uget_listenersList(t_this), t_l_playerListener) == 0):
-    ~ jm_add_1__hO(BasicPlayer__uget_listenersList(t_this), t_l_playerListener)
+{ (jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(t_this), t_l_playerListener) == 0):
+    ~ jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(t_this), t_l_playerListener)
     { (jexc != 0):
         ~ return 0
     }
@@ -89,7 +89,7 @@ VAR BasicPlayer__sv_CONTROL_TYPE = 0
 === function BasicPlayer__m_removePlayerListener_1__pO(t_this, t_p_playerListener) ===
 ~ temp t_l_playerListener = 0
 ~ t_l_playerListener = t_p_playerListener
-~ jm_remove_1__hO(BasicPlayer__uget_listenersList(t_this), t_l_playerListener)
+~ jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(t_this), t_l_playerListener)
 { (jexc != 0):
     ~ return 0
 }

@@ -92,7 +92,7 @@ VAR AllBinaryVisualDebugVibration__sinit = 0
 ~ t_l_graphics = t_p_graphics
 { (jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(t_this)) != 0):
     ~ jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(t_this), Integer__sget_MAX_VALUE())
-    ~ jm_process_1__hO(AllBinaryVisualDebugVibration__uget_myFontProcessor(t_this), t_l_graphics)
+    ~ jm_process_1__hO__xGraphics(AllBinaryVisualDebugVibration__uget_myFontProcessor(t_this), t_l_graphics)
     { (jexc != 0):
         ~ return 0
     }

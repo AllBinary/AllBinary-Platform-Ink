@@ -50,7 +50,7 @@ VAR OptimizedGameInputLayerProcessorForCollidableLayer__sinit = 0
 ~ t_l_layerInterface = t_p_layerInterface
 ~ t_l_index = t_p_index
 ~ t_l_gameInputInterface = t_l_layerInterface
-~ jm_processInput_1__hO(t_l_gameInputInterface, t_l_allBinaryLayerManager)
+~ jm_processInput_1__hO__xAllBinaryLayerManager(t_l_gameInputInterface, t_l_allBinaryLayerManager)
 { (jexc != 0):
     ~ return 0
 }

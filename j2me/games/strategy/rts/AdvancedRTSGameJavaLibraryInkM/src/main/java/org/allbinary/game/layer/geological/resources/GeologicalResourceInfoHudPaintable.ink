@@ -63,7 +63,7 @@ VAR GeologicalResourceInfoHudPaintable__sv_RESOURCES = 0
 ~ temp t_l_graphics = 0
 ~ temp t_l_font = 0
 ~ t_l_graphics = t_p_graphics
-~ WaypointInfoHudPaintable__m_updateMeasurement_1__hO(t_this, t_l_graphics)
+~ WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -81,7 +81,7 @@ VAR GeologicalResourceInfoHudPaintable__sv_RESOURCES = 0
 ~ temp t_l_list = 0
 ~ temp t_l_total = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N77123 = false
+~ temp t_jfirst_N77138 = false
 ~ WaypointInfoHudPaintable__m_updateSelectionInfo_0(t_this)
 { (jexc != 0):
     ~ return 0
@@ -93,8 +93,8 @@ VAR GeologicalResourceInfoHudPaintable__sv_RESOURCES = 0
 }
 ~ t_l_total = 0
 ~ t_l_index = jm_size_0(t_l_list)
-~ t_jfirst_N77123 = true
-~ jh_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0_1(t_jfirst_N77123, t_l_index, t_l_list, t_l_total)
+~ t_jfirst_N77138 = true
+~ jh_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0_1(t_jfirst_N77138, t_l_index, t_l_list, t_l_total)
 { (jexc != 0):
     ~ return 0
 }
@@ -103,9 +103,9 @@ VAR GeologicalResourceInfoHudPaintable__sv_RESOURCES = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0_1(ref t_jfirst_N77123, ref t_l_index, ref t_l_list, ref t_l_total) ===
+=== function jh_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0_1(ref t_jfirst_N77138, ref t_l_index, ref t_l_list, ref t_l_total) ===
 ~ temp t_l_geographicMapCellPosition = 0
-~ t_jfirst_N77123 = false
+~ t_jfirst_N77138 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -117,11 +117,11 @@ VAR GeologicalResourceInfoHudPaintable__sv_RESOURCES = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0_1(t_jfirst_N77123, t_l_index, t_l_list, t_l_total)
+~ return jh_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0_1(t_jfirst_N77138, t_l_index, t_l_list, t_l_total)
 === function GeologicalResourceInfoHudPaintable__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ WaypointInfoHudPaintable__m_paint_1__hO(t_this, t_l_graphics)
+~ WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

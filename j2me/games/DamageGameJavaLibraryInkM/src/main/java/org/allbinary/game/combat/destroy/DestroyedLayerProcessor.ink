@@ -70,7 +70,7 @@ VAR DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = 0
 ~ temp t_l_destroyedEvent = 0
 ~ temp t_l_layerInterface = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N74046 = false
+~ temp t_jfirst_N74061 = false
 ~ t_l_allBinaryLayerManager = t_p_allBinaryLayerManager
 ~ t_l_list = jm_getList_0(t_this)
 { (jexc != 0):
@@ -91,8 +91,8 @@ VAR DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = 0
 ~ t_l_destroyedEvent = 0
 ~ t_l_layerInterface = 0
 ~ t_l_index = 0
-~ t_jfirst_N74046 = true
-~ jh_DestroyedLayerProcessor__m_process_1__pO_1(t_jfirst_N74046, t_l_index, t_l_size, t_l_list, t_l_layerInterface, t_l_allBinaryLayerManager, t_l_destroyEventCircularStaticPool, t_l_destroyedEvent, t_l_destroyedEventHandler)
+~ t_jfirst_N74061 = true
+~ jh_DestroyedLayerProcessor__m_process_1__pO_1(t_jfirst_N74061, t_l_index, t_l_size, t_l_list, t_l_layerInterface, t_l_allBinaryLayerManager, t_l_destroyEventCircularStaticPool, t_l_destroyedEvent, t_l_destroyedEventHandler)
 { (jexc != 0):
     ~ return 0
 }
@@ -101,13 +101,13 @@ VAR DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_DestroyedLayerProcessor__m_process_1__pO_1(ref t_jfirst_N74046, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_layerInterface, ref t_l_allBinaryLayerManager, ref t_l_destroyEventCircularStaticPool, ref t_l_destroyedEvent, ref t_l_destroyedEventHandler) ===
+=== function jh_DestroyedLayerProcessor__m_process_1__pO_1(ref t_jfirst_N74061, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_layerInterface, ref t_l_allBinaryLayerManager, ref t_l_destroyEventCircularStaticPool, ref t_l_destroyedEvent, ref t_l_destroyedEventHandler) ===
 ~ temp t_l_layerInterfaceCanBeNull = 0
 ~ temp t_l_commonStrings = 0
-{ (not t_jfirst_N74046):
+{ (not t_jfirst_N74061):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N74046 = false
+~ t_jfirst_N74061 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -117,15 +117,15 @@ VAR DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = 0
 }
 { (t_l_layerInterfaceCanBeNull != 0):
     ~ t_l_layerInterface = t_l_layerInterfaceCanBeNull
-    ~ jm_remove_1__hO(t_l_allBinaryLayerManager, t_l_layerInterface)
+    ~ jm_remove_1__hO__xAllBinaryLayer(t_l_allBinaryLayerManager, t_l_layerInterface)
     { (jexc != 0):
         ~ return 0
     }
-    ~ t_l_destroyedEvent = jm_getInstanceForLayer_1__hO(t_l_destroyEventCircularStaticPool, t_l_layerInterface)
+    ~ t_l_destroyedEvent = jm_getInstanceForLayer_1__hO__xAllBinaryLayer(t_l_destroyEventCircularStaticPool, t_l_layerInterface)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_fireEvent_1__hO(t_l_destroyedEventHandler, t_l_destroyedEvent)
+    ~ jm_fireEvent_1__hO__xDestroyedEvent(t_l_destroyedEventHandler, t_l_destroyedEvent)
     { (jexc != 0):
         ~ return 0
     }
@@ -135,5 +135,5 @@ VAR DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = 0
         ~ return 0
     }
 }
-~ return jh_DestroyedLayerProcessor__m_process_1__pO_1(t_jfirst_N74046, t_l_index, t_l_size, t_l_list, t_l_layerInterface, t_l_allBinaryLayerManager, t_l_destroyEventCircularStaticPool, t_l_destroyedEvent, t_l_destroyedEventHandler)
+~ return jh_DestroyedLayerProcessor__m_process_1__pO_1(t_jfirst_N74061, t_l_index, t_l_size, t_l_list, t_l_layerInterface, t_l_allBinaryLayerManager, t_l_destroyEventCircularStaticPool, t_l_destroyedEvent, t_l_destroyedEventHandler)
 

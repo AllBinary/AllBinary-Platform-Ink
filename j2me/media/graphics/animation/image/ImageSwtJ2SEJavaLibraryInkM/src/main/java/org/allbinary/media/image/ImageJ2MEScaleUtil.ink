@@ -60,7 +60,7 @@ VAR ImageJ2MEScaleUtil__sv_instance = 0
 ~ temp t_l_height = 0
 ~ temp t_l_scaledImages = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N71406 = false
+~ temp t_jfirst_N71433 = false
 ~ t_l_images = t_p_images
 ~ t_l_width = t_p_width
 ~ t_l_height = t_p_height
@@ -69,15 +69,15 @@ VAR ImageJ2MEScaleUtil__sv_instance = 0
     ~ return 0
 }
 ~ t_l_index = jr_alen(t_l_images)
-~ t_jfirst_N71406 = true
-~ jh_ImageJ2MEScaleUtil__m_scaleArray_3__pAII_1(t_jfirst_N71406, t_l_index, t_l_scaledImages, t_this, t_l_images, t_l_width, t_l_height)
+~ t_jfirst_N71433 = true
+~ jh_ImageJ2MEScaleUtil__m_scaleArray_3__pAII_1(t_jfirst_N71433, t_l_index, t_l_scaledImages, t_this, t_l_images, t_l_width, t_l_height)
 { (jexc != 0):
     ~ return 0
 }
 ~ return t_l_scaledImages
 ~ return 0
-=== function jh_ImageJ2MEScaleUtil__m_scaleArray_3__pAII_1(ref t_jfirst_N71406, ref t_l_index, ref t_l_scaledImages, ref t_this, ref t_l_images, ref t_l_width, ref t_l_height) ===
-~ t_jfirst_N71406 = false
+=== function jh_ImageJ2MEScaleUtil__m_scaleArray_3__pAII_1(ref t_jfirst_N71433, ref t_l_index, ref t_l_scaledImages, ref t_this, ref t_l_images, ref t_l_width, ref t_l_height) ===
+~ t_jfirst_N71433 = false
 { (not (jr_predec(t_l_index) >= 0)):
     ~ return 0
 }
@@ -85,7 +85,7 @@ VAR ImageJ2MEScaleUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_ImageJ2MEScaleUtil__m_scaleArray_3__pAII_1(t_jfirst_N71406, t_l_index, t_l_scaledImages, t_this, t_l_images, t_l_width, t_l_height)
+~ return jh_ImageJ2MEScaleUtil__m_scaleArray_3__pAII_1(t_jfirst_N71433, t_l_index, t_l_scaledImages, t_this, t_l_images, t_l_width, t_l_height)
 === function ImageJ2MEScaleUtil__m_scale_3__pOII(t_this, t_p_image, t_p_width, t_p_height) ===
 ~ temp t_l_image = 0
 ~ temp t_l_width = 0
@@ -94,7 +94,7 @@ VAR ImageJ2MEScaleUtil__sv_instance = 0
 ~ t_l_image = t_p_image
 ~ t_l_width = t_p_width
 ~ t_l_height = t_p_height
-~ t_l_scaledImage = jm_createImageWH_4__hOIIZ(ImageCopyUtil__s_getInstance_0(), t_l_image, t_l_width, t_l_height, 1)
+~ t_l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageCopyUtil__s_getInstance_0(), t_l_image, t_l_width, t_l_height, 1)
 { (jexc != 0):
     ~ return 0
 }

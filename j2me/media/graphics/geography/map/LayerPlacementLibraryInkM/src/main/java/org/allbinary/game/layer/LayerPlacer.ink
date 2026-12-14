@@ -57,7 +57,7 @@ VAR LayerPlacer__sinit = 0
 ~ temp t_l_size = 0
 ~ temp t_l_layerPlacementInterface = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N70008 = false
+~ temp t_jfirst_N70066 = false
 ~ t_l_list = t_p_list
 ~ t_l_size = jm_size_0(t_l_list)
 { (jexc != 0):
@@ -65,17 +65,17 @@ VAR LayerPlacer__sinit = 0
 }
 ~ t_l_layerPlacementInterface = 0
 ~ t_l_index = 0
-~ t_jfirst_N70008 = true
-~ jh_LayerPlacer__m_processList_1__pO_1(t_jfirst_N70008, t_l_index, t_l_size, t_l_list, t_l_layerPlacementInterface, t_this)
+~ t_jfirst_N70066 = true
+~ jh_LayerPlacer__m_processList_1__pO_1(t_jfirst_N70066, t_l_index, t_l_size, t_l_list, t_l_layerPlacementInterface, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_LayerPlacer__m_processList_1__pO_1(ref t_jfirst_N70008, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_layerPlacementInterface, ref t_this) ===
-{ (not t_jfirst_N70008):
+=== function jh_LayerPlacer__m_processList_1__pO_1(ref t_jfirst_N70066, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_layerPlacementInterface, ref t_this) ===
+{ (not t_jfirst_N70066):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N70008 = false
+~ t_jfirst_N70066 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -83,11 +83,11 @@ VAR LayerPlacer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_process_1__hO(t_this, t_l_layerPlacementInterface)
+~ jm_process_1__hO__xLayerPlacementInterface(t_this, t_l_layerPlacementInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_LayerPlacer__m_processList_1__pO_1(t_jfirst_N70008, t_l_index, t_l_size, t_l_list, t_l_layerPlacementInterface, t_this)
+~ return jh_LayerPlacer__m_processList_1__pO_1(t_jfirst_N70066, t_l_index, t_l_size, t_l_list, t_l_layerPlacementInterface, t_this)
 === function LayerPlacer__m_process_1__pO(t_this, t_p_layerPlacementInterface) ===
 ~ temp t_l_layerPlacementInterface = 0
 ~ temp t_l_relativePoint = 0
@@ -101,7 +101,7 @@ VAR LayerPlacer__sinit = 0
 ~ temp t_l_z = 0
 ~ temp t_l_layerInterface = 0
 ~ t_l_layerPlacementInterface = t_p_layerPlacementInterface
-~ t_l_relativePoint = jm_getPoint_1__hO(t_this, t_l_layerPlacementInterface)
+~ t_l_relativePoint = jm_getPoint_1__hO__xLayerPlacementInterface(t_this, t_l_layerPlacementInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -129,14 +129,14 @@ VAR LayerPlacer__sinit = 0
 }
 ~ return 0
 === function jh_LayerPlacer__m_process_1__pO_1(ref t_this, ref t_l_enumeration, ref t_l_point, ref t_l_hashtable, ref t_l_layerHashtable, ref t_l_relativePoint, ref t_l_x, ref t_l_y, ref t_l_z, ref t_l_layerInterfaceFactory, ref t_l_layerInterface) ===
-{ not (jm_hasMoreElements_1__hO(LayerPlacer__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
+{ not (jm_hasMoreElements_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(t_this), t_l_enumeration) != 0):
     ~ return 0
 }
-~ t_l_point = jm_nextElement_1__hO(LayerPlacer__uget_enumerationUtil(t_this), t_l_enumeration)
+~ t_l_point = jm_nextElement_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(t_this), t_l_enumeration)
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_layerHashtable = jm_get_1__hO(t_l_hashtable, t_l_point)
+~ t_l_layerHashtable = jm_get_1__hO__xGPoint(t_l_hashtable, t_l_point)
 { (jexc != 0):
     ~ return 0
 }
@@ -152,11 +152,11 @@ VAR LayerPlacer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_layerInterface = jm_getNexInstance_4__hOIII(t_l_layerInterfaceFactory, t_l_layerHashtable, t_l_x, t_l_y, t_l_z)
+~ t_l_layerInterface = jm_getNexInstance_4__hOIII__xABHashtable_int_int_int(t_l_layerInterfaceFactory, t_l_layerHashtable, t_l_x, t_l_y, t_l_z)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_visit_1__hO(LayerPlacer__uget_layerInterfaceVisitor(t_this), t_l_layerInterface)
+~ jm_visit_1__hO__xAllBinaryLayer(LayerPlacer__uget_layerInterfaceVisitor(t_this), t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }

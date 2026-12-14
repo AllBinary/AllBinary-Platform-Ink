@@ -70,20 +70,20 @@ VAR SpriteIndexedAnimation__sinit = 0
 === function SpriteIndexedAnimation__m_setBasicColorP_1__pO(t_this, t_p_basicColor) ===
 ~ temp t_l_basicColor = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N73762 = false
+~ temp t_jfirst_N73789 = false
 ~ t_l_basicColor = t_p_basicColor
 ~ t_l_index = 0
-~ t_jfirst_N73762 = true
-~ jh_SpriteIndexedAnimation__m_setBasicColorP_1__pO_1(t_jfirst_N73762, t_l_index, t_this, t_l_basicColor)
+~ t_jfirst_N73789 = true
+~ jh_SpriteIndexedAnimation__m_setBasicColorP_1__pO_1(t_jfirst_N73789, t_l_index, t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_SpriteIndexedAnimation__m_setBasicColorP_1__pO_1(ref t_jfirst_N73762, ref t_l_index, ref t_this, ref t_l_basicColor) ===
-{ (not t_jfirst_N73762):
+=== function jh_SpriteIndexedAnimation__m_setBasicColorP_1__pO_1(ref t_jfirst_N73789, ref t_l_index, ref t_this, ref t_l_basicColor) ===
+{ (not t_jfirst_N73789):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N73762 = false
+~ t_jfirst_N73789 = false
 { (not (t_l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(t_this)))):
     ~ return 0
 }
@@ -94,7 +94,7 @@ VAR SpriteIndexedAnimation__sinit = 0
     }
     ~ return 0
 }
-~ return jh_SpriteIndexedAnimation__m_setBasicColorP_1__pO_1(t_jfirst_N73762, t_l_index, t_this, t_l_basicColor)
+~ return jh_SpriteIndexedAnimation__m_setBasicColorP_1__pO_1(t_jfirst_N73789, t_l_index, t_this, t_l_basicColor)
 === function SpriteIndexedAnimation__m_getBasicColorP_0(t_this) ===
 { (jr_alen(SpriteIndexedAnimation__uget_basicColorArray(t_this)) < jm_getFrame_0(t_this)):
     ~ return jr_aget(SpriteIndexedAnimation__uget_basicColorArray(t_this), jm_getFrame_0(t_this))
@@ -119,7 +119,7 @@ VAR SpriteIndexedAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -135,7 +135,7 @@ VAR SpriteIndexedAnimation__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -143,7 +143,7 @@ VAR SpriteIndexedAnimation__sinit = 0
 === function SpriteIndexedAnimation__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(t_this), t_l_graphics)
+~ jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

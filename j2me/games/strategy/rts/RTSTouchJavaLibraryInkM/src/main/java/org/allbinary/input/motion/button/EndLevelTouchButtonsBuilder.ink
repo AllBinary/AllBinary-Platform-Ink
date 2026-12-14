@@ -88,7 +88,7 @@ VAR EndLevelTouchButtonsBuilder__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addList_1__hO(t_this, t_l_list)
+~ jm_addList_1__hO__xBasicArrayList(t_this, t_l_list)
 { (jexc != 0):
     ~ return 0
 }

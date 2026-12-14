@@ -56,6 +56,6 @@ VAR ChangedGameFeatureListener__sv_gameFeatureListener = 0
 === function ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(t_this, t_p_gameConfiguration) ===
 ~ temp t_l_gameConfiguration = 0
 ~ t_l_gameConfiguration = t_p_gameConfiguration
-~ return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(t_this), t_l_gameConfiguration)
+~ return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(t_this), t_l_gameConfiguration)
 ~ return 0
 

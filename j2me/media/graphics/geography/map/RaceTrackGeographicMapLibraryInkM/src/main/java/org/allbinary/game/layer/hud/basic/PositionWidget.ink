@@ -71,7 +71,7 @@ VAR PositionWidget__sinit = 0
 === function PositionWidget__m_paint_1__pO(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
-~ BasicHud__m_paintString_2__hOS(t_this, t_l_graphics, PositionWidget__uget_positionString(t_this))
+~ BasicHud__m_paintString_2__hOS__xGraphics_String(t_this, t_l_graphics, PositionWidget__uget_positionString(t_this))
 { (jexc != 0):
     ~ return 0
 }

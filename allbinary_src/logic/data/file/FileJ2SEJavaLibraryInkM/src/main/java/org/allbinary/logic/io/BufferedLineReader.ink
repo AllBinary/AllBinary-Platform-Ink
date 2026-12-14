@@ -34,7 +34,7 @@ VAR BufferedLineReader__sinit = 0
     ~ return 0
 }
 ~ BufferedLineReader__initFields(t_this)
-~ BufferedLineReader__uset_tmpIn(t_this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(t_l_file))))
+~ BufferedLineReader__uset_tmpIn(t_this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(t_l_file))))
 { (jexc != 0):
     ~ return 0
 }

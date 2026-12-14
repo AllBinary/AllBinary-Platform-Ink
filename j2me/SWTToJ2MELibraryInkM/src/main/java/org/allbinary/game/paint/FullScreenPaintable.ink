@@ -88,7 +88,7 @@ VAR FullScreenPaintable__sinit = 0
 ~ temp t_l_halfWidth = 0
 ~ temp t_l_height = 0
 ~ t_l_graphics = t_p_graphics
-~ jm_process_1__hO(FullScreenPaintable__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(FullScreenPaintable__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

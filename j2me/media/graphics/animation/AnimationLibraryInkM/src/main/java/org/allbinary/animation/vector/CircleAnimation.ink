@@ -44,7 +44,7 @@ VAR CircleAnimation__sinit = 0
 ~ CircleAnimation__initFields(t_this)
 ~ CircleAnimation__uset_width(t_this, t_l_width)
 ~ CircleAnimation__uset_height(t_this, t_l_height)
-~ jm_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ jm_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }
@@ -82,7 +82,7 @@ VAR CircleAnimation__sinit = 0
 === function CircleAnimation__m_setBasicColorP_1__pO(t_this, t_p_basicColor) ===
 ~ temp t_l_basicColor = 0
 ~ t_l_basicColor = t_p_basicColor
-~ Animation__m_setBasicColorP_1__hO(t_this, t_l_basicColor)
+~ Animation__m_setBasicColorP_1__hO__xBasicColor(t_this, t_l_basicColor)
 { (jexc != 0):
     ~ return 0
 }

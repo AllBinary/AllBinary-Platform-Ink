@@ -71,11 +71,11 @@ VAR FileStreamFactory__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_file = AbFile__s_createAbFileFromAbPath_1__hO(t_l_FILEABPATH)
+~ t_l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(t_l_FILEABPATH)
 { (jexc != 0):
     ~ return 0
 }
-~ return AbFileInputStream__s_createFromAbFile_1__hO(t_l_file)
+~ return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(t_l_file)
 ~ return 0
 === function FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(t_this, t_p_path, t_p_fileName) ===
 ~ temp t_l_path = 0
@@ -88,7 +88,7 @@ VAR FileStreamFactory__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_file = AbFile__s_createAbFileFromAbPath_1__hO(t_l_FILEABPATH)
+~ t_l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(t_l_FILEABPATH)
 { (jexc != 0):
     ~ return 0
 }
@@ -102,7 +102,7 @@ VAR FileStreamFactory__sv_SINGLETON = 0
         ~ return 0
     }
 }
-~ return AbFileOutputStream__s_createFromAbFile_1__hO(t_l_file)
+~ return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(t_l_file)
 ~ return 0
 === function FileStreamFactory__m_delete_2__pSS(t_this, t_p_path, t_p_fileName) ===
 ~ temp t_l_path = 0
@@ -115,7 +115,7 @@ VAR FileStreamFactory__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_file = AbFile__s_createAbFileFromAbPath_1__hO(t_l_FILEABPATH)
+~ t_l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(t_l_FILEABPATH)
 { (jexc != 0):
     ~ return 0
 }

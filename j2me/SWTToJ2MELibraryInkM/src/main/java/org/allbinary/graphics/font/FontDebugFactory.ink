@@ -58,7 +58,7 @@ VAR FontDebugFactory__sv_instance = 0
 ~ temp t_l_graphics = 0
 ~ t_l_font = t_p_font
 ~ t_l_graphics = t_p_graphics
-~ jm_setFont_1__hO(t_l_graphics, t_l_font)
+~ jm_setFont_1__hO__xFont(t_l_graphics, t_l_font)
 { (jexc != 0):
     ~ return 0
 }

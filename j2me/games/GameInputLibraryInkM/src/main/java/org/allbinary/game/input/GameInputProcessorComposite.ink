@@ -73,7 +73,7 @@ VAR GameInputProcessorComposite__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_onInput_1__hO(GameInputProcessorComposite__uget_gameInputProcessorInterface(t_this), t_l_list)
+~ jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(t_this), t_l_list)
 { (jexc != 0):
     ~ return 0
 }

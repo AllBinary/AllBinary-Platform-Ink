@@ -114,7 +114,7 @@ VAR VisibleCellPositionsSingleton__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setSimpleTiledLayer_1__hO(t_this, t_l_simpleTiledLayer)
+~ jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(t_this, t_l_simpleTiledLayer)
 { (jexc != 0):
     ~ return 0
 }

@@ -142,13 +142,13 @@ VAR UnitWaypointBehavior__sinit = 0
     ~ return 0
 }
 { (jm_isSelected_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(t_this)) != 0):
-    ~ jm_addWaypointFromUser_1__hO(t_this, t_l_advancedRTSGameLayer)
+    ~ jm_addWaypointFromUser_1__hO__xAdvancedRTSGameLayer(t_this, t_l_advancedRTSGameLayer)
     { (jexc != 0):
         ~ return 0
     }
 - else:
     { (jm_shouldAddWaypointFromBuilding_0(t_l_advancedRTSGameLayer) != 0):
-        ~ jm_addWaypointFromBuilding_1__hO(t_this, t_l_advancedRTSGameLayer)
+        ~ jm_addWaypointFromBuilding_1__hO__xAdvancedRTSGameLayer(t_this, t_l_advancedRTSGameLayer)
         { (jexc != 0):
             ~ return 0
         }
@@ -163,7 +163,7 @@ VAR UnitWaypointBehavior__sinit = 0
 ~ temp t_l_advancedRTSGameLayer = 0
 ~ t_l_advancedRTSGameLayer = t_p_advancedRTSGameLayer
 { jh_UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO_1(t_l_advancedRTSGameLayer, t_this):
-    { (jm_contains_1__hO(UnitWaypointBehavior__uget_targetList(t_this), t_l_advancedRTSGameLayer) == 0):
+    { (jm_contains_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(t_this), t_l_advancedRTSGameLayer) == 0):
         ~ jm_addWaypointFromBuilding_2__hOO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(t_this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(t_this), t_l_advancedRTSGameLayer)
         { (jexc != 0):
             ~ return 0
@@ -174,7 +174,7 @@ VAR UnitWaypointBehavior__sinit = 0
                 ~ return 0
             }
         }
-        ~ jm_add_1__hO(UnitWaypointBehavior__uget_targetList(t_this), t_l_advancedRTSGameLayer)
+        ~ jm_add_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(t_this), t_l_advancedRTSGameLayer)
         { (jexc != 0):
             ~ return 0
         }
@@ -198,7 +198,7 @@ VAR UnitWaypointBehavior__sinit = 0
 ~ temp t_l_rtsLayer = 0
 ~ t_l_index = t_p_index
 ~ t_l_rtsLayer = t_p_rtsLayer
-{ (jm_canInsertWaypoint_2__hIO(t_this, t_l_index, t_l_rtsLayer) != 0):
+{ (jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(t_this, t_l_index, t_l_rtsLayer) != 0):
     ~ jm_insertWaypoint_4__hOIOS(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(t_this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(t_this), t_l_index, t_l_rtsLayer, jm_getName_0(t_this))
     { (jexc != 0):
         ~ return 0
@@ -209,7 +209,7 @@ VAR UnitWaypointBehavior__sinit = 0
             ~ return 0
         }
     }
-    ~ jm_addAt_2__hIO(UnitWaypointBehavior__uget_targetList(t_this), t_l_index, t_l_rtsLayer)
+    ~ jm_addAt_2__hIO__xint_CollidableDestroyableDamageableLayer(UnitWaypointBehavior__uget_targetList(t_this), t_l_index, t_l_rtsLayer)
     { (jexc != 0):
         ~ return 0
     }
@@ -252,11 +252,11 @@ VAR UnitWaypointBehavior__sinit = 0
     ~ return 0
 }
 { (t_l_size > 0):
-    ~ t_l_geographicMapCellPositionBasicArrayList = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), t_l_pathsList)
+    ~ t_l_geographicMapCellPositionBasicArrayList = jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), t_l_pathsList)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_setGeographicMapCellHistoryPath_1__hO(t_this, t_l_geographicMapCellPositionBasicArrayList)
+    ~ jm_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(t_this, t_l_geographicMapCellPositionBasicArrayList)
     { (jexc != 0):
         ~ return 0
     }
@@ -297,7 +297,7 @@ VAR UnitWaypointBehavior__sinit = 0
 { (jm_size_0(UnitWaypointBehavior__uget_targetList(t_this)) > 4):
     ~ jdisc = 0
 - else:
-    { (jm_contains_1__hO(UnitWaypointBehavior__uget_targetList(t_this), t_l_rtsLayer) != 0):
+    { (jm_contains_1__hO__xCollidableDestroyableDamageableLayer(UnitWaypointBehavior__uget_targetList(t_this), t_l_rtsLayer) != 0):
         ~ jdisc = 0
     - else:
         ~ return 1
@@ -325,21 +325,21 @@ VAR UnitWaypointBehavior__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_contains_1__hO(t_l_list, t_l_geographicMapCellPosition) != 0):
+{ (jm_contains_1__hO__xGeographicMapCellPosition(t_l_list, t_l_geographicMapCellPosition) != 0):
     { (jm_insertWaypoint_2__hIO(t_this, 0, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(t_this)) != 0):
         ~ jm_moveAwayFromBuilding_1__hO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(t_this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(t_this))
         { (jexc != 0):
             ~ return 0
         }
-        ~ jm_setCurrentTargetLayerInterface_1__hO(t_this, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(t_this))
+        ~ jm_setCurrentTargetLayerInterface_1__hO__xCollidableDestroyableDamageableLayer(t_this, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(t_this))
         { (jexc != 0):
             ~ return 0
         }
-        ~ t_l_pathsList = jm_getMoveOutOfBuildAreaPath_1__hO(t_l_buildingLayer, t_l_geographicMapCellPosition)
+        ~ t_l_pathsList = jm_getMoveOutOfBuildAreaPath_1__hO__xGeographicMapCellPosition(t_l_buildingLayer, t_l_geographicMapCellPosition)
         { (jexc != 0):
             ~ return 0
         }
-        ~ jm_setClosestGeographicMapCellHistory_1__hO(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(t_this), t_l_pathsList)
+        ~ jm_setClosestGeographicMapCellHistory_1__hO__xBasicArrayList(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(t_this), t_l_pathsList)
         { (jexc != 0):
             ~ return 0
         }
@@ -352,7 +352,7 @@ VAR UnitWaypointBehavior__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ jh_UnitWaypointBehavior__m_needToMove_0_2(t_this):
+{ jh_UnitWaypointBehavior__m_needToMove_0_1(t_this):
     ~ jm_setStartTimeTNT_0(UnitWaypointBehavior__uget_repeatedToLong(t_this))
     { (jexc != 0):
         ~ return 0
@@ -371,26 +371,21 @@ VAR UnitWaypointBehavior__sinit = 0
 }
 ~ return 0
 ~ return 0
-=== function jh_UnitWaypointBehavior__m_needToMove_0_1(ref t_this) ===
+=== function jh_UnitWaypointBehavior__m_needToMove_0_2(ref t_this) ===
 { (jm_isTrackingWaypoint_0(t_this) != 0):
     ~ return true
 }
 ~ return (UnitWaypointBehavior__uget_sensorAction(t_this) == jgetf_EVADE(SensorActionFactory__s_getInstance_0()))
 === function jh_UnitWaypointBehavior__m_needToMove_0_3(ref t_this) ===
-{ (jm_isTrackingWaypoint_0(t_this) != 0):
-    ~ return true
-}
-~ return (UnitWaypointBehavior__uget_sensorAction(t_this) == jgetf_EVADE(SensorActionFactory__s_getInstance_0()))
-=== function jh_UnitWaypointBehavior__m_needToMove_0_4(ref t_this) ===
 { (UnitWaypointBehavior__uget_currentTargetLayerInterfaceP(t_this) != CollidableDestroyableDamageableLayer__s_getNullInstance_0()):
     ~ return (jm_getCurrentTargetDistance_0(t_this) >= (UnitWaypointBehavior__uget_longWeaponRange(t_this) + jm_getHalfHeight_0(UnitWaypointBehavior__uget_currentTargetLayerInterfaceP(t_this))))
 }
 ~ return false
-=== function jh_UnitWaypointBehavior__m_needToMove_0_2(ref t_this) ===
-{ jh_UnitWaypointBehavior__m_needToMove_0_3(t_this):
+=== function jh_UnitWaypointBehavior__m_needToMove_0_1(ref t_this) ===
+{ jh_UnitWaypointBehavior__m_needToMove_0_2(t_this):
     ~ return true
 }
-~ return jh_UnitWaypointBehavior__m_needToMove_0_4(t_this)
+~ return jh_UnitWaypointBehavior__m_needToMove_0_3(t_this)
 === function UnitWaypointBehavior__m_getMovementLogicAsString_0(t_this) ===
 ~ temp t_l_stringBuffer = 0
 ~ t_l_stringBuffer = StringMaker__new_0()

@@ -157,7 +157,7 @@ VAR CustomTextBox__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_isSubmission_1__hO(t_l_platformKeyFactory, t_l_input) != 0):
+{ (jm_isSubmission_1__hO__xInput(t_l_platformKeyFactory, t_l_input) != 0):
     ~ jm_submit_0(t_this)
     { (jexc != 0):
         ~ return 0
@@ -202,11 +202,11 @@ VAR CustomTextBox__sinit = 0
         ~ return 0
     }
 }
-~ jm_paintXY_3__hOII(t_this, t_l_graphics, 8, (jm_getHeight_0(jm_getFont_0(t_l_graphics)) + 2))
+~ jm_paintXY_3__hOII__xGraphics_int_int(t_this, t_l_graphics, 8, (jm_getHeight_0(jm_getFont_0(t_l_graphics)) + 2))
 { (jexc != 0):
     ~ return 0
 }
-~ GameCommandCanvas__m_paint_1__hO(t_this, t_l_graphics)
+~ GameCommandCanvas__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -218,7 +218,7 @@ VAR CustomTextBox__sinit = 0
 ~ t_l_graphics = t_p_graphics
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(t_this), t_l_graphics, t_l_x, t_l_y)
+~ jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(t_this), t_l_graphics, t_l_x, t_l_y)
 { (jexc != 0):
     ~ return 0
 }

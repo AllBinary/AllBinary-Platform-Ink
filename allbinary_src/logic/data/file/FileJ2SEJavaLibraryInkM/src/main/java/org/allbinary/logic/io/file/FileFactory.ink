@@ -63,7 +63,7 @@ VAR FileFactory__sv_instance = 0
 ~ temp t_l_childFilePath = 0
 ~ t_l_file = t_p_file
 ~ t_l_childFilePath = t_p_childFilePath
-~ return AbFile__s_createAbFileWithChild_2__hOS(t_l_file, t_l_childFilePath)
+~ return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(t_l_file, t_l_childFilePath)
 ~ return 0
 === function FileFactory__m_isFile_1__pS(t_this, t_p_path) ===
 ~ temp t_l_path = 0

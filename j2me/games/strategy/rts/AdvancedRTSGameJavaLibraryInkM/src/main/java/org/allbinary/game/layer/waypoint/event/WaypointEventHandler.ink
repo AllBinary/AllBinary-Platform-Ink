@@ -47,7 +47,7 @@ VAR WaypointEventHandler__sinit = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_waypointEventListenerInterface = t_l_eventListenerInterface
-~ jm_onWaypointEvent_1__hO(t_l_waypointEventListenerInterface, t_l_eventObject)
+~ jm_onWaypointEvent_1__hO__xRTSLayerEvent(t_l_waypointEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

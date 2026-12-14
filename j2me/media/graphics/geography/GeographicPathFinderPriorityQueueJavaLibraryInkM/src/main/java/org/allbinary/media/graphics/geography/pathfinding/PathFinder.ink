@@ -179,7 +179,7 @@ VAR PathFinder__sinit = 0
 }
 ~ return 0
 === function jh_PathFinder__m_searchTotalPath_3__pOOI_1(ref t_this, ref t_l_startPathFindingNodeList, ref t_l_endPathFindingNodeList, ref t_jrv) ===
-~ t_jrv = jm_search_2__hOO(t_this, jm_get_1__hI(t_l_startPathFindingNodeList, 0), jm_get_1__hI(t_l_endPathFindingNodeList, 0))
+~ t_jrv = jm_search_2__hOO__xPathFindingNode_PathFindingNode(t_this, jm_get_1__hI(t_l_startPathFindingNodeList, 0), jm_get_1__hI(t_l_endPathFindingNodeList, 0))
 ~ return 2
 ~ return 0
 ~ return jh_PathFinder__m_searchTotalPath_3__pOOI_1(t_this, t_l_startPathFindingNodeList, t_l_endPathFindingNodeList, t_jrv)
@@ -201,13 +201,13 @@ VAR PathFinder__sinit = 0
     ~ jsetf_step(t_l_multipassState, (jgetf_step(t_l_multipassState) + 1))
 - else:
     { (jgetf_step(t_l_multipassState) == 1):
-        ~ jm_searchStart_3__hOOO(t_this, jm_get_1__hI(t_l_startPathFindingNodeList, 0), jm_get_1__hI(t_l_endPathFindingNodeList, 0), t_l_multipassState)
+        ~ jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(t_this, jm_get_1__hI(t_l_startPathFindingNodeList, 0), jm_get_1__hI(t_l_endPathFindingNodeList, 0), t_l_multipassState)
         { (jexc != 0):
             ~ return 0
         }
     - else:
         { (jgetf_step(t_l_multipassState) == 2):
-            ~ return jm_searchN_3__hOOO(t_this, jm_get_1__hI(t_l_startPathFindingNodeList, 0), jm_get_1__hI(t_l_endPathFindingNodeList, 0), t_l_multipassState)
+            ~ return jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(t_this, jm_get_1__hI(t_l_startPathFindingNodeList, 0), jm_get_1__hI(t_l_endPathFindingNodeList, 0), t_l_multipassState)
         }
     }
 }
@@ -228,7 +228,7 @@ VAR PathFinder__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(t_l_pathList, t_l_list)
+~ jm_add_1__hO__xBasicArrayList(t_l_pathList, t_l_list)
 { (jexc != 0):
     ~ return 0
 }
@@ -266,7 +266,7 @@ VAR PathFinder__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(t_l_pathList, t_l_list)
+~ jm_add_1__hO__xBasicArrayList(t_l_pathList, t_l_list)
 { (jexc != 0):
     ~ return 0
 }
@@ -329,7 +329,7 @@ VAR PathFinder__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(PathFinder__uget_openPriorityQueue(t_this), t_l_startNode)
+~ jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(t_this), t_l_startNode)
 { (jexc != 0):
     ~ return 0
 }
@@ -401,11 +401,6 @@ VAR PathFinder__sinit = 0
     ~ return (not (jm_isEmpty_0(PathFinder__uget_openPriorityQueue(t_this)) == 0))
 }
 ~ return false
-=== function jh_PathFinder__m_findPath_2__pOO_7(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer) ===
-{ ((t_l_column > 0) and (t_l_row > 0)):
-    ~ return (t_l_column < jm_getColumns_0(t_l_allBinaryTiledLayer))
-}
-~ return false
 === function jh_PathFinder__m_findPath_2__pOO_9(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer) ===
 { ((t_l_column > 0) and (t_l_row > 0)):
     ~ return (t_l_column < jm_getColumns_0(t_l_allBinaryTiledLayer))
@@ -416,31 +411,16 @@ VAR PathFinder__sinit = 0
     ~ return (t_l_row < jm_getRows_0(t_l_allBinaryTiledLayer))
 }
 ~ return false
-=== function jh_PathFinder__m_findPath_2__pOO_11(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer) ===
-{ ((t_l_column > 0) and (t_l_row > 0)):
-    ~ return (t_l_column < jm_getColumns_0(t_l_allBinaryTiledLayer))
-}
-~ return false
-=== function jh_PathFinder__m_findPath_2__pOO_13(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer) ===
-{ ((t_l_column > 0) and (t_l_row > 0)):
-    ~ return (t_l_column < jm_getColumns_0(t_l_allBinaryTiledLayer))
-}
-~ return false
-=== function jh_PathFinder__m_findPath_2__pOO_12(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer) ===
-{ jh_PathFinder__m_findPath_2__pOO_13(t_l_column, t_l_row, t_l_allBinaryTiledLayer):
-    ~ return (t_l_row < jm_getRows_0(t_l_allBinaryTiledLayer))
-}
-~ return false
-=== function jh_PathFinder__m_findPath_2__pOO_10(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer, ref t_l_geographicMapInterface, ref t_l_basicGeographicMapCellPositionFactory) ===
-{ jh_PathFinder__m_findPath_2__pOO_12(t_l_column, t_l_row, t_l_allBinaryTiledLayer):
+=== function jh_PathFinder__m_findPath_2__pOO_7(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer, ref t_l_geographicMapInterface, ref t_l_basicGeographicMapCellPositionFactory) ===
+{ jh_PathFinder__m_findPath_2__pOO_8(t_l_column, t_l_row, t_l_allBinaryTiledLayer):
     ~ return (jm_isOnMap_1__hU(t_l_geographicMapInterface, jm_getAt_2__hII(t_l_basicGeographicMapCellPositionFactory, t_l_column, t_l_row)) != 0)
 }
 ~ return false
-=== function jh_PathFinder__m_findPath_2__pOO_14(ref t_l_calculatedCost, ref t_l_neighborInfo, ref t_this, ref t_l_neighbor) ===
+=== function jh_PathFinder__m_findPath_2__pOO_10(ref t_l_calculatedCost, ref t_l_neighborInfo, ref t_this, ref t_l_neighbor) ===
 { (t_l_calculatedCost < jgetf_totalCostP(t_l_neighborInfo)):
     ~ return true
 }
-~ return (jm_contains_1__hO(PathFinder__uget_openPriorityQueue(t_this), t_l_neighbor) == 0)
+~ return (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(t_this), t_l_neighbor) == 0)
 === function jh_PathFinder__m_findPath_2__pOO_6(ref t_jfirst_N75398, ref t_l_row, ref t_l_current, ref t_l_column, ref t_l_allBinaryTiledLayer, ref t_l_geographicMapInterface, ref t_l_basicGeographicMapCellPositionFactory, ref t_this, ref t_l_neighbor, ref t_l_neighborInfo, ref t_l_calculatedCost) ===
 { (not t_jfirst_N75398):
     ~ t_l_row = (t_l_row + 1)
@@ -449,22 +429,22 @@ VAR PathFinder__sinit = 0
 { (not (t_l_row < (jm_getRow_0(jgetf_geographicMapCellPosition(t_l_current)) + 2))):
     ~ return 0
 }
-{ jh_PathFinder__m_findPath_2__pOO_10(t_l_column, t_l_row, t_l_allBinaryTiledLayer, t_l_geographicMapInterface, t_l_basicGeographicMapCellPositionFactory):
+{ jh_PathFinder__m_findPath_2__pOO_7(t_l_column, t_l_row, t_l_allBinaryTiledLayer, t_l_geographicMapInterface, t_l_basicGeographicMapCellPositionFactory):
     ~ t_l_neighbor = jr_aget(jr_aget(PathFinder__uget_costArray(t_this), t_l_column), t_l_row)
     { (jexc != 0):
         ~ return 0
     }
-    { (jm_contains_1__hO(PathFinder__uget_closedSet(t_this), t_l_neighbor) != 0):
+    { (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(t_this), t_l_neighbor) != 0):
         ~ return jh_PathFinder__m_findPath_2__pOO_6(t_jfirst_N75398, t_l_row, t_l_current, t_l_column, t_l_allBinaryTiledLayer, t_l_geographicMapInterface, t_l_basicGeographicMapCellPositionFactory, t_this, t_l_neighbor, t_l_neighborInfo, t_l_calculatedCost)
     }
     ~ t_l_neighborInfo = jgetf_pathFindingNodeCostInfoP(t_l_neighbor)
     ~ t_l_calculatedCost = ((jgetf_costToEndP(t_l_neighborInfo) + jgetf_costFromStartP(t_l_neighborInfo)) + jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(t_l_current)))
-    { jh_PathFinder__m_findPath_2__pOO_14(t_l_calculatedCost, t_l_neighborInfo, t_this, t_l_neighbor):
+    { jh_PathFinder__m_findPath_2__pOO_10(t_l_calculatedCost, t_l_neighborInfo, t_this, t_l_neighbor):
         ~ jsetf_totalCostP(t_l_neighborInfo, t_l_calculatedCost)
         ~ jsetf_parent(t_l_neighbor, t_l_current)
-        { (jm_contains_1__hO(PathFinder__uget_openPriorityQueue(t_this), t_l_neighbor) == 0):
+        { (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(t_this), t_l_neighbor) == 0):
             { (jm_isOfFourDirections_2__hUU(t_l_geographicMapInterface, jgetf_geographicMapCellPosition(t_l_current), jgetf_geographicMapCellPosition(t_l_neighbor)) != 0):
-                ~ jm_add_1__hO(PathFinder__uget_openPriorityQueue(t_this), t_l_neighbor)
+                ~ jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(t_this), t_l_neighbor)
                 { (jexc != 0):
                     ~ return 0
                 }
@@ -504,12 +484,12 @@ VAR PathFinder__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(PathFinder__uget_closedSet(t_this), t_l_current)
+~ jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(t_this), t_l_current)
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_equals_1__hO(t_l_current, t_l_targetNode) != 0):
-    ~ t_jrv = jm_extractPath_2__hOO(t_this, t_l_start, t_l_current)
+{ (jm_equals_1__hO__xPathFindingNodeCost(t_l_current, t_l_targetNode) != 0):
+    ~ t_jrv = jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(t_this, t_l_start, t_l_current)
     ~ return 2
 }
 ~ t_l_neighbor = 0
@@ -571,7 +551,7 @@ VAR PathFinder__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(PathFinder__uget_openPriorityQueue(t_this), t_l_startNode)
+~ jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(t_this), t_l_startNode)
 { (jexc != 0):
     ~ return 0
 }
@@ -662,11 +642,6 @@ VAR PathFinder__sinit = 0
     ~ return (not (jm_isEmpty_0(PathFinder__uget_openPriorityQueue(t_this)) == 0))
 }
 ~ return false
-=== function jh_PathFinder__m_findPathEnd_3__pOOO_5(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer) ===
-{ ((t_l_column > 0) and (t_l_row > 0)):
-    ~ return (t_l_column < jm_getColumns_0(t_l_allBinaryTiledLayer))
-}
-~ return false
 === function jh_PathFinder__m_findPathEnd_3__pOOO_7(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer) ===
 { ((t_l_column > 0) and (t_l_row > 0)):
     ~ return (t_l_column < jm_getColumns_0(t_l_allBinaryTiledLayer))
@@ -677,31 +652,16 @@ VAR PathFinder__sinit = 0
     ~ return (t_l_row < jm_getRows_0(t_l_allBinaryTiledLayer))
 }
 ~ return false
-=== function jh_PathFinder__m_findPathEnd_3__pOOO_9(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer) ===
-{ ((t_l_column > 0) and (t_l_row > 0)):
-    ~ return (t_l_column < jm_getColumns_0(t_l_allBinaryTiledLayer))
-}
-~ return false
-=== function jh_PathFinder__m_findPathEnd_3__pOOO_11(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer) ===
-{ ((t_l_column > 0) and (t_l_row > 0)):
-    ~ return (t_l_column < jm_getColumns_0(t_l_allBinaryTiledLayer))
-}
-~ return false
-=== function jh_PathFinder__m_findPathEnd_3__pOOO_10(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer) ===
-{ jh_PathFinder__m_findPathEnd_3__pOOO_11(t_l_column, t_l_row, t_l_allBinaryTiledLayer):
-    ~ return (t_l_row < jm_getRows_0(t_l_allBinaryTiledLayer))
-}
-~ return false
-=== function jh_PathFinder__m_findPathEnd_3__pOOO_8(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer, ref t_l_geographicMapInterface, ref t_l_basicGeographicMapCellPositionFactory) ===
-{ jh_PathFinder__m_findPathEnd_3__pOOO_10(t_l_column, t_l_row, t_l_allBinaryTiledLayer):
+=== function jh_PathFinder__m_findPathEnd_3__pOOO_5(ref t_l_column, ref t_l_row, ref t_l_allBinaryTiledLayer, ref t_l_geographicMapInterface, ref t_l_basicGeographicMapCellPositionFactory) ===
+{ jh_PathFinder__m_findPathEnd_3__pOOO_6(t_l_column, t_l_row, t_l_allBinaryTiledLayer):
     ~ return (jm_isOnMap_1__hU(t_l_geographicMapInterface, jm_getAt_2__hII(t_l_basicGeographicMapCellPositionFactory, t_l_column, t_l_row)) != 0)
 }
 ~ return false
-=== function jh_PathFinder__m_findPathEnd_3__pOOO_12(ref t_l_calculatedCost, ref t_l_neighborInfo, ref t_this, ref t_l_neighbor) ===
+=== function jh_PathFinder__m_findPathEnd_3__pOOO_8(ref t_l_calculatedCost, ref t_l_neighborInfo, ref t_this, ref t_l_neighbor) ===
 { (t_l_calculatedCost < jgetf_totalCostP(t_l_neighborInfo)):
     ~ return true
 }
-~ return (jm_contains_1__hO(PathFinder__uget_openPriorityQueue(t_this), t_l_neighbor) == 0)
+~ return (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(t_this), t_l_neighbor) == 0)
 === function jh_PathFinder__m_findPathEnd_3__pOOO_4(ref t_jfirst_N77944, ref t_l_row, ref t_l_current, ref t_l_column, ref t_l_allBinaryTiledLayer, ref t_l_geographicMapInterface, ref t_l_basicGeographicMapCellPositionFactory, ref t_this, ref t_l_neighbor, ref t_l_neighborInfo, ref t_l_calculatedCost) ===
 { (not t_jfirst_N77944):
     ~ t_l_row = (t_l_row + 1)
@@ -710,22 +670,22 @@ VAR PathFinder__sinit = 0
 { (not (t_l_row < (jm_getRow_0(jgetf_geographicMapCellPosition(t_l_current)) + 2))):
     ~ return 0
 }
-{ jh_PathFinder__m_findPathEnd_3__pOOO_8(t_l_column, t_l_row, t_l_allBinaryTiledLayer, t_l_geographicMapInterface, t_l_basicGeographicMapCellPositionFactory):
+{ jh_PathFinder__m_findPathEnd_3__pOOO_5(t_l_column, t_l_row, t_l_allBinaryTiledLayer, t_l_geographicMapInterface, t_l_basicGeographicMapCellPositionFactory):
     ~ t_l_neighbor = jr_aget(jr_aget(PathFinder__uget_costArray(t_this), t_l_column), t_l_row)
     { (jexc != 0):
         ~ return 0
     }
-    { (jm_contains_1__hO(PathFinder__uget_closedSet(t_this), t_l_neighbor) != 0):
+    { (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(t_this), t_l_neighbor) != 0):
         ~ return jh_PathFinder__m_findPathEnd_3__pOOO_4(t_jfirst_N77944, t_l_row, t_l_current, t_l_column, t_l_allBinaryTiledLayer, t_l_geographicMapInterface, t_l_basicGeographicMapCellPositionFactory, t_this, t_l_neighbor, t_l_neighborInfo, t_l_calculatedCost)
     }
     ~ t_l_neighborInfo = jgetf_pathFindingNodeCostInfoP(t_l_neighbor)
     ~ t_l_calculatedCost = ((jgetf_costToEndP(t_l_neighborInfo) + jgetf_costFromStartP(t_l_neighborInfo)) + jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(t_l_current)))
-    { jh_PathFinder__m_findPathEnd_3__pOOO_12(t_l_calculatedCost, t_l_neighborInfo, t_this, t_l_neighbor):
+    { jh_PathFinder__m_findPathEnd_3__pOOO_8(t_l_calculatedCost, t_l_neighborInfo, t_this, t_l_neighbor):
         ~ jsetf_totalCostP(t_l_neighborInfo, t_l_calculatedCost)
         ~ jsetf_parent(t_l_neighbor, t_l_current)
-        { (jm_contains_1__hO(PathFinder__uget_openPriorityQueue(t_this), t_l_neighbor) == 0):
+        { (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(t_this), t_l_neighbor) == 0):
             { (jm_isOfFourDirections_2__hUU(t_l_geographicMapInterface, jgetf_geographicMapCellPosition(t_l_current), jgetf_geographicMapCellPosition(t_l_neighbor)) != 0):
-                ~ jm_add_1__hO(PathFinder__uget_openPriorityQueue(t_this), t_l_neighbor)
+                ~ jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(t_this), t_l_neighbor)
                 { (jexc != 0):
                     ~ return 0
                 }
@@ -765,12 +725,12 @@ VAR PathFinder__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(PathFinder__uget_closedSet(t_this), t_l_current)
+~ jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(t_this), t_l_current)
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_equals_1__hO(t_l_current, t_l_targetNode) != 0):
-    ~ t_jrv = jm_extractPath_2__hOO(t_this, t_l_start, t_l_current)
+{ (jm_equals_1__hO__xPathFindingNodeCost(t_l_current, t_l_targetNode) != 0):
+    ~ t_jrv = jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(t_this, t_l_start, t_l_current)
     ~ return 2
 }
 ~ t_l_neighbor = 0
@@ -802,11 +762,11 @@ VAR PathFinder__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_add_1__hO(t_l_path, t_l_start)
+~ jm_add_1__hO__xGeographicMapCellPosition(t_l_path, t_l_start)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_reverse_1__hO(PathFinder__uget_basicArrayListUtil(t_this), t_l_path)
+~ jm_reverse_1__hO__xBasicArrayList(PathFinder__uget_basicArrayListUtil(t_this), t_l_path)
 { (jexc != 0):
     ~ return 0
 }

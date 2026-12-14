@@ -84,11 +84,11 @@ VAR BuildingLayer__sinit = 0
     ~ return 0
 }
 ~ BuildingLayer__initFields(t_this)
-~ jm_setCollidableInferface_1__hO(t_this, CollidableRTSBehavior__new_1(1))
+~ jm_setCollidableInferface_1__hO__xCollidableRTSBehavior(t_this, CollidableRTSBehavior__new_1(1))
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(t_this), Waypoint__new_2(t_this, SelectSound__s_getInstance_0()))
+~ jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(t_this), Waypoint__new_2(t_this, SelectSound__s_getInstance_0()))
 { (jexc != 0):
     ~ return 0
 }
@@ -154,7 +154,7 @@ VAR BuildingLayer__sinit = 0
 - else:
     ~ BuildingLayer__uset_local(t_this, 0)
 }
-~ AdvancedRTSGameLayer__m_initVisibility_1__hO(t_this, t_l_rtsPlayerLayerInterface)
+~ AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface(t_this, t_l_rtsPlayerLayerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -162,7 +162,7 @@ VAR BuildingLayer__sinit = 0
 === function BuildingLayer__m_construct_1__pO(t_this, t_p_rtsPlayerLayerInterface) ===
 ~ temp t_l_rtsPlayerLayerInterface = 0
 ~ t_l_rtsPlayerLayerInterface = t_p_rtsPlayerLayerInterface
-~ AdvancedRTSGameLayer__m_construct_1__hO(t_this, t_l_rtsPlayerLayerInterface)
+~ AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(t_this, t_l_rtsPlayerLayerInterface)
 { (jexc != 0):
     ~ return 0
 }
@@ -268,7 +268,7 @@ VAR BuildingLayer__sinit = 0
         }
     }
 - else:
-    ~ AdvancedRTSGameLayer__m_processBuiltTick_1__hO(t_this, t_l_allBinaryLayerManager)
+    ~ AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(t_this, t_l_allBinaryLayerManager)
     { (jexc != 0):
         ~ return 0
     }
@@ -384,7 +384,7 @@ VAR BuildingLayer__sinit = 0
 ~ temp t_l_surroundGeographicMapCellPosition = 0
 ~ temp t_l_list = 0
 ~ temp t_l_index2 = 0
-~ temp t_jfirst_N90315 = false
+~ temp t_jfirst_N91561 = false
 ~ t_l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(t_this))
 { (jexc != 0):
     ~ return 0
@@ -406,17 +406,17 @@ VAR BuildingLayer__sinit = 0
 ~ t_l_surroundGeographicMapCellPosition = 0
 ~ t_l_list = 0
 ~ t_l_index2 = (jm_size_0(t_l_occupyList) - 1)
-~ t_jfirst_N90315 = true
-~ jh_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0_1(t_jfirst_N90315, t_l_index2, t_l_pathsList, t_l_occupyList, t_l_occupyGeographicMapCellPosition, t_l_surroundList, t_l_surroundGeographicMapCellPosition, t_l_geographicMapDirectionUtil, t_l_NO_DIRECTION, t_l_list, t_this)
+~ t_jfirst_N91561 = true
+~ jh_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0_1(t_jfirst_N91561, t_l_index2, t_l_pathsList, t_l_occupyList, t_l_occupyGeographicMapCellPosition, t_l_surroundList, t_l_surroundGeographicMapCellPosition, t_l_geographicMapDirectionUtil, t_l_NO_DIRECTION, t_l_list, t_this)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0_2(ref t_jfirst_N90408, ref t_l_index, ref t_l_surroundList, ref t_l_surroundGeographicMapCellPosition, ref t_l_geographicMapDirectionUtil, ref t_l_occupyGeographicMapCellPosition, ref t_l_NO_DIRECTION, ref t_l_list, ref t_l_pathsList) ===
-{ (not t_jfirst_N90408):
+=== function jh_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0_2(ref t_jfirst_N91654, ref t_l_index, ref t_l_surroundList, ref t_l_surroundGeographicMapCellPosition, ref t_l_geographicMapDirectionUtil, ref t_l_occupyGeographicMapCellPosition, ref t_l_NO_DIRECTION, ref t_l_list, ref t_l_pathsList) ===
+{ (not t_jfirst_N91654):
     ~ t_l_index = (t_l_index - 1)
 }
-~ t_jfirst_N90408 = false
+~ t_jfirst_N91654 = false
 { (not (t_l_index >= 0)):
     ~ return 0
 }
@@ -424,28 +424,28 @@ VAR BuildingLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(t_l_geographicMapDirectionUtil, t_l_surroundGeographicMapCellPosition, t_l_occupyGeographicMapCellPosition) != t_l_NO_DIRECTION):
+{ (jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(t_l_geographicMapDirectionUtil, t_l_surroundGeographicMapCellPosition, t_l_occupyGeographicMapCellPosition) != t_l_NO_DIRECTION):
     ~ t_l_list = BasicArrayListS__new_1(1)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(t_l_list, t_l_surroundGeographicMapCellPosition)
+    ~ jm_add_1__hO__xGeographicMapCellPosition(t_l_list, t_l_surroundGeographicMapCellPosition)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_add_1__hO(t_l_pathsList, t_l_list)
+    ~ jm_add_1__hO__xBasicArrayList(t_l_pathsList, t_l_list)
     { (jexc != 0):
         ~ return 0
     }
 }
-~ return jh_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0_2(t_jfirst_N90408, t_l_index, t_l_surroundList, t_l_surroundGeographicMapCellPosition, t_l_geographicMapDirectionUtil, t_l_occupyGeographicMapCellPosition, t_l_NO_DIRECTION, t_l_list, t_l_pathsList)
-=== function jh_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0_1(ref t_jfirst_N90315, ref t_l_index2, ref t_l_pathsList, ref t_l_occupyList, ref t_l_occupyGeographicMapCellPosition, ref t_l_surroundList, ref t_l_surroundGeographicMapCellPosition, ref t_l_geographicMapDirectionUtil, ref t_l_NO_DIRECTION, ref t_l_list, ref t_this) ===
+~ return jh_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0_2(t_jfirst_N91654, t_l_index, t_l_surroundList, t_l_surroundGeographicMapCellPosition, t_l_geographicMapDirectionUtil, t_l_occupyGeographicMapCellPosition, t_l_NO_DIRECTION, t_l_list, t_l_pathsList)
+=== function jh_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0_1(ref t_jfirst_N91561, ref t_l_index2, ref t_l_pathsList, ref t_l_occupyList, ref t_l_occupyGeographicMapCellPosition, ref t_l_surroundList, ref t_l_surroundGeographicMapCellPosition, ref t_l_geographicMapDirectionUtil, ref t_l_NO_DIRECTION, ref t_l_list, ref t_this) ===
 ~ temp t_l_index = 0
-~ temp t_jfirst_N90408 = false
-{ (not t_jfirst_N90315):
+~ temp t_jfirst_N91654 = false
+{ (not t_jfirst_N91561):
     ~ t_l_index2 = (t_l_index2 - 1)
 }
-~ t_jfirst_N90315 = false
+~ t_jfirst_N91561 = false
 { (not (t_l_index2 >= 0)):
     ~ return 0
 }
@@ -458,21 +458,21 @@ VAR BuildingLayer__sinit = 0
     ~ return 0
 }
 ~ t_l_index = (jm_size_0(t_l_surroundList) - 1)
-~ t_jfirst_N90408 = true
-~ jh_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0_2(t_jfirst_N90408, t_l_index, t_l_surroundList, t_l_surroundGeographicMapCellPosition, t_l_geographicMapDirectionUtil, t_l_occupyGeographicMapCellPosition, t_l_NO_DIRECTION, t_l_list, t_l_pathsList)
+~ t_jfirst_N91654 = true
+~ jh_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0_2(t_jfirst_N91654, t_l_index, t_l_surroundList, t_l_surroundGeographicMapCellPosition, t_l_geographicMapDirectionUtil, t_l_occupyGeographicMapCellPosition, t_l_NO_DIRECTION, t_l_list, t_l_pathsList)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_put_2__hOO(BuildingLayer__uget_pathsHashtable(t_this), t_l_occupyGeographicMapCellPosition, t_l_pathsList)
+~ jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList(BuildingLayer__uget_pathsHashtable(t_this), t_l_occupyGeographicMapCellPosition, t_l_pathsList)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0_1(t_jfirst_N90315, t_l_index2, t_l_pathsList, t_l_occupyList, t_l_occupyGeographicMapCellPosition, t_l_surroundList, t_l_surroundGeographicMapCellPosition, t_l_geographicMapDirectionUtil, t_l_NO_DIRECTION, t_l_list, t_this)
+~ return jh_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0_1(t_jfirst_N91561, t_l_index2, t_l_pathsList, t_l_occupyList, t_l_occupyGeographicMapCellPosition, t_l_surroundList, t_l_surroundGeographicMapCellPosition, t_l_geographicMapDirectionUtil, t_l_NO_DIRECTION, t_l_list, t_this)
 === function BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO(t_this, t_p_geographicMapCellPosition) ===
 ~ temp t_l_geographicMapCellPosition = 0
 ~ temp t_l_pathsList = 0
 ~ t_l_geographicMapCellPosition = t_p_geographicMapCellPosition
-~ t_l_pathsList = jm_get_1__hO(BuildingLayer__uget_pathsHashtable(t_this), t_l_geographicMapCellPosition)
+~ t_l_pathsList = jm_get_1__hO__xGeographicMapCellPosition(BuildingLayer__uget_pathsHashtable(t_this), t_l_geographicMapCellPosition)
 { (jexc != 0):
     ~ return 0
 }
@@ -488,15 +488,15 @@ VAR BuildingLayer__sinit = 0
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
 { (jm_isVisible_0(t_this) != 0):
-    ~ AdvancedRTSGameLayer__m_paint_1__hO(t_this, t_l_graphics)
+    ~ AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(t_this, t_l_graphics)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_paint_1__hO(BuildingLayer__uget_damageFloatersPaintableInterface(t_this), t_l_graphics)
+    ~ jm_paint_1__hO__xGraphics(BuildingLayer__uget_damageFloatersPaintableInterface(t_this), t_l_graphics)
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_paint_1__hO(BuildingLayer__uget_healthBar(t_this), t_l_graphics)
+    ~ jm_paint_1__hO__xGraphics(BuildingLayer__uget_healthBar(t_this), t_l_graphics)
     { (jexc != 0):
         ~ return 0
     }
@@ -536,7 +536,7 @@ VAR BuildingLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), t_l_occupyList)
+~ jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), t_l_occupyList)
 { (jexc != 0):
     ~ return 0
 }
@@ -544,7 +544,7 @@ VAR BuildingLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), t_l_surroundList)
+~ jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), t_l_surroundList)
 { (jexc != 0):
     ~ return 0
 }
@@ -556,7 +556,7 @@ VAR BuildingLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), t_l_occupyList)
+~ jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), t_l_occupyList)
 { (jexc != 0):
     ~ return 0
 }
@@ -564,7 +564,7 @@ VAR BuildingLayer__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), t_l_surroundList)
+~ jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), t_l_surroundList)
 { (jexc != 0):
     ~ return 0
 }

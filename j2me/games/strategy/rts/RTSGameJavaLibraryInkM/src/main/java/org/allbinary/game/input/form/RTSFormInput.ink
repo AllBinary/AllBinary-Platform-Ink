@@ -54,7 +54,7 @@ VAR RTSFormInput__sinit = 0
 ~ temp t_l_groupInterfaceArray = 0
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N83598 = false
+~ temp t_jfirst_N84405 = false
 ~ t_l_groupInterfaceArray = t_p_groupInterfaceArray
 ~ Object__init_0(t_this)
 { (jexc != 0):
@@ -63,8 +63,8 @@ VAR RTSFormInput__sinit = 0
 ~ RTSFormInput__initFields(t_this)
 ~ t_l_size = jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(t_this))
 ~ t_l_index = 0
-~ t_jfirst_N83598 = true
-~ jh_RTSFormInput__init_1_1(t_jfirst_N83598, t_l_index, t_l_size, t_this)
+~ t_jfirst_N84405 = true
+~ jh_RTSFormInput__init_1_1(t_jfirst_N84405, t_l_index, t_l_size, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -80,11 +80,11 @@ VAR RTSFormInput__sinit = 0
     }
 }
 ~ return 0
-=== function jh_RTSFormInput__init_1_1(ref t_jfirst_N83598, ref t_l_index, ref t_l_size, ref t_this) ===
-{ (not t_jfirst_N83598):
+=== function jh_RTSFormInput__init_1_1(ref t_jfirst_N84405, ref t_l_index, ref t_l_size, ref t_this) ===
+{ (not t_jfirst_N84405):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N83598 = false
+~ t_jfirst_N84405 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -92,7 +92,7 @@ VAR RTSFormInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_RTSFormInput__init_1_1(t_jfirst_N83598, t_l_index, t_l_size, t_this)
+~ return jh_RTSFormInput__init_1_1(t_jfirst_N84405, t_l_index, t_l_size, t_this)
 === function RTSFormInput__new_1(t_p_groupInterfaceArray) ===
 ~ temp t_this = 0
 ~ RTSFormInput__clinit()
@@ -118,7 +118,7 @@ VAR RTSFormInput__sinit = 0
 ~ t_l_rtsPlayerLayerInterface = t_p_rtsPlayerLayerInterface
 ~ t_l_layerManager = t_p_layerManager
 ~ t_l_point = t_p_point
-~ t_l_index = jm_getIndexAt_2__hOO(t_this, t_l_rtsPlayerLayerInterface, t_l_point)
+~ t_l_index = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(t_this, t_l_rtsPlayerLayerInterface, t_l_point)
 { (jexc != 0):
     ~ return 0
 }
@@ -136,7 +136,7 @@ VAR RTSFormInput__sinit = 0
 { (t_l_item == 0):
     ~ return 0
 }
-~ jm_processGameSpecific_5__hOOOOI(t_this, t_l_associatedRtsLayer, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_item, t_l_index)
+~ jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(t_this, t_l_associatedRtsLayer, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_item, t_l_index)
 { (jexc != 0):
     ~ return 0
 }
@@ -144,7 +144,7 @@ VAR RTSFormInput__sinit = 0
 === function RTSFormInput__m_process_1__pO(t_this, t_p_layerManager) ===
 ~ temp t_l_layerManager = 0
 ~ t_l_layerManager = t_p_layerManager
-~ jm_setAllBinaryGameLayerManager_1__hO(t_this, t_l_layerManager)
+~ jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(t_this, t_l_layerManager)
 { (jexc != 0):
     ~ return 0
 }
@@ -173,7 +173,7 @@ VAR RTSFormInput__sinit = 0
 ~ t_l_rtsPlayerLayerInterface = t_p_rtsPlayerLayerInterface
 ~ t_l_layerManager = t_p_layerManager
 ~ t_l_point = t_p_point
-~ t_l_index = jm_getIndexAt_2__hOO(t_this, t_l_rtsPlayerLayerInterface, t_l_point)
+~ t_l_index = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(t_this, t_l_rtsPlayerLayerInterface, t_l_point)
 { (jexc != 0):
     ~ return 0
 }
@@ -191,7 +191,7 @@ VAR RTSFormInput__sinit = 0
 { (t_l_item == 0):
     ~ return 0
 }
-~ jm_processStickyGameSpecific_5__hOOOOI(t_this, t_l_associatedRtsLayer, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_item, t_l_index)
+~ jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(t_this, t_l_associatedRtsLayer, t_l_rtsPlayerLayerInterface, t_l_layerManager, t_l_item, t_l_index)
 { (jexc != 0):
     ~ return 0
 }
@@ -215,7 +215,7 @@ VAR RTSFormInput__sinit = 0
 ~ temp t_l_scrollSelectionForm = 0
 ~ t_l_rtsPlayerLayerInterface = t_p_rtsPlayerLayerInterface
 ~ t_l_point = t_p_point
-~ jm_putF_3__hSOS(RTSFormInput__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_fcede24f2e408cda())), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_point))), t_this, jr_str(jls_3bb72014c4344eac()))
+~ jm_putF_3__hSOS(RTSFormInput__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_fcede24f2e408cda())), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), t_l_point))), t_this, jr_str(jls_3bb72014c4344eac()))
 { (jexc != 0):
     ~ return 0
 }
@@ -223,7 +223,7 @@ VAR RTSFormInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jm_getSelectedItem_1__hO(t_l_scrollSelectionForm, t_l_point)
+~ return jm_getSelectedItem_1__hO__xGPoint(t_l_scrollSelectionForm, t_l_point)
 ~ return 0
 === function RTSFormInput__m_getIndexAt_2__pOO(t_this, t_p_rtsPlayerLayerInterface, t_p_point) ===
 ~ temp t_l_rtsPlayerLayerInterface = 0
@@ -231,7 +231,7 @@ VAR RTSFormInput__sinit = 0
 ~ temp t_l_scrollSelectionForm = 0
 ~ t_l_rtsPlayerLayerInterface = t_p_rtsPlayerLayerInterface
 ~ t_l_point = t_p_point
-~ jm_putF_3__hSOS(RTSFormInput__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_fcede24f2e408cda())), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_point))), t_this, jr_str(jls_3bb72014c4344eac()))
+~ jm_putF_3__hSOS(RTSFormInput__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_fcede24f2e408cda())), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), t_l_point))), t_this, jr_str(jls_3bb72014c4344eac()))
 { (jexc != 0):
     ~ return 0
 }
@@ -239,7 +239,7 @@ VAR RTSFormInput__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jm_getSelectedIndexForPoint_1__hO(t_l_scrollSelectionForm, t_l_point)
+~ return jm_getSelectedIndexForPoint_1__hO__xGPoint(t_l_scrollSelectionForm, t_l_point)
 ~ return 0
 === function RTSFormInput__m_getInstance_3__pOOO(t_this, t_p_layerManager, t_p_aItem, t_p_geographicMapCellPosition) ===
 ~ temp t_l_layerManager = 0

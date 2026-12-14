@@ -64,11 +64,11 @@ VAR SimpleGeographicMap__sinit = 0
 ~ SimpleGeographicMap__uset_name(t_this, t_l_name)
 ~ SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType(t_this, t_l_cellTypeIdToGeographicMapCellType)
 ~ SimpleGeographicMap__uset_tiledLayer(t_this, t_l_tiledLayer)
-~ jm_setBackgroundBasicColor_1__hO(t_this, t_l_backgroundBasicColor)
+~ jm_setBackgroundBasicColor_1__hO__xBasicColor(t_this, t_l_backgroundBasicColor)
 { (jexc != 0):
     ~ return 0
 }
-~ jm_setForegroundBasicColor_1__hO(t_this, t_l_foregroundBasicColor)
+~ jm_setForegroundBasicColor_1__hO__xBasicColor(t_this, t_l_foregroundBasicColor)
 { (jexc != 0):
     ~ return 0
 }

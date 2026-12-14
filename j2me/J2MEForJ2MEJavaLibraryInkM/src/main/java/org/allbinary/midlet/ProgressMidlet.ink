@@ -100,7 +100,7 @@ VAR ProgressMidlet__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_runTask_1__hO(t_l_primaryThreadPool, t_l_runnable)
+~ jm_runTask_1__hO__xRunnable(t_l_primaryThreadPool, t_l_runnable)
 { (jexc != 0):
     ~ return 0
 }

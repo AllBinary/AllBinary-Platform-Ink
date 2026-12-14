@@ -56,7 +56,7 @@ VAR AdvancedRTSLayerUtil__sv_instance = 0
 ~ temp t_l_baseRaceTrackGeographicMap = 0
 ~ temp t_l_hashtable = 0
 ~ t_l_baseRaceTrackGeographicMap = t_p_baseRaceTrackGeographicMap
-~ t_l_hashtable = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), t_l_baseRaceTrackGeographicMap)
+~ t_l_hashtable = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), t_l_baseRaceTrackGeographicMap)
 { (jexc != 0):
     ~ return 0
 }

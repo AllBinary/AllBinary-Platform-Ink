@@ -87,7 +87,7 @@ VAR GestureOnlyMotionRecognizer__sv_pointCircularPool = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_processPressedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(t_this), t_l_point, t_l_deviceId, t_l_modifiers)
+~ jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(t_this), t_l_point, t_l_deviceId, t_l_modifiers)
 { (jexc != 0):
     ~ return 0
 }
@@ -114,7 +114,7 @@ VAR GestureOnlyMotionRecognizer__sv_pointCircularPool = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_processReleasedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(t_this), t_l_point, t_l_deviceId, t_l_modifiers)
+~ jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(t_this), t_l_point, t_l_deviceId, t_l_modifiers)
 { (jexc != 0):
     ~ return 0
 }
@@ -141,7 +141,7 @@ VAR GestureOnlyMotionRecognizer__sv_pointCircularPool = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_processDraggedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(t_this), t_l_point, t_l_deviceId, t_l_modifiers)
+~ jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(t_this), t_l_point, t_l_deviceId, t_l_modifiers)
 { (jexc != 0):
     ~ return 0
 }

@@ -83,11 +83,11 @@ VAR NumberStringHud__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ NumberStringHud__uset_offset(t_this, (jm_stringWidth_1__hS(t_l_font, NumberStringHud__uget_prependString(t_this)) + MyFontProcessor__s_defaultCharWidth_1__hO(t_l_font)))
+~ NumberStringHud__uset_offset(t_this, (jm_stringWidth_1__hS(t_l_font, NumberStringHud__uget_prependString(t_this)) + MyFontProcessor__s_defaultCharWidth_1__hO__xFont(t_l_font)))
 { (jexc != 0):
     ~ return 0
 }
-~ BasicHud__m_updateMeasurement_1__hO(t_this, t_l_graphics)
+~ BasicHud__m_updateMeasurement_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }
@@ -146,7 +146,7 @@ VAR NumberStringHud__sinit = 0
 ~ t_l_graphics = t_p_graphics
 ~ t_l_x = t_p_x
 ~ t_l_y = t_p_y
-~ jm_process_1__hO(NumberStringHud__uget_myFontProcessor(t_this), t_l_graphics)
+~ jm_process_1__hO__xGraphics(NumberStringHud__uget_myFontProcessor(t_this), t_l_graphics)
 { (jexc != 0):
     ~ return 0
 }

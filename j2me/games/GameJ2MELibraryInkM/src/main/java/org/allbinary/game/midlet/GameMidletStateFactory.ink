@@ -55,7 +55,7 @@ VAR GameMidletStateFactory__sv_INSTANCE = 0
 === function GameMidletStateFactory__m_setCurrentGameState_1__pO(t_this, t_p_currentGameState) ===
 ~ temp t_l_currentGameState = 0
 ~ t_l_currentGameState = t_p_currentGameState
-~ jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jls_488f1f244e38cffe())), jm_toString_1__hO(StringUtil__s_getInstance_0(), t_l_currentGameState))), t_this, jr_str(jls_ddd62d6112645f33()))
+~ jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jls_488f1f244e38cffe())), jm_toString_1__hO__xGameState(StringUtil__s_getInstance_0(), t_l_currentGameState))), t_this, jr_str(jls_ddd62d6112645f33()))
 { (jexc != 0):
     ~ return 0
 }

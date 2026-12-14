@@ -47,7 +47,7 @@ VAR CapitalEventHandler__sinit = 0
 ~ t_l_eventObject = t_p_eventObject
 ~ t_l_eventListenerInterface = t_p_eventListenerInterface
 ~ t_l_capitalEventListenerInterface = t_l_eventListenerInterface
-~ jm_onCapitalChangeEvent_1__hO(t_l_capitalEventListenerInterface, t_l_eventObject)
+~ jm_onCapitalChangeEvent_1__hO__xCapitalEvent(t_l_capitalEventListenerInterface, t_l_eventObject)
 { (jexc != 0):
     ~ return 0
 }

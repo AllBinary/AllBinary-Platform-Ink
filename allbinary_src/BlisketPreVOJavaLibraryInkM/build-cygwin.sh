@@ -230,7 +230,9 @@ grep -E '^Ink static initializer' run.err.lf
 grep -v -E '^Ink static initializer' run.err.lf | tail -40
 grep -v -E '^[[:space:]]*$' run.out.lf | tail -20
 [ "$run_status" = "0" ] || fail "run exit $run_status (timeout 124/137, crash or host error)"
-reports="$(grep -c -E '^Ink static initializer [A-Za-z0-9_$]+__clinit left exception .* \(reset\)$' run.err.lf)"
+# K = the reset lines (counted by their start: an exception message can have line breaks, as SWT's "Could not load SWT
+# library. Reasons: <newline> ...", so " (reset)" may end a later line)
+reports="$(grep -c -E '^Ink static initializer [A-Za-z0-9_$]+__clinit left exception ' run.err.lf)"
 last_two="$(grep -v -E '^[[:space:]]*$' run.out.lf | tail -2)"
 expected="$key_line
 Ink static initializers run: $to_run ($reports left an exception)"

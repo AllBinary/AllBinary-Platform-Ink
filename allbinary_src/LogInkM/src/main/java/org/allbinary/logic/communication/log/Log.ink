@@ -77,7 +77,7 @@ VAR Log__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_clazz = jr_classNameOf(Log__uget_anyType(t_this))
+~ t_l_clazz = jr_classOfObject(Log__uget_anyType(t_this))
 { (jexc != 0):
     ~ return 0
 }

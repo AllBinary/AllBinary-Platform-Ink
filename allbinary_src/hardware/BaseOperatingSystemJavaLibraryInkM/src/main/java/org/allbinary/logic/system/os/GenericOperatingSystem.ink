@@ -63,7 +63,7 @@ VAR GenericOperatingSystem__sinit = 0
         ~ return 0
     }
 }
-{ (jm_isEmpty_1__hU(t_l_stringValidationUtil, jm_getArch_0(t_l_systemProperties)) != 0):
+{ (jm_isEmpty_1__hU__xString(t_l_stringValidationUtil, jm_getArch_0(t_l_systemProperties)) != 0):
     ~ GenericOperatingSystem__uset_osArch(t_this, t_l_EMPTY_STRING)
 - else:
     ~ GenericOperatingSystem__uset_osArch(t_this, jm_getArch_0(t_l_systemProperties))
@@ -71,7 +71,7 @@ VAR GenericOperatingSystem__sinit = 0
         ~ return 0
     }
 }
-{ (jm_isEmpty_1__hU(t_l_stringValidationUtil, jm_getVersion_0(t_l_systemProperties)) != 0):
+{ (jm_isEmpty_1__hU__xString(t_l_stringValidationUtil, jm_getVersion_0(t_l_systemProperties)) != 0):
     ~ GenericOperatingSystem__uset_osVersion(t_this, t_l_EMPTY_STRING)
 - else:
     ~ GenericOperatingSystem__uset_osVersion(t_this, jm_getVersion_0(t_l_systemProperties))
@@ -139,7 +139,7 @@ VAR GenericOperatingSystem__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1(t_l_osBuffer, jr_strOf(jm_getArch_0(t_this)))
+~ jm_append_1__hO(t_l_osBuffer, jm_getArch_0(t_this))
 { (jexc != 0):
     ~ return 0
 }
@@ -147,7 +147,7 @@ VAR GenericOperatingSystem__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1(t_l_osBuffer, jr_strOf(jm_getVersion_0(t_this)))
+~ jm_append_1__hO(t_l_osBuffer, jm_getVersion_0(t_this))
 { (jexc != 0):
     ~ return 0
 }

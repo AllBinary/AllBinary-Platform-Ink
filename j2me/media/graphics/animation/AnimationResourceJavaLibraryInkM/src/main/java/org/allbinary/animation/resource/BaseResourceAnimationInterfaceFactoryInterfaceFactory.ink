@@ -82,13 +82,13 @@ VAR BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(t_this, t_p_imageCache, t_p_level) ===
+=== function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(t_this, t_p_imageCache, t_p_level) ===
 ~ temp t_l_imageCache = 0
 ~ temp t_l_level = 0
 ~ t_l_imageCache = t_p_imageCache
 ~ t_l_level = t_p_level
 ~ return 0
-=== function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(t_this, t_p_resource, t_p_animationInterfaceFactoryInterface) ===
+=== function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface(t_this, t_p_resource, t_p_animationInterfaceFactoryInterface) ===
 ~ temp t_l_resource = 0
 ~ temp t_l_animationInterfaceFactoryInterface = 0
 ~ t_l_resource = t_p_resource
@@ -130,7 +130,7 @@ VAR BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 }
 ~ return t_l_rectangleCanBeNull
 ~ return 0
-=== function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(t_this, t_p_resource, t_p_rectangle) ===
+=== function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle(t_this, t_p_resource, t_p_rectangle) ===
 ~ temp t_l_resource = 0
 ~ temp t_l_rectangle = 0
 ~ t_l_resource = t_p_resource
@@ -156,12 +156,12 @@ VAR BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
     ~ return RectangleFactory__sget_ARRAY_OF_ARRAYS()
 }
 ~ return 0
-=== function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(t_this, t_p_resource, t_p_rectangleArrayOfArrays) ===
+=== function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA(t_this, t_p_resource, t_p_rectangleArrayOfArrays) ===
 ~ temp t_l_resource = 0
 ~ temp t_l_rectangleArrayOfArrays = 0
 ~ t_l_resource = t_p_resource
 ~ t_l_rectangleArrayOfArrays = t_p_rectangleArrayOfArrays
-~ jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(t_this), t_l_resource, t_l_rectangleArrayOfArrays)
+~ jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(t_this), t_l_resource, t_l_rectangleArrayOfArrays)
 { (jexc != 0):
     ~ return 0
 }
@@ -184,7 +184,7 @@ VAR BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0
 }
 ~ return 0
 === function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(t_this) ===
-~ return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(t_this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(t_this)))
+~ return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(t_this))), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(t_this)))
 ~ return 0
 === function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0(t_this) ===
 ~ return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(t_this)

@@ -79,8 +79,8 @@ VAR PreLogUtil__sv_LOG_SUCCESS = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jr_classNameOf(t_l_anyType) != 0):
-    ~ t_l_className = jr_newString1(jr_classNameOf(t_l_anyType))
+{ (jm_getName_0(jr_classOfObject(t_l_anyType)) != 0):
+    ~ t_l_className = jr_newString1(jm_getName_0(jr_classOfObject(t_l_anyType)))
     { (jexc != 0):
         ~ return 0
     }

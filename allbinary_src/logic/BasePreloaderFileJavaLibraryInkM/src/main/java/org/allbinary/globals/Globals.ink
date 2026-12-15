@@ -59,7 +59,7 @@ VAR Globals__sv_instance = 0
     ~ return 0
 }
 ~ return t_this
-=== function Globals__m_init_2__pOS(t_this, t_p_classLoader, t_p_pathString) ===
+=== function Globals__m_init_2__pOS__xClassLoader_String(t_this, t_p_classLoader, t_p_pathString) ===
 ~ temp t_l_classLoader = 0
 ~ temp t_l_pathString = 0
 ~ temp t_l_commonStrings = 0
@@ -104,7 +104,7 @@ VAR Globals__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, jr_classNameOf(t_l_classLoader))
+~ jm_append_1__hS(t_l_stringBuffer, jm_getName_0(jr_classOfObject(t_l_classLoader)))
 { (jexc != 0):
     ~ return 0
 }

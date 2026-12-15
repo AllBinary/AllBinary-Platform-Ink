@@ -53,7 +53,7 @@ VAR AnimationFrameToImageUtil__sv_instance = 0
 ~ AnimationFrameToImageUtil__clinit()
 ~ return AnimationFrameToImageUtil__sget_instance()
 ~ return 0
-=== function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(t_this, t_p_width, t_p_height, t_p_animationInterface) ===
+=== function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(t_this, t_p_width, t_p_height, t_p_animationInterface) ===
 ~ temp t_l_width = 0
 ~ temp t_l_height = 0
 ~ temp t_l_animationInterface = 0
@@ -64,7 +64,7 @@ VAR AnimationFrameToImageUtil__sv_instance = 0
 ~ t_l_width = t_p_width
 ~ t_l_height = t_p_height
 ~ t_l_animationInterface = t_p_animationInterface
-~ t_l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), jishr((t_l_width * 3), 1), jishr((t_l_height * 3), 1))
+~ t_l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(AnimationFrameToImageUtil__sget_instance())), jishr((t_l_width * 3), 1), jishr((t_l_height * 3), 1))
 { (jexc != 0):
     ~ return 0
 }
@@ -88,7 +88,7 @@ VAR AnimationFrameToImageUtil__sv_instance = 0
 }
 ~ return t_l_image
 ~ return 0
-=== function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(t_this, t_p_width, t_p_height, t_p_animationInterface) ===
+=== function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(t_this, t_p_width, t_p_height, t_p_animationInterface) ===
 ~ temp t_l_width = 0
 ~ temp t_l_height = 0
 ~ temp t_l_animationInterface = 0
@@ -97,7 +97,7 @@ VAR AnimationFrameToImageUtil__sv_instance = 0
 ~ t_l_width = t_p_width
 ~ t_l_height = t_p_height
 ~ t_l_animationInterface = t_p_animationInterface
-~ t_l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), t_l_width, t_l_height)
+~ t_l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(AnimationFrameToImageUtil__sget_instance())), t_l_width, t_l_height)
 { (jexc != 0):
     ~ return 0
 }

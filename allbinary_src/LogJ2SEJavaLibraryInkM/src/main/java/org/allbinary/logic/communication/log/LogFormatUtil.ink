@@ -107,7 +107,7 @@ VAR LogFormatUtil__sv_instance = 0
     ~ return 0
 }
 ~ return t_this
-=== function LogFormatUtil__m_get_4__pSSSO(t_this, t_p_className, t_p_functionName, t_p_specialMessage, t_p_exception) ===
+=== function LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(t_this, t_p_className, t_p_functionName, t_p_specialMessage, t_p_exception) ===
 ~ temp t_l_className = 0
 ~ temp t_l_functionName = 0
 ~ temp t_l_specialMessage = 0
@@ -121,7 +121,7 @@ VAR LogFormatUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1(t_l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(t_this, t_l_exception)))
+~ jm_append_1__hO(t_l_stringBuffer, jm_getO_1__hO__xAny(t_this, t_l_exception))
 { (jexc != 0):
     ~ return 0
 }
@@ -201,7 +201,7 @@ VAR LogFormatUtil__sv_instance = 0
 }
 ~ return t_l_stringBuffer
 ~ return 0
-=== function LogFormatUtil__m_getO_1__pO(t_this, t_p_exception) ===
+=== function LogFormatUtil__m_getO_1__pO__xAny(t_this, t_p_exception) ===
 ~ temp t_l_exception = 0
 ~ temp t_l_stringBuffer = 0
 ~ temp t_l_exceptionAsString = 0
@@ -228,7 +228,7 @@ VAR LogFormatUtil__sv_instance = 0
         ~ return 0
     }
     { (t_l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(t_this))):
-        ~ jm_append_1__hS(t_l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(t_this), t_l_exception))
+        ~ jm_append_1__hU(t_l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(t_this), t_l_exception))
         { (jexc != 0):
             ~ return 0
         }

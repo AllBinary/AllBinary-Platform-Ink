@@ -62,7 +62,7 @@ VAR ArcedMultiBeamWeaponPart__sinit = 0
     ~ return 0
 }
 ~ return t_this
-=== function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(t_this, t_p_allbinaryLayerManager, t_p_angle, t_p_otherAngle, t_p_weaponProperties, t_p_scoreableInterface) ===
+=== function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(t_this, t_p_allbinaryLayerManager, t_p_angle, t_p_otherAngle, t_p_weaponProperties, t_p_scoreableInterface) ===
 ~ temp t_l_allbinaryLayerManager = 0
 ~ temp t_l_angle = 0
 ~ temp t_l_otherAngle = 0
@@ -73,7 +73,7 @@ VAR ArcedMultiBeamWeaponPart__sinit = 0
 ~ temp t_l_next = 0
 ~ temp t_l_weaponLayer = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N73862 = false
+~ temp t_jfirst_N68501 = false
 ~ t_l_allbinaryLayerManager = t_p_allbinaryLayerManager
 ~ t_l_angle = t_p_angle
 ~ t_l_otherAngle = t_p_otherAngle
@@ -84,17 +84,17 @@ VAR ArcedMultiBeamWeaponPart__sinit = 0
 ~ t_l_next = 0
 ~ t_l_weaponLayer = 0
 ~ t_l_index = 0
-~ t_jfirst_N73862 = true
-~ jh_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO_1(t_jfirst_N73862, t_l_index, t_this, t_l_minAngle, t_l_increment, t_l_otherAngle, t_l_weaponProperties, t_l_scoreableInterface, t_l_weaponLayer, t_l_allbinaryLayerManager, t_l_next)
+~ t_jfirst_N68501 = true
+~ jh_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface_1(t_jfirst_N68501, t_l_index, t_this, t_l_minAngle, t_l_increment, t_l_otherAngle, t_l_weaponProperties, t_l_scoreableInterface, t_l_weaponLayer, t_l_allbinaryLayerManager, t_l_next)
 { (jexc != 0):
     ~ return 0
 }
 ~ return 0
-=== function jh_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO_1(ref t_jfirst_N73862, ref t_l_index, ref t_this, ref t_l_minAngle, ref t_l_increment, ref t_l_otherAngle, ref t_l_weaponProperties, ref t_l_scoreableInterface, ref t_l_weaponLayer, ref t_l_allbinaryLayerManager, ref t_l_next) ===
-{ (not t_jfirst_N73862):
+=== function jh_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface_1(ref t_jfirst_N68501, ref t_l_index, ref t_this, ref t_l_minAngle, ref t_l_increment, ref t_l_otherAngle, ref t_l_weaponProperties, ref t_l_scoreableInterface, ref t_l_weaponLayer, ref t_l_allbinaryLayerManager, ref t_l_next) ===
+{ (not t_jfirst_N68501):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N73862 = false
+~ t_jfirst_N68501 = false
 { (not (t_l_index < ArcedMultiBeamWeaponPart__uget_total(t_this))):
     ~ return 0
 }
@@ -102,10 +102,10 @@ VAR ArcedMultiBeamWeaponPart__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1(t_l_allbinaryLayerManager, jr_strOf(t_l_weaponLayer))
+~ jm_append_1__hO__xWeaponLayer(t_l_allbinaryLayerManager, t_l_weaponLayer)
 { (jexc != 0):
     ~ return 0
 }
 ~ t_l_next = (t_l_next + t_l_increment)
-~ return jh_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO_1(t_jfirst_N73862, t_l_index, t_this, t_l_minAngle, t_l_increment, t_l_otherAngle, t_l_weaponProperties, t_l_scoreableInterface, t_l_weaponLayer, t_l_allbinaryLayerManager, t_l_next)
+~ return jh_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface_1(t_jfirst_N68501, t_l_index, t_this, t_l_minAngle, t_l_increment, t_l_otherAngle, t_l_weaponProperties, t_l_scoreableInterface, t_l_weaponLayer, t_l_allbinaryLayerManager, t_l_next)
 

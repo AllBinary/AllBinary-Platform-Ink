@@ -49,7 +49,7 @@ VAR NullClip__sv_NULL_CONTROL = 0
     ~ return 0
 }
 ~ return t_this
-=== function NullClip__m_open_4__pOAII(t_this, t_p_format, t_p_data, t_p_offset, t_p_bufferSize) ===
+=== function NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(t_this, t_p_format, t_p_data, t_p_offset, t_p_bufferSize) ===
 ~ temp t_l_format = 0
 ~ temp t_l_data = 0
 ~ temp t_l_offset = 0
@@ -59,7 +59,7 @@ VAR NullClip__sv_NULL_CONTROL = 0
 ~ t_l_offset = t_p_offset
 ~ t_l_bufferSize = t_p_bufferSize
 ~ return 0
-=== function NullClip__m_open_1__pO(t_this, t_p_stream) ===
+=== function NullClip__m_open_1__pO__xAudioInputStream(t_this, t_p_stream) ===
 ~ temp t_l_stream = 0
 ~ t_l_stream = t_p_stream
 ~ return 0
@@ -123,7 +123,7 @@ VAR NullClip__sv_NULL_CONTROL = 0
 ~ return 0.0
 ~ return 0
 === function NullClip__m_getLineInfo_0(t_this) ===
-~ return Info__new_2(jr_classNameOf(t_this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
+~ return Info__new_2(jr_classOfObject(t_this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
 ~ return 0
 === function NullClip__m_open_0(t_this) ===
 ~ return 0
@@ -135,21 +135,21 @@ VAR NullClip__sv_NULL_CONTROL = 0
 === function NullClip__m_getControls_0(t_this) ===
 ~ return jr_newArray(0)
 ~ return 0
-=== function NullClip__m_isControlSupported_1__pO(t_this, t_p_control) ===
+=== function NullClip__m_isControlSupported_1__pO__xType(t_this, t_p_control) ===
 ~ temp t_l_control = 0
 ~ t_l_control = t_p_control
 ~ return 0
 ~ return 0
-=== function NullClip__m_getControl_1__pO(t_this, t_p_control) ===
+=== function NullClip__m_getControl_1__pO__xType(t_this, t_p_control) ===
 ~ temp t_l_control = 0
 ~ t_l_control = t_p_control
 ~ return NullClip__sget_NULL_CONTROL()
 ~ return 0
-=== function NullClip__m_addLineListener_1__pO(t_this, t_p_listener) ===
+=== function NullClip__m_addLineListener_1__pO__xLineListener(t_this, t_p_listener) ===
 ~ temp t_l_listener = 0
 ~ t_l_listener = t_p_listener
 ~ return 0
-=== function NullClip__m_removeLineListener_1__pO(t_this, t_p_listener) ===
+=== function NullClip__m_removeLineListener_1__pO__xLineListener(t_this, t_p_listener) ===
 ~ temp t_l_listener = 0
 ~ t_l_listener = t_p_listener
 ~ return 0

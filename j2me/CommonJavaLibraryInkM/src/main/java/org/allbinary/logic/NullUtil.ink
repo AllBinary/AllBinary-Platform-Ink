@@ -38,7 +38,7 @@ VAR NullUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ NullUtil__uset_NULL_CLASS(t_this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(t_this)))
+~ NullUtil__uset_NULL_CLASS(t_this, jr_classOfObject(NullUtil__uget_NULL_OBJECT(t_this)))
 { (jexc != 0):
     ~ return 0
 }

@@ -78,10 +78,10 @@ VAR ResourceUtil__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function ResourceUtil__m_setClassLoader_1__pO(t_this, t_p_classLoader) ===
+=== function ResourceUtil__m_setClassLoader_1__pO__xClassLoader(t_this, t_p_classLoader) ===
 ~ temp t_l_classLoader = 0
 ~ t_l_classLoader = t_p_classLoader
-~ jm_putF_3__hSOS(ResourceUtil__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_96d9ff25680a9349())), jr_classNameOf(t_l_classLoader))), t_this, jr_str(jls_029cfbc2e9b2b8b5()))
+~ jm_putF_3__hSOS(ResourceUtil__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_96d9ff25680a9349())), jm_getName_0(jr_classOfObject(t_l_classLoader)))), t_this, jr_str(jls_029cfbc2e9b2b8b5()))
 { (jexc != 0):
     ~ return 0
 }
@@ -131,7 +131,7 @@ VAR ResourceUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ t_l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(t_l_resource), t_l_resourcePath)
+~ t_l_inputStream = jm_getResourceAsStream_1__hS(jr_classOfObject(t_l_resource), t_l_resourcePath)
 { (jexc != 0):
     ~ return 0
 }
@@ -155,7 +155,7 @@ VAR ResourceUtil__sv_instance = 0
 }
 ~ return t_l_inputStream
 ~ return 0
-=== function ResourceUtil__m_addResource_2__pSO(t_this, t_p_resource, t_p_value) ===
+=== function ResourceUtil__m_addResource_2__pSO__xString_Integer(t_this, t_p_resource, t_p_value) ===
 ~ temp t_l_resource = 0
 ~ temp t_l_value = 0
 ~ t_l_resource = t_p_resource

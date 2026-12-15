@@ -54,6 +54,6 @@ VAR BaseTouchInput__sinit = 0
 ~ return jm_getImmutableInstance_0(BaseTouchInput__uget_basicArrayListUtil(t_this))
 ~ return 0
 === function BaseTouchInput__m_toString_0(t_this) ===
-~ return jr_classNameOf(t_this)
+~ return jm_getName_0(jr_classOfObject(t_this))
 ~ return 0
 

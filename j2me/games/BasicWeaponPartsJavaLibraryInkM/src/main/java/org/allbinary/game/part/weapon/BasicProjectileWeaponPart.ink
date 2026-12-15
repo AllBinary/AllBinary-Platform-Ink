@@ -63,7 +63,7 @@ VAR BasicProjectileWeaponPart__sinit = 0
     ~ return 0
 }
 ~ return t_this
-=== function BasicProjectileWeaponPart__m_processScore_5__pOIIOO(t_this, t_p_allbinaryLayerManager, t_p_angle, t_p_otherAngle, t_p_weaponProperties, t_p_scoreableInterface) ===
+=== function BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(t_this, t_p_allbinaryLayerManager, t_p_angle, t_p_otherAngle, t_p_weaponProperties, t_p_scoreableInterface) ===
 ~ temp t_l_allbinaryLayerManager = 0
 ~ temp t_l_angle = 0
 ~ temp t_l_otherAngle = 0
@@ -79,7 +79,7 @@ VAR BasicProjectileWeaponPart__sinit = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1(t_l_allbinaryLayerManager, jr_strOf(t_l_weaponLayer))
+~ jm_append_1__hO__xWeaponLayer(t_l_allbinaryLayerManager, t_l_weaponLayer)
 { (jexc != 0):
     ~ return 0
 }

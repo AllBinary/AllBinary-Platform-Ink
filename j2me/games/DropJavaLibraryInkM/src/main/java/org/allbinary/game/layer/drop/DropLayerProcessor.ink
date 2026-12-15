@@ -54,14 +54,14 @@ VAR DropLayerProcessor__sv_LAYER_PROCESSOR = 0
 ~ DropLayerProcessor__clinit()
 ~ return DropLayerProcessor__sget_LAYER_PROCESSOR()
 ~ return 0
-=== function DropLayerProcessor__m_process_1__pO(t_this, t_p_allBinaryLayerManager) ===
+=== function DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(t_this, t_p_allBinaryLayerManager) ===
 ~ temp t_l_allBinaryLayerManager = 0
 ~ temp t_l_list = 0
 ~ temp t_l_size = 0
 ~ temp t_l_layerInterface = 0
 ~ temp t_l_dropLayerInterface = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N70146 = false
+~ temp t_jfirst_N67918 = false
 ~ t_l_allBinaryLayerManager = t_p_allBinaryLayerManager
 ~ t_l_list = jm_getList_0(t_this)
 { (jexc != 0):
@@ -74,8 +74,8 @@ VAR DropLayerProcessor__sv_LAYER_PROCESSOR = 0
 ~ t_l_layerInterface = 0
 ~ t_l_dropLayerInterface = 0
 ~ t_l_index = 0
-~ t_jfirst_N70146 = true
-~ jh_DropLayerProcessor__m_process_1__pO_1(t_jfirst_N70146, t_l_index, t_l_size, t_l_list, t_l_layerInterface, t_l_dropLayerInterface, t_l_allBinaryLayerManager)
+~ t_jfirst_N67918 = true
+~ jh_DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager_1(t_jfirst_N67918, t_l_index, t_l_size, t_l_list, t_l_layerInterface, t_l_dropLayerInterface, t_l_allBinaryLayerManager)
 { (jexc != 0):
     ~ return 0
 }
@@ -84,11 +84,11 @@ VAR DropLayerProcessor__sv_LAYER_PROCESSOR = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_DropLayerProcessor__m_process_1__pO_1(ref t_jfirst_N70146, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_layerInterface, ref t_l_dropLayerInterface, ref t_l_allBinaryLayerManager) ===
-{ (not t_jfirst_N70146):
+=== function jh_DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager_1(ref t_jfirst_N67918, ref t_l_index, ref t_l_size, ref t_l_list, ref t_l_layerInterface, ref t_l_dropLayerInterface, ref t_l_allBinaryLayerManager) ===
+{ (not t_jfirst_N67918):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N70146 = false
+~ t_jfirst_N67918 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -101,9 +101,9 @@ VAR DropLayerProcessor__sv_LAYER_PROCESSOR = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1(t_l_allBinaryLayerManager, jr_strOf(t_l_layerInterface))
+~ jm_append_1__hO__xAllBinaryLayer(t_l_allBinaryLayerManager, t_l_layerInterface)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_DropLayerProcessor__m_process_1__pO_1(t_jfirst_N70146, t_l_index, t_l_size, t_l_list, t_l_layerInterface, t_l_dropLayerInterface, t_l_allBinaryLayerManager)
+~ return jh_DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager_1(t_jfirst_N67918, t_l_index, t_l_size, t_l_list, t_l_layerInterface, t_l_dropLayerInterface, t_l_allBinaryLayerManager)
 

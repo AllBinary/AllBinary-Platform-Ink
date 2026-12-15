@@ -54,7 +54,7 @@ VAR DamageableBaseBehavior__sv_instance = 0
 ~ return DamageableBaseBehavior__sget_instance()
 ~ return 0
 === function DamageableBaseBehavior__m_getName_0(t_this) ===
-~ return jr_classNameOf(t_this)
+~ return jm_getName_0(jr_classOfObject(t_this))
 ~ return 0
 === function DamageableBaseBehavior__m_damage_2__pII(t_this, t_p_damage, t_p_damageType) ===
 ~ temp t_l_damage = 0

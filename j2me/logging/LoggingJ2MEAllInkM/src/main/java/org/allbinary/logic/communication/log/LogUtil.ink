@@ -63,7 +63,7 @@ VAR LogUtil__sv_instance = 0
     ~ return 0
 }
 ~ return t_this
-=== function LogUtil__m_putL_1__pO(t_this, t_p_log) ===
+=== function LogUtil__m_putL_1__pO__xLog(t_this, t_p_log) ===
 ~ temp t_l_log = 0
 ~ temp t_l_specialMessage = 0
 ~ temp t_l_anyType = 0
@@ -91,7 +91,7 @@ VAR LogUtil__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function LogUtil__m_putF_3__pSOS(t_this, t_p_specialMessage, t_p_anyType, t_p_functionName) ===
+=== function LogUtil__m_putF_3__pSOS__xString_Any_String(t_this, t_p_specialMessage, t_p_anyType, t_p_functionName) ===
 ~ temp t_l_specialMessage = 0
 ~ temp t_l_anyType = 0
 ~ temp t_l_functionName = 0
@@ -104,8 +104,8 @@ VAR LogUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jr_classNameOf(t_l_anyType) != 0):
-    ~ t_l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(t_l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), t_l_anyType)))))
+{ (jm_getName_0(jr_classOfObject(t_l_anyType)) != 0):
+    ~ t_l_className = jr_newString1(jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(t_l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), t_l_anyType)))))
     { (jexc != 0):
         ~ return 0
     }
@@ -144,7 +144,7 @@ VAR LogUtil__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function LogUtil__m_put_4__pSOSO(t_this, t_p_specialMessage, t_p_anyType, t_p_functionName, t_p_exception) ===
+=== function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(t_this, t_p_specialMessage, t_p_anyType, t_p_functionName, t_p_exception) ===
 ~ temp t_l_specialMessage = 0
 ~ temp t_l_anyType = 0
 ~ temp t_l_functionName = 0
@@ -161,7 +161,7 @@ VAR LogUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-{ (jr_classNameOf(t_l_anyType) != 0):
+{ (jm_getName_0(jr_classOfObject(t_l_anyType)) != 0):
     ~ t_l_hashCodeValue = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), t_l_anyType)
     { (jexc != 0):
         ~ return 0
@@ -170,7 +170,7 @@ VAR LogUtil__sv_instance = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ t_l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(t_l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), t_l_hexString)))
+    ~ t_l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(t_l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), t_l_hexString)))
     { (jexc != 0):
         ~ return 0
     }

@@ -170,7 +170,7 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
 === function DisplayInfoSingleton__init_0(t_this) ===
 ~ temp t_l_size = 0
 ~ temp t_l_index = 0
-~ temp t_jfirst_N78942 = false
+~ temp t_jfirst_N69628 = false
 ~ Object__init_0(t_this)
 { (jexc != 0):
     ~ return 0
@@ -178,8 +178,8 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
 ~ DisplayInfoSingleton__initFields(t_this)
 ~ t_l_size = jr_alen(DisplayInfoSingleton__uget_last(t_this))
 ~ t_l_index = 0
-~ t_jfirst_N78942 = true
-~ jh_DisplayInfoSingleton__init_0_1(t_jfirst_N78942, t_l_index, t_l_size, t_this)
+~ t_jfirst_N69628 = true
+~ jh_DisplayInfoSingleton__init_0_1(t_jfirst_N69628, t_l_index, t_l_size, t_this)
 { (jexc != 0):
     ~ return 0
 }
@@ -189,11 +189,11 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
     ~ DisplayInfoSingleton__uset_scaleLargestTo(t_this, 1080.0)
 }
 ~ return 0
-=== function jh_DisplayInfoSingleton__init_0_1(ref t_jfirst_N78942, ref t_l_index, ref t_l_size, ref t_this) ===
-{ (not t_jfirst_N78942):
+=== function jh_DisplayInfoSingleton__init_0_1(ref t_jfirst_N69628, ref t_l_index, ref t_l_size, ref t_this) ===
+{ (not t_jfirst_N69628):
     ~ t_l_index = (t_l_index + 1)
 }
-~ t_jfirst_N78942 = false
+~ t_jfirst_N69628 = false
 { (not (t_l_index < t_l_size)):
     ~ return 0
 }
@@ -209,7 +209,7 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_DisplayInfoSingleton__init_0_1(t_jfirst_N78942, t_l_index, t_l_size, t_this)
+~ return jh_DisplayInfoSingleton__init_0_1(t_jfirst_N69628, t_l_index, t_l_size, t_this)
 === function DisplayInfoSingleton__new_0() ===
 ~ temp t_this = 0
 ~ DisplayInfoSingleton__clinit()
@@ -518,7 +518,7 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
     ~ return jr_catch(jcid_Exception)
 }
 ~ return false
-=== function DisplayInfoSingleton__m_update_2__pOS(t_this, t_p_displayable, t_p_reason) ===
+=== function DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(t_this, t_p_displayable, t_p_reason) ===
 ~ temp t_l_displayable = 0
 ~ temp t_l_reason = 0
 ~ temp t_l_aLastWidth = 0
@@ -558,7 +558,7 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
     { (jexc != 0):
         ~ return 0
     }
-    { jh_DisplayInfoSingleton__m_update_2__pOS_1(t_l_features, t_l_openGLFeatureFactory, t_this, t_l_aLastWidth, t_l_aLastHeight):
+    { jh_DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String_1(t_l_features, t_l_openGLFeatureFactory, t_this, t_l_aLastWidth, t_l_aLastHeight):
         ~ jm_delete_2__hII(t_l_stringMaker, 0, jm_length_0(t_l_stringMaker))
         { (jexc != 0):
             ~ return 0
@@ -687,13 +687,13 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
     }
 }
 ~ return 0
-=== function jh_DisplayInfoSingleton__m_update_2__pOS_2(ref t_l_features, ref t_l_openGLFeatureFactory, ref t_this, ref t_l_aLastWidth) ===
+=== function jh_DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String_2(ref t_l_features, ref t_l_openGLFeatureFactory, ref t_this, ref t_l_aLastWidth) ===
 { (jm_isDefault_1__hU(t_l_features, jgetf_OPENGL(t_l_openGLFeatureFactory)) == 0):
     ~ return true
 }
 ~ return (jr_aget(DisplayInfoSingleton__uget_last(t_this), DisplayInfoSingleton__uget_WIDTH(t_this)) != t_l_aLastWidth)
-=== function jh_DisplayInfoSingleton__m_update_2__pOS_1(ref t_l_features, ref t_l_openGLFeatureFactory, ref t_this, ref t_l_aLastWidth, ref t_l_aLastHeight) ===
-{ jh_DisplayInfoSingleton__m_update_2__pOS_2(t_l_features, t_l_openGLFeatureFactory, t_this, t_l_aLastWidth):
+=== function jh_DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String_1(ref t_l_features, ref t_l_openGLFeatureFactory, ref t_this, ref t_l_aLastWidth, ref t_l_aLastHeight) ===
+{ jh_DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String_2(t_l_features, t_l_openGLFeatureFactory, t_this, t_l_aLastWidth):
     ~ return true
 }
 ~ return (jr_aget(DisplayInfoSingleton__uget_last(t_this), DisplayInfoSingleton__uget_HEIGHT(t_this)) != t_l_aLastHeight)
@@ -705,7 +705,7 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
 }
 ~ return jm_toStringAppend_1__hO__xStringMaker(t_this, t_l_stringBuffer)
 ~ return 0
-=== function DisplayInfoSingleton__m_toStringAppend_1__pO(t_this, t_p_stringBuffer) ===
+=== function DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(t_this, t_p_stringBuffer) ===
 ~ temp t_l_stringBuffer = 0
 ~ t_l_stringBuffer = t_p_stringBuffer
 ~ jm_append_1__hS(t_l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(t_this))
@@ -808,13 +808,13 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1(t_l_stringBuffer, jr_strOf(jh_DisplayInfoSingleton__m_toStringAppend_1__pO_1(t_this)))
+~ jm_append_1__hO(t_l_stringBuffer, jh_DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker_1(t_this))
 { (jexc != 0):
     ~ return 0
 }
 ~ return jm_toString_0(t_l_stringBuffer)
 ~ return 0
-=== function jh_DisplayInfoSingleton__m_toStringAppend_1__pO_1(ref t_this) ===
+=== function jh_DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker_1(ref t_this) ===
 { (jm_isPortrait_0(t_this) != 0):
     ~ return DisplayInfoSingleton__uget_PORTRAIT(t_this)
 }
@@ -871,7 +871,7 @@ VAR DisplayInfoSingleton__sv_SINGLETON = 0
     ~ return 0
 }
 ~ return 0
-=== function DisplayInfoSingleton__m_setScalableListener_1__pO(t_this, t_p_scalableListener) ===
+=== function DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(t_this, t_p_scalableListener) ===
 ~ temp t_l_scalableListener = 0
 ~ t_l_scalableListener = t_p_scalableListener
 ~ DisplayInfoSingleton__uset_scalableListener(t_this, t_l_scalableListener)

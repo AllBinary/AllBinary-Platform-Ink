@@ -68,7 +68,7 @@ VAR RegistrationConfiguration__sv_SINGLETON = 0
 === function RegistrationConfiguration__m_write_0(t_this) ===
 ~ return 0
 === function RegistrationConfiguration__m_toString_0(t_this) ===
-~ return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_38ec0e4a7d1ec449())), jr_strOf(jm_getRegistrationCode_0(t_this))))
+~ return jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_38ec0e4a7d1ec449())), jm_getRegistrationCode_0(t_this)))
 ~ return 0
 === function RegistrationConfiguration__m_setRegistrationCode_1__pS(t_this, t_p_registrationCode) ===
 ~ temp t_l_registrationCode = 0

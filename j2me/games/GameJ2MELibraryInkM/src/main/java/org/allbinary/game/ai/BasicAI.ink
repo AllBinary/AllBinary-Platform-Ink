@@ -82,7 +82,7 @@ VAR BasicAI__sv_ID = 0
     ~ return 0
 }
 ~ return t_this
-=== function BasicAI__m_processAI_1__pO(t_this, t_p_allBinaryLayerManager) ===
+=== function BasicAI__m_processAI_1__pO__xAllBinaryLayerManager(t_this, t_p_allBinaryLayerManager) ===
 ~ temp t_l_allBinaryLayerManager = 0
 ~ t_l_allBinaryLayerManager = t_p_allBinaryLayerManager
 ~ jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(t_this))))
@@ -115,7 +115,7 @@ VAR BasicAI__sv_ID = 0
 ~ return BasicAI__uget_gameInput(t_this)
 ~ return 0
 === function BasicAI__m_getName_0(t_this) ===
-~ return jr_classNameOf(t_this)
+~ return jm_getName_0(jr_classOfObject(t_this))
 ~ return 0
 === function BasicAI__m_toString_0(t_this) ===
 ~ temp t_l_stringBuffer = 0
@@ -135,7 +135,7 @@ VAR BasicAI__sv_ID = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1__hS(t_l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(t_this)))
+~ jm_append_1__hU(t_l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(t_this)))
 { (jexc != 0):
     ~ return 0
 }

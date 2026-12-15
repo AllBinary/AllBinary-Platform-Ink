@@ -54,7 +54,7 @@ VAR DestroyableBaseBehavior__sv_instance = 0
 ~ return DestroyableBaseBehavior__sget_instance()
 ~ return 0
 === function DestroyableBaseBehavior__m_getName_0(t_this) ===
-~ return jr_classNameOf(t_this)
+~ return jm_getName_0(jr_classOfObject(t_this))
 ~ return 0
 === function DestroyableBaseBehavior__m_isDestroyed_0(t_this) ===
 ~ jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))

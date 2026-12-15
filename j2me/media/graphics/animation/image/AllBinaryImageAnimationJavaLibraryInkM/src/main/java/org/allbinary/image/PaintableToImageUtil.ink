@@ -59,7 +59,7 @@ VAR PaintableToImageUtil__sv_instance = 0
 ~ t_l_paintableInterface = t_p_paintableInterface
 ~ t_l_width = t_p_width
 ~ t_l_height = t_p_height
-~ t_l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), t_l_width, t_l_height)
+~ t_l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(PaintableToImageUtil__sget_instance())), t_l_width, t_l_height)
 { (jexc != 0):
     ~ return 0
 }

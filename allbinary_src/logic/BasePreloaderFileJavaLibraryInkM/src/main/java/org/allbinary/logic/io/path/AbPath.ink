@@ -94,11 +94,16 @@ VAR AbPath__sv_NETWORK_SEP = 0
 ~ return 0
 === function jh_AbPath__s_createAbPath_0_1(ref t_jrv) ===
 ~ temp t_l_EMPTY_STRING = 0
+~ temp t_jreturn_N66096 = 0
 ~ t_l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
 { (jexc != 0):
     ~ return 0
 }
-~ t_jrv = AbPath__new_2(t_l_EMPTY_STRING, t_l_EMPTY_STRING)
+~ t_jreturn_N66096 = AbPath__new_2(t_l_EMPTY_STRING, t_l_EMPTY_STRING)
+{ (jexc != 0):
+    ~ return 0
+}
+~ t_jrv = t_jreturn_N66096
 ~ return 2
 ~ return 0
 ~ return jh_AbPath__s_createAbPath_0_1(t_jrv)
@@ -153,7 +158,7 @@ VAR AbPath__sv_NETWORK_SEP = 0
 ~ return t_this
 === function AbPath__m_init_0(t_this) ===
 ~ AbPath__uset_schema(t_this, AbPath__uget_EMPTY_STRING(t_this))
-~ jm_setPath_1__hS(t_this, jgetf_SEPARATOR(AbPath__uget_abPathData(t_this)))
+~ jm_setPath_1__hU(t_this, jgetf_SEPARATOR(AbPath__uget_abPathData(t_this)))
 { (jexc != 0):
     ~ return 0
 }
@@ -163,7 +168,7 @@ VAR AbPath__sv_NETWORK_SEP = 0
 ~ temp t_l_aPath = 0
 ~ temp t_l_beginIndex = 0
 ~ t_l_aPath = t_p_aPath
-~ t_l_beginIndex = jm_indexOf_1__hS(t_l_aPath, jgetf_COLON(AbPath__uget_commonSeps(t_this)))
+~ t_l_beginIndex = jm_indexOf_1__hU(t_l_aPath, jgetf_COLON(AbPath__uget_commonSeps(t_this)))
 { (jexc != 0):
     ~ return 0
 }
@@ -194,7 +199,7 @@ VAR AbPath__sv_NETWORK_SEP = 0
         ~ return 0
     }
 - else:
-    ~ t_l_beginIndex = jm_indexOf_1__hS(t_l_tempPath, jgetf_COLON(AbPath__uget_commonSeps(t_this)))
+    ~ t_l_beginIndex = jm_indexOf_1__hU(t_l_tempPath, jgetf_COLON(AbPath__uget_commonSeps(t_this)))
     { (jexc != 0):
         ~ return 0
     }
@@ -254,7 +259,7 @@ VAR AbPath__sv_NETWORK_SEP = 0
         ~ return 0
     }
 }
-~ jm_append_1(t_l_stringBuffer, jr_strOf(jm_getPath_0(t_this)))
+~ jm_append_1__hO(t_l_stringBuffer, jm_getPath_0(t_this))
 { (jexc != 0):
     ~ return 0
 }
@@ -280,11 +285,11 @@ VAR AbPath__sv_NETWORK_SEP = 0
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_append_1__hS(t_l_stringBuffer, jgetf_COLON(AbPath__uget_commonSeps(t_this)))
+    ~ jm_append_1__hU(t_l_stringBuffer, jgetf_COLON(AbPath__uget_commonSeps(t_this)))
     { (jexc != 0):
         ~ return 0
     }
-    ~ jm_append_1__hS(t_l_stringBuffer, jgetf_PATH_START(t_l_filePathData))
+    ~ jm_append_1__hU(t_l_stringBuffer, jgetf_PATH_START(t_l_filePathData))
     { (jexc != 0):
         ~ return 0
     }

@@ -103,7 +103,7 @@ VAR Direction__sv_directionArray = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_append_1(t_l_stringBuffer, jr_strOf(jm_getOtherName_0(t_this)))
+~ jm_append_1__hO(t_l_stringBuffer, jm_getOtherName_0(t_this))
 { (jexc != 0):
     ~ return 0
 }

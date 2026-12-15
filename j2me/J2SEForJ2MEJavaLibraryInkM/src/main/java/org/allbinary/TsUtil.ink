@@ -63,12 +63,12 @@ VAR TsUtil__sv_instance = 0
 ~ t_l_bits = t_p_bits
 ~ return Float__s_intBitsToFloat_1__hI(t_l_bits)
 ~ return 0
-=== function TsUtil__m_hashCode_1__pO(t_this, t_p_anyType) ===
+=== function TsUtil__m_hashCode_1__pO__xAny(t_this, t_p_anyType) ===
 ~ temp t_l_anyType = 0
 ~ t_l_anyType = t_p_anyType
 ~ return jm_hashCode_0(t_l_anyType)
 ~ return 0
-=== function TsUtil__m_waitFor_2__pOL(t_this, t_p_any, t_p_timeoutMillis) ===
+=== function TsUtil__m_waitFor_2__pOL__xAny_long(t_this, t_p_any, t_p_timeoutMillis) ===
 ~ temp t_l_any = 0
 ~ temp t_l_timeoutMillis = 0
 ~ temp t_l_anyType = 0
@@ -80,7 +80,7 @@ VAR TsUtil__sv_instance = 0
     ~ return 0
 }
 ~ return 0
-=== function TsUtil__m_getRecord_2__pOI(t_this, t_p_anyType, t_p_recordId) ===
+=== function TsUtil__m_getRecord_2__pOI__xAny_int(t_this, t_p_anyType, t_p_recordId) ===
 ~ temp t_l_anyType = 0
 ~ temp t_l_recordId = 0
 ~ temp t_l_recordStore = 0
@@ -93,13 +93,13 @@ VAR TsUtil__sv_instance = 0
 { (jexc != 0):
     ~ return 0
 }
-~ jm_getRecord_3__hIAI(t_l_recordStore, t_l_recordId, t_l_data, 0)
+~ jm_getRecord_3__hIAI__xint_byteA_int(t_l_recordStore, t_l_recordId, t_l_data, 0)
 { (jexc != 0):
     ~ return 0
 }
-~ return jh_TsUtil__m_getRecord_2__pOI_1(t_l_data)
+~ return jh_TsUtil__m_getRecord_2__pOI__xAny_int_1(t_l_data)
 ~ return 0
-=== function jh_TsUtil__m_getRecord_2__pOI_1(ref t_l_data) ===
+=== function jh_TsUtil__m_getRecord_2__pOI__xAny_int_1(ref t_l_data) ===
 { (jr_alen(t_l_data) < 1):
     ~ return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
 }
@@ -118,17 +118,17 @@ VAR TsUtil__sv_instance = 0
 ~ t_l_b = t_p_b
 ~ return jm_equalsIgnoreCase_1__hS(t_l_a, t_l_b)
 ~ return 0
-=== function TsUtil__m_equalsNotstring_2__pOO(t_this, t_p_anyType, t_p_object2) ===
+=== function TsUtil__m_equalsNotstring_2__pOO__xAny_Any(t_this, t_p_anyType, t_p_object2) ===
 ~ temp t_l_anyType = 0
 ~ temp t_l_object2 = 0
 ~ t_l_anyType = t_p_anyType
 ~ t_l_object2 = t_p_object2
 ~ return jm_equals_1__hO__xAny(t_l_anyType, t_l_object2)
 ~ return 0
-=== function TsUtil__m_getClassClassLoader_1__pO(t_this, t_p_anyType) ===
+=== function TsUtil__m_getClassClassLoader_1__pO__xAny(t_this, t_p_anyType) ===
 ~ temp t_l_anyType = 0
 ~ t_l_anyType = t_p_anyType
-~ return jm_getClassLoader_0(jr_classNameOf(t_l_anyType))
+~ return jm_getClassLoader_0(jr_classOfObject(t_l_anyType))
 ~ return 0
 === function TsUtil__m_toNumberFromChar_1__pC(t_this, t_p_value) ===
 ~ temp t_l_value = 0
@@ -145,7 +145,7 @@ VAR TsUtil__sv_instance = 0
 ~ t_l_string = t_p_string
 ~ return jm_getBytes_0(t_l_string)
 ~ return 0
-=== function TsUtil__m_isItemListener_1__pO(t_this, t_p_owner) ===
+=== function TsUtil__m_isItemListener_1__pO__xDisplayable(t_this, t_p_owner) ===
 ~ temp t_l_owner = 0
 ~ t_l_owner = t_p_owner
 { jisa(jclass(t_l_owner), jcid_Form):

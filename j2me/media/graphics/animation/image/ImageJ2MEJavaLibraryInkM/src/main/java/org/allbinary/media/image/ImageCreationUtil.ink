@@ -60,7 +60,7 @@ VAR ImageCreationUtil__sv_instance = 0
 ~ temp t_l_image = 0
 ~ t_l_width = t_p_width
 ~ t_l_height = t_p_height
-~ t_l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(t_this), t_l_width, t_l_height)
+~ t_l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(t_this)), t_l_width, t_l_height)
 { (jexc != 0):
     ~ return 0
 }
@@ -76,7 +76,7 @@ VAR ImageCreationUtil__sv_instance = 0
 ~ t_l_height = t_p_height
 ~ t_l_maxScaleX = t_p_maxScaleX
 ~ t_l_maxScaleY = t_p_maxScaleY
-~ t_l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(t_this), (jr_d2i((FLOAT(t_l_width) * t_l_maxScaleX)) + 1), (jr_d2i((FLOAT(t_l_height) * t_l_maxScaleY)) + 1))
+~ t_l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(t_this)), (jr_d2i((FLOAT(t_l_width) * t_l_maxScaleX)) + 1), (jr_d2i((FLOAT(t_l_height) * t_l_maxScaleY)) + 1))
 { (jexc != 0):
     ~ return 0
 }

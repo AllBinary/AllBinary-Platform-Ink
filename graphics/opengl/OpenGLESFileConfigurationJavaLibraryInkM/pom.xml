@@ -218,6 +218,15 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
+        <!-- Ink filter fix 12-17 (Lobster filter fix 12-17 list, as GNU Awk; MSW session 12-17 game poms): AbPathData of LogJ2SEJavaLibraryInk (getNameFromPath, getExtension, getExtensionIndex) is used by AbFilePath of BasePreloaderFileJavaLibraryInk, which has it as an optional dependency (not transitive); the AbPathData of LogJ2MEJavaLibraryInk lacks those methods, so the fixed strict check reports them unresolved without it -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibraryInk</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

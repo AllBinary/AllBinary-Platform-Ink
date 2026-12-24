@@ -119,14 +119,14 @@ VAR PlayerGameNotificationHud__sinit = 0
     ~ return 0
 }
 ~ return t_this
-=== function PlayerGameNotificationHud__m_updateMeasurement_1__pO(t_this, t_p_graphics) ===
+=== function PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ temp t_l_e = 0
 ~ temp t_l_logUtil = 0
 ~ temp t_l_commonStrings = 0
 ~ t_l_graphics = t_p_graphics
-~ jh_PlayerGameNotificationHud__m_updateMeasurement_1__pO_1(t_this, t_l_graphics)
-{ jh_PlayerGameNotificationHud__m_updateMeasurement_1__pO_2():
+~ jh_PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics_1(t_this, t_l_graphics)
+{ jh_PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics_2():
     ~ t_l_e = jexc
     ~ jexc = 0
     ~ t_l_logUtil = LogUtil__s_getInstance_0()
@@ -146,7 +146,7 @@ VAR PlayerGameNotificationHud__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function jh_PlayerGameNotificationHud__m_updateMeasurement_1__pO_1(ref t_this, ref t_l_graphics) ===
+=== function jh_PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics_1(ref t_this, ref t_l_graphics) ===
 ~ temp t_l_font = 0
 ~ GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(t_this, t_l_graphics)
 { (jexc != 0):
@@ -169,8 +169,8 @@ VAR PlayerGameNotificationHud__sinit = 0
     ~ return 0
 }
 ~ return 0
-~ return jh_PlayerGameNotificationHud__m_updateMeasurement_1__pO_1(t_this, t_l_graphics)
-=== function jh_PlayerGameNotificationHud__m_updateMeasurement_1__pO_2() ===
+~ return jh_PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics_1(t_this, t_l_graphics)
+=== function jh_PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics_2() ===
 { (jexc != 0):
     ~ return jr_catch(jcid_Exception)
 }
@@ -194,7 +194,7 @@ VAR PlayerGameNotificationHud__sinit = 0
 }
 ~ return PlayerGameNotificationHud__uget_point(t_this)
 ~ return 0
-=== function PlayerGameNotificationHud__m_add_4__pSOOO(t_this, t_p_string, t_p_seconds, t_p_basicColor, t_p_permanent) ===
+=== function PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(t_this, t_p_string, t_p_seconds, t_p_basicColor, t_p_permanent) ===
 ~ temp t_l_string = 0
 ~ temp t_l_seconds = 0
 ~ temp t_l_basicColor = 0
@@ -261,6 +261,7 @@ VAR PlayerGameNotificationHud__sinit = 0
     ~ return 0
 }
 ~ PlayerGameNotificationHud__uset_processor(t_this, PlayerGameNotificationHud__uget_setAndRemoveProcessor(t_this))
+~ PlayerGameNotificationHud__uset_myFontProcessor(t_this, PlayerGameNotificationHud__uget_updateMyFontProcessor(t_this))
 ~ return 0
 === function PlayerGameNotificationHud__m_setAndRemoveProcess_0(t_this) ===
 ~ temp t_l_time = 0
@@ -305,6 +306,7 @@ VAR PlayerGameNotificationHud__sinit = 0
     ~ return 0
 }
 ~ PlayerGameNotificationHud__uset_processor(t_this, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(t_this))
+~ PlayerGameNotificationHud__uset_myFontProcessor(t_this, PlayerGameNotificationHud__uget_updateMyFontProcessor(t_this))
 ~ return 0
 === function PlayerGameNotificationHud__m_setNextUnremoveableProcess_0(t_this) ===
 ~ temp t_l_index = 0
@@ -352,7 +354,7 @@ VAR PlayerGameNotificationHud__sinit = 0
     ~ return 0
 }
 ~ return 0
-=== function PlayerGameNotificationHud__m_paint_1__pO(t_this, t_p_graphics) ===
+=== function PlayerGameNotificationHud__m_paint_1__pO__xGraphics(t_this, t_p_graphics) ===
 ~ temp t_l_graphics = 0
 ~ t_l_graphics = t_p_graphics
 ~ jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(t_this), t_l_graphics)

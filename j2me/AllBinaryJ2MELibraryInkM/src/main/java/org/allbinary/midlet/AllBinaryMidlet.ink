@@ -93,7 +93,7 @@ VAR AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = 0
     ~ return 0
 }
 ~ return t_this
-=== function AllBinaryMidlet__m_setDisplay_1__pO(t_this, t_p_newDisplay) ===
+=== function AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(t_this, t_p_newDisplay) ===
 ~ temp t_l_newDisplay = 0
 ~ temp t_l_title = 0
 ~ temp t_l_display = 0
@@ -106,6 +106,12 @@ VAR AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = 0
     ~ t_l_title = jm_getTitle_0(t_l_newDisplay)
     { (jexc != 0):
         ~ return 0
+    }
+    { (t_l_title == 0):
+        ~ t_l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        { (jexc != 0):
+            ~ return 0
+        }
     }
     ~ jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(t_this)), t_l_title), AllBinaryMidlet__uget__DISPLAY_(t_this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), t_l_newDisplay))), t_this, AllBinaryMidlet__uget_SET_DISPLAY(t_this))
     { (jexc != 0):
@@ -192,7 +198,7 @@ VAR AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = 0
     ~ return jr_catch(jcid_Exception)
 }
 ~ return false
-=== function AllBinaryMidlet__m_setStartStateHashtable_1__pO(t_this, t_p_hashtable) ===
+=== function AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(t_this, t_p_hashtable) ===
 ~ temp t_l_hashtable = 0
 ~ t_l_hashtable = t_p_hashtable
 ~ jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(t_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), t_l_hashtable))), t_this, jr_str(jls_5210728c4eca9a8e()))
@@ -215,7 +221,7 @@ VAR AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = 0
 }
 ~ return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
 ~ return 0
-=== function AllBinaryMidlet__m_commandAction_2__pOO(t_this, t_p_command, t_p_displayable) ===
+=== function AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(t_this, t_p_command, t_p_displayable) ===
 ~ temp t_l_command = 0
 ~ temp t_l_displayable = 0
 ~ t_l_command = t_p_command

@@ -34,7 +34,7 @@ VAR FullScreenPaintableFactory__sv_instance = 0
 ~ FullScreenPaintableFactory__sv_instance = FullScreenPaintableFactory__new_0()
 ~ return 0
 === function FullScreenPaintableFactory__initFields(t_this) ===
-~ FullScreenPaintableFactory__uset_paintable(t_this, NullPaintable__s_getInstance_0())
+~ FullScreenPaintableFactory__uset_paintable(t_this, FullScreenPaintable__s_getInstance_0())
 { (jexc != 0):
     ~ return 0
 }
